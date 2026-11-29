@@ -1,32 +1,32 @@
 {
-  "generated_at": "29/11/2026 às 00:02 (BRT)",
+  "generated_at": "29/11/2026 às 00:56 (BRT)",
   "date": "2026-11-29",
-  "total_items": 94,
+  "total_items": 98,
   "sources_status": {
     "MIT Technology Review AI": "OK (4 itens)",
-    "Ars Technica AI": "OK (4 itens)",
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "OpenAI News": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "TLDR AI": "OK (5 itens)",
-    "Hugging Face Models": "OK (6 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "NVIDIA Developer Blog": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
-    "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
+    "LocalLLaMA & Open Source": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -926,84 +926,6 @@
       ]
     },
     {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,619 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,619 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,692 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,692 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 740 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 740 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "SulphurAI/Sulphur-3 (open-source)",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,458 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "SulphurAI/Sulphur-3 (open-source)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,458 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "inworld/voice-isolator (audio-to-audio)",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,054 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "inworld/voice-isolator (audio-to-audio)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,054 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Investing in the public benefit",
@@ -1020,7 +942,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -1047,7 +969,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1072,7 +994,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1097,7 +1019,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -1108,6 +1030,84 @@
       ]
     },
     {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,625 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,625 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,693 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,693 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 743 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 743 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "SulphurAI/Sulphur-3 (open-source)",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,459 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "SulphurAI/Sulphur-3 (open-source)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,459 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "inworld/voice-isolator (audio-to-audio)",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,055 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "inworld/voice-isolator (audio-to-audio)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,055 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
       "title": "Space: JCisHERE/wan2-2-i2v-v3",
@@ -1115,7 +1115,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 925 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Espaço: JCisHERE/wan2-2-i2v-v3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 514 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1128,7 +1128,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 220 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Espaço: Lakonik/pi-H3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 157 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1139,9 +1139,9 @@
       "title": "Space: MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 403 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 404 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 213 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1152,9 +1152,9 @@
       "title": "Space: waitinghere/Krea2T-Revamped",
       "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 220 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 221 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Espaço: esperando aqui/Krea2T-Revamped",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 216 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1176,7 +1176,7 @@
         "The evening featured a fireside chat between Ultralytics Founder & CEO Glenn Jocher and James Swingos, COO of General Intuition and former investor at General Catalyst.",
         "Moderated by Pablo Karnbaum, the conversation brought together two complementary perspectives on physical AI: developing models that help machines perceive the world and building intelligent systems that enable them to act within it."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Meetup Ultralíticos em Nova York",
       "summary_pt": "Descubra os destaques do Meetup Ultralytics New York, desde a exploração de IA física e robótica com General Intuition até a conexão com a comunidade local de IA. Em 17 de novembro, a equipe Ultralytics deu as boas-vindas à comunidade local de IA para uma noite de demonstrações ao vivo, networking e discussões sobre o futuro da IA ​​física. O encontro também marcou a inauguração do nosso quarto escritório, localizado na cidade de Nova York.",
       "full_paragraphs_pt": [
@@ -1207,7 +1207,7 @@
         "Fig 1. Illustrative: when every object is found and every box is correct, AP should be exactly 1.0.",
         "Ultralytics' previous scorer built the same precision envelope but integrated it differently. As PR #27370 describes, it dropped to zero precision at recall 1 and integrated the final interval as a triangle. That last sliver of area was always missing, so even a flawless detector capped at 0.995 AP."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Pycocotools Yolo mapa",
       "summary_pt": "O Ultralytics 8.4.219 calcula AP com os 101 limites de recall do COCO, combinando pycocotools dentro de 2.8e-17 em testes de caixa, máscara e pose. O que ainda difere. Antes do Ultralytics 8.4.219, um modelo YOLO que encontrava todos os objetos em um conjunto de dados no limite de IoU correspondente, sem alarmes falsos, não conseguia pontuar um AP 1,0 perfeito. Chegou a 0,995. Esse teto foi um sintoma visível de uma pergunta que os usuários fazem há anos: por que o mAP integrado do YOLO difere do que o pycocotools, o avaliador de referência do COCO, relata?",
       "full_paragraphs_pt": [
@@ -1238,7 +1238,7 @@
         "Each page also states its Ultralytics version, and runtime versions where reported. Pages checked November 25, 2026.",
         "Jetson is the class to choose when you need larger models, several cameras or GPU headroom for the rest of a robot's software. The Jetson guide benchmarks YOLO26n through YOLO26x on four modules at 640 pixels on COCO128, timing inference only, without pre- and post-processing. As a TensorRT FP16 engine, YOLO26n takes between 1.39 ms and 4.57 ms per image across the four:"
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Dispositivos Edge AI",
       "summary_pt": "Resultados YOLO26 medidos em Jetson, DGX Spark, Raspberry Pi 5 com Hailo-8 ou DEEPX, RK3588, Snapdragon, iPhone, Apple M4 e STM32, cada um com sua configuração. Qual dispositivo de IA de ponta deve executar seu modelo de visão computacional? Depende do tamanho do modelo que você precisa, de quantas câmeras o alimentam e da potência e do espaço que você tem. NVIDIA Jetson é adequado para modelos maiores e vários fluxos, um Raspberry Pi 5 com um acelerador Hailo-8 ou DEEPX é adequado para construções compactas de placa única, placas Rockchip RK3588 são adequadas para gateways Linux de baixo custo, telefones com",
       "full_paragraphs_pt": [
@@ -1269,7 +1269,7 @@
         "max sets each tensor's range from the single largest value seen during calibration. If one activation spikes far above the rest, the whole range stretches to cover it, and the ordinary values that carry most of the signal get squeezed into a few levels. entropy instead picks the clipping range that best preserves each tensor's distribution, measured by minimum KL divergence, and saturates the rare outliers.",
         "That explains a result that looked backwards. More calibration images bring more outliers, so following the docs' advice to calibrate on more data made max engines worse. On YOLO26s-pose, going from 4 calibration images to 128 dropped the max engine from 0.6103 to 0.3130 pose mAP 50-95 on COCO val2017, while the entropy engine held steady, 0.6118 and 0.6106."
       ],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Calibração de entropia Yolo Tensorrt Int8",
       "summary_pt": "Ultralytics 8.4.217 muda a calibração do TensorRT 11 INT8 para entropia, recuperando até 29,76 pose e 20,10 box mAP 50-95 pontos com 128 imagens. Se você exportar o Ultralytics YOLO para um mecanismo TensorRT INT8, o método de calibração decidirá quanta precisão você manterá. Até esta semana, nosso caminho TensorRT 11 calibrado com max, e em alguns modelos que custam muito. Em um NVIDIA RTX PRO 6000 Blackwell, um mecanismo de segmentação Ultralytics YOLO26s calibrado em 128 imagens marcou 0,2675 box mAP 50-95 no COCO val2017, contra 0,47",
       "full_paragraphs_pt": [
@@ -1284,58 +1284,6 @@
       ]
     },
     {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "cursor/plugins (+215 ⭐ hoje)",
-      "url": "https://github.com/cursor/plugins",
-      "date": "Trending",
-      "summary": "Cursor plugin specification and official plugins",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "cursor/plugins (+215 ⭐ hoje)",
-      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "firecrawl/firecrawl (+717 ⭐ hoje)",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "date": "Trending",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "firecrawl/firecrawl (+717 ⭐ hoje)",
-      "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "google-labs-code/stitch-skills (+293 ⭐ hoje)",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "date": "Trending",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "google-labs-code/stitch-skills (+293 ⭐ hoje)",
-      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "toeverything/AFFiNE (+498 ⭐ hoje)",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "date": "Trending",
-      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "full_paragraphs": [],
-      "published_ts": 1795856530,
-      "title_pt": "toeverything/AFFiNE (+498 ⭐ hoje)",
-      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
       "title": "elementalsouls/Claude-BugHunter (+1,367 ⭐ hoje)",
@@ -1343,7 +1291,7 @@
       "date": "Trending",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "elementalsouls/Claude-BugHunter (+1.367 ⭐ hoje)",
       "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados com curadoria de 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
       "full_paragraphs_pt": []
@@ -1356,7 +1304,7 @@
       "date": "Trending",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "HKUDS/CLI-Qualquer coisa (+561 ⭐ hoje)",
       "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
       "full_paragraphs_pt": []
@@ -1369,7 +1317,7 @@
       "date": "Trending",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "jingyaogong/minimind (+395 ⭐ hoje)",
       "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
       "full_paragraphs_pt": []
@@ -1382,7 +1330,7 @@
       "date": "Trending",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "mvanhorn/last30days-skill (+513 ⭐ hoje)",
       "summary_pt": "Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, HN, Polymarket e na web e, em seguida, sintetiza um resumo fundamentado",
       "full_paragraphs_pt": []
@@ -1395,9 +1343,61 @@
       "date": "Trending",
       "summary": "The open-source agent for CI/CD reliability.",
       "full_paragraphs": [],
-      "published_ts": 1795856530,
+      "published_ts": 1795859771,
       "title_pt": "Tracer-Cloud/opensre (+272 ⭐ hoje)",
       "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "cursor/plugins (+215 ⭐ hoje)",
+      "url": "https://github.com/cursor/plugins",
+      "date": "Trending",
+      "summary": "Cursor plugin specification and official plugins",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "cursor/plugins (+215 ⭐ hoje)",
+      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "firecrawl/firecrawl (+717 ⭐ hoje)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "date": "Trending",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "firecrawl/firecrawl (+717 ⭐ hoje)",
+      "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "google-labs-code/stitch-skills (+293 ⭐ hoje)",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "date": "Trending",
+      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "google-labs-code/stitch-skills (+293 ⭐ hoje)",
+      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "toeverything/AFFiNE (+498 ⭐ hoje)",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "date": "Trending",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "full_paragraphs": [],
+      "published_ts": 1795859771,
+      "title_pt": "toeverything/AFFiNE (+498 ⭐ hoje)",
+      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
       "full_paragraphs_pt": []
     },
     {
@@ -1461,6 +1461,19 @@
         "Construir um pipeline de produção requer um processo confiável de ponta a ponta e, ao usar IA, existe a possibilidade de desvios e alucinações. Ao adicionar componentes determinísticos ao mix, você obtém um ciclo de produção confiável que só precisa de intervenção humana em casos delicados.",
         "Aqui estão alguns motivos para incluir elementos determinísticos em seu pipeline:"
       ]
+    },
+    {
+      "source": "LocalLLaMA / Open-Source",
+      "section": "tempo_real",
+      "title": "Inkling-2-Mini-Unbound v3: no more thinking loops (debugging 73.3% → 100%, answers 3x faster), plus Inkling-2-Mini-Prime, the same fix for the original censored model - Reddit",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmFSNWlvWHFQdnVfM214dkNkWHllZGpmZjJYZjhCbzZqYlRtTmJEbXFnNUtOa3pnakFNcG9MRWJtNHBmaXhPTjNpNVcwWFNCVU9pWmZTTmEzVHBfREtnVlFqZ2tCQ1JpNVB5STlMNDlqRGphME1WYjhBd1JtWGFSZVZwN1NReVFtUHdMakJrSFQtcFBWS0tfdjB1U1FjbTVq?oc=5",
+      "date": "Fri, 27 Nov 2026 13:41:31",
+      "published_ts": 1795786891,
+      "summary": "Inkling-2-Mini-Unbound v3: no more thinking loops (debugging 73.3% → 100%, answers 3x faster), plus Inkling-2-Mini-Prime, the same fix for the original censored model Reddit",
+      "full_paragraphs": [],
+      "title_pt": "Inkling-2-Mini-Unbound v3: chega de loops de pensamento (depuração 73,3% → 100%, respostas 3x mais rápidas), além de Inkling-2-Mini-Prime, a mesma correção para o modelo censurado original - Reddit",
+      "summary_pt": "Inkling-2-Mini-Unbound v3: chega de loops de pensamento (depuração 73,3% → 100%, respostas 3x mais rápidas), além de Inkling-2-Mini-Prime, a mesma correção para o modelo censurado original Reddit",
+      "full_paragraphs_pt": []
     },
     {
       "source": "The Rundown AI",
@@ -1542,6 +1555,19 @@
       ]
     },
     {
+      "source": "LocalLLaMA / Open-Source",
+      "section": "tempo_real",
+      "title": "GigaChat 4 37B and 708B - Reddit",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVVVT0R3c3F5UmhxaHFlTWtPWUJ1a2hkYl9BM3pYQ1hHOFRzSUtKZWh1M3hZcDEtemdodmRHX2VFbkJkWHdyV01NT2VxSzZibEN1VDhKY2c5UU9KQ25zTVUtZXVwcVd6NmI5Q0JfLXNMWkplZG5obTR3M1ZkVElpVFNTcw?oc=5",
+      "date": "Thu, 26 Nov 2026 16:06:46",
+      "published_ts": 1795709206,
+      "summary": "GigaChat 4 37B and 708B Reddit",
+      "full_paragraphs": [],
+      "title_pt": "GigaChat 4 37B e 708B - Reddit",
+      "summary_pt": "GigaChat 4 37B e 708B Reddit",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
@@ -1602,6 +1628,19 @@
         "Além da geração orientada por prompt, a IA pode desenvolver e atualizar testes usando as informações fornecidas pelo aplicativo. As entradas potenciais podem incluir interações de usuários e fluxos de trabalho registrados, logs de aplicativos e resultados de testes anteriores, designs de UI e alterações de aplicativos. A análise de sequências de interações ajuda a IA a identificar caminhos alternativos de usuário, verificações ausentes e possíveis condições de falha.",
         "A IA pode gerar casos de teste como um parágrafo não estruturado, mas também é possível solicitar uma saída estruturada mais consistente, como um objeto JSON com campos como test_name, pré-condição, etapas e resultado_esperado."
       ]
+    },
+    {
+      "source": "LocalLLaMA / Open-Source",
+      "section": "tempo_real",
+      "title": "Z.AI clarifies GLM-5.5 has not been delayed, scheduled for December launch. - Reddit",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPalFvUFE1cXhpcFQ5ejhGRXNpUE9FbGZsUUlkdV90bEFwWlp0bnl1alc3SnlxSV9oQzg3MXh0NEFZNVlqblZMOEtxT3UxdkNBWTFfQXBVaDRieV9EdmNUVHFBMzFxX25BVWVGeUZsVWlzdVBySzV1Ym5pb0lBazA0UHE4dUpTX182VHJkbjh2U2RNcUhubVhqLWNn?oc=5",
+      "date": "Thu, 26 Nov 2026 14:12:34",
+      "published_ts": 1795702354,
+      "summary": "Z.AI clarifies GLM-5.5 has not been delayed, scheduled for December launch. Reddit",
+      "full_paragraphs": [],
+      "title_pt": "Z.AI esclarece que o GLM-5.5 não foi adiado, com lançamento previsto para dezembro. -Reddit",
+      "summary_pt": "Z.AI esclarece que o GLM-5.5 não foi adiado, com lançamento previsto para dezembro. Reddit",
+      "full_paragraphs_pt": []
     },
     {
       "source": "NVIDIA Industrial & AI",
@@ -1847,6 +1886,19 @@
         "É por isso que as empresas, com tempo e recursos para navegar neste labirinto, dominaram frequentemente a FOIA desde os seus primórdios. Margaret Kwoka, professora de direito na Universidade Estadual de Ohio e membro recente do Comitê Consultivo da FOIA, documentou a tendência em seu estudo de 2016 “FOIA, Inc.”",
         "A sua análise concluiu que os requerentes comerciais de todos os tipos – empresas regulamentadas, prestadores de serviços governamentais, revendedores de informações – representaram 79% a 96% dos pedidos de registos públicos em agências federais como a Agência de Protecção Ambiental e a Food and Drug Administration. O que Kwoka certa vez descreveu como uma indústria artesanal de pequenas lojas que revendem registros públicos tornou-se um mercado lucrativo para “produtos de bancos de dados muito mais sofisticados e integrados”, diz ela."
       ]
+    },
+    {
+      "source": "LocalLLaMA / Open-Source",
+      "section": "tempo_real",
+      "title": "Is it true that even best open models are behind Haiku - Reddit",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUFDT3M1ejJZbi0waWM5M09KbnpiR1lteVc3dTBIcTR6RXJJNUl5SXBYaF9BQndEMGxmbmxONzFhZHRKd0hnbnBJbGFEdnpoVTlwYzJQRWFOZ24tZWZvZGNHN1hacHdMSkhrZkdYRXZzSUxFMTRERlVTNy04VDdEclBHNnoxNmdiM1BxbkpiNlVvUkF4REN3clEzLURqVEltOFBlRw?oc=5",
+      "date": "Wed, 25 Nov 2026 07:40:35",
+      "published_ts": 1795592435,
+      "summary": "Is it true that even best open models are behind Haiku Reddit",
+      "full_paragraphs": [],
+      "title_pt": "É verdade que mesmo os melhores modelos abertos estão por trás do Haiku - Reddit",
+      "summary_pt": "É verdade que mesmo os melhores modelos abertos estão por trás do Haiku Reddit",
+      "full_paragraphs_pt": []
     },
     {
       "source": "TLDR AI",
@@ -2685,19 +2737,6 @@
     {
       "source": "Radar IA Brasil (Empresas & Indústria)",
       "section": "newsletters",
-      "title": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZV9RWFNqRmpDMG14MlFsZWtiSGlsVGNVcHg2a1VLeV9EU3BaakZMc0tRMExBTDE5OVRXd1VLQ1FCTHR1X2Fad3pCdlBnbllYbXNvYlhYYzhtRFV0U29OdE9kZDlJaWFpWmZpZnRVN2JvcWZRTHNDS1U4X21XSlZVcG1XR1YtUDZMaWNGMzhNUnlXUDUweUVtS25lQl9HTFBWTjNvZ0x5QzMwaTB2dHA4YlFiX2ZTV3d4S2E5SkxyVmRIcUVjNFZON1ZVaDJtNkpkeWJYMW5vaVljSUxSSXFWZlEyQ3V5VnllMDdBVFlZWTMyR3gtUVHSAYQCQVVfeXFMTkFzN0NPdzZBS1Z3amdKTlBoSE5SNWpDbjhUTnRaaDJJdHF3NnJTM3ZnbnlWenMzcWR5NmllRHZUZ0RFSG1KRUU1SVdEZ2oxR2ZvNTd0eVRlLTM5SUptQzI3b0huc1c0YTNRcW5kV1JVSjVKbnA4Y0I4dVZvTVRTZWxkVENOTGNVQkZRMGJfdWdoYjc2QTJtbi15UjVjQ2pEY3FSS2hrdXQtbXNzTzZwbmE5a2FUMDNQZG4wb1JyeE5tV2xfdmJaRkY4dzBpTkNGbXBSM2VEenlaTlNnQlJKRXNWOTA4N1JwVmhObTRBWVZtMHBWNnNwaVFVcE9PdnN2LTdOMjk?oc=5",
-      "date": "Wed, 29 Jul 2026 07:00:00",
-      "published_ts": 1785308400,
-      "summary": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs": [],
-      "title_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
-      "summary_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
       "title": "Indústria adota IA e transforma mercado de trabalho - Gazeta do Povo",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTjdvb1FWZmJMeWJRMEN1eUN0U0lWYVRDOGMtOGtVcEsyZUN4Y1VUck52TGxnX2c0bDFvTHlUY3NKV2FvWENlc2pET1JVMWFMVmVpZFRCOW1jQkgybUoxX0ltdFkxVHFTTU5yc3lRd1FaNEhZRmxTaFdiakdtTGNiNmlzRHVTRFhXR19QS0ozU0lZVWlCZW1BalZrYkxxNW15T2dfbW9jU0U2NFJUeW5NaW5DQ0IxZk56cklLMWZTMDVNVmpKTzNfcGN3?oc=5",
       "date": "Fri, 26 Jun 2026 07:00:00",
@@ -2706,6 +2745,19 @@
       "full_paragraphs": [],
       "title_pt": "Indústria adota IA e transforma mercado de trabalho - Gazeta do Povo",
       "summary_pt": "Indústria adota IA e transforma mercado de trabalho Gazeta do Povo",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos - G1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT05KV05ackJ0dC1VbC00YUdDb092Sl9SVE5JRlFrSlRxX1lILTdoT0wtOEdPTWxJc3IzZlJmUE0tbjJXd0ZKOGFkbU5vajVLT1pLQ1ZLWUM5dTZWYmNRNTJ4c2Z6WXZhUnhpZVUzZHo0RlpiaFFkeHVaVENrakllWGd6V3ZUVk9JaXJFMlg4SnVNMk5JclNqQ1Z1TE1aRGlTN3Q4a1ZQT0VETWIzRE1fQldpcWE3d9IBxAFBVV95cUxNOW5PLTFaSUFZcXJsRS1IWG5kbFJjNEpOeVpWdG1IV3pJNE16S0c5cTJFZW9hMFdOZ2hOeFBEY25HV3RYWVAyWG1pSW0yX0RjRVhieV83bTJMYlZ6MWVoUEZxeG8zTF9fTE9OTVhRRmVBNHZ4eHBiMVNtcEVIUnAycks4N2lrNDZzNEZ3TWw0RjFMUm1RNi12MVhTNzJRT3ZZRDNzS0l5N2h1Nl9DUS15SnpWQ0V3Sk82WWxncS1TZzNVaElh?oc=5",
+      "date": "Thu, 19 Feb 2026 08:00:00",
+      "published_ts": 1771488000,
+      "summary": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos G1",
+      "full_paragraphs": [],
+      "title_pt": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos - G1",
+      "summary_pt": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos G1",
       "full_paragraphs_pt": []
     },
     {
