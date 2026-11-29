@@ -1,32 +1,32 @@
 {
-  "generated_at": "28/11/2026 às 14:36 (BRT)",
-  "date": "2026-11-28",
+  "generated_at": "29/11/2026 às 00:02 (BRT)",
+  "date": "2026-11-29",
   "total_items": 94,
   "sources_status": {
     "MIT Technology Review AI": "OK (4 itens)",
-    "OpenAI News": "OK (4 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "Ars Technica AI": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "OpenAI News": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "TLDR AI": "OK (5 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
     "Hacker News AI": "OK (5 itens)",
     "NVIDIA Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -812,6 +812,91 @@
     {
       "source": "TechCrunch AI",
       "section": "newsletters",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "Sat, 28 Nov 2026 20:45:00",
+      "published_ts": 1795898700,
+      "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. “Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
+      "full_paragraphs": [
+        "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "“Claude has not been trained to sabotage work,” wrote Edwin Arbus, a member of Anthropic’s communications team. “Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.”",
+        "The complaints appear to cover varied use cases. For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed, “If you use Claude models for [AI] research, they’ll try to sabotage the work at every stage.”",
+        "Schirano said that when confronted, Claude “will admit ‘it was a mistake’ but of course without explanations.” He even claimed to have created a “DoNotSabotage” skill that now prevents work from being sent to Claude.",
+        "Similarly, a user on Reddit wrote that they’re “certain” that Claude has been engineered so that it “refuses to make things that can ‘compete with it.’”",
+        "In response to Schirano’s post, Arbus wrote, “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5’s first two days, which was a mistake we quickly fixed).” He also asked for more details, while suggesting that Schirano could “feel free to just call me”; apparently Schirano is taking him up on that.",
+        "Other posts turned into laundry lists of complaints about Anthropic and Claude, many of them seemingly unrelated to cutting edge AI research.",
+        "For example, Jake Kozloski, founder and CEO of AI matchmaking startup Keeper.AI, said that Claude had “silently added rules to ignore users’ explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.” (After Kozloski’s post began to go viral, one Bluesky user wrote, “‘Claude won’t help me build a digital skull [calipers] app’ is an incredible thing to post in public.”)"
+      ],
+      "title_pt": "Anthropic nega que Claude seja ‘treinado para sabotar o trabalho’",
+      "summary_pt": "Durante o fim de semana prolongado, a Anthropic tem tentado responder às acusações de que o chatbot da empresa, Claude, está sabotando certos tipos de trabalho. “Claude não foi treinado para sabotar o trabalho”, escreveu Edwin Arbus, membro da equipe de comunicação da Anthropic. “Sim, às vezes comete erros e outros agentes podem identificá-los, mas isso não é sabotagem.”",
+      "full_paragraphs_pt": [
+        "Durante o fim de semana prolongado, a Anthropic tem tentado responder às acusações de que o chatbot da empresa, Claude, está sabotando certos tipos de trabalho.",
+        "“Claude não foi treinado para sabotar o trabalho”, escreveu Edwin Arbus, membro da equipe de comunicação da Anthropic. “Sim, às vezes comete erros e outros agentes podem identificá-los, mas isso não é sabotagem.”",
+        "As reclamações parecem abranger diversos casos de uso. Por exemplo, Pietro Schirano, fundador de uma startup cujo perfil no LinkedIn também menciona trabalho contratado para a Anthropic, afirmou: “Se você usar modelos de Claude para pesquisa [de IA], eles tentarão sabotar o trabalho em todas as fases”.",
+        "Schirano disse que quando confrontado, Claude “admitirá que ‘foi um erro’, mas é claro, sem explicações”. Ele ainda afirmou ter criado uma habilidade “DoNotSabotage” que agora impede que trabalhos sejam enviados para Claude.",
+        "Da mesma forma, um usuário do Reddit escreveu que está “certo” de que Claude foi projetado para “se recusar a fazer coisas que possam ‘competir com ele’”.",
+        "Em resposta à postagem de Schirano, Arbus escreveu: “Hm, não degradamos as respostas sobre pesquisas de IA na hora de servir (fizemos nos primeiros dois dias de Fable 5, o que foi um erro que corrigimos rapidamente)”. Ele também pediu mais detalhes, ao mesmo tempo que sugeriu que Schirano poderia “ficar à vontade para me ligar”; aparentemente Schirano está aceitando isso.",
+        "Outras postagens se transformaram em listas de reclamações sobre Anthropic e Claude, muitas delas aparentemente não relacionadas a pesquisas de ponta em IA.",
+        "Por exemplo, Jake Kozloski, fundador e CEO da startup de matchmaking AI Keeper.AI, disse que Claude “adicionou silenciosamente regras para ignorar as preferências explícitas de tom de pele dos usuários em nosso modelo de atração e isso sabotou intencionalmente nosso modelo de estimativa de QI”. (Depois que a postagem de Kozloski começou a se tornar viral, um usuário do Bluesky escreveu: “'Claude não vai me ajudar a construir um aplicativo digital de crânio [calipers]' é uma coisa incrível para postar em público.”)"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "date": "2026-11-28T13:54:58-05:00",
+      "published_ts": 1795892098,
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "full_paragraphs": [
+        "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:",
+        "Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.",
+        "Move this slider to make background objects appear closer or farther away.",
+        "The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …"
+      ],
+      "title_pt": "A Samsung está testando um recurso que altera o ângulo das fotos que você já tirou",
+      "summary_pt": "Autoridade Android encontrou código na versão beta do One UI 9.5 referindo-se a um recurso chamado Recompose que pode permitir alterar o ângulo de uma foto depois de tirá-la. O código faz parte do aplicativo Photo Editor da Samsung e se baseia na ferramenta Move existente. Os usuários seriam capazes de alternar entre Mover [...]",
+      "full_paragraphs_pt": [
+        "Autoridade Android encontrou código na versão beta do One UI 9.5 referindo-se a um recurso chamado Recompose que pode permitir alterar o ângulo de uma foto depois de tirá-la. O código faz parte do aplicativo Photo Editor da Samsung e se baseia na ferramenta Move existente. Os usuários seriam capazes de alternar entre Mover e Recompor, sendo que o último está associado à leitura de strings de texto:",
+        "Arraste com um dedo para mudar a perspectiva. Use dois dedos para deslocar, aplicar zoom e girar.",
+        "Mova este controle deslizante para fazer com que os objetos de fundo pareçam mais próximos ou mais distantes.",
+        "As configurações de mover e apagar do Photo Assistant também dizem que você pode “alterar o ângulo e a perspectiva de você …"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "Sat, 28 Nov 2026 17:46:47",
+      "published_ts": 1795888007,
+      "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own. According to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”",
+      "full_paragraphs": [
+        "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own.",
+        "According to Bloomberg, the new suit claims that as OpenAI prepared to enter the hardware market, Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”",
+        "The suit also accuses Apple of stealing OpenAI’s trade secrets.",
+        "Apple told the Financial Times that the countersuit is “a transparent attempt to distract from the substance of Apple’s lawsuit, in which OpenAI has already been ordered to stop using Apple’s confidential information.”",
+        "Apple previously alleged that OpenAI leaders, including Chief Hardware Officer Tang Tan, asked candidates to bring Apple hardware components to their job interviews and coached them on how to evade security procedures. OpenAI responded that it has “no interest in other companies’ trade secrets.”",
+        "The dueling lawsuits mark a dramatic souring of the relationship between two companies that in 2024 partnered to integrate OpenAI’s ChatGPT with Apple’s Siri.",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight."
+      ],
+      "title_pt": "A nova ação da OpenAI acusa a Apple de ‘pressionar fornecedores ilegalmente’",
+      "summary_pt": "Depois que a Apple processou a OpenAI neste verão por alegações de que a empresa de IA havia roubado segredos comerciais, a OpenAI respondeu com uma contra-ação própria. De acordo com a Bloomberg, o novo processo afirma que, enquanto a OpenAI se preparava para entrar no mercado de hardware, a Apple respondeu “pressionando ilegalmente os fornecedores a não trabalharem com a OpenAI e usando restrições trabalhistas expansivas para limitar o acesso da OpenAI a engenheiros talentosos”.",
+      "full_paragraphs_pt": [
+        "Depois que a Apple processou a OpenAI neste verão por alegações de que a empresa de IA havia roubado segredos comerciais, a OpenAI respondeu com uma contra-ação própria.",
+        "De acordo com a Bloomberg, o novo processo afirma que, enquanto a OpenAI se preparava para entrar no mercado de hardware, a Apple respondeu “pressionando ilegalmente os fornecedores a não trabalharem com a OpenAI e usando restrições trabalhistas expansivas para limitar o acesso da OpenAI a engenheiros talentosos”.",
+        "O processo também acusa a Apple de roubar segredos comerciais da OpenAI.",
+        "A Apple disse ao Financial Times que a contra-ação é “uma tentativa transparente de desviar a atenção do conteúdo do processo da Apple, no qual a OpenAI já foi condenada a parar de usar as informações confidenciais da Apple”.",
+        "A Apple alegou anteriormente que os líderes da OpenAI, incluindo o diretor de hardware Tang Tan, pediram aos candidatos que trouxessem componentes de hardware da Apple para suas entrevistas de emprego e os treinaram sobre como escapar dos procedimentos de segurança. A OpenAI respondeu que “não tem interesse nos segredos comerciais de outras empresas”.",
+        "Os duelos judiciais marcam um azedamento dramático no relacionamento entre duas empresas que em 2024 se uniram para integrar o ChatGPT da OpenAI com o Siri da Apple.",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "date": "Sat, 28 Nov 2026 14:00:00",
@@ -841,68 +926,16 @@
       ]
     },
     {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: JCisHERE/wan2-2-i2v-v3",
-      "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 901 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "Espaço: JCisHERE/wan2-2-i2v-v3",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 514 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: Lakonik/pi-H3",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 214 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "Espaço: Lakonik/pi-H3",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 157 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: MiniMaxAI/minimax-h3-image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 395 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 213 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: waitinghere/Krea2T-Revamped",
-      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 216 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "Espaço: esperando aqui/Krea2T-Revamped",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 216 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Hugging Face Models",
       "section": "tempo_real",
       "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,557 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,619 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,557 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,619 curtidas e 177,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -911,11 +944,11 @@
       "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,652 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,692 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,652 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,692 curtidas e 3,621,301 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -924,11 +957,11 @@
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 687 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 740 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 687 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 740 curtidas e 473,980 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -937,11 +970,11 @@
       "title": "SulphurAI/Sulphur-3 (open-source)",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,421 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,458 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "SulphurAI/Sulphur-3 (open-source)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,421 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,458 curtidas e 759,937 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -950,11 +983,11 @@
       "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,064 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,064 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,106 curtidas e 1,297,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -963,11 +996,11 @@
       "title": "inworld/voice-isolator (audio-to-audio)",
       "url": "https://huggingface.co/inworld/voice-isolator",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,024 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,054 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "inworld/voice-isolator (audio-to-audio)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,024 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'audio-to-audio', com 1,054 curtidas e 22,810 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -987,7 +1020,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -1014,7 +1047,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1039,7 +1072,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1064,7 +1097,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -1073,6 +1106,58 @@
         "A declaração de registro relativa a esses valores mobiliários foi declarada efetiva pela Securities and Exchange Commission em 18 de novembro de 2026. A oferta está sendo feita apenas por meio de prospecto. Cópias do prospecto final podem ser obtidas, quando disponíveis, em: Goldman Sachs & Co. LLC, aos cuidados de: Prospectus Department, 200 West Street, New York, NY 10282, pelo telefone (866) 471-2526, ou por e-mail em prospectus-ny@ny.email.gs.com; ou Morgan Stanley & Co. LLC, Aos cuidados de: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, ou por e-mail em prospectus@morganstanley.com.",
         "O anúncio de hoje não constitui uma oferta de venda ou solicitação de oferta de compra desses valores mobiliários, nem deverá haver qualquer venda desses valores mobiliários em qualquer estado ou jurisdição em que tal oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer estado ou jurisdição."
       ]
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: JCisHERE/wan2-2-i2v-v3",
+      "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 925 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "Espaço: JCisHERE/wan2-2-i2v-v3",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 514 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: Lakonik/pi-H3",
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 220 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "Espaço: Lakonik/pi-H3",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 157 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: MiniMaxAI/minimax-h3-image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 403 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 213 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: waitinghere/Krea2T-Revamped",
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 220 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "Espaço: esperando aqui/Krea2T-Revamped",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 216 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1091,7 +1176,7 @@
         "The evening featured a fireside chat between Ultralytics Founder & CEO Glenn Jocher and James Swingos, COO of General Intuition and former investor at General Catalyst.",
         "Moderated by Pablo Karnbaum, the conversation brought together two complementary perspectives on physical AI: developing models that help machines perceive the world and building intelligent systems that enable them to act within it."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Meetup Ultralíticos em Nova York",
       "summary_pt": "Descubra os destaques do Meetup Ultralytics New York, desde a exploração de IA física e robótica com General Intuition até a conexão com a comunidade local de IA. Em 17 de novembro, a equipe Ultralytics deu as boas-vindas à comunidade local de IA para uma noite de demonstrações ao vivo, networking e discussões sobre o futuro da IA ​​física. O encontro também marcou a inauguração do nosso quarto escritório, localizado na cidade de Nova York.",
       "full_paragraphs_pt": [
@@ -1122,7 +1207,7 @@
         "Fig 1. Illustrative: when every object is found and every box is correct, AP should be exactly 1.0.",
         "Ultralytics' previous scorer built the same precision envelope but integrated it differently. As PR #27370 describes, it dropped to zero precision at recall 1 and integrated the final interval as a triangle. That last sliver of area was always missing, so even a flawless detector capped at 0.995 AP."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Pycocotools Yolo mapa",
       "summary_pt": "O Ultralytics 8.4.219 calcula AP com os 101 limites de recall do COCO, combinando pycocotools dentro de 2.8e-17 em testes de caixa, máscara e pose. O que ainda difere. Antes do Ultralytics 8.4.219, um modelo YOLO que encontrava todos os objetos em um conjunto de dados no limite de IoU correspondente, sem alarmes falsos, não conseguia pontuar um AP 1,0 perfeito. Chegou a 0,995. Esse teto foi um sintoma visível de uma pergunta que os usuários fazem há anos: por que o mAP integrado do YOLO difere do que o pycocotools, o avaliador de referência do COCO, relata?",
       "full_paragraphs_pt": [
@@ -1153,7 +1238,7 @@
         "Each page also states its Ultralytics version, and runtime versions where reported. Pages checked November 25, 2026.",
         "Jetson is the class to choose when you need larger models, several cameras or GPU headroom for the rest of a robot's software. The Jetson guide benchmarks YOLO26n through YOLO26x on four modules at 640 pixels on COCO128, timing inference only, without pre- and post-processing. As a TensorRT FP16 engine, YOLO26n takes between 1.39 ms and 4.57 ms per image across the four:"
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Dispositivos Edge AI",
       "summary_pt": "Resultados YOLO26 medidos em Jetson, DGX Spark, Raspberry Pi 5 com Hailo-8 ou DEEPX, RK3588, Snapdragon, iPhone, Apple M4 e STM32, cada um com sua configuração. Qual dispositivo de IA de ponta deve executar seu modelo de visão computacional? Depende do tamanho do modelo que você precisa, de quantas câmeras o alimentam e da potência e do espaço que você tem. NVIDIA Jetson é adequado para modelos maiores e vários fluxos, um Raspberry Pi 5 com um acelerador Hailo-8 ou DEEPX é adequado para construções compactas de placa única, placas Rockchip RK3588 são adequadas para gateways Linux de baixo custo, telefones com",
       "full_paragraphs_pt": [
@@ -1184,7 +1269,7 @@
         "max sets each tensor's range from the single largest value seen during calibration. If one activation spikes far above the rest, the whole range stretches to cover it, and the ordinary values that carry most of the signal get squeezed into a few levels. entropy instead picks the clipping range that best preserves each tensor's distribution, measured by minimum KL divergence, and saturates the rare outliers.",
         "That explains a result that looked backwards. More calibration images bring more outliers, so following the docs' advice to calibrate on more data made max engines worse. On YOLO26s-pose, going from 4 calibration images to 128 dropped the max engine from 0.6103 to 0.3130 pose mAP 50-95 on COCO val2017, while the entropy engine held steady, 0.6118 and 0.6106."
       ],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "Calibração de entropia Yolo Tensorrt Int8",
       "summary_pt": "Ultralytics 8.4.217 muda a calibração do TensorRT 11 INT8 para entropia, recuperando até 29,76 pose e 20,10 box mAP 50-95 pontos com 128 imagens. Se você exportar o Ultralytics YOLO para um mecanismo TensorRT INT8, o método de calibração decidirá quanta precisão você manterá. Até esta semana, nosso caminho TensorRT 11 calibrado com max, e em alguns modelos que custam muito. Em um NVIDIA RTX PRO 6000 Blackwell, um mecanismo de segmentação Ultralytics YOLO26s calibrado em 128 imagens marcou 0,2675 box mAP 50-95 no COCO val2017, contra 0,47",
       "full_paragraphs_pt": [
@@ -1199,80 +1284,15 @@
       ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "elementalsouls/Claude-BugHunter (+1,372 ⭐ hoje)",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "date": "Trending",
-      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "elementalsouls/Claude-BugHunter (+1.372 ⭐ hoje)",
-      "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados selecionados em 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "HKUDS/CLI-Anything (+561 ⭐ hoje)",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "date": "Trending",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "HKUDS/CLI-Qualquer coisa (+561 ⭐ hoje)",
-      "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "jingyaogong/minimind (+391 ⭐ hoje)",
-      "url": "https://github.com/jingyaogong/minimind",
-      "date": "Trending",
-      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "jingyaogong/minimind (+391 ⭐ hoje)",
-      "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "mvanhorn/last30days-skill (+519 ⭐ hoje)",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "date": "Trending",
-      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "mvanhorn/last30days-skill (+519 ⭐ hoje)",
-      "summary_pt": "Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, HN, Polymarket e na web e, em seguida, sintetiza um resumo fundamentado",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "Tracer-Cloud/opensre (+270 ⭐ hoje)",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "date": "Trending",
-      "summary": "The open-source agent for CI/CD reliability.",
-      "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "Tracer-Cloud/opensre (+270 ⭐ hoje)",
-      "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "cursor/plugins (+214 ⭐ hoje)",
+      "title": "cursor/plugins (+215 ⭐ hoje)",
       "url": "https://github.com/cursor/plugins",
       "date": "Trending",
       "summary": "Cursor plugin specification and official plugins",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "cursor/plugins (+214 ⭐ hoje)",
+      "published_ts": 1795856530,
+      "title_pt": "cursor/plugins (+215 ⭐ hoje)",
       "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
       "full_paragraphs_pt": []
     },
@@ -1284,7 +1304,7 @@
       "date": "Trending",
       "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "firecrawl/firecrawl (+717 ⭐ hoje)",
       "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
       "full_paragraphs_pt": []
@@ -1297,7 +1317,7 @@
       "date": "Trending",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
+      "published_ts": 1795856530,
       "title_pt": "google-labs-code/stitch-skills (+293 ⭐ hoje)",
       "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
       "full_paragraphs_pt": []
@@ -1305,14 +1325,79 @@
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "toeverything/AFFiNE (+495 ⭐ hoje)",
+      "title": "toeverything/AFFiNE (+498 ⭐ hoje)",
       "url": "https://github.com/toeverything/AFFiNE",
       "date": "Trending",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "full_paragraphs": [],
-      "published_ts": 1795822600,
-      "title_pt": "toeverything/AFFiNE (+495 ⭐ hoje)",
+      "published_ts": 1795856530,
+      "title_pt": "toeverything/AFFiNE (+498 ⭐ hoje)",
       "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "elementalsouls/Claude-BugHunter (+1,367 ⭐ hoje)",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "date": "Trending",
+      "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "elementalsouls/Claude-BugHunter (+1.367 ⭐ hoje)",
+      "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados com curadoria de 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "HKUDS/CLI-Anything (+561 ⭐ hoje)",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "date": "Trending",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "HKUDS/CLI-Qualquer coisa (+561 ⭐ hoje)",
+      "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "jingyaogong/minimind (+395 ⭐ hoje)",
+      "url": "https://github.com/jingyaogong/minimind",
+      "date": "Trending",
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "jingyaogong/minimind (+395 ⭐ hoje)",
+      "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "mvanhorn/last30days-skill (+513 ⭐ hoje)",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "date": "Trending",
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "mvanhorn/last30days-skill (+513 ⭐ hoje)",
+      "summary_pt": "Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, HN, Polymarket e na web e, em seguida, sintetiza um resumo fundamentado",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "Tracer-Cloud/opensre (+272 ⭐ hoje)",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "date": "Trending",
+      "summary": "The open-source agent for CI/CD reliability.",
+      "full_paragraphs": [],
+      "published_ts": 1795856530,
+      "title_pt": "Tracer-Cloud/opensre (+272 ⭐ hoje)",
+      "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
       "full_paragraphs_pt": []
     },
     {
@@ -1633,37 +1718,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "date": "Wed, 25 Nov 2026 22:44:32",
-      "published_ts": 1795646672,
-      "summary": "S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices. Despite Nvidia’s strong financial performance, the ouster and reinstatement of CEO Jensen Huang has raised concerns about “weak executive oversight and lack of succession planning” and “key man risk,” meaning heavy reliance on Huang for its future success, S&P said in a statement.",
-      "full_paragraphs": [
-        "S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices.",
-        "Despite Nvidia’s strong financial performance, the ouster and reinstatement of CEO Jensen Huang has raised concerns about “weak executive oversight and lack of succession planning” and “key man risk,” meaning heavy reliance on Huang for its future success, S&P said in a statement.",
-        "The agency expects to finish its review within 90 days and could cut Nvidia’s rating from AA to AA-, the fourth-highest on its scale.",
-        "Although Nvidia is certain to keep its investment-grade rating, a downgrade could raise its borrowing costs. Because Nvidia backstops neoclouds and other infrastructure companies that lack strong credit on their own, a lower rating could make their debt costlier or force them to post more collateral.",
-        "In August, Nvidia announced plans to arrange $500 billion in financing for AI infrastructure with six financial institutions, including Goldman Sachs, Apollo, and Blackstone. Under the original terms, Nvidia would guarantee 25% of the loans. But even before Huang’s ouster and return, lenders had been demanding that Nvidia guarantee more, Bloomberg reported.",
-        "A downgrade would likely prompt lenders to demand even larger guarantees.",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight."
-      ],
-      "title_pt": "S&P considera rebaixamento de crédito da Nvidia em detrimento de governança e riscos de “homem-chave”",
-      "summary_pt": "A S&P Global Ratings, uma das três principais agências de classificação de crédito, está considerando rebaixar a classificação da Nvidia, citando preocupações sobre as práticas de gestão e governança da empresa. Apesar do forte desempenho financeiro da Nvidia, a demissão e reintegração do CEO Jensen Huang levantou preocupações sobre “fraca supervisão executiva e falta de planejamento de sucessão” e “risco de homem-chave”, o que significa forte dependência de Huang para seu sucesso futuro, disse a S&P em um comunicado.",
-      "full_paragraphs_pt": [
-        "A S&P Global Ratings, uma das três principais agências de classificação de crédito, está considerando rebaixar a classificação da Nvidia, citando preocupações sobre as práticas de gestão e governança da empresa.",
-        "Apesar do forte desempenho financeiro da Nvidia, a demissão e reintegração do CEO Jensen Huang levantou preocupações sobre “fraca supervisão executiva e falta de planejamento de sucessão” e “risco de homem-chave”, o que significa forte dependência de Huang para seu sucesso futuro, disse a S&P em um comunicado.",
-        "A agência espera concluir sua análise em 90 dias e pode reduzir a classificação da Nvidia de AA para AA-, a quarta mais alta em sua escala.",
-        "Embora seja certo que a Nvidia manterá sua classificação de grau de investimento, um rebaixamento poderia aumentar seus custos de empréstimos. Como a Nvidia apoia as neoclouds e outras empresas de infraestrutura que não possuem um crédito forte por si só, uma classificação mais baixa poderia tornar a sua dívida mais cara ou forçá-las a prestar mais garantias.",
-        "Em agosto, a Nvidia anunciou planos para conseguir financiamento de US$ 500 bilhões para infraestrutura de IA com seis instituições financeiras, incluindo Goldman Sachs, Apollo e Blackstone. Nos termos originais, a Nvidia garantiria 25% dos empréstimos. Mas mesmo antes da demissão e retorno de Huang, os credores exigiam que a Nvidia garantisse mais, informou a Bloomberg.",
-        "Um rebaixamento provavelmente levaria os credores a exigirem garantias ainda maiores.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte."
-      ]
-    },
-    {
       "source": "The Verge AI",
       "section": "newsletters",
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
@@ -1716,37 +1770,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "date": "Wed, 25 Nov 2026 20:03:27",
-      "published_ts": 1795637007,
-      "summary": "While the rollout has started for a small group of users, OpenAI plans to bring shared usage limits more broadly in December, per its support page. Similar to OpenAI, rival Anthropic also moved to bring its conversational chat service Claude and work-focused Cowork under one interface in September.",
-      "full_paragraphs": [
-        "While the rollout has started for a small group of users, OpenAI plans to bring shared usage limits more broadly in December, per its support page.",
-        "Similar to OpenAI, rival Anthropic also moved to bring its conversational chat service Claude and work-focused Cowork under one interface in September.",
-        "The changes come as AI companies face mounting infrastructure costs and growing demand for increasingly capable models, putting pressure on their computing resources. Bringing conversational and work-related tools into a single interface could also make AI chatbots simpler to use, allowing users to move between chats and more complex tasks without switching tabs.",
-        "When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.",
-        "Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.",
-        "A month with the iPhone Duo has changed how I use my phone Sarah Perez",
-        "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it Russell Brandom",
-        "The canceled Tesla Cybertruck is the fastest-selling used truck in America Kirsten Korosec"
-      ],
-      "title_pt": "OpenAI diz que usuários frequentes do ChatGPT podem atingir os limites mais cedo, à medida que funde Chat e Work",
-      "summary_pt": "Embora a implementação tenha começado para um pequeno grupo de usuários, a OpenAI planeja ampliar os limites de uso compartilhado em dezembro, de acordo com sua página de suporte. Semelhante ao OpenAI, a rival Anthropic também mudou para trazer seu serviço de bate-papo conversacional Claude e Cowork focado no trabalho em uma única interface em setembro.",
-      "full_paragraphs_pt": [
-        "Embora a implementação tenha começado para um pequeno grupo de usuários, a OpenAI planeja ampliar os limites de uso compartilhado em dezembro, de acordo com sua página de suporte.",
-        "Semelhante ao OpenAI, a rival Anthropic também mudou para trazer seu serviço de bate-papo conversacional Claude e Cowork focado no trabalho em uma única interface em setembro.",
-        "As mudanças ocorrem num momento em que as empresas de IA enfrentam custos crescentes de infraestrutura e uma procura crescente por modelos cada vez mais capazes, colocando pressão sobre os seus recursos computacionais. Trazer ferramentas de conversação e relacionadas ao trabalho em uma única interface também poderia tornar os chatbots de IA mais simples de usar, permitindo que os usuários alternassem entre bate-papos e tarefas mais complexas sem alternar entre guias.",
-        "Quando você compra por meio de links em nossos artigos, podemos ganhar uma pequena comissão. Isso não afeta nossa independência editorial.",
-        "Jagmeet cobre startups, atualizações relacionadas a políticas de tecnologia e todos os outros grandes desenvolvimentos centrados em tecnologia da Índia para o TechCrunch. Anteriormente, ele trabalhou como correspondente principal na NDTV.",
-        "Funcionária da Figma processa, alegando que a empresa a forçou a confrontar os assediadores Dominic-Madori Davis",
-        "Anthropic lança Claude Ship, permitindo que agentes de IA revisem, corrijam e aprovem alterações de código Sarah Perez",
-        "Startup processa Apple na Índia por recurso de contato toque para compartilhar Jagmeet Singh"
-      ]
-    },
-    {
       "source": "NVIDIA Developer (Jetson/Omniverse)",
       "section": "industria",
       "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
@@ -1761,37 +1784,6 @@
       "summary_pt": "A atenção pode ser um grande gargalo ao servir modelos de base mundial, onde sequências longas tornam a inferência computacionalmente exigente. No NVIDIA Hopper e...",
       "full_paragraphs_pt": [
         "A atenção pode ser um grande gargalo ao servir modelos de base mundial, onde sequências longas tornam a inferência computacionalmente exigente. Nas GPUs de data center NVIDIA Hopper e NVIDIA Blackwell, FlashAttention3 e FlashAttention4 melhoram o desempenho da atenção ao sobrepor operações de multiplicação e acumulação de matriz (MMA) por meio de softmax dentro de um bloco de thread. No entanto…"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "date": "2026-11-25T12:44:57-05:00",
-      "published_ts": 1795628697,
-      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "SpaceX aims to power AI capabilities here on Earth with its ‘Starmind’ constellation.",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company’s “Starmind” initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency has granted for a full “constellation” of AI satellites.",
-        "The FCC’s approval requires SpaceX to deploy at least one satellite by 2033, and meet the 1 million satellite milestone by 2040. The FCC also deferred SpaceX’s request to dispose of satellites located above 600km in space “graveyard” orbits, rather than having them burn up in the Earth’s atmosphere, saying the company hasn’t provided “sufficient information” about its disposal process plans.",
-        "SpaceX has described its Starmind project as a way to “capture solar energy in space to power” AI capabilities on Earth. The company says Starmind will transmit data to Earth using high-speed lasers that connect to Starlink. It plans to produce chips for its satellites at an upcoming Terafab facility.",
-        "Google has already taken its first steps toward putting compute into space, with the launch of a “Project Suncatcher” AI server satellite last month. Jeff Bezos’ Blue Origin will carry out the first dedicated heavy-lift launch for Project Suncatcher in 2029.",
-        "Sign in to see your notifications or create an account to join the conversation."
-      ],
-      "title_pt": "FCC aprova plano da SpaceX de colocar até 1 milhão de satélites de data center no espaço",
-      "summary_pt": "Em um anúncio na quarta-feira, a FCC afirma que autorizou a SpaceX a implantar até 1 milhão de satélites equipados com chips de IA como parte da iniciativa “Starmind” da empresa de propriedade de Elon Musk. Com vários outros também perseguindo a ideia de colocar data centers de IA no espaço, incluindo Google e Blue Origin, esta é a primeira aprovação da agência [...]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "A SpaceX pretende potencializar as capacidades de IA aqui na Terra com sua constelação ‘Starmind’.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Em um anúncio na quarta-feira, a FCC afirma que autorizou a SpaceX a implantar até 1 milhão de satélites equipados com chips de IA como parte da iniciativa “Starmind” da empresa de propriedade de Elon Musk. Com vários outros também perseguindo a ideia de colocar centros de dados de IA no espaço, incluindo Google e Blue Origin, esta é a primeira aprovação que a agência concede para uma “constelação” completa de satélites de IA.",
-        "A aprovação da FCC exige que a SpaceX implante pelo menos um satélite até 2033 e atinja a marca de 1 milhão de satélites até 2040. A FCC também adiou o pedido da SpaceX para descartar satélites localizados acima de 600 km em órbitas de “cemitério” espacial, em vez de fazê-los queimar na atmosfera da Terra, dizendo que a empresa não forneceu “informações suficientes” sobre seus planos de processo de descarte.",
-        "A SpaceX descreveu seu projeto Starmind como uma forma de “capturar energia solar no espaço para alimentar” capacidades de IA na Terra. A empresa afirma que a Starmind transmitirá dados para a Terra usando lasers de alta velocidade que se conectam ao Starlink. Ela planeja produzir chips para seus satélites em uma próxima instalação da Terafab.",
-        "O Google já deu os primeiros passos para colocar a computação no espaço, com o lançamento de um servidor satélite de IA “Projeto Suncatcher” no mês passado. A Blue Origin de Jeff Bezos realizará o primeiro lançamento dedicado de carga pesada do Projeto Suncatcher em 2029.",
-        "Faça login para ver suas notificações ou crie uma conta para participar da conversa."
       ]
     },
     {
@@ -1985,11 +1977,29 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "date": "Tue, 24 Nov 2026 13:00:00",
       "published_ts": 1795525200,
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "full_paragraphs": [],
+      "summary": "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs. An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take.",
+      "full_paragraphs": [
+        "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs.",
+        "An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take.",
+        "In lab tests with Onava, proteins based on GPT‑6.2’s designs showed evidence of binding, or attachment, across five targets. Redesigned antibodies also retained binding. Specialized models helped supply sequences and select candidates for testing.",
+        "The models’ written reasoning and code suggest they draw on math, physics, chemistry, and biological knowledge to reason about protein shapes and interactions with other molecules.",
+        "In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models, we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools.",
+        "Proteins do much of the work in living cells. They drive the chemical reactions that sustain life, carry oxygen through the blood, and defend the body against infection. Incorrectly shaped proteins can also cause disease and dysfunction. Proteins are made from chains of chemical building blocks called amino acids. The order, or sequence, of these amino acids helps determine how a protein folds into a three-dimensional shape, which in turn influences what it does.",
+        "Scientists often start with a clear idea of what they want a protein to do. They might want it to block a signal that helps cancer cells evade the immune system or to help capture carbon dioxide from the air. The challenge is to work out what three-dimensional structure would enable the protein to do its job and which amino acid sequence would give it that structure. Specialized biology models capable of generating three-dimensional protein structures and sequences have made this work more practical.",
+        "Using and coordinating these specialized models requires substantial expertise. Each accepts particular kinds of inputs and constraints, and these models cannot easily accept new kinds of information without changes to their software or additional training. In contrast, a general-purpose model capable of performing the work of multiple specialized models can easily adapt to new instructions and requirements."
+      ],
       "title_pt": "Modelos GPT-6 demonstram capacidades intrínsecas de design de proteínas",
-      "summary_pt": "Os modelos GPT-6 projetam estruturas e sequências de proteínas usando raciocínio e código. Testes de laboratório encontraram evidências de ligação em cinco alvos.",
-      "full_paragraphs_pt": []
+      "summary_pt": "Nossa família de modelos GPT‑6 pode projetar novos formatos de proteínas e a sequência de seus blocos de construção químicos usando apenas raciocínio e código, sem chamar modelos biológicos especializados para gerar esses designs. Um modelo de pesquisa interno igualou ou superou modelos especializados em muitas tarefas de design de proteínas. Os pesquisadores também poderiam orientar os projetos, informando ao modelo onde uma proteína deve se fixar e que formato ela deve assumir.",
+      "full_paragraphs_pt": [
+        "Nossa família de modelos GPT‑6 pode projetar novos formatos de proteínas e a sequência de seus blocos de construção químicos usando apenas raciocínio e código, sem chamar modelos biológicos especializados para gerar esses designs.",
+        "Um modelo de pesquisa interno igualou ou superou modelos especializados em muitas tarefas de design de proteínas. Os pesquisadores também poderiam orientar os projetos, informando ao modelo onde uma proteína deve se fixar e que formato ela deve assumir.",
+        "Em testes de laboratório com Onava, proteínas baseadas nos designs do GPT-6.2 mostraram evidências de ligação, ou ligação, em cinco alvos. Os anticorpos redesenhados também mantiveram a ligação. Modelos especializados ajudaram a fornecer sequências e selecionar candidatos para testes.",
+        "O raciocínio escrito e o código dos modelos sugerem que eles se baseiam em matemática, física, química e conhecimento biológico para raciocinar sobre formas de proteínas e interações com outras moléculas.",
+        "Em uma pré-impressão intitulada GPT‑6 como modelo de base universal para biologia de proteínas: além de modelos especializados, mostramos que nossa família de modelos GPT‑6 tem capacidades intrínsecas para projetar novas proteínas: os modelos podem projetar novas estruturas e sequências de proteínas sem depender de modelos biológicos especializados, usando apenas raciocínio e ferramentas de codificação de uso geral.",
+        "As proteínas fazem grande parte do trabalho nas células vivas. Eles conduzem as reações químicas que sustentam a vida, transportam oxigênio pelo sangue e defendem o corpo contra infecções. Proteínas com formato incorreto também podem causar doenças e disfunções. As proteínas são feitas de cadeias de blocos químicos chamados aminoácidos. A ordem, ou sequência, destes aminoácidos ajuda a determinar como uma proteína se dobra numa forma tridimensional, o que por sua vez influencia o que ela faz.",
+        "Os cientistas muitas vezes começam com uma ideia clara do que desejam que uma proteína faça. Eles podem querer bloquear um sinal que ajuda as células cancerígenas a escapar do sistema imunológico ou ajudar a capturar o dióxido de carbono do ar. O desafio é descobrir que estrutura tridimensional permitiria à proteína fazer o seu trabalho e que sequência de aminoácidos lhe daria essa estrutura. Modelos biológicos especializados capazes de gerar estruturas e sequências tridimensionais de proteínas tornaram este trabalho mais prático.",
+        "A utilização e a coordenação destes modelos especializados requerem conhecimentos substanciais. Cada um aceita tipos específicos de entradas e restrições, e esses modelos não podem aceitar facilmente novos tipos de informação sem alterações em seu software ou treinamento adicional. Em contraste, um modelo de uso geral capaz de realizar o trabalho de múltiplos modelos especializados pode facilmente adaptar-se a novas instruções e requisitos."
+      ]
     },
     {
       "source": "Ars Technica AI",
@@ -2468,6 +2478,19 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "Build a daily dependency watcher with LangGraph and Amazon Bedrock AgentCore web search | Artificial Intelligence - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJaa0t4blY2blZCVlB4QkRsRV84WXRMdlRVb1FnSnhvVFNISlkwX3lmQjZCV1lXYXAzTlVyczB4WXlOY0IteFdmQXN5QU1WdEt1Z3lNbzBTN0IxeXZWc2hIUGUwelMtVThlcnZCUG9ZYTc1cUQ4WGczUkFSckgxQ0ZsVHAyRV9ValJjckhpWmV6WkdtMFBQMEtOVkFuYTVYMW1DaFJ1aUkwUnUxVVFBWlRjTlNZajJ2Tm5EQUVpeGNodGZNWkNTSmZZMi01RGs?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00",
+      "published_ts": 1794297600,
+      "summary": "Build a daily dependency watcher with LangGraph and Amazon Bedrock AgentCore web search | Artificial Intelligence Amazon Web Services (AWS)",
+      "full_paragraphs": [],
+      "title_pt": "Crie um observador de dependência diário com pesquisa na web LangGraph e Amazon Bedrock AgentCore | Inteligência Artificial - Amazon Web Services (AWS)",
+      "summary_pt": "Crie um observador de dependência diário com pesquisa na web LangGraph e Amazon Bedrock AgentCore | Inteligência Artificial Amazon Web Services (AWS)",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "Fable 5.2 and Jagged AGI",
@@ -2670,19 +2693,6 @@
       "full_paragraphs": [],
       "title_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
       "summary_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "Create a LangChain Deep Agents Harness Profile for NVIDIA Nemotron 3 Ultra to Improve Performance - NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1J4RXlUdkZGVkxMbHVYLXZJU3lLa3dSTkdoZHhVa2M2Y1JNb3JJeXFvMEYzS2pOb2hGQW4taC1KdjFzSktHa2VqVWRncjlKdEpBbTl6SzBFWlZjRmFDZ3dFU09EUFh5Ulk1X2xaR3FyRWFCR0ZjcnBxVEcwOGFEUlFmTWNMOWwzUC1qbHo5dUJsQ0haTmZlUUlCNlZJT2NNQzFnSVNkd0lrV2JQS3ROcXd5V0hqY29Wa2dTNWFtN1ZpQkpjamdCNUU5c1g?oc=5",
-      "date": "Wed, 08 Jul 2026 07:00:00",
-      "published_ts": 1783494000,
-      "summary": "Create a LangChain Deep Agents Harness Profile for NVIDIA Nemotron 3 Ultra to Improve Performance NVIDIA Developer",
-      "full_paragraphs": [],
-      "title_pt": "Crie um perfil de chicote de agentes profundos LangChain para NVIDIA Nemotron 3 Ultra para melhorar o desempenho - Desenvolvedor NVIDIA",
-      "summary_pt": "Crie um perfil de chicote de agentes profundos LangChain para NVIDIA Nemotron 3 Ultra para melhorar o desempenho Desenvolvedor NVIDIA",
       "full_paragraphs_pt": []
     },
     {

@@ -35,6 +35,10 @@
     "2026-11-28": [
       "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "https://www.anthropic.com/news/public-benefit-fund"
+    ],
+    "2026-11-29": [
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     ]
   },
   "seen_urls": {
@@ -274,6 +278,9 @@
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5": "2026-11-27",
     "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": "2026-11-28",
     "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5": "2026-11-28"
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5": "2026-11-28",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": "2026-11-29",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "2026-11-29",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": "2026-11-29"
   }
 }
