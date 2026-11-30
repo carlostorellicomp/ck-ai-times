@@ -1,38 +1,38 @@
 {
-  "generated_at": "29/11/2026 às 14:55 (BRT)",
-  "date": "2026-11-29",
+  "generated_at": "30/11/2026 às 00:26 (BRT)",
+  "date": "2026-11-30",
   "total_items": 94,
   "sources_status": {
-    "MIT Technology Review AI": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
     "Ars Technica AI": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
     "Google AI Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
     "Hacker News AI": "OK (5 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
     "source_name": "Artificial Analysis — Intelligence Index (Oficial)",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
-    "total_evaluated": 127,
+    "total_evaluated": 128,
     "top50_overall": [
       {
         "name": "Claude Fable 5.2 (max)",
@@ -812,6 +812,97 @@
     {
       "source": "TechCrunch AI",
       "section": "newsletters",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "date": "Sun, 29 Nov 2026 21:54:57",
+      "published_ts": 1795989297,
+      "summary": "As people turn to wearable devices like smart glasses and smart rings to monitor their health and better understand their bodies, two startups explored the next frontier of wearable health technology during a panel discussion with me at Dubai Future Week. They suggested that in the future, the human body itself could become an interface for technology. One is Xpanceo, a Dubai-based smart lens maker. The other is Grapheal, a deep tech startup spun out of French academia in Grenoble, founded in 2019, developing smart",
+      "full_paragraphs": [
+        "As people turn to wearable devices like smart glasses and smart rings to monitor their health and better understand their bodies, two startups explored the next frontier of wearable health technology during a panel discussion with me at Dubai Future Week. They suggested that in the future, the human body itself could become an interface for technology.",
+        "One is Xpanceo, a Dubai-based smart lens maker. The other is Grapheal, a deep tech startup spun out of French academia in Grenoble, founded in 2019, developing smart bandage with graphene-based biosensors.",
+        "In early 2027, Xpanceo plans to unveil an integrated prototype that combines core functionalities, including on-eye image display, connectivity and power systems, and health monitoring, said Valentyn Volkov, founder and chief technology officer of Xpanceo. For the first time, Xpanceo’s founders will wear the integrated smart contact lenses live on stage, demonstrating their functionality in real time, which will be a major milestone in the development of smart contact lenses, Volkov added.",
+        "“The first fully integrated prototype is planned for early 2027, combining image display, wireless power, connectivity and health monitoring,” Volkov said.",
+        "When asked why people need technology that interfaces directly with the eyes and skin, given the availability of devices such as smartwatches, rings, and AR glasses, Volkov cited the fragmented nature of current digital experiences.",
+        "Devices each serve a specific purpose, requiring users to switch between smartphones, wearables, and other interfaces during the day, Volkov said, adding complexity and distracting people from the physical world. Xpanceo wants to bring those functions together into one interface right on the eye.",
+        "“You need to go one step beyond,” Grapheal CEO & Co-founder Vincent Bouchiat said, explaining that while devices like smart glasses sit close to the body, materials in direct contact with the body could capture and digitize biochemical information and transmit it to a device.",
+        "Grapheal’s smart bandage technology could be used to monitor diabetic and post-surgical wounds, according to Bouchiat. It is tackling a challenge in diabetes care. For example, foot ulcers that can take over six months to heal and, in severe cases, lead to amputation, Bouchiat said. Nurses change bandages every two days, often without real-time information on infection development. Unnecessary dressing changes can disrupt the healing process, he added."
+      ],
+      "title_pt": "De lentes de contato inteligentes a bandagens inteligentes, a tecnologia está cada vez mais próxima do corpo humano",
+      "summary_pt": "À medida que as pessoas recorrem a dispositivos vestíveis, como óculos e anéis inteligentes, para monitorizar a sua saúde e compreender melhor os seus corpos, duas startups exploraram a próxima fronteira da tecnologia de saúde vestível durante um painel de discussão comigo na Dubai Future Week. Eles sugeriram que, no futuro, o próprio corpo humano poderia se tornar uma interface para a tecnologia. Uma delas é a Xpanceo, fabricante de lentes inteligentes com sede em Dubai. A outra é a Grapheal, uma startup de tecnologia profunda criada na academia francesa em Grenoble, fundada em 2019, desenvolvendo tecnologias inteligentes",
+      "full_paragraphs_pt": [
+        "À medida que as pessoas recorrem a dispositivos vestíveis, como óculos e anéis inteligentes, para monitorizar a sua saúde e compreender melhor os seus corpos, duas startups exploraram a próxima fronteira da tecnologia de saúde vestível durante um painel de discussão comigo na Dubai Future Week. Eles sugeriram que, no futuro, o próprio corpo humano poderia se tornar uma interface para a tecnologia.",
+        "Uma delas é a Xpanceo, fabricante de lentes inteligentes com sede em Dubai. A outra é a Grapheal, uma startup de tecnologia profunda criada na academia francesa em Grenoble, fundada em 2019, que desenvolve bandagens inteligentes com biossensores baseados em grafeno.",
+        "No início de 2027, a Xpanceo planeja revelar um protótipo integrado que combina funcionalidades básicas, incluindo exibição de imagens no olho, conectividade e sistemas de energia e monitoramento de saúde, disse Valentyn Volkov, fundador e diretor de tecnologia da Xpanceo. Pela primeira vez, os fundadores da Xpanceo usarão as lentes de contacto inteligentes integradas ao vivo no palco, demonstrando a sua funcionalidade em tempo real, o que será um marco importante no desenvolvimento de lentes de contacto inteligentes, acrescentou Volkov.",
+        "“O primeiro protótipo totalmente integrado está planejado para o início de 2027, combinando exibição de imagens, energia sem fio, conectividade e monitoramento de saúde”, disse Volkov.",
+        "Quando questionado sobre por que as pessoas precisam de tecnologia que interaja diretamente com os olhos e a pele, dada a disponibilidade de dispositivos como smartwatches, anéis e óculos AR, Volkov citou a natureza fragmentada das experiências digitais atuais.",
+        "Cada dispositivo serve um propósito específico, exigindo que os usuários alternem entre smartphones, wearables e outras interfaces durante o dia, disse Volkov, aumentando a complexidade e distraindo as pessoas do mundo físico. O Xpanceo deseja reunir essas funções em uma única interface.",
+        "“Você precisa dar um passo além”, disse Vincent Bouchiat, CEO e cofundador da Grapheal, explicando que, embora dispositivos como óculos inteligentes fiquem próximos ao corpo, os materiais em contato direto com o corpo podem capturar e digitalizar informações bioquímicas e transmiti-las a um dispositivo.",
+        "A tecnologia de curativos inteligentes da Grapheal poderia ser usada para monitorar feridas diabéticas e pós-cirúrgicas, de acordo com Bouchiat. Está enfrentando um desafio no tratamento do diabetes. Por exemplo, úlceras nos pés que podem levar mais de seis meses para cicatrizar e, em casos graves, levar à amputação, disse Bouchiat. Os enfermeiros trocam os curativos a cada dois dias, muitas vezes sem informações em tempo real sobre o desenvolvimento da infecção. Mudanças desnecessárias de curativos podem atrapalhar o processo de cicatrização, acrescentou."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "date": "2026-11-29T16:43:48-05:00",
+      "published_ts": 1795988628,
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "Nvidia’s on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+        "On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company’s sale of chips to intermediaries who may have been smuggling them to China. On Thursday, Huang will then have to face the Senate Banking Committee in a public hearing.",
+        "Lawmakers on either side of the aisle are unlikely to let the issue drop after this week. House Democrats and Senate Minority Leader Chuck Schumer have made it clear that they’re not inclined to let Jensen Huang off the hook. But even Republicans have expressed skepticism about Huang’s return as Nvidia CEO and President Trump’s alleged pressure campaign to have him reinstated.",
+        "Sign in to see your notifications or create an account to join the conversation."
+      ],
+      "title_pt": "Jensen Huang deverá testemunhar perante o Congresso esta semana",
+      "summary_pt": "O CEO intermitente da Nvidia está programado para testemunhar perante as duas casas do Congresso esta semana. O conselheiro geral da Nvidia, Tim Teter, também enfrentará questionamentos de membros de comitês selecionados da Câmara em uma sessão a portas fechadas na quarta-feira. Na terça-feira, membros de três comissões diferentes da Câmara, incluindo as comissões de inteligência e relações exteriores, reunir-se-ão com Huang […]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Huang testemunhará a portas fechadas na terça-feira antes de enfrentar uma audiência pública no Senado na quinta-feira",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "O CEO intermitente da Nvidia está programado para testemunhar perante as duas casas do Congresso esta semana. O conselheiro geral da Nvidia, Tim Teter, também enfrentará questionamentos de membros de comitês selecionados da Câmara em uma sessão a portas fechadas na quarta-feira.",
+        "Na terça-feira, membros de três comissões diferentes da Câmara, incluindo as comissões de inteligência e de relações exteriores, reunirão Huang para uma sessão privada. Espera-se que ele enfrente intensos questionamentos sobre seu relacionamento com Alice Huang, uma suspeita de espionagem chinesa, e sobre a venda de chips da empresa a intermediários que podem tê-los contrabandeado para a China. Na quinta-feira, Huang terá então de enfrentar o Comitê Bancário do Senado em uma audiência pública.",
+        "É improvável que os legisladores de ambos os lados deixem a questão de lado depois desta semana. Os democratas da Câmara e o líder da minoria no Senado, Chuck Schumer, deixaram claro que não estão inclinados a deixar Jensen Huang fora de perigo. Mas mesmo os republicanos expressaram ceticismo sobre o retorno de Huang como CEO da Nvidia e sobre a suposta campanha de pressão do presidente Trump para que ele fosse reintegrado.",
+        "Faça login para ver suas notificações ou crie uma conta para participar da conversa."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "date": "Sun, 29 Nov 2026 21:29:31",
+      "published_ts": 1795987771,
+      "summary": "A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback. That’s one of many startling details found in an eye-opening New York Times profile of a man who the story only refers to by his middle name, Kyle. Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches. But then he struggled with getting ghosted after a da",
+      "full_paragraphs": [
+        "A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.",
+        "That’s one of many startling details found in an eye-opening New York Times profile of a man who the story only refers to by his middle name, Kyle. Apparently, Kyle started out by using AI to improve his photos on Hinge — photos he credited with helping him get lots of matches. But then he struggled with getting ghosted after a date or two.",
+        "That’s where the secret recordings came in. Kyle recounted that before the dates he was most excited about, he’d place his phone face down on the table, allowing him to conceal the fact that he was recording the conversation using the AI transcription app Granola. (I’ve reached out to Granola for comment.) He’d then upload the transcript to Anthropic’s chatbot Claude and ask for a “post-date intelligence report.”",
+        "Some of Claude’s advice isn’t half-bad: After a date where Kyle spoke extensively about peptides, the chatbot told him, “Never mention gray-market anything to a woman in F.D.A. compliance.”",
+        "But what about those recordings? Kyle’s dates took place in New York, which is a one-party consent state — so legally speaking, he didn’t need his date’s consent to record. (There are other states where that’s not true.)",
+        "Still, as the profile notes, something can be both legal and very creepy. When the reporter told some of Kyle’s dates about the recordings, one was apparently shocked and said, “It’s not OK to record someone without their permission.” Another described recording the dates as “bizarre” — though she was more bothered by his general obsession with AI, declaring she could not “date someone who trusts AI that much.”",
+        "Kyle, meanwhile, said he regretted making the recordings. But in October, his dating life hit its biggest road block yet: He was banned from Hinge, with the ban applying to other Match-owned dating apps like Tinder and The League.",
+        "A Hinge spokesperson declined to not share the reason for the ban, but it’s unlikely to have been caused by AI usage alone."
+      ],
+      "title_pt": "Faça o que fizer com IA, não a use para registrar secretamente suas datas",
+      "summary_pt": "Um gestor de fundos de hedge de quase trinta anos estava tão obcecado em otimizar sua busca pelo romance que gravou secretamente seus encontros, permitindo-lhe mais tarde pedir feedback a um chatbot de IA. Esse é um dos muitos detalhes surpreendentes encontrados em um perfil revelador do New York Times de um homem a quem a história se refere apenas pelo nome do meio, Kyle. Aparentemente, Kyle começou usando IA para melhorar suas fotos no Hinge – fotos que ele credita por ajudá-lo a conseguir muitas correspondências. Mas então ele lutou para ser fantasma depois de um dia",
+      "full_paragraphs_pt": [
+        "Um gestor de fundos de hedge de quase trinta anos estava tão obcecado em otimizar sua busca pelo romance que gravou secretamente seus encontros, permitindo-lhe mais tarde pedir feedback a um chatbot de IA.",
+        "Esse é um dos muitos detalhes surpreendentes encontrados em um perfil revelador do New York Times de um homem a quem a história se refere apenas pelo nome do meio, Kyle. Aparentemente, Kyle começou usando IA para melhorar suas fotos no Hinge – fotos que ele credita por ajudá-lo a conseguir muitas correspondências. Mas então ele lutou para ser fantasma depois de um ou dois encontros.",
+        "É aí que entram as gravações secretas. Kyle contou que antes dos encontros que mais o entusiasmavam, ele colocava o telefone virado para baixo sobre a mesa, o que lhe permitia esconder o fato de que estava gravando a conversa usando o aplicativo de transcrição de IA Granola. (Entrei em contato com Granola para comentar.) Ele então enviaria a transcrição para o chatbot Claude da Anthropic e pediria um “relatório de inteligência pós-data”.",
+        "Alguns dos conselhos de Claude não são de todo ruins: depois de um encontro em que Kyle falou extensivamente sobre peptídeos, o chatbot lhe disse: “Nunca mencione nada do mercado cinza para uma mulher em conformidade com a FDA”.",
+        "Mas e essas gravações? Os encontros de Kyle aconteceram em Nova York, que é um estado de consentimento de uma só parte – então, legalmente falando, ele não precisava do consentimento de seu acompanhante para gravar. (Existem outros estados onde isso não é verdade.)",
+        "Ainda assim, como observa o perfil, algo pode ser legal e muito assustador. Quando o repórter contou algumas das datas de Kyle sobre as gravações, um deles aparentemente ficou chocado e disse: “Não é certo gravar alguém sem sua permissão”. Outra descreveu o registro das datas como “bizarro” – embora ela estivesse mais incomodada com sua obsessão geral por IA, declarando que não poderia “namorar alguém que confia tanto em IA”.",
+        "Kyle, por sua vez, disse que se arrependeu de ter feito as gravações. Mas em outubro, sua vida amorosa atingiu seu maior obstáculo: ele foi banido do Hinge, com a proibição se aplicando a outros aplicativos de namoro de propriedade da Match, como Tinder e The League.",
+        "Um porta-voz da Hinge se recusou a compartilhar o motivo da proibição, mas é improvável que tenha sido causado apenas pelo uso de IA."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "date": "Sun, 29 Nov 2026 15:36:00",
@@ -857,7 +948,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -884,7 +975,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -909,7 +1000,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -934,7 +1025,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -945,92 +1036,14 @@
       ]
     },
     {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,704 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,704 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 811 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 811 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,725 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,725 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "SulphurAI/Sulphur-3 (open-source)",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,488 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "SulphurAI/Sulphur-3 (open-source)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,488 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Lightricks/LTX-2.5 (image-to-video)",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,930 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "Lightricks/LTX-2.5 (image-to-video)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,930 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,127 curtidas e 1,470,331 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,127 curtidas e 1,470,331 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
       "title": "Space: JCisHERE/wan2-2-i2v-v3",
       "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 959 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 981 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Espaço: JCisHERE/wan2-2-i2v-v3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 514 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1041,9 +1054,9 @@
       "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 137 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1054,9 +1067,9 @@
       "title": "Space: MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 410 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 414 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 213 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1067,11 +1080,89 @@
       "title": "Space: Lakonik/pi-H3",
       "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 225 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 228 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Espaço: Lakonik/pi-H3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 157 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,783 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,783 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 878 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 878 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,756 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,756 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "SulphurAI/Sulphur-3 (open-source)",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,523 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "SulphurAI/Sulphur-3 (open-source)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,523 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Lightricks/LTX-2.5 (image-to-video)",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,985 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "Lightricks/LTX-2.5 (image-to-video)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,985 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (text-generation)",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 432 curtidas e 139,677 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 432 curtidas e 139,677 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1091,7 +1182,7 @@
         "The evening featured a fireside chat between Ultralytics Founder & CEO Glenn Jocher and James Swingos, COO of General Intuition and former investor at General Catalyst.",
         "Moderated by Pablo Karnbaum, the conversation brought together two complementary perspectives on physical AI: developing models that help machines perceive the world and building intelligent systems that enable them to act within it."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Meetup Ultralíticos em Nova York",
       "summary_pt": "Descubra os destaques do Meetup Ultralytics New York, desde a exploração de IA física e robótica com General Intuition até a conexão com a comunidade local de IA. Em 17 de novembro, a equipe Ultralytics deu as boas-vindas à comunidade local de IA para uma noite de demonstrações ao vivo, networking e discussões sobre o futuro da IA ​​física. O encontro também marcou a inauguração do nosso quarto escritório, localizado na cidade de Nova York.",
       "full_paragraphs_pt": [
@@ -1122,7 +1213,7 @@
         "Fig 1. Illustrative: when every object is found and every box is correct, AP should be exactly 1.0.",
         "Ultralytics' previous scorer built the same precision envelope but integrated it differently. As PR #27370 describes, it dropped to zero precision at recall 1 and integrated the final interval as a triangle. That last sliver of area was always missing, so even a flawless detector capped at 0.995 AP."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Pycocotools Yolo mapa",
       "summary_pt": "O Ultralytics 8.4.219 calcula AP com os 101 limites de recall do COCO, combinando pycocotools dentro de 2.8e-17 em testes de caixa, máscara e pose. O que ainda difere. Antes do Ultralytics 8.4.219, um modelo YOLO que encontrava todos os objetos em um conjunto de dados no limite de IoU correspondente, sem alarmes falsos, não conseguia pontuar um AP 1,0 perfeito. Chegou a 0,995. Esse teto foi um sintoma visível de uma pergunta que os usuários fazem há anos: por que o mAP integrado do YOLO difere do que o pycocotools, o avaliador de referência do COCO, relata?",
       "full_paragraphs_pt": [
@@ -1153,7 +1244,7 @@
         "Each page also states its Ultralytics version, and runtime versions where reported. Pages checked November 25, 2026.",
         "Jetson is the class to choose when you need larger models, several cameras or GPU headroom for the rest of a robot's software. The Jetson guide benchmarks YOLO26n through YOLO26x on four modules at 640 pixels on COCO128, timing inference only, without pre- and post-processing. As a TensorRT FP16 engine, YOLO26n takes between 1.39 ms and 4.57 ms per image across the four:"
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Dispositivos Edge AI",
       "summary_pt": "Resultados YOLO26 medidos em Jetson, DGX Spark, Raspberry Pi 5 com Hailo-8 ou DEEPX, RK3588, Snapdragon, iPhone, Apple M4 e STM32, cada um com sua configuração. Qual dispositivo de IA de ponta deve executar seu modelo de visão computacional? Depende do tamanho do modelo que você precisa, de quantas câmeras o alimentam e da potência e do espaço que você tem. NVIDIA Jetson é adequado para modelos maiores e vários fluxos, um Raspberry Pi 5 com um acelerador Hailo-8 ou DEEPX é adequado para construções compactas de placa única, placas Rockchip RK3588 são adequadas para gateways Linux de baixo custo, telefones com",
       "full_paragraphs_pt": [
@@ -1184,7 +1275,7 @@
         "max sets each tensor's range from the single largest value seen during calibration. If one activation spikes far above the rest, the whole range stretches to cover it, and the ordinary values that carry most of the signal get squeezed into a few levels. entropy instead picks the clipping range that best preserves each tensor's distribution, measured by minimum KL divergence, and saturates the rare outliers.",
         "That explains a result that looked backwards. More calibration images bring more outliers, so following the docs' advice to calibrate on more data made max engines worse. On YOLO26s-pose, going from 4 calibration images to 128 dropped the max engine from 0.6103 to 0.3130 pose mAP 50-95 on COCO val2017, while the entropy engine held steady, 0.6118 and 0.6106."
       ],
-      "published_ts": 1795910145,
+      "published_ts": 1795944365,
       "title_pt": "Calibração de entropia Yolo Tensorrt Int8",
       "summary_pt": "Ultralytics 8.4.217 muda a calibração do TensorRT 11 INT8 para entropia, recuperando até 29,76 pose e 20,10 box mAP 50-95 pontos com 128 imagens. Se você exportar o Ultralytics YOLO para um mecanismo TensorRT INT8, o método de calibração decidirá quanta precisão você manterá. Até esta semana, nosso caminho TensorRT 11 calibrado com max, e em alguns modelos que custam muito. Em um NVIDIA RTX PRO 6000 Blackwell, um mecanismo de segmentação Ultralytics YOLO26s calibrado em 128 imagens marcou 0,2675 box mAP 50-95 no COCO val2017, contra 0,47",
       "full_paragraphs_pt": [
@@ -1199,120 +1290,120 @@
       ]
     },
     {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "cursor/plugins (+177 ⭐ hoje)",
-      "url": "https://github.com/cursor/plugins",
-      "date": "Trending",
-      "summary": "Cursor plugin specification and official plugins",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "cursor/plugins (+177 ⭐ hoje)",
-      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "firecrawl/firecrawl (+657 ⭐ hoje)",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "date": "Trending",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "firecrawl/firecrawl (+657 ⭐ hoje)",
-      "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "google-labs-code/stitch-skills (+329 ⭐ hoje)",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "date": "Trending",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "google-labs-code/stitch-skills (+329 ⭐ hoje)",
-      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "toeverything/AFFiNE (+461 ⭐ hoje)",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "date": "Trending",
-      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "toeverything/AFFiNE (+461 ⭐ hoje)",
-      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "elementalsouls/Claude-BugHunter (+1,219 ⭐ hoje)",
+      "title": "elementalsouls/Claude-BugHunter (+1,221 ⭐ hoje)",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "date": "Trending",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "elementalsouls/Claude-BugHunter (+1.219 ⭐ hoje)",
+      "published_ts": 1795944365,
+      "title_pt": "elementalsouls/Claude-BugHunter (+1.221 ⭐ hoje)",
       "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados com curadoria de 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "HKUDS/CLI-Anything (+617 ⭐ hoje)",
+      "title": "HKUDS/CLI-Anything (+622 ⭐ hoje)",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "date": "Trending",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "HKUDS/CLI-Qualquer coisa (+617 ⭐ hoje)",
+      "published_ts": 1795944365,
+      "title_pt": "HKUDS/CLI-Qualquer coisa (+622 ⭐ hoje)",
       "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "jingyaogong/minimind (+355 ⭐ hoje)",
+      "title": "jingyaogong/minimind (+353 ⭐ hoje)",
       "url": "https://github.com/jingyaogong/minimind",
       "date": "Trending",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "jingyaogong/minimind (+355 ⭐ hoje)",
+      "published_ts": 1795944365,
+      "title_pt": "jingyaogong/minimind (+353 ⭐ hoje)",
       "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "mvanhorn/last30days-skill (+556 ⭐ hoje)",
+      "title": "mvanhorn/last30days-skill (+552 ⭐ hoje)",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "date": "Trending",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "mvanhorn/last30days-skill (+556 ⭐ hoje)",
+      "published_ts": 1795944365,
+      "title_pt": "mvanhorn/last30days-skill (+552 ⭐ hoje)",
       "summary_pt": "Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, HN, Polymarket e na web e, em seguida, sintetiza um resumo fundamentado",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "Tracer-Cloud/opensre (+308 ⭐ hoje)",
+      "title": "Tracer-Cloud/opensre (+309 ⭐ hoje)",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "date": "Trending",
       "summary": "The open-source agent for CI/CD reliability.",
       "full_paragraphs": [],
-      "published_ts": 1795910145,
-      "title_pt": "Tracer-Cloud/opensre (+308 ⭐ hoje)",
+      "published_ts": 1795944365,
+      "title_pt": "Tracer-Cloud/opensre (+309 ⭐ hoje)",
       "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "cursor/plugins (+175 ⭐ hoje)",
+      "url": "https://github.com/cursor/plugins",
+      "date": "Trending",
+      "summary": "Cursor plugin specification and official plugins",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "cursor/plugins (+175 ⭐ hoje)",
+      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "firecrawl/firecrawl (+655 ⭐ hoje)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "date": "Trending",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "firecrawl/firecrawl (+655 ⭐ hoje)",
+      "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "date": "Trending",
+      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
+      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "toeverything/AFFiNE (+458 ⭐ hoje)",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "date": "Trending",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "full_paragraphs": [],
+      "published_ts": 1795944365,
+      "title_pt": "toeverything/AFFiNE (+458 ⭐ hoje)",
+      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
       "full_paragraphs_pt": []
     },
     {
@@ -1398,37 +1489,6 @@
         "Os duelos judiciais marcam um azedamento dramático no relacionamento entre duas empresas que em 2024 se uniram para integrar o ChatGPT da OpenAI com o Siri da Apple.",
         "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
         "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "date": "Sat, 28 Nov 2026 14:00:00",
-      "published_ts": 1795874400,
-      "summary": "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies. Sakana AI’s co-founder and CEO, David Ha, told TechCrunch that its upcoming foundation model, Sawara, is part of the company’s broader goal of supporting and strengthening Japan’s industrial and manufacturing sectors using AI. In addition, Ha noted rising",
-      "full_paragraphs": [
-        "Sakana AI, a Japanese AI startup, last month revealed plans to develop its own foundation model. The move has drawn attention for its potential impact on Japan’s defense and cybersecurity sectors as well as concerns about reliance on U.S. and Chinese technologies.",
-        "Sakana AI’s co-founder and CEO, David Ha, told TechCrunch that its upcoming foundation model, Sawara, is part of the company’s broader goal of supporting and strengthening Japan’s industrial and manufacturing sectors using AI. In addition, Ha noted rising cybersecurity threats and stressed the need for domestic AI alternatives for sensitive applications, particularly if access to foreign models becomes limited.",
-        "“When we started planning for this model, of course, we had physical AI, manufacturing, and industry in mind, and we still do. This is our long-term vision,” Ha said. “But short-term, I think Japan has a real need for security-related capabilities as well.”",
-        "Sakana will begin working on Sawara this month, aiming to train and release a smaller-scale model in early 2027, followed by a larger version.",
-        "The project comes roughly five months after Sakana launched Fugu, an AI orchestration system that ropes in other large language models, including those developed by U.S. AI labs, to assemble AI agents according to the task at hand. The Tokyo-based startup has also built Namazu, a Japanese-focused language model that fine-tunes existing open-weight models from Meta and DeepSeek to better understand Japanese language, culture, and business needs, including translation, political questions, and AI agent tasks.",
-        "“We cannot simply use open-weight models as-is in Japan for enterprises because they’re usually biased towards their creators,” Ha said. “They may refuse to answer questions about Japan or Japanese politics […] they may give Japanese people answers they don’t want to hear.”",
-        "However, Ha acknowledged that developing a domestic foundation model alone will not fully eliminate reliance on foreign AI technology.",
-        "“The only thing [left] for us to become a full-stack company is the pre-training, Sawara,” Ha continued. “We plan to apply the [Sawara] technology in industry and manufacturing. We’ll train both a small and a large model next year. The small model should be particularly useful for on-premises solutions. Japan needs on-premises deployment capabilities.”"
-      ],
-      "title_pt": "O CEO da Sakana AI diz que seus modelos locais são mais do que a segurança nacional do Japão",
-      "summary_pt": "Sakana AI, uma startup japonesa de IA, revelou no mês passado planos para desenvolver seu próprio modelo de base. A medida chamou a atenção pelo seu impacto potencial nos setores de defesa e cibersegurança do Japão, bem como pelas preocupações sobre a dependência das tecnologias dos EUA e da China. O cofundador e CEO da Sakana AI, David Ha, disse ao TechCrunch que seu próximo modelo de base, Sawara, faz parte do objetivo mais amplo da empresa de apoiar e fortalecer os setores industrial e manufatureiro do Japão usando IA. Além disso, Ha observou aumento",
-      "full_paragraphs_pt": [
-        "Sakana AI, uma startup japonesa de IA, revelou no mês passado planos para desenvolver seu próprio modelo de base. A medida chamou a atenção pelo seu impacto potencial nos setores de defesa e cibersegurança do Japão, bem como pelas preocupações sobre a dependência das tecnologias dos EUA e da China.",
-        "O cofundador e CEO da Sakana AI, David Ha, disse ao TechCrunch que seu próximo modelo de base, Sawara, faz parte do objetivo mais amplo da empresa de apoiar e fortalecer os setores industrial e manufatureiro do Japão usando IA. Além disso, Ha observou ameaças crescentes à cibersegurança e sublinhou a necessidade de alternativas nacionais de IA para aplicações sensíveis, especialmente se o acesso a modelos estrangeiros se tornar limitado.",
-        "\"Quando começamos a planejar esse modelo, é claro, tínhamos em mente a IA física, a manufatura e a indústria, e ainda temos. Esta é a nossa visão de longo prazo\", disse Ha. “Mas, a curto prazo, penso que o Japão também tem uma necessidade real de capacidades relacionadas com a segurança.”",
-        "Sakana começará a trabalhar em Sawara este mês, com o objetivo de treinar e lançar um modelo em menor escala no início de 2027, seguido por uma versão maior.",
-        "O projeto ocorre cerca de cinco meses depois que Sakana lançou o Fugu, um sistema de orquestração de IA que utiliza outros grandes modelos de linguagem, incluindo aqueles desenvolvidos por laboratórios de IA dos EUA, para montar agentes de IA de acordo com a tarefa em questão. A startup com sede em Tóquio também construiu o Namazu, um modelo de idioma com foco no japonês que ajusta os modelos abertos existentes do Meta e DeepSeek para entender melhor o idioma, a cultura e as necessidades de negócios japonesas, incluindo tradução, questões políticas e tarefas de agente de IA.",
-        "“Não podemos simplesmente usar modelos abertos como estão no Japão para as empresas, porque eles geralmente são tendenciosos em relação aos seus criadores”, disse Ha. “Eles podem recusar-se a responder a perguntas sobre o Japão ou a política japonesa […] podem dar aos japoneses respostas que não querem ouvir.”",
-        "No entanto, Ha reconheceu que o desenvolvimento de um modelo de base nacional por si só não eliminará totalmente a dependência de tecnologia estrangeira de IA.",
-        "“A única coisa que nos resta para nos tornarmos uma empresa full-stack é o pré-treinamento, Sawara”, continuou Ha. \"Planejamos aplicar a tecnologia [Sawara] na indústria e na manufatura. Treinaremos um modelo pequeno e um grande no próximo ano. O modelo pequeno deve ser particularmente útil para soluções locais. O Japão precisa de recursos de implantação local.\""
       ]
     },
     {
@@ -1539,37 +1599,6 @@
       "summary_pt": "O Microsoft Azure incorpora segurança desde o início. O Microsoft Defender for Cloud ajuda a manter seus aplicativos e códigos protegidos durante todo o ciclo de vida de desenvolvimento. Menos surpresas de última hora, mais tranquilidade.",
       "full_paragraphs_pt": [
         "O Microsoft Azure incorpora segurança desde o início. O Microsoft Defender for Cloud ajuda a manter seus aplicativos e códigos protegidos durante todo o ciclo de vida de desenvolvimento. Menos surpresas de última hora, mais tranquilidade."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "date": "Thu, 26 Nov 2026 20:03:54",
-      "published_ts": 1795723434,
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "full_paragraphs": [
-        "Nvidia is under pressure to do things differently, and a new WSJ report shows how far that’s going.",
-        "According to the Journal, Nvidia has told manufacturing partners, including Dell and Super Micro, to hit pause on server shipments to Malaysia, Singapore, Thailand, and Indonesia for an unspecified period as it assesses whether its regional partners are meeting U.S. export requirements.",
-        "As for why those countries, Chinese companies have been tapping Nvidia chips remotely from data centers there, a loophole the US Commerce Department closed — reportedly grudgingly — earlier this month. The Journal notes that the think tank Institute for Progress estimates remote data centers like these supply about 24% of China’s AI computing power.",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight.",
-        "Startups are the core of TechCrunch, so get our best coverage delivered weekly.",
-        "Provides movers and shakers with the info they need to start their day.",
-        "By submitting your email, you agree to our Terms and Privacy Notice."
-      ],
-      "title_pt": "Nvidia interrompe remessas de chips para o Sudeste Asiático",
-      "summary_pt": "A Nvidia disse aos parceiros de fabricação para interromperem as remessas de servidores para a Malásia, Cingapura, Tailândia e Indonésia, enquanto os EUA intensificam sua pressão para manter os chips de IA fora da China.",
-      "full_paragraphs_pt": [
-        "A Nvidia está sob pressão para fazer as coisas de maneira diferente, e um novo relatório do WSJ mostra até onde isso vai.",
-        "De acordo com o Journal, a Nvidia disse aos parceiros de fabricação, incluindo Dell e Super Micro, para pausar as remessas de servidores para a Malásia, Cingapura, Tailândia e Indonésia por um período não especificado, enquanto avalia se seus parceiros regionais estão atendendo aos requisitos de exportação dos EUA.",
-        "Quanto ao motivo pelo qual esses países, as empresas chinesas têm usado chips Nvidia remotamente a partir de data centers locais, uma lacuna que o Departamento de Comércio dos EUA fechou – supostamente de má vontade – no início deste mês. O Journal observa que o think tank Institute for Progress estima que centros de dados remotos como estes fornecem cerca de 24% do poder de computação de IA da China.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
-        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente.",
-        "Fornece aos agitadores as informações de que precisam para começar o dia.",
-        "Ao enviar seu e-mail, você concorda com nossos Termos e Aviso de Privacidade."
       ]
     },
     {
@@ -1715,37 +1744,6 @@
         "Buildkite é a ferramenta profissional para orquestração de CI e, quando estiver configurado, você pode esquecer que existimos.",
         "Primitivas programáveis ​​que você controla. Sem compromissos. Bom o suficiente para Cursor, OpenAI, Anthropic, Perplexity, Nvidia, Uber, Airbnb e muito mais.",
         "Crie e teste com mais rapidez, segurança e confiabilidade, com a CI projetada para escala de fronteira, usada pelas equipes que definem o ritmo."
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "date": "2026-11-25T16:51:26-05:00",
-      "published_ts": 1795643486,
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "Imagine an endless feed of AI slop in which you are the main character of every story.﻿",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "First spotted by Patentlyze, the patent — which was filed last May and published last week — describes how My Channel would use a person’s demographic data and viewing history to create its own prompts that would then be fed into an LLM to help generate AI videos tailored to that person’s specific interests. In addition to factoring in what kinds of videos a user tends to watch, the system would capture contextual data from their device like IP addresses, GPS locations, and specific details about the user’s age. My Channel could also base its prompts on current news like sports scores and things happening on social media, and all of the video generation would take place on Google’s servers.",
-        "According to the patent, My Channel would be able to churn out entire movies of various genres. If a user watches a lot of videos about Christopher Nolan’s The Odyssey, the system might serve up something like Ash Koosha’s Odysseus: The Fall. The patent details how My Channel might be able to connect to other streaming services — which would give it even more information about users and, presumably, access to useful training data for video generation. It all seems like a convoluted way to whip up AI knockoffs of professionally produced art, but what’s most unsettling about the patent are its mentions of My Channel creating digital avatars of users and turning them into “the protagonist or lead character” in the content it pumps out.",
-        "Setting aside the fact that My Channel would use photos, videos, and audio clips of people to create these avatars, the system sounds like it is designed to generate a form of “entertainment” that is deeply at odds with what makes engaging with art a worthwhile, enjoyable experience. It can be fun to metaphorically project one’s self into fictional narratives to understand how characters feel, but what Google is proposing is giving people access to an endless supply of bespoke content that doesn’t at all encourage them to use their imaginations to empathize with or relate to the characters. The patent makes it seem like Google thinks that viewers would be entertained enough just by seeing themselves onscreen. That’s bleak in and of itself because My Channel sounds very much like an unholy cross between JibJab and the panoptic elements of Google.",
-        "My Channel feels like an even more depressing idea when you consider how the service would make it that much easier for its users to avoid broadening their horizons by being exposed to new things that exist outside their comfort zones. If Google were able to strike the right licensing deals with other streaming services, My Channel users could presumably gorge themselves on artless AI regurgitations of preexisting content. That might keep some people glued to the service — a goal that every streaming platform strives for — but it would also discourage them from engaging with entertainment that isn’t expressly crafted to appeal to their assumed tastes.",
-        "When people refer to AI-generated videos as “slop,” they’re talking about the fact that generative models are incapable of generating art with the same kind of creative intention that makes human-made stories compelling. Video generation models can mimic visual elements of the data (read: movies and series) they’re trained on, but they cannot truly think or feel in the way that directors, writers, and actors can. This reality is why it has been so baffling to see AI-boosting entertainment companies, streamers, and studios insisting that the technology will fundamentally revolutionize the industry for the better. It feels much more likely that gen AI is going to keep flooding the internet with garbage no one wants to watch."
-      ],
-      "title_pt": "A patente do Google para feeds de vídeo de IA personalizados pinta um quadro sombrio do futuro do entretenimento",
-      "summary_pt": "No ano passado, o Google registrou uma patente para um sistema chamado My Channel, projetado para criar feeds repletos de vídeos e anúncios personalizados gerados por IA, com base nas informações que a empresa conhece sobre seus usuários. A patente foi rejeitada, mas infelizmente o Google pode recorrer ou reenviar uma versão alterada, e poderemos ver essa monstruosidade chegando [...]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Imagine um feed interminável de lixo de IA em que você é o personagem principal de cada história.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Identificada pela primeira vez por Patentlyze, a patente – que foi registrada em maio passado e publicada na semana passada – descreve como o My Channel usaria os dados demográficos e o histórico de visualização de uma pessoa para criar seus próprios prompts que seriam então alimentados em um LLM para ajudar a gerar vídeos de IA adaptados aos interesses específicos dessa pessoa. Além de levar em consideração os tipos de vídeos que um usuário tende a assistir, o sistema capturaria dados contextuais de seu dispositivo, como endereços IP, localizações GPS e detalhes específicos sobre a idade do usuário. Meu canal também poderia basear suas solicitações em notícias atuais, como resultados esportivos e coisas que acontecem nas redes sociais, e toda a geração de vídeos ocorreria nos servidores do Google.",
-        "De acordo com a patente, o My Channel seria capaz de produzir filmes inteiros de vários gêneros. Se um usuário assistir a muitos vídeos sobre The Odyssey, de Christopher Nolan, o sistema pode servir algo como Odysseus: The Fall, de Ash Koosha. A patente detalha como o My Channel pode se conectar a outros serviços de streaming – o que lhe daria ainda mais informações sobre os usuários e, presumivelmente, acesso a dados de treinamento úteis para geração de vídeo. Tudo parece uma forma complicada de criar imitações de arte produzida profissionalmente por IA, mas o que é mais perturbador sobre a patente são as menções ao My Channel criando avatares digitais de usuários e transformando-os em “protagonistas ou personagens principais” no conteúdo que lança.",
-        "Deixando de lado o fato de que o Meu Canal usaria fotos, vídeos e clipes de áudio de pessoas para criar esses avatares, o sistema parece ter sido projetado para gerar uma forma de “entretenimento” que está profundamente em desacordo com o que torna o envolvimento com a arte uma experiência agradável e valiosa. Pode ser divertido projetar-se metaforicamente em narrativas ficcionais para entender como os personagens se sentem, mas o que o Google está propondo é dar às pessoas acesso a um suprimento infinito de conteúdo personalizado que não as incentiva de forma alguma a usar sua imaginação para ter empatia ou se relacionar com os personagens. A patente faz parecer que o Google pensa que os espectadores se divertiriam o suficiente apenas se vendo na tela. Isso é desanimador por si só porque My Channel parece muito com um cruzamento profano entre JibJab e os elementos panópticos do Google.",
-        "Meu Canal parece uma ideia ainda mais deprimente quando você considera como o serviço tornaria muito mais fácil para seus usuários evitarem ampliar seus horizontes ao serem expostos a coisas novas que existem fora de suas zonas de conforto. Se o Google conseguisse fechar os acordos de licenciamento corretos com outros serviços de streaming, os usuários do My Channel poderiam presumivelmente se empanturrar de regurgitações ingênuas de conteúdo preexistente por IA. Isso pode manter algumas pessoas grudadas no serviço – um objetivo que toda plataforma de streaming busca – mas também as desencorajaria de se envolverem com entretenimento que não seja expressamente criado para agradar aos seus gostos assumidos.",
-        "Quando as pessoas se referem aos vídeos gerados por IA como “desleixo”, estão a falar do facto de que os modelos generativos são incapazes de gerar arte com o mesmo tipo de intenção criativa que torna as histórias feitas por seres humanos atraentes. Os modelos de geração de vídeo podem imitar elementos visuais dos dados (leia-se: filmes e séries) nos quais foram treinados, mas não podem realmente pensar ou sentir da mesma forma que diretores, roteiristas e atores. É por esta realidade que tem sido tão desconcertante ver empresas de entretenimento, streamers e estúdios que impulsionam a IA insistindo que a tecnologia revolucionará fundamentalmente a indústria para melhor. Parece muito mais provável que a geração AI continue inundando a Internet com lixo que ninguém quer assistir."
       ]
     },
     {
@@ -2067,19 +2065,6 @@
       ]
     },
     {
-      "source": "TLDR AI",
-      "section": "newsletters",
-      "title": "GLM-5.4 loops 🔁, Claude Ship 🚢, OpenAI secures Linux 🔒",
-      "url": "https://tldr.tech/ai/2026-11-24",
-      "date": "Tue, 24 Nov 2026 00:00:00",
-      "published_ts": 1795478400,
-      "summary": "",
-      "full_paragraphs": [],
-      "title_pt": "Loops GLM-5.4 🔁, Claude Ship 🚢, OpenAI protege Linux 🔒",
-      "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "OpenAI News",
       "section": "labs",
       "title": "How Intentful uses dots to make more time for growth",
@@ -2102,6 +2087,19 @@
       "summary": "",
       "full_paragraphs": [],
       "title_pt": "Como o iFood dimensiona agentes de codificação em 15.000 repositórios",
+      "summary_pt": "",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "TLDR AI",
+      "section": "newsletters",
+      "title": "GLM-5.4 loops 🔁, Claude Ship 🚢, OpenAI secures Linux 🔒",
+      "url": "https://tldr.tech/ai/2026-11-24",
+      "date": "Tue, 24 Nov 2026 00:00:00",
+      "published_ts": 1795478400,
+      "summary": "",
+      "full_paragraphs": [],
+      "title_pt": "Loops GLM-5.4 🔁, Claude Ship 🚢, OpenAI protege Linux 🔒",
       "summary_pt": "",
       "full_paragraphs_pt": []
     },
