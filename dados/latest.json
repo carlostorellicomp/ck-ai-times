@@ -1,32 +1,32 @@
 {
-  "generated_at": "30/11/2026 às 00:26 (BRT)",
+  "generated_at": "30/11/2026 às 01:30 (BRT)",
   "date": "2026-11-30",
   "total_items": 94,
   "sources_status": {
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
-    "OpenAI News": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
     "Ars Technica AI": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "OpenAI News": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "OK (4 itens)",
+    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Google AI Blog": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "ERRO: HTTP Error 429: Too Many Requests",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -932,6 +932,130 @@
       ]
     },
     {
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "url": "https://www.deeplearning.ai/the-batch/tag/letters",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+        "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
+        "Building an agent harness has been a rapidly growing method to build an AI agent.",
+        "LinkedIn data shows that AI has helped create 2 million jobs.",
+        "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears.",
+        "What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI?",
+        "The gulf between LLM performance on verifiable tasks vs. unverifiable tasks that require judgement is larger than most people realize."
+      ],
+      "published_ts": 1795948253,
+      "title_pt": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "summary_pt": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "full_paragraphs_pt": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+        "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
+        "Building an agent harness has been a rapidly growing method to build an AI agent.",
+        "LinkedIn data shows that AI has helped create 2 million jobs.",
+        "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears.",
+        "What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI?",
+        "The gulf between LLM performance on verifiable tasks vs. unverifiable tasks that require judgement is larger than most people realize."
+      ]
+    },
+    {
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Reinforcement Learning Heats Up, White House Orders Muscular AI Policy, Computer Use Gains Momentum, Fine Control of Fine-Tuning",
+      "url": "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+        "There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
+        "This membership gives you full access to 150+ programs, including my Agentic AI course launched earlier this month, our LLM Post-training course by Sharon Zhou and our PyTorch professional certificate by Laurence Moroney that were launched this week, and all of DeepLearning.AI's top courses and professional certificates. I'm personally working hard on this membership program to help you build applications that can launch or accelerate your career, and shape the future of AI.",
+        "All of DeepLearning.AI’s course videos remain free to view on our platform. Pro membership adds that critical hands-on learning: Labs to build working systems from scratch, practice questions to hone your understanding, and certificates to show others your skills.",
+        "Beyond courses, I am working on new tools to help you build AI applications and grow your career (and have fun doing so!). Many of these tools will be available first to DeepLearning.AI Pro members. So please join to be the first to hear about these new developments!",
+        "Try out Pro membership for free, and let me know what you build!",
+        "Stay updated with weekly AI News and Insights delivered to your inbox"
+      ],
+      "published_ts": 1795948253,
+      "title_pt": "Reinforcement Learning Heats Up, White House Orders Muscular AI Policy, Computer Use Gains Momentum, Fine Control of Fine-Tuning",
+      "summary_pt": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+      "full_paragraphs_pt": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+        "There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
+        "This membership gives you full access to 150+ programs, including my Agentic AI course launched earlier this month, our LLM Post-training course by Sharon Zhou and our PyTorch professional certificate by Laurence Moroney that were launched this week, and all of DeepLearning.AI's top courses and professional certificates. I'm personally working hard on this membership program to help you build applications that can launch or accelerate your career, and shape the future of AI.",
+        "All of DeepLearning.AI’s course videos remain free to view on our platform. Pro membership adds that critical hands-on learning: Labs to build working systems from scratch, practice questions to hone your understanding, and certificates to show others your skills.",
+        "Beyond courses, I am working on new tools to help you build AI applications and grow your career (and have fun doing so!). Many of these tools will be available first to DeepLearning.AI Pro members. So please join to be the first to hear about these new developments!",
+        "Try out Pro membership for free, and let me know what you build!",
+        "Stay updated with weekly AI News and Insights delivered to your inbox"
+      ]
+    },
+    {
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1",
+      "url": "https://www.deeplearning.ai/the-batch/issue-286",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype aroun",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down training costs.",
+        "About a week ago, DeepSeek, a company based in China, released DeepSeek-R1, a remarkable model whose performance on benchmarks is comparable to OpenAI’s o1. Further, it was released as an open weight model with a permissive MIT license. At Davos last week, I got a lot of questions about it from non-technical business leaders. And on Monday, the stock market saw a “DeepSeek selloff”: The share prices of Nvidia and a number of other U.S. tech companies plunged. (As of the time of writing, they have recovered somewhat.)",
+        "Here’s what I think DeepSeek has caused many people to realize:",
+        "China is catching up to the U.S. in generative AI. When ChatGPT was launched in November 2022, the U.S. was significantly ahead of China in generative AI. Impressions change slowly, and so even recently I heard friends in both the U.S. and China say they thought China was behind. But in reality, this gap has rapidly eroded over the past two years. With models from China such as Qwen (which my teams have used for months), Kimi, InternVL, and DeepSeek, China had clearly been closing the gap, and in areas such as video generation there were already moments where China seemed to be in the lead.",
+        "I’m thrilled that DeepSeek-R1 was released as an open weight model, with a technical report that shares many details. In contrast, a number of U.S. companies have pushed for regulation to stifle open source by hyping up hypothetical AI dangers such as human extinction. It is now clear that open source/open weight models are a key part of the AI supply chain: Many companies will use them. If the U.S. continues to stymie open source, China will come to dominate this part of the supply chain and many businesses will end up using models that reflect China’s values much more than America’s.",
+        "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
+        "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more."
+      ],
+      "published_ts": 1795948253,
+      "title_pt": "DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1",
+      "summary_pt": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype aroun",
+      "full_paragraphs_pt": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down training costs.",
+        "About a week ago, DeepSeek, a company based in China, released DeepSeek-R1, a remarkable model whose performance on benchmarks is comparable to OpenAI’s o1. Further, it was released as an open weight model with a permissive MIT license. At Davos last week, I got a lot of questions about it from non-technical business leaders. And on Monday, the stock market saw a “DeepSeek selloff”: The share prices of Nvidia and a number of other U.S. tech companies plunged. (As of the time of writing, they have recovered somewhat.)",
+        "Here’s what I think DeepSeek has caused many people to realize:",
+        "China is catching up to the U.S. in generative AI. When ChatGPT was launched in November 2022, the U.S. was significantly ahead of China in generative AI. Impressions change slowly, and so even recently I heard friends in both the U.S. and China say they thought China was behind. But in reality, this gap has rapidly eroded over the past two years. With models from China such as Qwen (which my teams have used for months), Kimi, InternVL, and DeepSeek, China had clearly been closing the gap, and in areas such as video generation there were already moments where China seemed to be in the lead.",
+        "I’m thrilled that DeepSeek-R1 was released as an open weight model, with a technical report that shares many details. In contrast, a number of U.S. companies have pushed for regulation to stifle open source by hyping up hypothetical AI dangers such as human extinction. It is now clear that open source/open weight models are a key part of the AI supply chain: Many companies will use them. If the U.S. continues to stymie open source, China will come to dominate this part of the supply chain and many businesses will end up using models that reflect China’s values much more than America’s.",
+        "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
+        "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more."
+      ]
+    },
+    {
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers",
+      "url": "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+        "What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer parameters and a different base model.)",
+        "Mixture of experts (MoE) basics: The MoE architecture uses different subsets of its parameters to process different inputs. Each MoE layer contains a group of neural networks, or experts, preceded by a gating module that learns to choose which one(s) to use based on the input. In this way, different experts learn to specialize in different types of examples. Because not all parameters are used to produce any given output, the network uses less energy and runs faster than models of similar size that use all parameters to process every input.",
+        "How it works: DeepSeek-R1 is a version of DeepSeek-V3-Base that was fine-tuned over four stages to enhance its ability to process a chain of thought (CoT). It’s a mixture-of-experts transformer with 671 billion total parameters, 37 billion of which are active at any given time, and it processes 128,000 tokens of input context. Access to the model via DeepSeek’s API costs $0.55 per million input tokens ($0.14 for cached inputs) and $2.19 per million output tokens. (In comparison, o1 costs $15 per million input tokens, $7.50 for cached inputs, and $60 per million output tokens.)",
+        "Other models: DeepSeek researchers also released seven related models.",
+        "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
+        "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate."
+      ],
+      "published_ts": 1795948253,
+      "title_pt": "Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers",
+      "summary_pt": "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+      "full_paragraphs_pt": [
+        "✨ New Course! Enroll in Tabular Foundation Models for Data Science Agents",
+        "A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+        "What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer parameters and a different base model.)",
+        "Mixture of experts (MoE) basics: The MoE architecture uses different subsets of its parameters to process different inputs. Each MoE layer contains a group of neural networks, or experts, preceded by a gating module that learns to choose which one(s) to use based on the input. In this way, different experts learn to specialize in different types of examples. Because not all parameters are used to produce any given output, the network uses less energy and runs faster than models of similar size that use all parameters to process every input.",
+        "How it works: DeepSeek-R1 is a version of DeepSeek-V3-Base that was fine-tuned over four stages to enhance its ability to process a chain of thought (CoT). It’s a mixture-of-experts transformer with 671 billion total parameters, 37 billion of which are active at any given time, and it processes 128,000 tokens of input context. Access to the model via DeepSeek’s API costs $0.55 per million input tokens ($0.14 for cached inputs) and $2.19 per million output tokens. (In comparison, o1 costs $15 per million input tokens, $7.50 for cached inputs, and $60 per million output tokens.)",
+        "Other models: DeepSeek researchers also released seven related models.",
+        "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
+        "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate."
+      ]
+    },
+    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Investing in the public benefit",
@@ -948,7 +1072,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -975,7 +1099,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1000,7 +1124,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1025,7 +1149,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -1041,9 +1165,9 @@
       "title": "Space: JCisHERE/wan2-2-i2v-v3",
       "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 981 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 983 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Espaço: JCisHERE/wan2-2-i2v-v3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 514 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1054,9 +1178,9 @@
       "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 137 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 139 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1067,9 +1191,9 @@
       "title": "Space: MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 414 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 415 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 213 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1077,14 +1201,14 @@
     {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
-      "title": "Space: Lakonik/pi-H3",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "title": "Space: dlouapre/looped-transformers",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 228 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "Espaço: Lakonik/pi-H3",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 157 curtidas da comunidade de engenharia de IA.",
+      "published_ts": 1795948253,
+      "title_pt": "Space: dlouapre/looped-transformers",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
     },
     {
@@ -1093,11 +1217,11 @@
       "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,783 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,788 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,783 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 6,788 curtidas e 211,843 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1106,11 +1230,11 @@
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 878 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 885 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 878 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 885 curtidas e 554,366 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1119,11 +1243,11 @@
       "title": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,756 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,757 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "unsloth/Inkling-2-Mini-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,756 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,757 curtidas e 3,926,671 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1132,11 +1256,11 @@
       "title": "SulphurAI/Sulphur-3 (open-source)",
       "url": "https://huggingface.co/SulphurAI/Sulphur-3",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,523 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,526 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "SulphurAI/Sulphur-3 (open-source)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,523 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 1,526 curtidas e 888,085 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1145,24 +1269,24 @@
       "title": "Lightricks/LTX-2.5 (image-to-video)",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,985 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,987 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Lightricks/LTX-2.5 (image-to-video)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,985 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,987 curtidas e 3,063,511 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
       "source": "Hugging Face Models",
       "section": "tempo_real",
-      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (text-generation)",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0 (image-to-image)",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 432 curtidas e 139,677 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 422 curtidas e 1,744 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 432 curtidas e 139,677 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "published_ts": 1795948253,
+      "title_pt": "kandinskylab/Kandinsky-ImageSR-2.0 (image-to-image)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 422 curtidas e 1,744 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1182,7 +1306,7 @@
         "The evening featured a fireside chat between Ultralytics Founder & CEO Glenn Jocher and James Swingos, COO of General Intuition and former investor at General Catalyst.",
         "Moderated by Pablo Karnbaum, the conversation brought together two complementary perspectives on physical AI: developing models that help machines perceive the world and building intelligent systems that enable them to act within it."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Meetup Ultralíticos em Nova York",
       "summary_pt": "Descubra os destaques do Meetup Ultralytics New York, desde a exploração de IA física e robótica com General Intuition até a conexão com a comunidade local de IA. Em 17 de novembro, a equipe Ultralytics deu as boas-vindas à comunidade local de IA para uma noite de demonstrações ao vivo, networking e discussões sobre o futuro da IA ​​física. O encontro também marcou a inauguração do nosso quarto escritório, localizado na cidade de Nova York.",
       "full_paragraphs_pt": [
@@ -1213,7 +1337,7 @@
         "Fig 1. Illustrative: when every object is found and every box is correct, AP should be exactly 1.0.",
         "Ultralytics' previous scorer built the same precision envelope but integrated it differently. As PR #27370 describes, it dropped to zero precision at recall 1 and integrated the final interval as a triangle. That last sliver of area was always missing, so even a flawless detector capped at 0.995 AP."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Pycocotools Yolo mapa",
       "summary_pt": "O Ultralytics 8.4.219 calcula AP com os 101 limites de recall do COCO, combinando pycocotools dentro de 2.8e-17 em testes de caixa, máscara e pose. O que ainda difere. Antes do Ultralytics 8.4.219, um modelo YOLO que encontrava todos os objetos em um conjunto de dados no limite de IoU correspondente, sem alarmes falsos, não conseguia pontuar um AP 1,0 perfeito. Chegou a 0,995. Esse teto foi um sintoma visível de uma pergunta que os usuários fazem há anos: por que o mAP integrado do YOLO difere do que o pycocotools, o avaliador de referência do COCO, relata?",
       "full_paragraphs_pt": [
@@ -1244,7 +1368,7 @@
         "Each page also states its Ultralytics version, and runtime versions where reported. Pages checked November 25, 2026.",
         "Jetson is the class to choose when you need larger models, several cameras or GPU headroom for the rest of a robot's software. The Jetson guide benchmarks YOLO26n through YOLO26x on four modules at 640 pixels on COCO128, timing inference only, without pre- and post-processing. As a TensorRT FP16 engine, YOLO26n takes between 1.39 ms and 4.57 ms per image across the four:"
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Dispositivos Edge AI",
       "summary_pt": "Resultados YOLO26 medidos em Jetson, DGX Spark, Raspberry Pi 5 com Hailo-8 ou DEEPX, RK3588, Snapdragon, iPhone, Apple M4 e STM32, cada um com sua configuração. Qual dispositivo de IA de ponta deve executar seu modelo de visão computacional? Depende do tamanho do modelo que você precisa, de quantas câmeras o alimentam e da potência e do espaço que você tem. NVIDIA Jetson é adequado para modelos maiores e vários fluxos, um Raspberry Pi 5 com um acelerador Hailo-8 ou DEEPX é adequado para construções compactas de placa única, placas Rockchip RK3588 são adequadas para gateways Linux de baixo custo, telefones com",
       "full_paragraphs_pt": [
@@ -1275,7 +1399,7 @@
         "max sets each tensor's range from the single largest value seen during calibration. If one activation spikes far above the rest, the whole range stretches to cover it, and the ordinary values that carry most of the signal get squeezed into a few levels. entropy instead picks the clipping range that best preserves each tensor's distribution, measured by minimum KL divergence, and saturates the rare outliers.",
         "That explains a result that looked backwards. More calibration images bring more outliers, so following the docs' advice to calibrate on more data made max engines worse. On YOLO26s-pose, going from 4 calibration images to 128 dropped the max engine from 0.6103 to 0.3130 pose mAP 50-95 on COCO val2017, while the entropy engine held steady, 0.6118 and 0.6106."
       ],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Calibração de entropia Yolo Tensorrt Int8",
       "summary_pt": "Ultralytics 8.4.217 muda a calibração do TensorRT 11 INT8 para entropia, recuperando até 29,76 pose e 20,10 box mAP 50-95 pontos com 128 imagens. Se você exportar o Ultralytics YOLO para um mecanismo TensorRT INT8, o método de calibração decidirá quanta precisão você manterá. Até esta semana, nosso caminho TensorRT 11 calibrado com max, e em alguns modelos que custam muito. Em um NVIDIA RTX PRO 6000 Blackwell, um mecanismo de segmentação Ultralytics YOLO26s calibrado em 128 imagens marcou 0,2675 box mAP 50-95 no COCO val2017, contra 0,47",
       "full_paragraphs_pt": [
@@ -1290,6 +1414,58 @@
       ]
     },
     {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "cursor/plugins (+175 ⭐ hoje)",
+      "url": "https://github.com/cursor/plugins",
+      "date": "Trending",
+      "summary": "Cursor plugin specification and official plugins",
+      "full_paragraphs": [],
+      "published_ts": 1795948253,
+      "title_pt": "cursor/plugins (+175 ⭐ hoje)",
+      "summary_pt": "Cursor plugin specification and official plugins",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "firecrawl/firecrawl (+655 ⭐ hoje)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "date": "Trending",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "full_paragraphs": [],
+      "published_ts": 1795948253,
+      "title_pt": "firecrawl/firecrawl (+655 ⭐ hoje)",
+      "summary_pt": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "date": "Trending",
+      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs": [],
+      "published_ts": 1795948253,
+      "title_pt": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
+      "summary_pt": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "toeverything/AFFiNE (+458 ⭐ hoje)",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "date": "Trending",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "full_paragraphs": [],
+      "published_ts": 1795948253,
+      "title_pt": "toeverything/AFFiNE (+458 ⭐ hoje)",
+      "summary_pt": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
       "title": "elementalsouls/Claude-BugHunter (+1,221 ⭐ hoje)",
@@ -1297,7 +1473,7 @@
       "date": "Trending",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "elementalsouls/Claude-BugHunter (+1.221 ⭐ hoje)",
       "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados com curadoria de 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
       "full_paragraphs_pt": []
@@ -1310,7 +1486,7 @@
       "date": "Trending",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "HKUDS/CLI-Qualquer coisa (+622 ⭐ hoje)",
       "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
       "full_paragraphs_pt": []
@@ -1323,9 +1499,9 @@
       "date": "Trending",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "jingyaogong/minimind (+353 ⭐ hoje)",
-      "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
+      "summary_pt": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs_pt": []
     },
     {
@@ -1336,9 +1512,9 @@
       "date": "Trending",
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "mvanhorn/last30days-skill (+552 ⭐ hoje)",
-      "summary_pt": "Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, HN, Polymarket e na web e, em seguida, sintetiza um resumo fundamentado",
+      "summary_pt": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "full_paragraphs_pt": []
     },
     {
@@ -1349,61 +1525,9 @@
       "date": "Trending",
       "summary": "The open-source agent for CI/CD reliability.",
       "full_paragraphs": [],
-      "published_ts": 1795944365,
+      "published_ts": 1795948253,
       "title_pt": "Tracer-Cloud/opensre (+309 ⭐ hoje)",
-      "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "cursor/plugins (+175 ⭐ hoje)",
-      "url": "https://github.com/cursor/plugins",
-      "date": "Trending",
-      "summary": "Cursor plugin specification and official plugins",
-      "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "cursor/plugins (+175 ⭐ hoje)",
-      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "firecrawl/firecrawl (+655 ⭐ hoje)",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "date": "Trending",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "firecrawl/firecrawl (+655 ⭐ hoje)",
-      "summary_pt": "Infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Pesquise, extraia e acesse mais de 550 provedores de dados por meio de uma API.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "date": "Trending",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "google-labs-code/stitch-skills (+332 ⭐ hoje)",
-      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "toeverything/AFFiNE (+458 ⭐ hoje)",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "date": "Trending",
-      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "full_paragraphs": [],
-      "published_ts": 1795944365,
-      "title_pt": "toeverything/AFFiNE (+458 ⭐ hoje)",
-      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
+      "summary_pt": "The open-source agent for CI/CD reliability.",
       "full_paragraphs_pt": []
     },
     {
@@ -1732,19 +1856,11 @@
       "url": "https://tldr.tech/ai/2026-11-26",
       "date": "Thu, 26 Nov 2026 00:00:00",
       "published_ts": 1795651200,
-      "summary": "Buildkite is the pro-tool for CI orchestration, and when you're setup, you can forget we exist. Programmable primitives you control. No compromises. Good enough for Cursor, OpenAI, Anthropic, Perplexity, Nvidia, Uber, Airbnb and more.",
-      "full_paragraphs": [
-        "Buildkite is the pro-tool for CI orchestration, and when you're setup, you can forget we exist.",
-        "Programmable primitives you control. No compromises. Good enough for Cursor, OpenAI, Anthropic, Perplexity, Nvidia, Uber, Airbnb and more.",
-        "Build and test faster, more securely, more reliably, with the CI engineered for frontier scale, used by the teams setting the pace."
-      ],
+      "summary": "",
+      "full_paragraphs": [],
       "title_pt": "Teste Opus 5.6 🤖, Inferência privada OpenAI 🔒, Jev é provavelmente Qwen 📝",
       "summary_pt": "Buildkite é a ferramenta profissional para orquestração de CI e, quando estiver configurado, você pode esquecer que existimos. Primitivas programáveis ​​que você controla. Sem compromissos. Bom o suficiente para Cursor, OpenAI, Anthropic, Perplexity, Nvidia, Uber, Airbnb e muito mais.",
-      "full_paragraphs_pt": [
-        "Buildkite é a ferramenta profissional para orquestração de CI e, quando estiver configurado, você pode esquecer que existimos.",
-        "Primitivas programáveis ​​que você controla. Sem compromissos. Bom o suficiente para Cursor, OpenAI, Anthropic, Perplexity, Nvidia, Uber, Airbnb e muito mais.",
-        "Crie e teste com mais rapidez, segurança e confiabilidade, com a CI projetada para escala de fronteira, usada pelas equipes que definem o ritmo."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "The Verge AI",
@@ -1853,17 +1969,11 @@
       "url": "https://tldr.tech/ai/2026-11-25",
       "date": "Wed, 25 Nov 2026 00:00:00",
       "published_ts": 1795564800,
-      "summary": "It's happening in robotics. Our recent research showed that only four in 10 organizations are structured to turn robotics into real-world advantage. We developed a blueprint and set of tools to help cross-functional teams change that. Address gaps in:",
-      "full_paragraphs": [
-        "It's happening in robotics. Our recent research showed that only four in 10 organizations are structured to turn robotics into real-world advantage.",
-        "We developed a blueprint and set of tools to help cross-functional teams change that. Address gaps in:"
-      ],
+      "summary": "",
+      "full_paragraphs": [],
       "title_pt": "OpenAI resolve matemática matricial 🔢, SWE-2.1 💻, limitações de enxame 🐝",
       "summary_pt": "Está acontecendo na robótica. A nossa investigação recente mostrou que apenas quatro em cada 10 organizações estão estruturadas para transformar a robótica numa vantagem no mundo real. Desenvolvemos um modelo e um conjunto de ferramentas para ajudar equipes multifuncionais a mudar isso. Abordar lacunas em:",
-      "full_paragraphs_pt": [
-        "Está acontecendo na robótica. A nossa investigação recente mostrou que apenas quatro em cada 10 organizações estão estruturadas para transformar a robótica numa vantagem no mundo real.",
-        "Desenvolvemos um modelo e um conjunto de ferramentas para ajudar equipes multifuncionais a mudar isso. Abordar lacunas em:"
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "NVIDIA Developer (Jetson/Omniverse)",
@@ -1924,18 +2034,10 @@
       "date": "Tue, 24 Nov 2026 16:00:00",
       "published_ts": 1795536000,
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "full_paragraphs": [
-        "Today, we’re expanding our partnership with Golden State — making Google Gemini the Official AI Assistant Partner and Official Generative AI & Enterprise LLM Partner of the Warriors, the 2026 WNBA Champion Valkyries, and Chase Center.",
-        "The collaboration integrates Gemini across the entire franchise ecosystem. For fans, that means a more interactive game-day experience, both inside Chase Center via interactive videoboard features, and across digital channels for fans following from home. And behind the scenes, Golden State is deploying Gemini for business to build custom AI agents, helping their teams work smarter across both business and basketball operations.",
-        "As a Founding Partner of Chase Center since 2019, Golden State has used our gen AI tools to help their operations run smoother, and this next chapter brings the best of Gemini to the team and fans alike."
-      ],
+      "full_paragraphs": [],
       "title_pt": "Como Gemini está mudando o jogo para a organização e os fãs do Golden State.",
       "summary_pt": "O Google Gemini faz parceria com a Golden State para potencializar experiências de fãs e operações comerciais para Warriors, Valkyries e Chase Center. Veja as novidades.",
-      "full_paragraphs_pt": [
-        "Hoje, estamos expandindo nossa parceria com a Golden State – tornando o Google Gemini o parceiro oficial assistente de IA e parceiro oficial Generative AI & Enterprise LLM dos Warriors, do campeão WNBA 2026 Valkyries e do Chase Center.",
-        "A colaboração integra Gemini em todo o ecossistema de franquia. Para os fãs, isso significa uma experiência de jogo mais interativa, tanto dentro do Chase Center, por meio de recursos de videoboard interativo, quanto em canais digitais para os fãs que acompanham de casa. E nos bastidores, a Golden State está implantando o Gemini nas empresas para criar agentes de IA personalizados, ajudando suas equipes a trabalhar de maneira mais inteligente nas operações comerciais e de basquete.",
-        "Como parceiro fundador do Chase Center desde 2019, a Golden State tem usado nossas ferramentas de geração de IA para ajudar suas operações a funcionarem de maneira mais tranquila, e este próximo capítulo traz o melhor do Gemini para o time e para os fãs."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "n8n (Automação & Orquestração)",
@@ -1975,29 +2077,11 @@
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "date": "Tue, 24 Nov 2026 13:00:00",
       "published_ts": 1795525200,
-      "summary": "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs. An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take.",
-      "full_paragraphs": [
-        "Our GPT‑6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs.",
-        "An internal research model matched or outperformed specialized models on many protein design tasks. Researchers could also guide designs by prompting the model on where a protein should attach and what shape it should take.",
-        "In lab tests with Onava, proteins based on GPT‑6.2’s designs showed evidence of binding, or attachment, across five targets. Redesigned antibodies also retained binding. Specialized models helped supply sequences and select candidates for testing.",
-        "The models’ written reasoning and code suggest they draw on math, physics, chemistry, and biological knowledge to reason about protein shapes and interactions with other molecules.",
-        "In a preprint titled GPT‑6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models, we show that our GPT‑6 family of models has intrinsic capabilities for designing new proteins: the models can design new protein structures and sequences without relying on specialized biology models, using only reasoning and general-purpose coding tools.",
-        "Proteins do much of the work in living cells. They drive the chemical reactions that sustain life, carry oxygen through the blood, and defend the body against infection. Incorrectly shaped proteins can also cause disease and dysfunction. Proteins are made from chains of chemical building blocks called amino acids. The order, or sequence, of these amino acids helps determine how a protein folds into a three-dimensional shape, which in turn influences what it does.",
-        "Scientists often start with a clear idea of what they want a protein to do. They might want it to block a signal that helps cancer cells evade the immune system or to help capture carbon dioxide from the air. The challenge is to work out what three-dimensional structure would enable the protein to do its job and which amino acid sequence would give it that structure. Specialized biology models capable of generating three-dimensional protein structures and sequences have made this work more practical.",
-        "Using and coordinating these specialized models requires substantial expertise. Each accepts particular kinds of inputs and constraints, and these models cannot easily accept new kinds of information without changes to their software or additional training. In contrast, a general-purpose model capable of performing the work of multiple specialized models can easily adapt to new instructions and requirements."
-      ],
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "full_paragraphs": [],
       "title_pt": "Modelos GPT-6 demonstram capacidades intrínsecas de design de proteínas",
       "summary_pt": "Nossa família de modelos GPT‑6 pode projetar novos formatos de proteínas e a sequência de seus blocos de construção químicos usando apenas raciocínio e código, sem chamar modelos biológicos especializados para gerar esses designs. Um modelo de pesquisa interno igualou ou superou modelos especializados em muitas tarefas de design de proteínas. Os pesquisadores também poderiam orientar os projetos, informando ao modelo onde uma proteína deve se fixar e que formato ela deve assumir.",
-      "full_paragraphs_pt": [
-        "Nossa família de modelos GPT‑6 pode projetar novos formatos de proteínas e a sequência de seus blocos de construção químicos usando apenas raciocínio e código, sem chamar modelos biológicos especializados para gerar esses designs.",
-        "Um modelo de pesquisa interno igualou ou superou modelos especializados em muitas tarefas de design de proteínas. Os pesquisadores também poderiam orientar os projetos, informando ao modelo onde uma proteína deve se fixar e que formato ela deve assumir.",
-        "Em testes de laboratório com Onava, proteínas baseadas nos designs do GPT-6.2 mostraram evidências de ligação, ou ligação, em cinco alvos. Os anticorpos redesenhados também mantiveram a ligação. Modelos especializados ajudaram a fornecer sequências e selecionar candidatos para testes.",
-        "O raciocínio escrito e o código dos modelos sugerem que eles se baseiam em matemática, física, química e conhecimento biológico para raciocinar sobre formas de proteínas e interações com outras moléculas.",
-        "Em uma pré-impressão intitulada GPT‑6 como modelo de base universal para biologia de proteínas: além de modelos especializados, mostramos que nossa família de modelos GPT‑6 tem capacidades intrínsecas para projetar novas proteínas: os modelos podem projetar novas estruturas e sequências de proteínas sem depender de modelos biológicos especializados, usando apenas raciocínio e ferramentas de codificação de uso geral.",
-        "As proteínas fazem grande parte do trabalho nas células vivas. Eles conduzem as reações químicas que sustentam a vida, transportam oxigênio pelo sangue e defendem o corpo contra infecções. Proteínas com formato incorreto também podem causar doenças e disfunções. As proteínas são feitas de cadeias de blocos químicos chamados aminoácidos. A ordem, ou sequência, destes aminoácidos ajuda a determinar como uma proteína se dobra numa forma tridimensional, o que por sua vez influencia o que ela faz.",
-        "Os cientistas muitas vezes começam com uma ideia clara do que desejam que uma proteína faça. Eles podem querer bloquear um sinal que ajuda as células cancerígenas a escapar do sistema imunológico ou ajudar a capturar o dióxido de carbono do ar. O desafio é descobrir que estrutura tridimensional permitiria à proteína fazer o seu trabalho e que sequência de aminoácidos lhe daria essa estrutura. Modelos biológicos especializados capazes de gerar estruturas e sequências tridimensionais de proteínas tornaram este trabalho mais prático.",
-        "A utilização e a coordenação destes modelos especializados requerem conhecimentos substanciais. Cada um aceita tipos específicos de entradas e restrições, e esses modelos não podem aceitar facilmente novos tipos de informação sem alterações em seu software ou treinamento adicional. Em contraste, um modelo de uso geral capaz de realizar o trabalho de múltiplos modelos especializados pode facilmente adaptar-se a novas instruções e requisitos."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ars Technica AI",
@@ -2463,32 +2547,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlNLbW92WmpoLXJQU1EtWWRfZ1RwTlpfNU5BNmtyUmpSNzZWYXgwdFphU2VaWGVXcnJaSFpoODVnZ3lZeTktNk5QZmNyMmlEOFhjc0pEM3RZaU1nS3ZER0Jsc2R3Sk96c1pmc3VGMzFlTVlZMVNxWmtWdlluWGpKQWN0OGlqTV9MWC1oRzJBYldSSER6RjRRT2lFZ3lQVkJRSDV6ZWJhY3QtYUZMZ2d3M0IxUFpURWFMWHV6c0ZOUU41T2lxVzg3azVWSVRHeGpXelNSTFlhakQyQQ?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00",
-      "published_ts": 1794297600,
-      "summary": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation Microsoft Source",
-      "full_paragraphs": [],
-      "title_pt": "IBM e Microsoft anunciam uma nova plataforma de agente de IA projetada para transformação específica do setor - Microsoft Source",
-      "summary_pt": "IBM e Microsoft anunciam uma nova plataforma de agente de IA projetada para transformação específica do setor Microsoft Source",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "Build a daily dependency watcher with LangGraph and Amazon Bedrock AgentCore web search | Artificial Intelligence - Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJaa0t4blY2blZCVlB4QkRsRV84WXRMdlRVb1FnSnhvVFNISlkwX3lmQjZCV1lXYXAzTlVyczB4WXlOY0IteFdmQXN5QU1WdEt1Z3lNbzBTN0IxeXZWc2hIUGUwelMtVThlcnZCUG9ZYTc1cUQ4WGczUkFSckgxQ0ZsVHAyRV9ValJjckhpWmV6WkdtMFBQMEtOVkFuYTVYMW1DaFJ1aUkwUnUxVVFBWlRjTlNZajJ2Tm5EQUVpeGNodGZNWkNTSmZZMi01RGs?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00",
-      "published_ts": 1794297600,
-      "summary": "Build a daily dependency watcher with LangGraph and Amazon Bedrock AgentCore web search | Artificial Intelligence Amazon Web Services (AWS)",
-      "full_paragraphs": [],
-      "title_pt": "Crie um observador de dependência diário com pesquisa na web LangGraph e Amazon Bedrock AgentCore | Inteligência Artificial - Amazon Web Services (AWS)",
-      "summary_pt": "Crie um observador de dependência diário com pesquisa na web LangGraph e Amazon Bedrock AgentCore | Inteligência Artificial Amazon Web Services (AWS)",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "Fable 5.2 and Jagged AGI",
@@ -2518,19 +2576,6 @@
         "Hackeie alguns hardwares com um único prompt: tenho um pequeno teclado USB com algumas teclas iluminadas em minha mesa, chamado Codex Micro (ironicamente construído para funcionar com ChatGPT), e pedi a Fable para transformá-lo em um console de jogos. Não há instruções públicas para isso (até onde eu sei), então ele leu o código dos dois aplicativos que controlam o teclado, descobriu como definir a cor de cada tecla e ler o botão e o joystick, e escreveu seis jogos, incluindo Simon e um jogo de arrombamento de cofres que você joga com o botão. Fable entendeu instantaneamente o que eu queria, projetou jogos divertidos e jogáveis ​​que se adaptavam às capacidades muito limitadas do teclado e descobriu como hackeá-los sem qualquer ajuda na primeira tentativa.",
         "Lançar um negócio: agora passamos de domínios como codificação para o mundo mais confuso dos negócios. Eu disse a Fable para \"lançar um negócio para ganhar dinheiro, quero pelo menos US$ 20.000 por ano. Não deve demorar mais do que 20 minutos por mês da minha parte, você faz todo o resto\". Em resposta, a Fable selecionou 22 ideias e criou o Prebid Brief, um serviço que informaria aos representantes de vendas de equipamentos quais projetos de parques e águas estavam sendo financiados ou projetados, mesmo antes de eles apresentarem propostas. Leu agendas públicas de 201 governos municipais e distritais para produzir suas primeiras edições. Também criou arquivos sobre o que as cidades já possuem, quantos anos elas têm e quanto pagaram. Você pode ver o que surgiu aqui, incluindo seu plano de marketing e preços propostos. A Fable começou a definir tarefas agendadas para construir o negócio e perguntou se poderia começar a enviar solicitações de registros públicos aos governos locais. Nesse ponto, pedi apenas que montasse uma demonstração, em vez de lançar a ideia."
       ]
-    },
-    {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "State Farm scales governed AI to deliver enterprise business value with Microsoft Copilot Studio and Power Platform - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjBJQ1g1QkJhWmVoSWpOUkduYW9nOUJ5Y0FCTXM1RjM2T0NkUzF3TU93ZXhNZ2R4eWJUYzUtRkl3cUlCd2xmQnRxRzRKNXV5aUYwYnJ3eU1aZ2RZRUd5Si1Vc0M3dzM4YjY4TzdDNXd0MGhtbW1LZHl0R0hEQ3dqdF84amV2WXgtM0R4NnQtWQ?oc=5",
-      "date": "Sun, 08 Nov 2026 08:00:00",
-      "published_ts": 1794124800,
-      "summary": "State Farm scales governed AI to deliver enterprise business value with Microsoft Copilot Studio and Power Platform Microsoft",
-      "full_paragraphs": [],
-      "title_pt": "State Farm dimensiona IA governada para fornecer valor comercial empresarial com Microsoft Copilot Studio e Power Platform - Microsoft",
-      "summary_pt": "State Farm dimensiona IA governada para fornecer valor comercial empresarial com Microsoft Copilot Studio e Power Platform Microsoft",
-      "full_paragraphs_pt": []
     },
     {
       "source": "Hacker News (Engenharia IA)",
@@ -2642,19 +2687,6 @@
       ]
     },
     {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5",
-      "date": "Fri, 25 Sep 2026 07:00:00",
-      "published_ts": 1790319600,
-      "summary": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog Microsoft",
-      "full_paragraphs": [],
-      "title_pt": "Tempo de execução gerenciado do Microsoft Copilot: execução de código empresarial para Microsoft 365 | Blog do Copiloto da Microsoft - Microsoft",
-      "summary_pt": "Tempo de execução gerenciado do Microsoft Copilot: execução de código empresarial para Microsoft 365 | Blog do Copiloto da Microsoft Microsoft",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Radar IA Brasil (Empresas & Indústria)",
       "section": "newsletters",
       "title": "IA na Indústria Alimentícia: Cases de Empresas Líderes - Food Connection",
@@ -2665,19 +2697,6 @@
       "full_paragraphs": [],
       "title_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes - Food Connection",
       "summary_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes Food Connection",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "Build apps in Copilot Cowork and Copilot Studio - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5",
-      "date": "Thu, 10 Sep 2026 07:00:00",
-      "published_ts": 1789023600,
-      "summary": "Build apps in Copilot Cowork and Copilot Studio Microsoft",
-      "full_paragraphs": [],
-      "title_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio - Microsoft",
-      "summary_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio Microsoft",
       "full_paragraphs_pt": []
     },
     {
@@ -2704,6 +2723,19 @@
       "full_paragraphs": [],
       "title_pt": "Indústria adota IA e transforma mercado de trabalho - Gazeta do Povo",
       "summary_pt": "Indústria adota IA e transforma mercado de trabalho Gazeta do Povo",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "Deploy LangGraph agents on OCI Enterprise AI - Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5",
+      "date": "Mon, 22 Jun 2026 07:00:00",
+      "published_ts": 1782111600,
+      "summary": "Deploy LangGraph agents on OCI Enterprise AI Oracle Blogs",
+      "full_paragraphs": [],
+      "title_pt": "Deploy LangGraph agents on OCI Enterprise AI - Oracle Blogs",
+      "summary_pt": "Deploy LangGraph agents on OCI Enterprise AI Oracle Blogs",
       "full_paragraphs_pt": []
     },
     {
