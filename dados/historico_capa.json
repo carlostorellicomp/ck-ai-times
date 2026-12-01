@@ -43,6 +43,10 @@
     "2026-11-30": [
       "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
       "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    ],
+    "2026-12-01": [
+      "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
     ]
   },
   "seen_urls": {
@@ -328,6 +332,16 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcXNscUwzczREaHdsMk5XLUxXbzBGdlpfREQzT2l5TDIzQkNXQVNTcl8xMjlNMmJOOXVCNDVILUtrc21HSF8wYlJOdHctMk9zS3IweGhBVGw2dVhFWmR1NHM4Q285TWVfdDhJSW01M29INTlGUXpqb3Jnb2pfLS04S0VsT0tNU0ZwNTl6Wk50UDI?oc=5": "2026-11-30",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkJLSl8xTGFFc1pJZ3hKRllEa0ZXYWo4MjZodmxJUk00REc1T202ZFdJNjlzUFVIeXVDQTBDWFE3NGJiZWdNZkFwWUZJRHY2ZzEtbUZIOGJad2tGTWRNbU1FdEdYUHdybUZEYzhWSnBWNHE1cWxxdnB2SXJFZTNlM3BNYVdrU0gwTW82QVljci00d1VRSjVrNXVYSlBUbktmbHc?oc=5": "2026-11-30",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVy1vN0FrOGhNd09MSXNxT25DVnZOakVCTngtdS01ZlF5UTJWbXZ0ZXhfTkdJTzFwSER6UWt2TEx6WmF4UEpyTm1hU1ZwajQ1V2thd1FreGIzWnBQZ1UxdkVYWGlHSDBWR3VCampyLTJNNWJCbjQ5MDZjNnU3aC1fNFhRM2puVUZQbGFkcF9fWnhzWXl1UXZYT1hPaFpjeEhQRGFFRWlB?oc=5": "2026-11-30",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxObzZQTnlrcGNFNUFaamEwTVl4a0lFSW5aMklJd29BSUVZZ1QyUzVGMzBzYmMtMXNCckNUdE41OUFJRENOTXExODNEZkRXM1JNcUd2NDNla3JaTzZpaUtoWGIydGg2aGRDRWU0TzVIQ0RpemYwR3VZWGFSQXN0WmRibHd2bUQ2RE95Q3Ntc0tNMDI5ZUZ0cVpld3dYcnV1Zw?oc=5": "2026-11-30"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxObzZQTnlrcGNFNUFaamEwTVl4a0lFSW5aMklJd29BSUVZZ1QyUzVGMzBzYmMtMXNCckNUdE41OUFJRENOTXExODNEZkRXM1JNcUd2NDNla3JaTzZpaUtoWGIydGg2aGRDRWU0TzVIQ0RpemYwR3VZWGFSQXN0WmRibHd2bUQ2RE95Q3Ntc0tNMDI5ZUZ0cVpld3dYcnV1Zw?oc=5": "2026-11-30",
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": "2026-12-01",
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": "2026-12-01",
+    "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": "2026-12-01",
+    "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": "2026-12-01",
+    "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": "2026-12-01",
+    "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/": "2026-12-01",
+    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": "2026-12-01",
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": "2026-12-01",
+    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": "2026-12-01",
+    "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": "2026-12-01"
   }
 }
