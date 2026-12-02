@@ -47,6 +47,10 @@
     "2026-12-01": [
       "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
       "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
+    ],
+    "2026-12-02": [
+      "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
     ]
   },
   "seen_urls": {
@@ -349,6 +353,30 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVNMLVBqS3lmajRkMXhZdm1peE10ZlhfZHJ5cjNialJORGVQSGdjRmJVTVJCdG95RU41c1BxMmg5UldxbDNET3ZqYk8zRGdRUmdEMkZtVm45WWpWcUFaaC1OLWNoZEhwa1k0Z1ZrR01LTGoyOU5aYXlNRk41QV8wUXBSQldKQUE1TEk0NTV1YWF5bE5EdzgyYTJvVGFfcUpieTJTbVJ3?oc=5": "2026-12-01",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0RWNjI4RFNZOThQSDk2bWFiRHl3YkxURjZ3SHVQYVhUNGFfWENUYkoxS2JrZlJRczVhaHVjbWEzbk8wN1RWN2xMRDRmRXBUSlpzYzRSeUlFQXlDN3NielNBUmRENksyeW1UUE8tVFFaamlzMTd4WW9qV0VnMUdlSE91aTQxZnAybTIzSzd4MW5DQklBZnRPOWNqX1IzRHJuRnc?oc=5": "2026-12-01",
     "https://huggingface.co/baidu/Unlimited-SVG": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzVHWFRacFo2Nzd1dTFUdmhKM1IzM0tKQ0FmQUVpQjFtZXlvdmw4T2lqUkg5a01NSHZrb2ZiOWdYY2lORnZNMkVFV3NrZi1zbjBkMXNBamtxZUR3WEV3dENBNXBjcGJMN2RpSjBTWDVWQjlVWWFobXNMaDFJclJtODUtZnFEeGpad21BMlFMVjFrWHBUQkxGLXBWWWl4b1kt?oc=5": "2026-12-01"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzVHWFRacFo2Nzd1dTFUdmhKM1IzM0tKQ0FmQUVpQjFtZXlvdmw4T2lqUkg5a01NSHZrb2ZiOWdYY2lORnZNMkVFV3NrZi1zbjBkMXNBamtxZUR3WEV3dENBNXBjcGJMN2RpSjBTWDVWQjlVWWFobXNMaDFJclJtODUtZnFEeGpad21BMlFMVjFrWHBUQkxGLXBWWWl4b1kt?oc=5": "2026-12-01",
+    "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": "2026-12-02",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": "2026-12-02",
+    "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": "2026-12-02",
+    "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/": "2026-12-02",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": "2026-12-02",
+    "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/": "2026-12-02",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": "2026-12-02",
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": "2026-12-02",
+    "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": "2026-12-02",
+    "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/": "2026-12-02",
+    "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/": "2026-12-02",
+    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": "2026-12-02",
+    "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/": "2026-12-02",
+    "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": "2026-12-02",
+    "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report": "2026-12-02",
+    "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/": "2026-12-02",
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": "2026-12-02",
+    "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/": "2026-12-02",
+    "https://openai.com/index/openai-aws-reinvent-2026": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/": "2026-12-02",
+    "https://blog.n8n.io/introducing-self-healing-workflows/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/": "2026-12-02",
+    "https://huggingface.co/Amazon-FMR/Ergo": "2026-12-02",
+    "https://tldr.tech/ai/2026-12-01": "2026-12-02"
   }
 }
