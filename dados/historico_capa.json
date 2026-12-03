@@ -53,8 +53,8 @@
       "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/"
     ],
     "2026-12-03": [
-      "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+      "https://blog.n8n.io/llm-evaluation/",
+      "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     ]
   },
   "seen_urls": {
@@ -445,6 +445,8 @@
     "https://www.ultralytics.com/blog/auto-annotation-tool-10000-images": "2026-12-03",
     "https://www.ultralytics.com/blog/multi-camera-computer-vision": "2026-12-03",
     "https://www.ultralytics.com/blog/image-classification-vs-object-detection": "2026-12-03",
-    "https://tldr.tech/ai/2026-12-03": "2026-12-03"
+    "https://tldr.tech/ai/2026-12-03": "2026-12-03",
+    "https://blog.n8n.io/llm-evaluation/": "2026-12-03",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-03"
   }
 }

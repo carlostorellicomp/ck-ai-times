@@ -1,32 +1,32 @@
 {
-  "generated_at": "03/12/2026 às 18:32 (BRT)",
+  "generated_at": "03/12/2026 às 19:19 (BRT)",
   "date": "2026-12-03",
   "total_items": 94,
   "sources_status": {
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "Ars Technica AI": "OK (4 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Hugging Face Models": "OK (6 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
     "Hacker News AI": "OK (5 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
     "The Rundown AI": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -810,6 +810,37 @@
   },
   "items": [
     {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "LLM Evaluation: What To Measure, How To Score, and When To Automate",
+      "url": "https://blog.n8n.io/llm-evaluation/",
+      "date": "Thu, 03 Dec 2026 21:46:10",
+      "published_ts": 1796334370,
+      "summary": "Explore LLM evaluation methods and metric scoring. Discover how to build evaluation pipelines for reliable, production-grade AI systems.",
+      "full_paragraphs": [
+        "Knowing how to evaluate LLM outputs encourages consistent results over time. And the responsibility for accurate output usually falls on the engineer’s shoulders.",
+        "Teams need to practice LLM evaluation to achieve reliable results. Prompting changes and model updates cause tiny shifts in output that aren’t always immediately noticeable. An evaluation can tell you where your prompt or update went wrong.",
+        "LLM evaluation is a way to test variable output through a scoring mechanism that has predetermined parameters.",
+        "The contrast between deterministic software testing and probabilistic LLM evaluation is that the prior requires an exact match, where the former looks for a semantic relation. There’s the possibility of building deterministic AI systems to gate the output from AI agentic workflows, but many reliable AI workflows combine deterministic steps with AI steps to get the full use of the LLM.",
+        "To build an LLM evaluation setup, know that exact-match assertions won’t adapt to the probabilistic nature of the LLM itself. You’ll need an evaluation that can assess the datasets across multiple layers of output and still provide scoring that satisfies thorough testing.",
+        "The building blocks of an LLM eval consist of a test dataset that typically includes the inputs and expected outputs, a scoring mechanism that can be statistical or model-based, and a feedback loop.",
+        "Here are some different ways LLMs can be tested, evaluated, and monitored.",
+        "Deterministic in nature, code-based or programmatic rules require the output to be similar for a set input. Some of the examples include:"
+      ],
+      "title_pt": "Avaliação LLM: o que medir, como pontuar e quando automatizar",
+      "summary_pt": "Explore métodos de avaliação LLM e pontuação métrica. Descubra como criar pipelines de avaliação para sistemas de IA confiáveis ​​e de nível de produção.",
+      "full_paragraphs_pt": [
+        "Saber como avaliar os resultados do LLM incentiva resultados consistentes ao longo do tempo. E a responsabilidade pela produção precisa geralmente recai sobre os ombros do engenheiro.",
+        "As equipes precisam praticar a avaliação LLM para alcançar resultados confiáveis. Solicitar alterações e atualizações de modelos causam pequenas mudanças na produção que nem sempre são imediatamente perceptíveis. Uma avaliação pode dizer onde sua solicitação ou atualização deu errado.",
+        "A avaliação LLM é uma forma de testar a produção variável por meio de um mecanismo de pontuação que possui parâmetros predeterminados.",
+        "O contraste entre o teste determinístico de software e a avaliação probabilística do LLM é que o anterior requer uma correspondência exata, enquanto o primeiro procura uma relação semântica. Existe a possibilidade de construir sistemas de IA determinísticos para controlar a saída dos fluxos de trabalho de agentes de IA, mas muitos fluxos de trabalho de IA confiáveis ​​combinam etapas determinísticas com etapas de IA para obter o uso completo do LLM.",
+        "Para construir uma configuração de avaliação LLM, saiba que as afirmações de correspondência exata não se adaptarão à natureza probabilística do próprio LLM. Você precisará de uma avaliação que possa avaliar os conjuntos de dados em várias camadas de saída e ainda fornecer uma pontuação que satisfaça testes completos.",
+        "Os blocos de construção de uma avaliação LLM consistem em um conjunto de dados de teste que normalmente inclui as entradas e os resultados esperados, um mecanismo de pontuação que pode ser estatístico ou baseado em modelo e um ciclo de feedback.",
+        "Aqui estão algumas maneiras diferentes pelas quais os LLMs podem ser testados, avaliados e monitorados.",
+        "De natureza determinística, regras baseadas em código ou programáticas exigem que a saída seja semelhante para uma entrada definida. Alguns dos exemplos incluem:"
+      ]
+    },
+    {
       "source": "The Verge AI",
       "section": "newsletters",
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
@@ -1143,6 +1174,37 @@
       ]
     },
     {
+      "source": "Google AI / DeepMind",
+      "section": "labs",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "date": "Thu, 03 Dec 2026 17:00:00",
+      "published_ts": 1796317200,
+      "summary": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI ",
+      "full_paragraphs": [
+        "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
+        "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.",
+        "Here’s a look back at some of our AI announcements from November.",
+        "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome.",
+        "Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon.",
+        "Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon.",
+        "Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost.",
+        "Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further."
+      ],
+      "title_pt": "As últimas notícias sobre IA que anunciamos em novembro de 2026",
+      "summary_pt": "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen. Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, estamos fazendo um resumo regular da IA ​​mais recente do Google",
+      "full_paragraphs_pt": [
+        "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen.",
+        "Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, fazemos um resumo regular das notícias mais recentes sobre IA do Google.",
+        "Aqui está uma retrospectiva de alguns de nossos anúncios de IA de novembro.",
+        "O título deste mês pertence à nossa série Gemini 4 em expansão, com a introdução do Gemini 4 Neon, Carbon e Hydrogen. Projetados para equilibrar execução rápida com raciocínio profundo, esses modelos abordam tudo, desde codificação complexa e fluxos de trabalho de segurança autônomos até a conclusão rápida de tarefas diárias. Também adicionamos novas fronteiras criativas e espaciais com geração de mundo em tempo real no Genie 4 e criação estendida de vídeo no Gemini Omni 1.2 Flash. Em todo o nosso ecossistema de consumo, a Gemini está simplificando as rotinas diárias, proporcionando respostas mais ricas na Pesquisa, tarefas virtuais no Google Workspace e conveniência do viva-voz no Pixel 10, no Apple CarPlay e em nossos novos óculos inteligentes. Para finalizar, marcamos avanços críticos na ciência e na infraestrutura, expandimos nossa linha de TPU de oitava geração e mostramos como estamos acelerando a pesquisa de doenças com o AlphaGenome.",
+        "Coloque o Gemini 4 Carbon para trabalhar em seus projetos mais difíceis. Gemini 4 Carbon — nosso modelo mais poderoso que ajuda em seus projetos mais difíceis de longo prazo e em pesquisas profundas — agora está disponível para desenvolvedores, empresas, cientistas e consumidores. Os desenvolvedores podem começar a construir com o Carbon no Google AI Studio e no Android Studio, juntamente com uma nova visualização do /swarm no Google Antigravity para coordenar uma equipe de agentes colaborativos a partir de um único prompt. Se você está procurando inspiração, descubra o que cinco construtores já estão criando com o Gemini 4 Carbon.",
+        "Traga inteligência de ponta para o trabalho diário com Gemini 4 Hydrogen. Projetado para velocidade e eficiência na codificação diária e fluxos de trabalho de agente, o Gemini 4 Hydrogen oferece saltos significativos em velocidade e inteligência, superando outros modelos de sua classe em muitos fluxos de trabalho de desenvolvedores e empresariais. Para os softwares de remessa, o Gemini 4 Hydrogen acelera a codificação diária, a depuração e a prototipagem web ao vivo em quatro níveis de pensamento configuráveis ​​– executando sozinho ou ao lado de modelos de fronteira como o Carbon.",
+        "Gere vídeos de IA mais longos e consistentes com Gemini Omni 1.2 Flash. Agora disponível para todos na API Gemini e Gemini para Google Workspace, o Gemini Omni 1.2 Flash apresenta criação de vídeo nativa de 15 segundos, consistência visual mais forte e edição de conversação em várias voltas, tudo a um custo 30% menor. Você também não precisa ser um desenvolvedor para experimentar: qualquer pessoa com uma conta do Google ou assinatura do Workspace pode gerar até três vídeos Omni 1.2 Flash de 15 segundos por mês no Google Vids sem nenhum custo.",
+        "Navegue por questões diferenciadas e de várias etapas com facilidade com Gemini 4 Hydrogen in Search. Em nossa maior atualização de modelo para a Pesquisa Google, o Gemini 4 Hydrogen está disponível globalmente. Ao compreender mais profundamente sua intenção (erros de digitação difíceis de entender e tudo mais) e melhorar a distribuição das consultas, a Pesquisa agora oferece respostas mais ricas e ainda mais visuais, completas com gráficos e tabelas úteis e uma gama mais ampla de links diretos para explorar mais."
+      ]
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -1154,7 +1216,7 @@
         "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted Nvidia’s efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers on Thursday.",
         "Megaspeed is at the center of an investigation into whether CEO Jensen Huang had knowledge of chip diversion to China. Huang has admitted to having an affair with former Megaspeed executive Alice Huang, whom U.S. officials believe is a Chinese spy.",
         "During a hearing held by the Senate Banking Committee, Huang pointed the finger at Nvidia’s general counsel, Tim Teter, as being responsible for making the decision. He could not say whether Nvidia alerted the Department of Commerce of its concerns regarding Megaspeed, but promised to investigate and let the Committee know when Nvidia did notify Commerce.",
-        "“At some point…we got the impression [Megaspeed] did not want us to look at some of the boxes for whatever reason,” Huang said, explaining that Megaspeed receives computers made with Nvidia chips, which sometimes sit in boxes waiting to be deployed. “When Tim Teter learned about that, he put them on a no-ship list.”",
+        "“At some point … we got the impression [Megaspeed] did not want us to look at some of the boxes for whatever reason,” Huang said, explaining that Megaspeed receives computers made with Nvidia chips, which sometimes sit in boxes waiting to be deployed. “When Tim Teter learned about that, he put them on a no-ship list.”",
         "“I learned about that later,” Huang continued about Megaspeed’s changed status, saying he didn’t recall when he learned, but that Teter told him.",
         "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
         "TechCrunch Mobility is your destination for transportation news and insight.",
@@ -1284,6 +1346,37 @@
       ]
     },
     {
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "Thu, 03 Dec 2026 14:00:00",
+      "published_ts": 1796306400,
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+      "full_paragraphs": [
+        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+        "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
+        "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",
+        "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+        "As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.",
+        "Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.",
+        "Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule."
+      ],
+      "title_pt": "Intuit e OpenAI criam NightFalcon para proteger fluxos de trabalho complexos",
+      "summary_pt": "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção. das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+      "full_paragraphs_pt": [
+        "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção.",
+        "das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+        "À medida que a IA acelera a produção de código, pode ficar mais difícil ficar atento às vulnerabilidades em sistemas e fluxos de trabalho. A Intuit e a OpenAI colaboraram para enfrentar um desafio compartilhado por muitas empresas: encontrar falhas de segurança em fluxos de trabalho de negócios complexos que abrangem serviços e repositórios.",
+        "Juntos, eles construíram o NightFalcon, um sistema de revisão de segurança alimentado por IA que usa uma combinação de modelos OpenAI disponíveis através do Daybreak Red e Daybreak Blue. Ele analisa como as regras e permissões de negócios se comportam em serviços e repositórios, conectando vulnerabilidades potenciais aos fluxos de trabalho que elas afetam para que os engenheiros possam validá-las e corrigi-las. O resultado é uma revisão que conecta problemas entre serviços ao seu impacto nos negócios, dando aos engenheiros o contexto, as evidências e as etapas de reprodução necessárias para compreender o problema e trabalhar em uma solução.",
+        "No seu próprio uso do NightFalcon, a Intuit relata que 87% das descobertas do sistema foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+        "À medida que a IA permite que as equipes escrevam e alterem códigos mais rapidamente, as equipes de segurança têm mais códigos para acompanhar. Cada alteração pode afetar quem pode acessar os dados ou onde as regras de negócios são aplicadas. Um recurso pode passar nos testes funcionais e ainda assim deixar uma lacuna de segurança.",
+        "Considere um fluxo de trabalho de reembolso em que um serviço registra as solicitações, outro as aprova e um terceiro envia os pagamentos. Se o sistema não verificar quem tem permissão para editar uma solicitação, um usuário poderá alterar o valor aprovado de outra pessoa de US$ 50 para US$ 500. Se essa alteração não desencadear uma nova aprovação, o serviço de pagamento poderá ver o pedido como aprovado e pagar o valor mais elevado.",
+        "Além de falhas de aprovação como esta, NightFalcon procura lacunas de autorização, permissões excessivas e falta de autenticação. Ele examina como essas deficiências afetam todo o fluxo de trabalho do negócio, incluindo quem pode tomar uma ação e qual serviço deve aplicar cada regra."
+      ]
+    },
+    {
       "source": "MIT Technology Review AI",
       "section": "newsletters",
       "title": "Rethinking governance for AI at scale",
@@ -1339,37 +1432,6 @@
         "Do ponto de vista do design do fluxo de trabalho, decidir quanta autoridade conceder a um sistema requer uma pergunta mais direta: Ter um ser humano no circuito melhora o resultado?",
         "Às vezes a resposta é sim, como quando uma decisão requer um julgamento claramente humano. Planejar a licença parental de um funcionário e pesar quais responsabilidades devem ser redistribuídas e para quem; a maioria dos gestores deseja que essa decisão permaneça em seu poder, mesmo que a IA ajude no processo de tomada de decisão.",
         "Outras vezes, exigir a aprovação humana pode ser uma receita para erros ou atrasos. Um exemplo é revogar as permissões temporárias de software dos funcionários no momento em que expiram, uma tarefa que um administrador de TI sobrecarregado pode realizar na próxima semana (dois dias atrasado para evitar que um ex-contratado insatisfeito envie para si mesmo por e-mail arquivos confidenciais da empresa)."
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "section": "labs",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "Thu, 03 Dec 2026 14:00:00",
-      "published_ts": 1796306400,
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-      "full_paragraphs": [
-        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-        "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
-        "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",
-        "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-        "As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.",
-        "Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.",
-        "Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule."
-      ],
-      "title_pt": "Intuit e OpenAI criam NightFalcon para proteger fluxos de trabalho complexos",
-      "summary_pt": "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção. das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-      "full_paragraphs_pt": [
-        "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção.",
-        "das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-        "À medida que a IA acelera a produção de código, pode ficar mais difícil ficar atento às vulnerabilidades em sistemas e fluxos de trabalho. A Intuit e a OpenAI colaboraram para enfrentar um desafio compartilhado por muitas empresas: encontrar falhas de segurança em fluxos de trabalho de negócios complexos que abrangem serviços e repositórios.",
-        "Juntos, eles construíram o NightFalcon, um sistema de revisão de segurança alimentado por IA que usa uma combinação de modelos OpenAI disponíveis através do Daybreak Red e Daybreak Blue. Ele analisa como as regras e permissões de negócios se comportam em serviços e repositórios, conectando vulnerabilidades potenciais aos fluxos de trabalho que elas afetam para que os engenheiros possam validá-las e corrigi-las. O resultado é uma revisão que conecta problemas entre serviços ao seu impacto nos negócios, dando aos engenheiros o contexto, as evidências e as etapas de reprodução necessárias para compreender o problema e trabalhar em uma solução.",
-        "No seu próprio uso do NightFalcon, a Intuit relata que 87% das descobertas do sistema foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-        "À medida que a IA permite que as equipes escrevam e alterem códigos mais rapidamente, as equipes de segurança têm mais códigos para acompanhar. Cada alteração pode afetar quem pode acessar os dados ou onde as regras de negócios são aplicadas. Um recurso pode passar nos testes funcionais e ainda assim deixar uma lacuna de segurança.",
-        "Considere um fluxo de trabalho de reembolso em que um serviço registra as solicitações, outro as aprova e um terceiro envia os pagamentos. Se o sistema não verificar quem tem permissão para editar uma solicitação, um usuário poderá alterar o valor aprovado de outra pessoa de US$ 50 para US$ 500. Se essa alteração não desencadear uma nova aprovação, o serviço de pagamento poderá ver o pedido como aprovado e pagar o valor mais elevado.",
-        "Além de falhas de aprovação como esta, NightFalcon procura lacunas de autorização, permissões excessivas e falta de autenticação. Ele examina como essas deficiências afetam todo o fluxo de trabalho do negócio, incluindo quem pode tomar uma ação e qual serviço deve aplicar cada regra."
       ]
     },
     {
@@ -1502,11 +1564,11 @@
       "title": "Amazon-FMR/Ergo (text-generation)",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,986 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,993 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,986 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,993 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1515,11 +1577,11 @@
       "title": "baidu/Unlimited-SVG (image-text-to-text)",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,572 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,580 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,572 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,580 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1528,11 +1590,11 @@
       "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,015 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,019 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,015 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,019 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1541,11 +1603,11 @@
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,162 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,165 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,162 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,165 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1554,9 +1616,9 @@
       "title": "kandinskylab/Kandinsky-ImageSR-2.0 (image-to-image)",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 646 curtidas e 7,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 650 curtidas e 7,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "kandinskylab/Kandinsky-ImageSR-2.0 (imagem a imagem)",
       "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'imagem a imagem', com 508 curtidas e 2.958 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
@@ -1567,63 +1629,11 @@
       "title": "Lightricks/LTX-2.5 (image-to-video)",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,922 curtidas e 3,030,400 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,925 curtidas e 3,030,400 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Lightricks/LTX-2.5 (image-to-video)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,922 curtidas e 3,030,400 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 248 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: dlouapre/looped-transformers",
-      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 152 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "Espaço: dlouapre/transformadores em loop",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 93 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "Espaço: baidu/Unlimited-SVG",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: google/cellgemma",
-      "url": "https://huggingface.co/spaces/google/cellgemma",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "Espaço: google/cellgemma",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-video', com 13,925 curtidas e 3,030,400 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1643,7 +1653,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -1670,7 +1680,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1691,7 +1701,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1714,7 +1724,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1725,6 +1735,58 @@
         "Uma declaração de registro relativa a esses títulos foi declarada efetiva pela Securities and Exchange Commission em 18 de novembro de 2026, e uma declaração de registro relacionada arquivada de acordo com a Regra 462(b) sob a Lei de Valores Mobiliários entrou em vigor após o arquivamento em 18 de novembro de 2026. A oferta foi feita apenas por meio de um prospecto. Cópias do prospecto final podem ser obtidas em: Goldman Sachs & Co. LLC, Aos cuidados de: Prospectus Department, 200 West Street, New York, NY 10282, pelo telefone (866) 471-2526, ou por e-mail em prospectus-ny@ny.email.gs.com; ou Morgan Stanley & Co. LLC, Aos cuidados de: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, ou por e-mail em prospectus@morganstanley.com.",
         "O anúncio de hoje não constitui uma oferta de venda ou solicitação de oferta de compra desses valores mobiliários, nem deverá haver qualquer venda desses valores mobiliários em qualquer estado ou jurisdição em que tal oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer estado ou jurisdição."
       ]
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 250 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: dlouapre/looped-transformers",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 153 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "Espaço: dlouapre/transformadores em loop",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 94 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "Espaço: baidu/Unlimited-SVG",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: google/cellgemma",
+      "url": "https://huggingface.co/spaces/google/cellgemma",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "Espaço: google/cellgemma",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1743,7 +1805,7 @@
         "Read across the rows and three groups appear. The frontier APIs in this table lead on accuracy and need 2.7 to 23.9 seconds per image. Lighter APIs answer faster than most frontier models but give up accuracy: Claude Haiku 5.5 and Gemini 3.5 Flash-Lite score 0.125 and 0.166 mAP 50-95 below Carbon. Hosted models are fast and need no provider key, and outside Ultralytics VLM1 the best of them scores 0.216 mAP 50-95.",
         "Ultralytics VLM1 4B scores 0.460 mAP 50 and 0.298 mAP 50-95, the most accurate of all the models Platform hosts and about 12 mAP 50 points above the best hosted model outside Ultralytics VLM1, WeVisOne-VL 4B at 0.340. Ultralytics VLM1 2B follows at 0.435 and 0.278. Neither failed a benchmark request."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Ferramenta de anotação automática 10.000 imagens",
       "summary_pt": "O Ultralytics VLM1 4B precisa de cerca de 65 minutos de tempo estimado de modelo para 10.000 imagens. Compare a precisão e velocidade do VLM com Gemini, GPT e Claude. Como você etiqueta automaticamente 10.000 imagens sem esperar dias por um primeiro rascunho? O Ultralytics VLM1, modelo de linguagem de visão próprio do Ultralytics para anotação automática, foi desenvolvido para esse trabalho. O Ultralytics VLM1 4B, agora na Plataforma Ultralytics, responde em 0,4 segundos por imagem na mediana em nosso VLM Leaderboard: cerca de 65 minutos de tempo de modelo para 10.000 imagens enviadas uma após a outra, com",
       "full_paragraphs_pt": [
@@ -1774,7 +1836,7 @@
         "1- Speed vs Cost: Latency plotted against price per 1,000 images, both on log scales, with faster models higher up. Ultralytics VLM 2B and 4B are the two fastest models on the chart, at 0.3 and 0.4 seconds, and both cost less than most VLMs.",
         "2- mAP 50 vs speed: Accuracy plotted against latency on a log scale, with dashed markers for hosted models and a line joining the best accuracy at each speed. Ultralytics VLM 2B (0.435 mAP 50 at 0.3s) and 4B (0.460 mAP 50 at 0.4s) both sit on that frontier, delivering higher accuracy than any faster model."
       ],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Ultralíticos Vlm1",
       "summary_pt": "Conheça o Ultralytics VLM: descreva objetos em palavras simples e obtenha detecções em segundos, mais rápido do que a maioria dos VLMs de fronteira. Em seguida, treine Ultralytics YOLO neles. Hoje lançamos o Ultralytics VLM, nosso primeiro modelo de linguagem de visão (VLM) para detecção de objetos de disparo zero. Ele rotula imagens 12 vezes mais rápido do que os principais modelos de IA de ponta e por uma fração do custo, com uma chamada de API ou alguns cliques na plataforma Ultralytics, e está disponível em todos os planos.",
       "full_paragraphs_pt": [
@@ -1794,30 +1856,12 @@
       "title": "Multi Camera Computer Vision",
       "url": "https://www.ultralytics.com/blog/multi-camera-computer-vision",
       "date": "Recente",
-      "summary": "How many cameras can one device run? Size multi-camera YOLO26 deployments by throughput, decode limits and batching, then measure streams per device. How many cameras can one device run through one detector? Roughly its sustained throughput, in frames per second, divided by the frame rate each camera needs, minus headroom for peaks. The catch is that inference is only one of four stages per frame: video decode, preprocessing and post-processing compete for the same device, and the first one to saturate sets your ca",
-      "full_paragraphs": [
-        "How many cameras can one device run? Size multi-camera YOLO26 deployments by throughput, decode limits and batching, then measure streams per device.",
-        "How many cameras can one device run through one detector? Roughly its sustained throughput, in frames per second, divided by the frame rate each camera needs, minus headroom for peaks. The catch is that inference is only one of four stages per frame: video decode, preprocessing and post-processing compete for the same device, and the first one to saturate sets your camera count.",
-        "This guide turns the measured Ultralytics YOLO26 results we publish for each device into a sizing method for multi-camera computer vision. It covers where the time goes per frame, what hardware decoders and batching change, how to measure streams per device on your own hardware, and when to run detection on edge devices at each site versus a central server.",
-        "Every multi-camera system answers one question: how many frames per second can this device process end to end, and how many does each camera send? Our multi-stream inference lesson puts it as a formula: streams per device is about sustained throughput at your batch size divided by the frame rate each stream needs, with 20 to 30% headroom kept for peaks.",
-        "Throughput means the whole pipeline, not the model alone. The lesson lists the typical cost of each stage per frame:",
-        "Run those stages one after another, camera by camera, in a single thread, and the accelerator sits idle while frames decode. Separating them, so decoders feed a queue and one model processes frames from every camera, is what lets one device serve many cameras.",
-        "From the Ultralytics Academy multi-stream lesson: four streams sharing one device in NVIDIA DeepStream, each reporting its own FPS.",
-        "The Academy lesson on choosing a deployment target works the budget for a 20 FPS camera: 1000 ÷ 20 gives 50 ms per frame. Take away about 10 ms for 1080p RTSP decode, about 5 ms for tracking, counting and sinks, and 10 ms of headroom, and about 25 ms is left for the model."
-      ],
-      "published_ts": 1796268775,
+      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
       "title_pt": "Visão computacional multicâmera",
       "summary_pt": "Quantas câmeras um dispositivo pode operar? Dimensione implantações YOLO26 multicâmera por taxa de transferência, limites de decodificação e lote e, em seguida, meça os fluxos por dispositivo. Quantas câmeras um dispositivo pode passar por um detector? Aproximadamente seu rendimento sustentado, em quadros por segundo, dividido pela taxa de quadros que cada câmera precisa, menos o headroom para picos. O problema é que a inferência é apenas um dos quatro estágios por quadro: decodificação de vídeo, pré-processamento e pós-processamento competem pelo mesmo dispositivo, e o primeiro a saturar define seu ca.",
-      "full_paragraphs_pt": [
-        "Quantas câmeras um dispositivo pode operar? Dimensione implantações YOLO26 multicâmera por taxa de transferência, limites de decodificação e lote e, em seguida, meça os fluxos por dispositivo.",
-        "Quantas câmeras um dispositivo pode passar por um detector? Aproximadamente seu rendimento sustentado, em quadros por segundo, dividido pela taxa de quadros que cada câmera precisa, menos o headroom para picos. O problema é que a inferência é apenas um dos quatro estágios por quadro: decodificação de vídeo, pré-processamento e pós-processamento competem pelo mesmo dispositivo, e o primeiro a saturar define a contagem de sua câmera.",
-        "Este guia transforma os resultados medidos do Ultralytics YOLO26 que publicamos para cada dispositivo em um método de dimensionamento para visão computacional multicâmera. Ele cobre onde vai o tempo por quadro, quais decodificadores de hardware e alterações de lote, como medir fluxos por dispositivo em seu próprio hardware e quando executar a detecção em dispositivos de borda em cada site em vez de um servidor central.",
-        "Cada sistema multicâmera responde a uma pergunta: quantos quadros por segundo esse dispositivo pode processar de ponta a ponta e quantos cada câmera envia? Nossa lição de inferência multistream coloca isso como uma fórmula: streams por dispositivo se referem à taxa de transferência sustentada no tamanho do lote dividido pela taxa de quadros que cada stream precisa, com 20 a 30% de espaço reservado para picos.",
-        "Taxa de transferência significa todo o pipeline, não apenas o modelo. A lição lista o custo típico de cada estágio por quadro:",
-        "Execute esses estágios um após o outro, câmera por câmera, em um único thread, e o acelerador fica ocioso enquanto os quadros são decodificados. Separá-los, para que os decodificadores alimentem uma fila e um modelo processe os quadros de cada câmera, é o que permite que um dispositivo atenda a muitas câmeras.",
-        "Da lição multistream da Ultralytics Academy: quatro streams compartilhando um dispositivo no NVIDIA DeepStream, cada um reportando seu próprio FPS.",
-        "A lição da Academia sobre como escolher um alvo de implantação calcula o orçamento para uma câmera de 20 FPS: 1000 ÷ 20 dá 50 ms por quadro. Retire cerca de 10 ms para decodificação RTSP de 1080p, cerca de 5 ms para rastreamento, contagem e coletores, e 10 ms de headroom, e restam cerca de 25 ms para o modelo."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1827,61 +1871,9 @@
       "date": "Recente",
       "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Classificação de imagens versus detecção de objetos",
       "summary_pt": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "cursor/plugins (+287 ⭐ hoje)",
-      "url": "https://github.com/cursor/plugins",
-      "date": "Trending",
-      "summary": "Cursor plugin specification and official plugins",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "cursor/plugins (+287 ⭐ hoje)",
-      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "firecrawl/firecrawl (+969 ⭐ hoje)",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "date": "Trending",
-      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "firecrawl/firecrawl (+969 ⭐ hoje)",
-      "summary_pt": "Firecrawl é a infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Ele conecta seus agentes à web e a Alexandria, nossa biblioteca de todo o resto.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "google-labs-code/stitch-skills (+493 ⭐ hoje)",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "date": "Trending",
-      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "google-labs-code/stitch-skills (+493 ⭐ hoje)",
-      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "toeverything/AFFiNE (+448 ⭐ hoje)",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "date": "Trending",
-      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "full_paragraphs": [],
-      "published_ts": 1796268775,
-      "title_pt": "toeverything/AFFiNE (+448 ⭐ hoje)",
-      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
       "full_paragraphs_pt": []
     },
     {
@@ -1892,7 +1884,7 @@
       "date": "Trending",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "elementalsouls/Claude-BugHunter (+1.418 ⭐ hoje)",
       "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados selecionados em 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
       "full_paragraphs_pt": []
@@ -1905,7 +1897,7 @@
       "date": "Trending",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "HKUDS/CLI-Qualquer coisa (+588 ⭐ hoje)",
       "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
       "full_paragraphs_pt": []
@@ -1918,7 +1910,7 @@
       "date": "Trending",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "jingyaogong/minimind (+512 ⭐ hoje)",
       "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
       "full_paragraphs_pt": []
@@ -1931,7 +1923,7 @@
       "date": "Trending",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "mvanhorn/last30days-skill (+687 ⭐ hoje)",
       "summary_pt": "O mecanismo de busca social agente nº 1. Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, TikTok, HN, Polymarket e mais de 15 fontes.",
       "full_paragraphs_pt": []
@@ -1944,9 +1936,61 @@
       "date": "Trending",
       "summary": "The open-source agent for CI/CD reliability.",
       "full_paragraphs": [],
-      "published_ts": 1796268775,
+      "published_ts": 1796271557,
       "title_pt": "Tracer-Cloud/opensre (+366 ⭐ hoje)",
       "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "cursor/plugins (+287 ⭐ hoje)",
+      "url": "https://github.com/cursor/plugins",
+      "date": "Trending",
+      "summary": "Cursor plugin specification and official plugins",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "cursor/plugins (+287 ⭐ hoje)",
+      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "firecrawl/firecrawl (+969 ⭐ hoje)",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "date": "Trending",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "firecrawl/firecrawl (+969 ⭐ hoje)",
+      "summary_pt": "Firecrawl é a infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Ele conecta seus agentes à web e a Alexandria, nossa biblioteca de todo o resto.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "google-labs-code/stitch-skills (+493 ⭐ hoje)",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "date": "Trending",
+      "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "google-labs-code/stitch-skills (+493 ⭐ hoje)",
+      "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "toeverything/AFFiNE (+448 ⭐ hoje)",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "date": "Trending",
+      "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "full_paragraphs": [],
+      "published_ts": 1796271557,
+      "title_pt": "toeverything/AFFiNE (+448 ⭐ hoje)",
+      "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
       "full_paragraphs_pt": []
     },
     {
@@ -2066,37 +2110,6 @@
         "Também lançamos um Skills Hub, que é um local único para as habilidades que seus agentes e o assistente n8n usam. Com o Skills over MCP, essas mesmas habilidades agora também alcançam seus clientes MCP.",
         "Você adiciona uma habilidade ao n8n uma vez, disponibiliza-a para clientes MCP e qualquer cliente conectado que suporte a extensão pode usá-la. Não é permitido copiar arquivos e nem reenviar. Você só precisa alterar a habilidade em um só lugar. Os escopos e as permissões ainda se aplicam, portanto, o cliente só obtém as habilidades que você pode ver.",
         "Se o seu cliente ainda não suporta a extensão, as ferramentas de habilidade do servidor n8n MCP ( search_n8n_skills e get_skill ) ainda permitem que ele encontre e leia suas habilidades. Você simplesmente não obtém o carregamento automático."
-      ]
-    },
-    {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "n8n v3 is here - what you need to know",
-      "url": "https://blog.n8n.io/n8n-v3-is-here/",
-      "date": "Wed, 02 Dec 2026 15:50:48",
-      "published_ts": 1796226648,
-      "summary": "Version 3.4.1 is the first stable release of n8n v3. As of December 1, v3 is the default version of n8n on n8n Cloud, Docker Hub and GitHub. This also means version 2.x moves into maintenance. It keeps getting security and critical bug fixes until at least December 1, 2027, and new features now ship on v3 only.",
-      "full_paragraphs": [
-        "Version 3.4.1 is the first stable release of n8n v3. As of December 1, v3 is the default version of n8n on n8n Cloud, Docker Hub and GitHub.",
-        "This also means version 2.x moves into maintenance. It keeps getting security and critical bug fixes until at least December 1, 2027, and new features now ship on v3 only.",
-        "If you read the v3 coming soon post when the beta came out, most of this will sound familiar. The focus of v3 is still reliability, stability and security, and that post explains why we bumped the version number. This one covers where each version stands today, what to do next, and what's changed since October.",
-        "One update to what was previously shared: support for 1.x ends on January 31, 2027, a month later than the December 31 date we first announced.",
-        "You don't have to upgrade today. I'd still open the Migration Report, because it tells you how much work (if any) is waiting for you.",
-        "You'll find it under Settings > Migration Report on version 2.39 or later. The latest 2.x version has the newest version of the report, so update first. Admins see every workflow, and other users see the workflows they can edit.",
-        "And the same warning as before: moving to 3.x is one way. There's no going back to 2.x, so going back means restoring your backup.",
-        "The v3 Migration Tool docs walk through the report in detail."
-      ],
-      "title_pt": "n8n v3 está aqui - o que você precisa saber",
-      "summary_pt": "A versão 3.4.1 é a primeira versão estável do n8n v3. A partir de 1º de dezembro, v3 é a versão padrão do n8n no n8n Cloud, Docker Hub e GitHub. Isso também significa que a versão 2.x passa para manutenção. Ele continua recebendo correções de bugs críticos e de segurança até pelo menos 1º de dezembro de 2027, e novos recursos agora são fornecidos apenas na v3.",
-      "full_paragraphs_pt": [
-        "A versão 3.4.1 é a primeira versão estável do n8n v3. A partir de 1º de dezembro, v3 é a versão padrão do n8n no n8n Cloud, Docker Hub e GitHub.",
-        "Isso também significa que a versão 2.x passa para manutenção. Ele continua recebendo correções de bugs críticos e de segurança até pelo menos 1º de dezembro de 2027, e novos recursos agora são fornecidos apenas na v3.",
-        "Se você ler a postagem da v3 em breve, quando o beta for lançado, a maior parte disso parecerá familiar. O foco da v3 ainda é confiabilidade, estabilidade e segurança, e essa postagem explica por que aumentamos o número da versão. Este aborda a situação atual de cada versão, o que fazer a seguir e o que mudou desde outubro.",
-        "Uma atualização ao que foi compartilhado anteriormente: o suporte para 1.x termina em 31 de janeiro de 2027, um mês depois da data de 31 de dezembro que anunciamos pela primeira vez.",
-        "Você não precisa atualizar hoje. Eu ainda abriria o Relatório de Migração, porque ele informa quanto trabalho (se houver) está esperando por você.",
-        "Você o encontrará em Configurações > Relatório de migração na versão 2.39 ou posterior. A versão 2.x mais recente possui a versão mais recente do relatório, portanto, atualize primeiro. Os administradores veem todos os fluxos de trabalho e outros usuários veem os fluxos de trabalho que podem editar.",
-        "E o mesmo aviso de antes: mudar para 3.x é um caminho. Não há como voltar ao 2.x, então voltar significa restaurar seu backup.",
-        "Os documentos da Ferramenta de migração v3 analisam o relatório detalhadamente."
       ]
     },
     {
@@ -2378,19 +2391,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Google AI / DeepMind",
-      "section": "labs",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "date": "Mon, 30 Nov 2026 15:00:00",
-      "published_ts": 1796050800,
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "full_paragraphs": [],
-      "title_pt": "Estamos lançando um novo controle de treinamento de modelo para o histórico de serviços de pesquisa.",
-      "summary_pt": "Estamos introduzindo uma nova configuração que oferece controle mais granular sobre seus dados. Com esta atualização, você pode manter seu histórico de serviços de pesquisa ativado e cancelar o uso de suas atividades futuras nos serviços de pesquisa (incluindo Pesquisa Google, Maps e Shopping) para treinar modelos de IA generativos. Essa nova configuração será implementada globalmente nos próximos meses. Para revisar e gerenciar suas configurações, visite a página Histórico dos serviços de pesquisa.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "The Rundown AI",
       "section": "newsletters",
       "title": "Encryption may be AI's next math target",
@@ -2526,19 +2526,6 @@
       "published_ts": 1794614400,
       "title_pt": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
       "summary_pt": "Discussão técnica em alta no Hacker News com 96 votos e 56 comentários de engenheiros e pesquisadores.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "AI agent startup LangChain hits $3B valuation - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5",
-      "date": "Fri, 13 Nov 2026 08:00:00",
-      "published_ts": 1794556800,
-      "summary": "AI agent startup LangChain hits $3B valuation TechCrunch",
-      "full_paragraphs": [],
-      "title_pt": "A startup do agente de IA LangChain atinge avaliação de US$ 3 bilhões – TechCrunch",
-      "summary_pt": "LangChain, startup de agente de IA, atinge avaliação de US$ 3 bilhões TechCrunch",
       "full_paragraphs_pt": []
     },
     {
@@ -2744,6 +2731,19 @@
       "full_paragraphs": [],
       "title_pt": "Indústria adota IA e transforma mercado de trabalho - Gazeta do Povo",
       "summary_pt": "Indústria adota IA e transforma mercado de trabalho Gazeta do Povo",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "Deploy LangGraph agents on OCI Enterprise AI - Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5",
+      "date": "Mon, 22 Jun 2026 07:00:00",
+      "published_ts": 1782111600,
+      "summary": "Deploy LangGraph agents on OCI Enterprise AI Oracle Blogs",
+      "full_paragraphs": [],
+      "title_pt": "Implante agentes LangGraph no OCI Enterprise AI - Oracle Blogs",
+      "summary_pt": "Implante agentes LangGraph no OCI Enterprise AI Oracle Blogs",
       "full_paragraphs_pt": []
     },
     {
