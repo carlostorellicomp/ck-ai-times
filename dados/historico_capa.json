@@ -53,8 +53,8 @@
       "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/"
     ],
     "2026-12-03": [
-      "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
-      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
     ]
   },
   "seen_urls": {
@@ -417,6 +417,34 @@
     "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03",
     "https://openai.com/index/expanding-our-salesforce-partnership": "2026-12-03",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdm83a0xKeDdlVm55eVlSQm1fMW1wZVEwZGJudzU1Yi03OTFIdC1pemR6TDk5TkJjTkhueXJORWtTMjk4cnhwczd4WGs5anhyZGI0Qks0bU02aDZHXzJhQWVQX19JNW9NWnlSNWhyS09ySGw2SEgzeDRMSHpJSHNpdDBFcHFreFVqXzZWMg?oc=5": "2026-12-03",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0ZyaVc2UFdGcGhIa3NueDY0c21Ic2pVYmpVYzdrdFVnczJFb2ItRkl1a1FvNU54NWFOdU95bVJ3dEZDRXRIekNsOFFMcW1TVHp5dlJILWFEb1pKMTM5RlVDZmxyQlRFWmVVSUZUUTh3a2FDbTh1R3pWOFhic2R4WVEyeDVjOFd6azJLWW5Cemw2YU5mREphUUVNZEZDbGNJekln?oc=5": "2026-12-03"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0ZyaVc2UFdGcGhIa3NueDY0c21Ic2pVYmpVYzdrdFVnczJFb2ItRkl1a1FvNU54NWFOdU95bVJ3dEZDRXRIekNsOFFMcW1TVHp5dlJILWFEb1pKMTM5RlVDZmxyQlRFWmVVSUZUUTh3a2FDbTh1R3pWOFhic2R4WVEyeDVjOFd6azJLWW5Cemw2YU5mREphUUVNZEZDbGNJekln?oc=5": "2026-12-03",
+    "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": "2026-12-03",
+    "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": "2026-12-03",
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": "2026-12-03",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/": "2026-12-03",
+    "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/": "2026-12-03",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVVud3ZVekZfRkRHWHljb3ZGc0FYRUxScDY3T1BBM3huVWx3cUh2S3FDZUlUdU42alcwWENYd0wyeUJPTWhuZmkxLTZLNWNYR1BBdTZSWG5uQTdmRkZSZXRPVHh3LW15MzFqVVNEQXYxdmtNbnY4QjNiRmV1Y0VrQ09rcnIwc25Ubm0xQUNkMUxldGc?oc=5": "2026-12-03",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": "2026-12-03",
+    "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/": "2026-12-03",
+    "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": "2026-12-03",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/": "2026-12-03",
+    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": "2026-12-03",
+    "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": "2026-12-03",
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": "2026-12-03",
+    "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/": "2026-12-03",
+    "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/": "2026-12-03",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": "2026-12-03",
+    "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": "2026-12-03",
+    "https://openai.com/business/customer-stories/intuit": "2026-12-03",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": "2026-12-03",
+    "https://openai.com/index/how-we-measure-alignment": "2026-12-03",
+    "https://openai.com/business/customer-stories/pillsbury": "2026-12-03",
+    "https://huggingface.co/spaces/google/cellgemma": "2026-12-03",
+    "https://www.ultralytics.com/blog/auto-annotation-tool-10000-images": "2026-12-03",
+    "https://www.ultralytics.com/blog/multi-camera-computer-vision": "2026-12-03",
+    "https://www.ultralytics.com/blog/image-classification-vs-object-detection": "2026-12-03",
+    "https://tldr.tech/ai/2026-12-03": "2026-12-03"
   }
 }
