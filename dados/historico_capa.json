@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-11-20": [
-      "https://therundownai.beehiiv.com/p/anthropic-pulls-off-the-biggest-ipo-ever",
-      "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
-    ],
     "2026-11-21": [
       "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
       "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/"
@@ -55,16 +51,13 @@
     "2026-12-03": [
       "https://blog.n8n.io/llm-evaluation/",
       "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    ],
+    "2026-12-04": [
+      "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
     ]
   },
   "seen_urls": {
-    "https://therundownai.beehiiv.com/p/anthropic-pulls-off-the-biggest-ipo-ever": "2026-11-20",
-    "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/": "2026-11-20",
-    "https://www.anthropic.com/news/public-benefit-fund": "2026-11-20",
-    "https://blog.n8n.io/ai-made-integrations-the-vendors-problem/": "2026-11-20",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": "2026-11-20",
-    "https://tldr.tech/ai/2026-11-20": "2026-11-20",
-    "https://tldr.tech/ai/2026-11-19": "2026-11-20",
     "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/": "2026-11-21",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbjRaaGRJVFdtOHRnV3ZzblNhSlhfVUtoUmFBSmx0MjhRZFhkV2czNmxTSjF6U2xTWDRPMVplVXFsel9PWkhObmlKMUtxVFdOZ3kzeXVBYWRnZEdjbTVkRnNRSEx5UllFUS1BTWZjRElHNUZPWGZUQXN0a2h4VEpDLVRENkl1eFBSS1VNMHc2VVAtdjlLUlN4Z3FB?oc=5": "2026-11-21",
     "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/": "2026-11-21",
@@ -447,6 +440,18 @@
     "https://www.ultralytics.com/blog/image-classification-vs-object-detection": "2026-12-03",
     "https://tldr.tech/ai/2026-12-03": "2026-12-03",
     "https://blog.n8n.io/llm-evaluation/": "2026-12-03",
-    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-03"
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-03",
+    "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm": "2026-12-04",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": "2026-12-04",
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": "2026-12-04",
+    "https://drawsolve.com/blog/building-with-ai": "2026-12-04",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": "2026-12-04",
+    "https://blogs.nvidia.com/blog/grid-data-centers/": "2026-12-04",
+    "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": "2026-12-04",
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": "2026-12-04",
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": "2026-12-04",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": "2026-12-04",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": "2026-12-04",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhU0ZTYlJDRGxJekRuNy1FRkRqNm9QRjJUdEQ5MHNwSnJOcDVSZFFyN0ppSGFaR2VFRmFFdE92OFVXQQ?oc=5": "2026-12-04"
   }
 }
