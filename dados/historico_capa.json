@@ -53,8 +53,8 @@
       "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     ],
     "2026-12-04": [
-      "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
-      "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "https://openai.com/index/expanding-ai-access-california-government"
     ]
   },
   "seen_urls": {
@@ -461,6 +461,17 @@
     "https://github.com/airbytehq/airbyte": "2026-12-04",
     "https://github.com/thesysdev/openui": "2026-12-04",
     "https://github.com/Infisical/infisical": "2026-12-04",
-    "https://github.com/ChromeDevTools/chrome-devtools-mcp": "2026-12-04"
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp": "2026-12-04",
+    "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/": "2026-12-04",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "2026-12-04",
+    "https://openai.com/index/expanding-ai-access-california-government": "2026-12-04",
+    "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/": "2026-12-04",
+    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "2026-12-04",
+    "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": "2026-12-04",
+    "https://www.ultralytics.com/blog/vlm-vs-open-vocabulary-object-detection": "2026-12-04",
+    "https://www.ultralytics.com/blog/object-detection-api-without-training": "2026-12-04",
+    "https://www.ultralytics.com/blog/zero-shot-object-detection-models": "2026-12-04",
+    "https://www.ultralytics.com/blog/auto-label-images-from-class-names": "2026-12-04",
+    "https://tldr.tech/ai/2026-12-04": "2026-12-04"
   }
 }
