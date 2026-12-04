@@ -1,32 +1,32 @@
 {
-  "generated_at": "04/12/2026 às 07:33 (BRT)",
+  "generated_at": "04/12/2026 às 08:02 (BRT)",
   "date": "2026-12-04",
   "total_items": 94,
   "sources_status": {
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "OpenAI News": "OK (4 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
-    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "TLDR AI": "OK (5 itens)",
+    "OpenAI News": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "Ars Technica AI": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
+    "TLDR AI": "OK (5 itens)",
     "The Rundown AI": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
+    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "NVIDIA Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "n8n Blog": "OK (4 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
     "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -908,11 +908,11 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04",
-      "summary": "Discussão técnica em alta no Hacker News com 605 votos e 294 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 616 votos e 296 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1796342400,
       "title_pt": "I quit big tech to build with AI",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 605 votos e 294 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 616 votos e 296 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -1342,35 +1342,134 @@
       ]
     },
     {
-      "source": "Google AI / DeepMind",
-      "section": "labs",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "date": "Thu, 03 Dec 2026 17:00:00",
-      "published_ts": 1796317200,
-      "summary": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI ",
-      "full_paragraphs": [
-        "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
-        "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.",
-        "Here’s a look back at some of our AI announcements from November.",
-        "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome.",
-        "Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon.",
-        "Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon.",
-        "Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost.",
-        "Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further."
-      ],
-      "title_pt": "As últimas notícias sobre IA que anunciamos em novembro de 2026",
-      "summary_pt": "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen. Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, estamos fazendo um resumo regular da IA ​​mais recente do Google",
-      "full_paragraphs_pt": [
-        "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen.",
-        "Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, fazemos um resumo regular das notícias mais recentes sobre IA do Google.",
-        "Aqui está uma retrospectiva de alguns de nossos anúncios de IA de novembro.",
-        "O título deste mês pertence à nossa série Gemini 4 em expansão, com a introdução do Gemini 4 Neon, Carbon e Hydrogen. Projetados para equilibrar execução rápida com raciocínio profundo, esses modelos abordam tudo, desde codificação complexa e fluxos de trabalho de segurança autônomos até a conclusão rápida de tarefas diárias. Também adicionamos novas fronteiras criativas e espaciais com geração de mundo em tempo real no Genie 4 e criação estendida de vídeo no Gemini Omni 1.2 Flash. Em todo o nosso ecossistema de consumo, a Gemini está simplificando as rotinas diárias, proporcionando respostas mais ricas na Pesquisa, tarefas virtuais no Google Workspace e conveniência do viva-voz no Pixel 10, no Apple CarPlay e em nossos novos óculos inteligentes. Para finalizar, marcamos avanços críticos na ciência e na infraestrutura, expandimos nossa linha de TPU de oitava geração e mostramos como estamos acelerando a pesquisa de doenças com o AlphaGenome.",
-        "Coloque o Gemini 4 Carbon para trabalhar em seus projetos mais difíceis. Gemini 4 Carbon — nosso modelo mais poderoso que ajuda em seus projetos mais difíceis de longo prazo e em pesquisas profundas — agora está disponível para desenvolvedores, empresas, cientistas e consumidores. Os desenvolvedores podem começar a construir com o Carbon no Google AI Studio e no Android Studio, juntamente com uma nova visualização do /swarm no Google Antigravity para coordenar uma equipe de agentes colaborativos a partir de um único prompt. Se você está procurando inspiração, descubra o que cinco construtores já estão criando com o Gemini 4 Carbon.",
-        "Traga inteligência de ponta para o trabalho diário com Gemini 4 Hydrogen. Projetado para velocidade e eficiência na codificação diária e fluxos de trabalho de agente, o Gemini 4 Hydrogen oferece saltos significativos em velocidade e inteligência, superando outros modelos de sua classe em muitos fluxos de trabalho de desenvolvedores e empresariais. Para os softwares de remessa, o Gemini 4 Hydrogen acelera a codificação diária, a depuração e a prototipagem web ao vivo em quatro níveis de pensamento configuráveis ​​– executando sozinho ou ao lado de modelos de fronteira como o Carbon.",
-        "Gere vídeos de IA mais longos e consistentes com Gemini Omni 1.2 Flash. Agora disponível para todos na API Gemini e Gemini para Google Workspace, o Gemini Omni 1.2 Flash apresenta criação de vídeo nativa de 15 segundos, consistência visual mais forte e edição de conversação em várias voltas, tudo a um custo 30% menor. Você também não precisa ser um desenvolvedor para experimentar: qualquer pessoa com uma conta do Google ou assinatura do Workspace pode gerar até três vídeos Omni 1.2 Flash de 15 segundos por mês no Google Vids sem nenhum custo.",
-        "Navegue por questões diferenciadas e de várias etapas com facilidade com Gemini 4 Hydrogen in Search. Em nossa maior atualização de modelo para a Pesquisa Google, o Gemini 4 Hydrogen está disponível globalmente. Ao compreender mais profundamente sua intenção (erros de digitação difíceis de entender e tudo mais) e melhorar a distribuição das consultas, a Pesquisa agora oferece respostas mais ricas e ainda mais visuais, completas com gráficos e tabelas úteis e uma gama mais ampla de links diretos para explorar mais."
-      ]
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,813 curtidas e 12 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,813 curtidas e 12 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Amazon-FMR/Ergo (text-generation)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,111 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Amazon-FMR/Ergo (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,111 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "baidu/Unlimited-SVG (image-text-to-text)",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,693 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,693 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,080 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,080 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 808 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 808 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,192 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,192 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 260 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: dlouapre/looped-transformers",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 159 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Espaço: dlouapre/transformadores em loop",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 105 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Espaço: baidu/Unlimited-SVG",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: google/cellgemma",
+      "url": "https://huggingface.co/spaces/google/cellgemma",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 112 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796317363,
+      "title_pt": "Espaço: google/cellgemma",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Anthropic News (Claude)",
@@ -1389,7 +1488,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -1416,7 +1515,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1437,7 +1536,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1460,7 +1559,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1471,136 +1570,6 @@
         "Uma declaração de registro relativa a esses títulos foi declarada efetiva pela Securities and Exchange Commission em 18 de novembro de 2026, e uma declaração de registro relacionada arquivada de acordo com a Regra 462(b) sob a Lei de Valores Mobiliários entrou em vigor após o arquivamento em 18 de novembro de 2026. A oferta foi feita apenas por meio de um prospecto. Cópias do prospecto final podem ser obtidas em: Goldman Sachs & Co. LLC, Aos cuidados de: Prospectus Department, 200 West Street, New York, NY 10282, pelo telefone (866) 471-2526, ou por e-mail em prospectus-ny@ny.email.gs.com; ou Morgan Stanley & Co. LLC, Aos cuidados de: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, ou por e-mail em prospectus@morganstanley.com.",
         "O anúncio de hoje não constitui uma oferta de venda ou solicitação de oferta de compra desses valores mobiliários, nem deverá haver qualquer venda desses valores mobiliários em qualquer estado ou jurisdição em que tal oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer estado ou jurisdição."
       ]
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 258 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: dlouapre/looped-transformers",
-      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 159 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Espaço: dlouapre/transformadores em loop",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 103 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Espaço: baidu/Unlimited-SVG",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: google/cellgemma",
-      "url": "https://huggingface.co/spaces/google/cellgemma",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 112 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Espaço: google/cellgemma",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,736 curtidas e 12 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,736 curtidas e 12 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Amazon-FMR/Ergo (text-generation)",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,108 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,108 curtidas e 10,312 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "baidu/Unlimited-SVG (image-text-to-text)",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,689 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,689 curtidas e 20,060 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,080 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,080 curtidas e 300,528 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 785 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 785 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,191 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796315607,
-      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,191 curtidas e 962,541 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1619,7 +1588,7 @@
         "Read across the rows and three groups appear. The frontier APIs in this table lead on accuracy and need 2.7 to 23.9 seconds per image. Lighter APIs answer faster than most frontier models but give up accuracy: Claude Haiku 5.5 and Gemini 3.5 Flash-Lite score 0.125 and 0.166 mAP 50-95 below Carbon. Hosted models are fast and need no provider key, and outside Ultralytics VLM1 the best of them scores 0.216 mAP 50-95.",
         "Ultralytics VLM1 4B scores 0.460 mAP 50 and 0.298 mAP 50-95, the most accurate of all the models Platform hosts and about 12 mAP 50 points above the best hosted model outside Ultralytics VLM1, WeVisOne-VL 4B at 0.340. Ultralytics VLM1 2B follows at 0.435 and 0.278. Neither failed a benchmark request."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Ferramenta de anotação automática 10.000 imagens",
       "summary_pt": "O Ultralytics VLM1 4B precisa de cerca de 65 minutos de tempo estimado de modelo para 10.000 imagens. Compare a precisão e velocidade do VLM com Gemini, GPT e Claude. Como você etiqueta automaticamente 10.000 imagens sem esperar dias por um primeiro rascunho? O Ultralytics VLM1, modelo de linguagem de visão próprio do Ultralytics para anotação automática, foi desenvolvido para esse trabalho. O Ultralytics VLM1 4B, agora na Plataforma Ultralytics, responde em 0,4 segundos por imagem na mediana em nosso VLM Leaderboard: cerca de 65 minutos de tempo de modelo para 10.000 imagens enviadas uma após a outra, com",
       "full_paragraphs_pt": [
@@ -1650,7 +1619,7 @@
         "1- Speed vs Cost: Latency plotted against price per 1,000 images, both on log scales, with faster models higher up. Ultralytics VLM 2B and 4B are the two fastest models on the chart, at 0.3 and 0.4 seconds, and both cost less than most VLMs.",
         "2- mAP 50 vs speed: Accuracy plotted against latency on a log scale, with dashed markers for hosted models and a line joining the best accuracy at each speed. Ultralytics VLM 2B (0.435 mAP 50 at 0.3s) and 4B (0.460 mAP 50 at 0.4s) both sit on that frontier, delivering higher accuracy than any faster model."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Ultralíticos Vlm1",
       "summary_pt": "Conheça o Ultralytics VLM: descreva objetos em palavras simples e obtenha detecções em segundos, mais rápido do que a maioria dos VLMs de fronteira. Em seguida, treine Ultralytics YOLO neles. Hoje lançamos o Ultralytics VLM, nosso primeiro modelo de linguagem de visão (VLM) para detecção de objetos de disparo zero. Ele rotula imagens 12 vezes mais rápido do que os principais modelos de IA de ponta e por uma fração do custo, com uma chamada de API ou alguns cliques na plataforma Ultralytics, e está disponível em todos os planos.",
       "full_paragraphs_pt": [
@@ -1681,7 +1650,7 @@
         "From the Ultralytics Academy multi-stream lesson: four streams sharing one device in NVIDIA DeepStream, each reporting its own FPS.",
         "The Academy lesson on choosing a deployment target works the budget for a 20 FPS camera: 1000 ÷ 20 gives 50 ms per frame. Take away about 10 ms for 1080p RTSP decode, about 5 ms for tracking, counting and sinks, and 10 ms of headroom, and about 25 ms is left for the model."
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Visão computacional multicâmera",
       "summary_pt": "Quantas câmeras um dispositivo pode operar? Dimensione implantações YOLO26 multicâmera por taxa de transferência, limites de decodificação e lote e, em seguida, meça os fluxos por dispositivo. Quantas câmeras um dispositivo pode passar por um detector? Aproximadamente seu rendimento sustentado, em quadros por segundo, dividido pela taxa de quadros que cada câmera precisa, menos o headroom para picos. O problema é que a inferência é apenas um dos quatro estágios por quadro: decodificação de vídeo, pré-processamento e pós-processamento competem pelo mesmo dispositivo, e o primeiro a saturar define seu ca.",
       "full_paragraphs_pt": [
@@ -1712,7 +1681,7 @@
         "Speed favors the classifier, but not by as much as people expect. On the Classify task page, YOLO26n-cls runs in 1.1 ms on an NVIDIA T4 with TensorRT 10 at 224 pixels, averaged over ImageNet validation images. On the Detect task page, YOLO26n runs in 1.7 ms on the same GPU and runtime at 640 pixels, averaged over COCO validation images. On a CPU with ONNX, the gap is wider: 5.0 ms for YOLO26n-cls against 38.9 ms for YOLO26n. Measure your complete pipeline, from capture to reject signal, on your own hardware before ruling either one out on speed.",
         "Classification is the right first model when three things hold:"
       ],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Classificação de imagens versus detecção de objetos",
       "summary_pt": "Um classificador retorna um rótulo OK/NG por imagem; um detector encaixota os defeitos que encontra. Como escolher para inspeção, dividir dados OK/NG e lidar com manchas. Uma estação de inspeção tem uma função: decidir se uma peça é aprovada. Então, o modelo por trás disso deveria ser um classificador que rotula cada imagem como OK ou NG (não boa), ou um detector de objetos que desenha uma caixa ao redor de cada defeito encontrado? Escolha pela saída que a linha precisa. Use a classificação de imagens quando um veredicto de aprovação/reprovação para toda a imagem for suficiente. Use a detecção de objetos quando",
       "full_paragraphs_pt": [
@@ -1734,7 +1703,7 @@
       "date": "Trending",
       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "elementalsouls/Claude-BugHunter (+1.422 ⭐ hoje)",
       "summary_pt": "Um pacote de habilidades do Claude Code para caça a bugs e trabalho externo em equipe vermelha - 85 habilidades, 16 comandos de barra, 681 padrões de relatórios divulgados selecionados em 24 classes principais de vulnerabilidade, além de identidade corporativa + matrizes de ataque à infraestrutura.",
       "full_paragraphs_pt": []
@@ -1747,7 +1716,7 @@
       "date": "Trending",
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "HKUDS/CLI-Qualquer coisa (+585 ⭐ hoje)",
       "summary_pt": "\"CLI-Anything: Tornando TODOS os agentes de software nativos\" - CLI-Hub: https://clianything.cc/",
       "full_paragraphs_pt": []
@@ -1760,7 +1729,7 @@
       "date": "Trending",
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "jingyaogong/minimind (+513 ⭐ hoje)",
       "summary_pt": "🧠 Treine seu modelo grande de 64 milhões do zero em duas horas. Treine seu próprio LLM 64M do zero em 2 horas.",
       "full_paragraphs_pt": []
@@ -1773,7 +1742,7 @@
       "date": "Trending",
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "mvanhorn/last30days-skill (+689 ⭐ hoje)",
       "summary_pt": "O mecanismo de pesquisa social agente nº 1. Habilidade de agente de IA que pesquisa qualquer tópico no Reddit, X, YouTube, TikTok, HN, Polymarket e mais de 15 fontes.",
       "full_paragraphs_pt": []
@@ -1786,7 +1755,7 @@
       "date": "Trending",
       "summary": "The open-source agent for CI/CD reliability.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "Tracer-Cloud/opensre (+365 ⭐ hoje)",
       "summary_pt": "O agente de código aberto para confiabilidade de CI/CD.",
       "full_paragraphs_pt": []
@@ -1799,7 +1768,7 @@
       "date": "Trending",
       "summary": "Cursor plugin specification and official plugins",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "cursor/plugins (+290 ⭐ hoje)",
       "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
       "full_paragraphs_pt": []
@@ -1812,7 +1781,7 @@
       "date": "Trending",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "firecrawl/firecrawl (+966 ⭐ hoje)",
       "summary_pt": "Firecrawl é a infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Ele conecta seus agentes à web e a Alexandria, nossa biblioteca de todo o resto.",
       "full_paragraphs_pt": []
@@ -1825,7 +1794,7 @@
       "date": "Trending",
       "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "google-labs-code/stitch-skills (+490 ⭐ hoje)",
       "summary_pt": "Uma biblioteca de habilidades de agente projetada para funcionar com o servidor Stitch MCP. Cada habilidade segue o padrão aberto Agent Skills, para compatibilidade com agentes de codificação como Antigravity, Gemini CLI, Claude Code, Cursor.",
       "full_paragraphs_pt": []
@@ -1838,10 +1807,41 @@
       "date": "Trending",
       "summary": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "full_paragraphs": [],
-      "published_ts": 1796315607,
+      "published_ts": 1796317363,
       "title_pt": "toeverything/AFFiNE (+446 ⭐ hoje)",
       "summary_pt": "Pode haver mais do que Notion e Miro. AFFiNE (pronuncia-se [ə'fain]) é uma base de conhecimento de última geração que reúne planejamento, classificação e criação. Privacidade em primeiro lugar, código aberto, personalizável e pronto para uso.",
       "full_paragraphs_pt": []
+    },
+    {
+      "source": "Google AI / DeepMind",
+      "section": "labs",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "date": "Thu, 03 Dec 2026 17:00:00",
+      "published_ts": 1796317200,
+      "summary": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI ",
+      "full_paragraphs": [
+        "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
+        "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.",
+        "Here’s a look back at some of our AI announcements from November.",
+        "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome.",
+        "Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon.",
+        "Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon.",
+        "Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost.",
+        "Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further."
+      ],
+      "title_pt": "As últimas notícias sobre IA que anunciamos em novembro de 2026",
+      "summary_pt": "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen. Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, estamos fazendo um resumo regular da IA ​​mais recente do Google",
+      "full_paragraphs_pt": [
+        "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen.",
+        "Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, fazemos um resumo regular das notícias mais recentes sobre IA do Google.",
+        "Aqui está uma retrospectiva de alguns de nossos anúncios de IA de novembro.",
+        "O título deste mês pertence à nossa série Gemini 4 em expansão, com a introdução do Gemini 4 Neon, Carbon e Hydrogen. Projetados para equilibrar execução rápida com raciocínio profundo, esses modelos abordam tudo, desde codificação complexa e fluxos de trabalho de segurança autônomos até a conclusão rápida de tarefas diárias. Também adicionamos novas fronteiras criativas e espaciais com geração de mundo em tempo real no Genie 4 e criação estendida de vídeo no Gemini Omni 1.2 Flash. Em todo o nosso ecossistema de consumo, a Gemini está simplificando as rotinas diárias, proporcionando respostas mais ricas na Pesquisa, tarefas virtuais no Google Workspace e conveniência do viva-voz no Pixel 10, no Apple CarPlay e em nossos novos óculos inteligentes. Para finalizar, marcamos avanços críticos na ciência e na infraestrutura, expandimos nossa linha de TPU de oitava geração e mostramos como estamos acelerando a pesquisa de doenças com o AlphaGenome.",
+        "Coloque o Gemini 4 Carbon para trabalhar em seus projetos mais difíceis. Gemini 4 Carbon — nosso modelo mais poderoso que ajuda em seus projetos mais difíceis de longo prazo e em pesquisas profundas — agora está disponível para desenvolvedores, empresas, cientistas e consumidores. Os desenvolvedores podem começar a construir com o Carbon no Google AI Studio e no Android Studio, juntamente com uma nova visualização do /swarm no Google Antigravity para coordenar uma equipe de agentes colaborativos a partir de um único prompt. Se você está procurando inspiração, descubra o que cinco construtores já estão criando com o Gemini 4 Carbon.",
+        "Traga inteligência de ponta para o trabalho diário com Gemini 4 Hydrogen. Projetado para velocidade e eficiência na codificação diária e fluxos de trabalho de agente, o Gemini 4 Hydrogen oferece saltos significativos em velocidade e inteligência, superando outros modelos de sua classe em muitos fluxos de trabalho de desenvolvedores e empresariais. Para os softwares de remessa, o Gemini 4 Hydrogen acelera a codificação diária, a depuração e a prototipagem web ao vivo em quatro níveis de pensamento configuráveis ​​– executando sozinho ou ao lado de modelos de fronteira como o Carbon.",
+        "Gere vídeos de IA mais longos e consistentes com Gemini Omni 1.2 Flash. Agora disponível para todos na API Gemini e Gemini para Google Workspace, o Gemini Omni 1.2 Flash apresenta criação de vídeo nativa de 15 segundos, consistência visual mais forte e edição de conversação em várias voltas, tudo a um custo 30% menor. Você também não precisa ser um desenvolvedor para experimentar: qualquer pessoa com uma conta do Google ou assinatura do Workspace pode gerar até três vídeos Omni 1.2 Flash de 15 segundos por mês no Google Vids sem nenhum custo.",
+        "Navegue por questões diferenciadas e de várias etapas com facilidade com Gemini 4 Hydrogen in Search. Em nossa maior atualização de modelo para a Pesquisa Google, o Gemini 4 Hydrogen está disponível globalmente. Ao compreender mais profundamente sua intenção (erros de digitação difíceis de entender e tudo mais) e melhorar a distribuição das consultas, a Pesquisa agora oferece respostas mais ricas e ainda mais visuais, completas com gráficos e tabelas úteis e uma gama mais ampla de links diretos para explorar mais."
+      ]
     },
     {
       "source": "NVIDIA Developer (Jetson/Omniverse)",
@@ -1923,37 +1923,6 @@
       ]
     },
     {
-      "source": "OpenAI News",
-      "section": "labs",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "Thu, 03 Dec 2026 14:00:00",
-      "published_ts": 1796306400,
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-      "full_paragraphs": [
-        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-        "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
-        "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",
-        "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
-        "As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.",
-        "Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.",
-        "Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule."
-      ],
-      "title_pt": "Intuit e OpenAI criam NightFalcon para proteger fluxos de trabalho complexos",
-      "summary_pt": "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção. das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-      "full_paragraphs_pt": [
-        "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção.",
-        "das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-        "À medida que a IA acelera a produção de código, pode ficar mais difícil ficar atento às vulnerabilidades em sistemas e fluxos de trabalho. A Intuit e a OpenAI colaboraram para enfrentar um desafio compartilhado por muitas empresas: encontrar falhas de segurança em fluxos de trabalho de negócios complexos que abrangem serviços e repositórios.",
-        "Juntos, eles construíram o NightFalcon, um sistema de revisão de segurança alimentado por IA que usa uma combinação de modelos OpenAI disponíveis através do Daybreak Red e Daybreak Blue. Ele analisa como as regras e permissões de negócios se comportam em serviços e repositórios, conectando vulnerabilidades potenciais aos fluxos de trabalho que elas afetam para que os engenheiros possam validá-las e corrigi-las. O resultado é uma revisão que conecta problemas entre serviços ao seu impacto nos negócios, dando aos engenheiros o contexto, as evidências e as etapas de reprodução necessárias para compreender o problema e trabalhar em uma solução.",
-        "No seu próprio uso do NightFalcon, a Intuit relata que 87% das descobertas do sistema foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
-        "À medida que a IA permite que as equipes escrevam e alterem códigos mais rapidamente, as equipes de segurança têm mais códigos para acompanhar. Cada alteração pode afetar quem pode acessar os dados ou onde as regras de negócios são aplicadas. Um recurso pode passar nos testes funcionais e ainda assim deixar uma lacuna de segurança.",
-        "Considere um fluxo de trabalho de reembolso em que um serviço registra as solicitações, outro as aprova e um terceiro envia os pagamentos. Se o sistema não verificar quem tem permissão para editar uma solicitação, um usuário poderá alterar o valor aprovado de outra pessoa de US$ 50 para US$ 500. Se essa alteração não desencadear uma nova aprovação, o serviço de pagamento poderá ver o pedido como aprovado e pagar o valor mais elevado.",
-        "Além de falhas de aprovação como esta, NightFalcon procura lacunas de autorização, permissões excessivas e falta de autenticação. Ele examina como essas deficiências afetam todo o fluxo de trabalho do negócio, incluindo quem pode tomar uma ação e qual serviço deve aplicar cada regra."
-      ]
-    },
-    {
       "source": "MIT Technology Review AI",
       "section": "newsletters",
       "title": "Rethinking governance for AI at scale",
@@ -2009,6 +1978,37 @@
         "Do ponto de vista do design do fluxo de trabalho, decidir quanta autoridade conceder a um sistema requer uma pergunta mais direta: Ter um ser humano no circuito melhora o resultado?",
         "Às vezes a resposta é sim, como quando uma decisão requer um julgamento claramente humano. Planejar a licença parental de um funcionário e pesar quais responsabilidades devem ser redistribuídas e para quem; a maioria dos gestores deseja que essa decisão permaneça em seu poder, mesmo que a IA ajude no processo de tomada de decisão.",
         "Outras vezes, exigir a aprovação humana pode ser uma receita para erros ou atrasos. Um exemplo é revogar as permissões temporárias de software dos funcionários no momento em que expiram, uma tarefa que um administrador de TI sobrecarregado pode realizar na próxima semana (dois dias atrasado para evitar que um ex-contratado insatisfeito envie para si mesmo por e-mail arquivos confidenciais da empresa)."
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "Thu, 03 Dec 2026 14:00:00",
+      "published_ts": 1796306400,
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+      "full_paragraphs": [
+        "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+        "As AI accelerates code production, it can become harder to stay on top of vulnerabilities across systems and workflows. Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
+        "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",
+        "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+        "As AI enables teams to write and change code more quickly, security teams have more code to keep up with. Each change can affect who can access data or where business rules are enforced. A feature can pass its functional tests and still leave a security gap.",
+        "Consider a reimbursement workflow in which one service records requests, another approves them and a third sends payments. If the system doesn’t check who is allowed to edit a request, one user could change another person’s approved amount from $50 to $500. If that change doesn’t trigger a new approval, the payment service could see the request as approved and pay the higher amount.",
+        "Beyond approval failures like this one, NightFalcon looks for authorization gaps, excessive permissions, and missing authentication. It examines how these weaknesses affect the full business workflow, including who can take an action and which service should enforce each rule."
+      ],
+      "title_pt": "Intuit e OpenAI criam NightFalcon para proteger fluxos de trabalho complexos",
+      "summary_pt": "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção. das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+      "full_paragraphs_pt": [
+        "NightFalcon combina o contexto de negócios da Intuit com os recursos cibernéticos da OpenAI para automatizar investigações e orientar a correção.",
+        "das descobertas do NightFalcon foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+        "À medida que a IA acelera a produção de código, pode ficar mais difícil ficar atento às vulnerabilidades em sistemas e fluxos de trabalho. A Intuit e a OpenAI colaboraram para enfrentar um desafio compartilhado por muitas empresas: encontrar falhas de segurança em fluxos de trabalho de negócios complexos que abrangem serviços e repositórios.",
+        "Juntos, eles construíram o NightFalcon, um sistema de revisão de segurança alimentado por IA que usa uma combinação de modelos OpenAI disponíveis através do Daybreak Red e Daybreak Blue. Ele analisa como as regras e permissões de negócios se comportam em serviços e repositórios, conectando vulnerabilidades potenciais aos fluxos de trabalho que elas afetam para que os engenheiros possam validá-las e corrigi-las. O resultado é uma revisão que conecta problemas entre serviços ao seu impacto nos negócios, dando aos engenheiros o contexto, as evidências e as etapas de reprodução necessárias para compreender o problema e trabalhar em uma solução.",
+        "No seu próprio uso do NightFalcon, a Intuit relata que 87% das descobertas do sistema foram vulnerabilidades confirmadas que foram corrigidas, com o restante avaliado como benigno.",
+        "À medida que a IA permite que as equipes escrevam e alterem códigos mais rapidamente, as equipes de segurança têm mais códigos para acompanhar. Cada alteração pode afetar quem pode acessar os dados ou onde as regras de negócios são aplicadas. Um recurso pode passar nos testes funcionais e ainda assim deixar uma lacuna de segurança.",
+        "Considere um fluxo de trabalho de reembolso em que um serviço registra as solicitações, outro as aprova e um terceiro envia os pagamentos. Se o sistema não verificar quem tem permissão para editar uma solicitação, um usuário poderá alterar o valor aprovado de outra pessoa de US$ 50 para US$ 500. Se essa alteração não desencadear uma nova aprovação, o serviço de pagamento poderá ver o pedido como aprovado e pagar o valor mais elevado.",
+        "Além de falhas de aprovação como esta, NightFalcon procura lacunas de autorização, permissões excessivas e falta de autenticação. Ele examina como essas deficiências afetam todo o fluxo de trabalho do negócio, incluindo quem pode tomar uma ação e qual serviço deve aplicar cada regra."
       ]
     },
     {
@@ -2435,19 +2435,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "LangChain's Sydney Runkle: The Next AI Agent Battle Is Over Your Attention, Not the Model - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZR01pTWZDTlljZGtkbTJKVVpDS242amVmRE1rX2l5Q1BrdW9FdUwwV05rdFVtY29xTDFNUk1PZVhzRXpjamdrVTJkNS1KYlVpRjBiU0NEcFVIcEE?oc=5",
-      "date": "Mon, 30 Nov 2026 16:08:00",
-      "published_ts": 1796054880,
-      "summary": "LangChain's Sydney Runkle: The Next AI Agent Battle Is Over Your Attention, Not the Model BigGo Finance",
-      "full_paragraphs": [],
-      "title_pt": "Sydney Runkle da LangChain: a próxima batalha do agente de IA acabou com sua atenção, não com o modelo - BigGo Finance",
-      "summary_pt": "Sydney Runkle da LangChain: a próxima batalha do agente de IA acabou com sua atenção, não com o modelo BigGo Finance",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
@@ -2552,6 +2539,19 @@
       "published_ts": 1794614400,
       "title_pt": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
       "summary_pt": "Discussão técnica em alta no Hacker News com 96 votos e 56 comentários de engenheiros e pesquisadores.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "AI agent startup LangChain hits $3B valuation - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5",
+      "date": "Fri, 13 Nov 2026 08:00:00",
+      "published_ts": 1794556800,
+      "summary": "AI agent startup LangChain hits $3B valuation TechCrunch",
+      "full_paragraphs": [],
+      "title_pt": "A startup do agente de IA LangChain atinge avaliação de US$ 3 bilhões – TechCrunch",
+      "summary_pt": "LangChain, startup de agente de IA, atinge avaliação de US$ 3 bilhões TechCrunch",
       "full_paragraphs_pt": []
     },
     {
