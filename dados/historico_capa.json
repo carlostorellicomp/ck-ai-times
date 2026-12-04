@@ -453,6 +453,14 @@
     "https://huggingface.co/Qwen/Qwen4-35B-A3B": "2026-12-04",
     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": "2026-12-04",
     "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhU0ZTYlJDRGxJekRuNy1FRkRqNm9QRjJUdEQ5MHNwSnJOcDVSZFFyN0ppSGFaR2VFRmFFdE92OFVXQQ?oc=5": "2026-12-04",
-    "https://www.anthropic.com/news/public-benefit-fund": "2026-12-04"
+    "https://www.anthropic.com/news/public-benefit-fund": "2026-12-04",
+    "https://github.com/andrewyng/openworker": "2026-12-04",
+    "https://github.com/ethanplusai/sellbird": "2026-12-04",
+    "https://github.com/vllm-project/vllm": "2026-12-04",
+    "https://github.com/Shubhamsaboo/awesome-llm-apps": "2026-12-04",
+    "https://github.com/airbytehq/airbyte": "2026-12-04",
+    "https://github.com/thesysdev/openui": "2026-12-04",
+    "https://github.com/Infisical/infisical": "2026-12-04",
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp": "2026-12-04"
   }
 }
