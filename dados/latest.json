@@ -1,32 +1,32 @@
 {
-  "generated_at": "05/12/2026 às 15:04 (BRT)",
-  "date": "2026-12-05",
+  "generated_at": "06/12/2026 às 00:14 (BRT)",
+  "date": "2026-12-06",
   "total_items": 94,
   "sources_status": {
-    "MIT Technology Review AI": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Ars Technica AI": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
     "The Rundown AI": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "Hacker News AI": "OK (5 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -810,6 +810,130 @@
   },
   "items": [
     {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "date": "2026-12-05T17:49:05-05:00",
+      "published_ts": 1796510945,
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.",
+        "According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediately, and Finnegan Shannon and LaJuné McMillian ended their interactive installations two weeks early.",
+        "Palatir, a government and military contractor that has reportedly worked with ICE for many years, is seen as standing in direct contrast to the mission of Pioneer Works and the artists in its community. The venue acknowledged this in a statement saying:",
+        "Last night, we had a private rental in our space for a company whose mission is misaligned with ours. We should not have accepted this booking. Rental income supports our programs, but it does not justify every client … We got this wrong, and we’re sorry. Pioneer Works remains committed to arts, science and free expression, and our commitments to these values and to our community haven’t changed. We will work tirelessly to earn back your trust.",
+        "Pioneer Works also said it will develop a “formal policy for evaluating and approving corporate rentals,” which it plans to share by January 15, 2027."
+      ],
+      "title_pt": "Espaço de arte do Brooklyn enfrenta reação negativa após sediar a festa de Natal de Palantir",
+      "summary_pt": "Pioneer Works, um local de artes sem fins lucrativos em Red Hook, Brooklyn, está enfrentando intensa reação e foi forçado a se desculpar após sediar a festa de Natal de Palantir. Dezenas de artistas, incluindo residentes como DJ Haram, manifestaram-se contra a Pioneer Works. E foi forçado a cancelar o festival de artes literárias Press Play, e um segurança […]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "A Pioneer Works pediu desculpas por hospedar Palantir ‘cuja missão está desalinhada com a nossa’.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Pioneer Works, um local de artes sem fins lucrativos em Red Hook, Brooklyn, está enfrentando intensa reação e foi forçado a pedir desculpas após organizar a festa de Natal de Palantir. Dezenas de artistas, incluindo residentes como DJ Haram, manifestaram-se contra a Pioneer Works. E foi forçado a cancelar o festival de artes literárias Press Play, e um segurança foi preso por agredir um repórter do Hell Gate que cobria protestos fora do evento.",
+        "Segundo relatos, a maioria dos funcionários só descobriu quem estava alugando o espaço quando a Palantir começou a preparar sua festa, o que levou à demissão de pelo menos um funcionário. Os artistas começaram a cancelar as apresentações quase imediatamente, e Finnegan Shannon e LaJuné McMillian encerraram suas instalações interativas duas semanas antes.",
+        "Palatir, um empreiteiro governamental e militar que supostamente trabalhou com o ICE durante muitos anos, é visto como estando em contraste direto com a missão da Pioneer Works e dos artistas da sua comunidade. O local reconheceu isso em um comunicado dizendo:",
+        "Ontem à noite, fizemos um aluguer privado do nosso espaço para uma empresa cuja missão está desalinhada com a nossa. Não deveríamos ter aceitado esta reserva. A receita de aluguel sustenta nossos programas, mas não justifica todos os clientes... Nós entendemos errado e lamentamos. A Pioneer Works continua comprometida com as artes, a ciência e a liberdade de expressão, e os nossos compromissos com estes valores e com a nossa comunidade não mudaram. Trabalharemos incansavelmente para reconquistar sua confiança.",
+        "A Pioneer Works também disse que desenvolverá uma “política formal para avaliar e aprovar aluguéis corporativos”, que planeja compartilhar até 15 de janeiro de 2027."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "Sat, 05 Dec 2026 20:22:40",
+      "published_ts": 1796502160,
+      "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies. Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography.",
+      "full_paragraphs": [
+        "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies.",
+        "Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography.",
+        "But despite the lack of immediate threat, it seemed that there were concerns about the long-term effectiveness of encryption, with the agencies saying it’s become “incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities.”",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then released a brief statement of their own, declaring that they “strongly support” the Trump administration’s guidance and saying they are working to “accelerate the transition” to post-quantum cryptography.",
+        "What, exactly, is vulnerable? Cloudflare CEO Matthew Prince fueled speculation when he posted on X that people should assume “anything that uses RSA or Elliptic Curve cryptography” could be affected. In a since-deleted post, Prince also responded to a question about whether RSA 2048 had been cracked by saying, “There are things worse than that.”",
+        "Next thing you know, we’ve got a widespread sell off of Bitcoin and other cryptocurrencies as traders worried that they might be newly vulnerable to AI cyberattacks.",
+        "The fallout has reignited debate about the dangers posed by the latest AI models, even as not everyone agreed about the magnitude of the threat. Although sociologist Zeynep Tufekci described this as a “fake” freakout based on “a maybe of a maybe of a maybe squared,” she still said the industry needs “accountability, standards, monitoring and liability.”",
+        "Anthropic and OpenAI apparently sought to address these concerns in their new statement. They said researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.” However, they said these weaknesses “are in the underlying mathematics and have always existed,” and that their discoveries “aren’t an immediate threat to the public.”"
+      ],
+      "title_pt": "OpenAI e Anthropic afirmam que novas vulnerabilidades de criptografia “não são uma ameaça imediata”",
+      "summary_pt": "OpenAI e Anthropic acabam de divulgar uma declaração conjunta discutindo pesquisas recentes sobre criptografia que aparentemente dispararam alarmes em agências de segurança federais. No início desta semana, a Agência de Segurança Nacional divulgou um comunicado com outras agências de segurança referenciando “avanços recentes na Superinteligência” (o termo preferido da administração Trump para inteligência artificial) que “não representam uma ameaça imediata e generalizada” à criptografia existente.",
+      "full_paragraphs_pt": [
+        "OpenAI e Anthropic acabam de divulgar uma declaração conjunta discutindo pesquisas recentes sobre criptografia que aparentemente dispararam alarmes em agências de segurança federais.",
+        "No início desta semana, a Agência de Segurança Nacional divulgou um comunicado com outras agências de segurança referenciando “avanços recentes na Superinteligência” (o termo preferido da administração Trump para inteligência artificial) que “não representam uma ameaça imediata e generalizada” à criptografia existente.",
+        "Mas, apesar da falta de ameaça imediata, parecia haver preocupações sobre a eficácia a longo prazo da encriptação, com as agências a dizerem que se tornou “incumbência da indústria e do governo trabalharem em conjunto para atualizar rapidamente a nossa infraestrutura digital e capacidades de segurança cibernética”.",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI e Oracle divulgaram então uma breve declaração própria, declarando que “apoiam fortemente” a orientação da administração Trump e dizendo que estão trabalhando para “acelerar a transição” para a criptografia pós-quântica.",
+        "O que exatamente é vulnerável? O CEO da Cloudflare, Matthew Prince, alimentou especulações quando postou no X que as pessoas deveriam presumir que “qualquer coisa que use criptografia RSA ou Elliptic Curve” poderia ser afetada. Em uma postagem excluída, Prince também respondeu a uma pergunta sobre se o RSA 2048 havia sido quebrado, dizendo: “Há coisas piores do que isso”.",
+        "A próxima coisa que você sabe é que temos uma venda generalizada de Bitcoin e outras criptomoedas, pois os comerciantes temem que possam ficar vulneráveis ​​a ataques cibernéticos de IA.",
+        "As consequências reacenderam o debate sobre os perigos representados pelos mais recentes modelos de IA, embora nem todos concordassem sobre a magnitude da ameaça. Embora a socióloga Zeynep Tufekci tenha descrito isso como um surto “falso” baseado em “um talvez de um talvez de um talvez ao quadrado”, ela ainda disse que a indústria precisa de “responsabilidade, padrões, monitoramento e responsabilidade”.",
+        "A Anthropic e a OpenAI aparentemente procuraram abordar essas preocupações em sua nova declaração. Eles disseram que os pesquisadores de ambas as empresas “encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet”. No entanto, eles disseram que estas fraquezas “estão na matemática subjacente e sempre existiram” e que as suas descobertas “não são uma ameaça imediata para o público”."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "date": "2026-12-05T14:52:40-05:00",
+      "published_ts": 1796500360,
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography.",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.",
+        "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+        "OpenAI and Anthropic note that the US is not the only country with AI research labs, and are taking the threat seriously enough that they’re speeding their own migration to post-quantum cryptography, “from several years out to the first half of 2027.” The companies also said they are further tightening security around their bleeding-edge models, will not share their discovery methods, and are tightening guardrails on their commercial models.",
+        "While both OpenAI and Anthropic insist that these fundamental flaws in our current cryptography systems do not pose an “immediate threat to the public,” the NSA pointed out that it is likely some bad actors are likely already collecting encrypted information that could be decrypted at a later date, exposing sensitive data.",
+        "Sign in to see your notifications or create an account to join the conversation."
+      ],
+      "title_pt": "OpenAI e Anthropic encontraram ‘pontos fracos’ na criptografia da Internet",
+      "summary_pt": "OpenAI e Anthropic divulgaram um comunicado conjunto dizendo que identificaram separadamente pontos fracos na criptografia subjacente à segurança da Internet. Essas falhas estão embutidas na matemática de nossos sistemas criptográficos atuais. As empresas afirmam que divulgaram imediatamente essas fraquezas ao governo dos EUA e reconheceram que eram as \"empresas de SI de fronteira\" referidas [...]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Duas das maiores empresas de IA apoiam o apelo do governo dos EUA para acelerar a adoção da criptografia pós-quântica.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "OpenAI e Anthropic divulgaram um comunicado conjunto dizendo que identificaram separadamente pontos fracos na criptografia subjacente à segurança da Internet. Essas falhas estão embutidas na matemática de nossos sistemas criptográficos atuais. As empresas afirmam que divulgaram imediatamente essas fraquezas ao governo dos EUA e reconheceram que eram as “empresas de SI de fronteira” mencionadas no anúncio da NSA de 2 de dezembro, recomendando a aceleração da transição para padrões de criptografia pós-quântica.",
+        "Nos últimos meses, ao testar modelos não lançados, pesquisadores da OpenAI e da Anthropic encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público.",
+        "OpenAI e Anthropic observam que os EUA não são o único país com laboratórios de pesquisa de IA e estão levando a ameaça a sério o suficiente para acelerar sua própria migração para a criptografia pós-quântica, “de vários anos até o primeiro semestre de 2027”. As empresas também disseram que estão reforçando ainda mais a segurança em torno de seus modelos de última geração, não compartilharão seus métodos de descoberta e estão reforçando as proteções em seus modelos comerciais.",
+        "Embora tanto a OpenAI como a Anthropic insistam que estas falhas fundamentais nos nossos actuais sistemas de criptografia não representam uma “ameaça imediata para o público”, a NSA apontou que é provável que alguns maus actores já estejam a recolher informações encriptadas que poderiam ser desencriptadas numa data posterior, expondo dados sensíveis.",
+        "Faça login para ver suas notificações ou crie uma conta para participar da conversa."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "Sat, 05 Dec 2026 18:51:03",
+      "published_ts": 1796496663,
+      "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform. Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”",
+      "full_paragraphs": [
+        "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.",
+        "Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”",
+        "This focus on music that’s been entirely generated by AI — as opposed to songs that may have AI-generated elements — echoes a distinction made by Tidal when it banned such tracks last month.",
+        "The announcement doesn’t say anything about cutting off ad revenue. Variety, which broke the news, noted that YouTube’s monetization policies declare that channels with ads should be “original and ‘authentic’,” but they don’t specifically prohibit AI.",
+        "In addition, YouTube said it’s introducing a tool that will allow artists to scan YouTube for songs that appear to use an AI-generated simulation of their voice and request removal. The company also said it will continue working to prioritize “high quality music made by humans” in its recommendations.",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight.",
+        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
+      ],
+      "title_pt": "O YouTube diz que está cortando faixas ‘totalmente IA’ dos pagamentos de assinaturas",
+      "summary_pt": "O YouTube disse na sexta-feira que está tomando várias medidas para proteger os músicos humanos do impacto da IA – embora não tenha conseguido remover da plataforma a música gerada pela IA. Em vez disso, o YouTube disse que excluirá qualquer música que seja “totalmente IA” quando pagar a receita de assinaturas aos artistas. A empresa disse: “Quando os fãs pagam por uma assinatura de música no YouTube, esse dinheiro deve beneficiar as pessoas que fazem a música”.",
+      "full_paragraphs_pt": [
+        "O YouTube disse na sexta-feira que está tomando várias medidas para proteger os músicos humanos do impacto da IA ​​– embora não tenha conseguido remover da plataforma a música gerada pela IA.",
+        "Em vez disso, o YouTube disse que excluirá qualquer música que seja “totalmente IA” quando pagar a receita de assinaturas aos artistas. A empresa disse: “Quando os fãs pagam por uma assinatura de música no YouTube, esse dinheiro deve beneficiar as pessoas que fazem a música”.",
+        "Este foco na música que foi inteiramente gerada pela IA – em oposição às músicas que podem ter elementos gerados pela IA – ecoa uma distinção feita pelo Tidal quando proibiu tais faixas no mês passado.",
+        "O anúncio não diz nada sobre o corte da receita publicitária. A Variety, que deu a notícia, observou que as políticas de monetização do YouTube declaram que os canais com anúncios devem ser “originais e ‘autênticos’”, mas não proíbem especificamente a IA.",
+        "Além disso, o YouTube disse que está introduzindo uma ferramenta que permitirá aos artistas procurar músicas no YouTube que pareçam usar uma simulação de voz gerada por IA e solicitar a remoção. A empresa também disse que continuará trabalhando para priorizar “música de alta qualidade feita por humanos” em suas recomendações.",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
+        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
+      ]
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "Jensen Huang does not recall",
@@ -870,6 +994,475 @@
         "Esta entrevista foi ligeiramente editada em termos de extensão e clareza.",
         "Ei, pessoal. Estou muito animado em receber no palco Oliver Cameron, CEO da Odyssey."
       ]
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,262 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,262 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Amazon-FMR/Ergo (text-generation)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,388 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Amazon-FMR/Ergo (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,388 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,852 curtidas e 7,423,061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.852 curtidas e 7.423.061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "baidu/Unlimited-SVG (image-text-to-text)",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,950 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,950 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,013 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,013 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,305 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,305 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "date": "Oficial",
+      "summary": "Today, we’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new wholly owned entity with a structure that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion for every 50% increase in the company’s value above a set baseline. As a public benefit corporation, most of our work in pursuit of our mission takes place inside the company: research relevant to AI",
+      "full_paragraphs": [
+        "Today, we’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new wholly owned entity with a structure that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion for every 50% increase in the company’s value above a set baseline.",
+        "As a public benefit corporation, most of our work in pursuit of our mission takes place inside the company: research relevant to AI safety and interpretability; applied biomedical research; discounts on Claude for nonprofits and scientific institutions. These activities have both a public benefit component and for-profit value, so we house them directly in the company.",
+        "The Anthropic Public Benefit Fund will have increased flexibility and scale, enabling us to pursue our mission in new ways: for example, we might explore large donations to traditional nonprofits or direct distributions to specific populations.",
+        "One example is labor market impacts. AI may generate enormous economic value, but it could also cause instability for many workers. Anthropic has already committed $200 million to studying and addressing this issue, but given the pace of AI progress, bolder approaches may be needed. The Fund will have the versatility to pursue them.",
+        "We’re establishing the Anthropic Public Benefit Fund as an LLC—rather than a 501(c)(3) or other format—to give adjustability between different forms of giving. None of the Anthropic equity held by the LLC will be used for lobbying or political giving, in the US or abroad.",
+        "Because of the way the Fund is structured, the more Anthropic grows, the larger the share of the company that can be dedicated expressly to the public good. It is common practice for tech companies to offer escalating compensation awards to their executives. We are instead directing that equity to the public benefit.",
+        "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
+        "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Investir no benefício público",
+      "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
+      "full_paragraphs_pt": [
+        "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida.",
+        "Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a segurança e interpretabilidade da IA; pesquisa biomédica aplicada; descontos em Claude para organizações sem fins lucrativos e instituições científicas. Estas atividades têm uma componente de benefício público e um valor lucrativo, pelo que as alojamos diretamente na empresa.",
+        "O Fundo Antrópico de Benefício Público terá maior flexibilidade e escala, permitindo-nos prosseguir a nossa missão de novas formas: por exemplo, poderemos explorar grandes doações para organizações sem fins lucrativos tradicionais ou distribuições diretas a populações específicas.",
+        "Um exemplo são os impactos no mercado de trabalho. A IA pode gerar um enorme valor económico, mas também pode causar instabilidade para muitos trabalhadores. A Anthropic já comprometeu 200 milhões de dólares para estudar e abordar esta questão, mas dado o ritmo do progresso da IA, poderão ser necessárias abordagens mais ousadas. O Fundo terá versatilidade para persegui-los.",
+        "Estamos estabelecendo o Fundo Antrópico de Benefício Público como uma LLC – em vez de um 501(c)(3) ou outro formato – para oferecer ajuste entre diferentes formas de doação. Nenhum patrimônio da Antrópico detido pela LLC será usado para lobby ou doações políticas, nos EUA ou no exterior.",
+        "Pela forma como o Fundo está estruturado, quanto mais a Antrópica cresce, maior é a parcela da empresa que pode ser dedicada expressamente ao bem público. É prática comum que as empresas de tecnologia ofereçam prêmios crescentes de remuneração aos seus executivos. Em vez disso, estamos direcionando essa equidade para o benefício público.",
+        "Isto se baseia em compromissos que nossos cofundadores e funcionários já assumiram. Quando a Anthropic foi fundada, nossos cofundadores se comprometeram a doar 80% de suas participações acionárias e, desde a fundação, também operamos um programa de equiparação de doações de ações que permite aos funcionários prometer ações equivalentes à Anthropic. Aproximadamente metade dos nossos funcionários participa deste programa. Quando combinado com o anúncio de hoje, cerca de 20% das ações da Anthropic serão dedicadas ao bem público, além de qualquer porcentagem adicional que possa ser adicionada se a empresa atingir marcos de avaliação específicos.",
+        "Nos próximos meses, compartilharemos mais sobre a estrutura e governança do Fundo Antrópico de Benefício Público, incluindo os marcos de avaliação que podem agregar à sua participação. Também informaremos sobre nosso progresso até o momento em relação à nossa missão em um próximo relatório de benefício público."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "date": "Oficial",
+      "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock. Anthropic intends to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” The number of shares of Class A common stock to be offered and the price range for the proposed offering have not yet been determined.",
+      "full_paragraphs": [
+        "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+        "Anthropic intends to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” The number of shares of Class A common stock to be offered and the price range for the proposed offering have not yet been determined.",
+        "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
+        "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
+      "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
+      "full_paragraphs_pt": [
+        "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A.",
+        "A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
+        "A oferta proposta será realizada somente por meio de prospecto. Cópias do prospecto preliminar, quando disponíveis, podem ser obtidas em: Goldman Sachs & Co. LLC, aos cuidados de: Prospectus Department, 200 West Street, New York, NY 10282, pelo telefone (866) 471-2526, ou por e-mail em prospectus-ny@ny.email.gs.com; ou Morgan Stanley & Co. LLC, Aos cuidados de: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
+        "Uma declaração de registro relativa a esses títulos foi protocolada na SEC, mas ainda não entrou em vigor. Estes títulos não poderão ser vendidos, nem poderão ser aceites ofertas de compra, antes da data de entrada em vigor da declaração de registo. O anúncio de hoje não constitui uma oferta de venda ou solicitação de oferta de compra desses valores mobiliários, nem deverá haver qualquer venda desses valores mobiliários em qualquer estado ou jurisdição em que tal oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer estado ou jurisdição."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "Oficial",
+      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and w",
+      "full_paragraphs": [
+        "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+        "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
+        "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+        "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+        "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
+      "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
+      "full_paragraphs_pt": [
+        "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público.",
+        "Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e quando, enfatizando ao mesmo tempo a necessidade de agir de forma responsável e rápida. O governo referiu-se a estas descobertas no seu anúncio de 2 de dezembro.",
+        "Apoiamos fortemente o apelo do governo para acelerar a mudança para a criptografia pós-quântica – os novos padrões baseiam-se em princípios matemáticos diferentes que não partilham as mesmas fraquezas. Essas fraquezas também não estão relacionadas aos artigos recentes da Anthropic sobre criptografia de rede.",
+        "A IA está avançando rapidamente e os laboratórios americanos não são os únicos laboratórios de pesquisa. Nós e todos os outros podemos enfrentar estes desafios seguindo as medidas estabelecidas pela NSA. A Anthropic e a OpenAI estão antecipando agressivamente a migração de nossos próprios sistemas de vários anos para o primeiro semestre de 2027, com sistemas críticos concluindo a migração mais cedo.",
+        "Testamos as capacidades criptográficas dos nossos modelos para saber o que eles podem fazer antes de lançá-los e porque encontrar pontos fracos antecipadamente dá aos defensores tempo para agir. Esta é a melhor prática em criptografia: os sistemas ganham confiança ao sobreviver a repetidas tentativas de quebrá-los. Como escreveu esta semana o criptógrafo Shafi Goldwasser, vencedor do Prémio Turing, abrandar a investigação legítima não impedirá que os adversários façam descobertas semelhantes. Restringimos o acesso a essas descobertas, reforçamos a segurança em torno de nossos modelos mais capazes e não estamos publicando nossos métodos ou cronogramas exatos de descoberta. Ambas as empresas também estão a aumentar as salvaguardas em torno dos nossos modelos comerciais e internos para evitar que ajudem a desenvolver novos ataques à criptografia amplamente utilizada."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "date": "Oficial",
+      "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+      "full_paragraphs": [
+        "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
+        "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
+      "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
+      "full_paragraphs_pt": [
+        "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle:",
+        "Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet."
+      ]
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 284 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 125 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Espaço: baidu/Unlimited-SVG",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: google/cellgemma",
+      "url": "https://huggingface.co/spaces/google/cellgemma",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 133 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Espaço: google/cellgemma",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: dlouapre/looped-transformers",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 169 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Espaço: dlouapre/transformadores em loop",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Ultralytics (YOLO / Visão Industrial)",
+      "section": "industria",
+      "title": "Vlm Vs Open Vocabulary Object Detection",
+      "url": "https://www.ultralytics.com/blog/vlm-vs-open-vocabulary-object-detection",
+      "date": "Recente",
+      "summary": "Can VLMs detect objects? Compare prompted detection with open-vocabulary detectors and trained Ultralytics YOLO models, and learn when each approach fits. Yes. A vision-language model with grounding can return a bounding box and class label for objects you describe. Ultralytics VLM is designed for this type of zero-shot detection. Ask it to find “person in a high-vis vest” on your own image and it returns boxes for matching objects without task-specific training. If you need visual prompts or continuous video, the ",
+      "full_paragraphs": [
+        "Can VLMs detect objects? Compare prompted detection with open-vocabulary detectors and trained Ultralytics YOLO models, and learn when each approach fits.",
+        "Yes. A vision-language model with grounding can return a bounding box and class label for objects you describe. Ultralytics VLM is designed for this type of zero-shot detection. Ask it to find “person in a high-vis vest” on your own image and it returns boxes for matching objects without task-specific training. If you need visual prompts or continuous video, the requirements can point you to a different type of detector.",
+        "Use the examples below to decide which detector to test and how to measure the trade-off between accuracy, request time and deployment.",
+        "A vision-language model reads text and images together. A grounding-capable VLM can locate a named object and return pixel coordinates. Ultralytics VLM is built to return detection boxes and class labels.",
+        "This is zero-shot detection: you use a pretrained model without fine-tuning it on labeled examples for your task. It is also open-vocabulary detection, because you choose the classes in words at run time instead of picking from a fixed list set at training time.",
+        "These are practical approaches, not mutually exclusive categories: a VLM can perform open-vocabulary detection too.",
+        "Text-prompted inference works without task-specific labels. Visual prompts use example boxes. You can review detections from either prompted approach and use them to train a closed-set detector.",
+        "In the December 2, 2026 Ultralytics VLM Leaderboard snapshot, VLM1 4B and 2B were the two most accurate hosted models, and both answered faster than every frontier VLM that scored higher. Some frontier VLMs scored higher on accuracy. The two VLM1 sizes give you a choice between faster requests and higher aggregate accuracy."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Detecção de objetos de vocabulário aberto Vlm vs.",
+      "summary_pt": "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada. Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, o",
+      "full_paragraphs_pt": [
+        "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada.",
+        "Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, os requisitos podem indicar um tipo diferente de detector.",
+        "Use os exemplos abaixo para decidir qual detector testar e como medir a compensação entre precisão, tempo de solicitação e implantação.",
+        "Um modelo de linguagem de visão lê texto e imagens juntos. Um VLM com capacidade de aterramento pode localizar um objeto nomeado e retornar coordenadas de pixel. O Ultralytics VLM foi desenvolvido para retornar caixas de detecção e rótulos de classe.",
+        "Esta é a detecção zero-shot: você usa um modelo pré-treinado sem ajustá-lo em exemplos rotulados para sua tarefa. Também é detecção de vocabulário aberto, porque você escolhe as classes de palavras em tempo de execução, em vez de escolher em uma lista fixa definida em tempo de treinamento.",
+        "Estas são abordagens práticas, não categorias mutuamente exclusivas: um VLM também pode realizar detecção de vocabulário aberto.",
+        "A inferência orientada por texto funciona sem rótulos específicos de tarefas. Os prompts visuais usam caixas de exemplo. Você pode revisar as detecções de qualquer abordagem orientada e usá-las para treinar um detector de conjunto fechado.",
+        "No instantâneo do Ultralytics VLM Leaderboard de 2 de dezembro de 2026, VLM1 2B e 4B foram os dois com maior pontuação quando se trata de velocidade. Alguns VLMs de fronteira obtiveram pontuação mais alta em precisão. Os dois tamanhos de VLM1 oferecem a opção entre solicitações mais rápidas e maior precisão agregada."
+      ]
+    },
+    {
+      "source": "Ultralytics (YOLO / Visão Industrial)",
+      "section": "industria",
+      "title": "Object Detection Api Without Training",
+      "url": "https://www.ultralytics.com/blog/object-detection-api-without-training",
+      "date": "Recente",
+      "summary": "Send an image and a list of class names to the Ultralytics Platform API and get bounding boxes and labels back, with no custom model to train first. Use Ultralytics VLM through Ultralytics Platform’s POST /v1/predict endpoint to get bounding boxes and labels from an image and a list of class names. You need a Platform API key and one image per request. You can make your first request without a project, dataset, deployment or custom training.",
+      "full_paragraphs": [
+        "Send an image and a list of class names to the Ultralytics Platform API and get bounding boxes and labels back, with no custom model to train first.",
+        "Use Ultralytics VLM through Ultralytics Platform’s POST /v1/predict endpoint to get bounding boxes and labels from an image and a list of class names. You need a Platform API key and one image per request. You can make your first request without a project, dataset, deployment or custom training.",
+        "Use vlm-2b for the faster variant or vlm-4b for the higher-accuracy variant. On the December 2, 2026 Ultralytics VLM Leaderboard, the two scored 0.435 and 0.460 mAP 50, with median per-image requests of 0.31 s and 0.39 s. Test both if your classes are hard to distinguish. Both run on Ultralytics Platform without a third-party provider key.",
+        "For a browser-based example, start with the VLM1 2B model page. The Ultralytics VLM launch announcement shows how the same detections can become labels for Ultralytics YOLO training.",
+        "A class-prompted model detects the classes you name in text at request time, instead of a fixed list learned during training. This is zero-shot, open-vocabulary detection: write \"forklift\" or \"person in a high-vis vest\" and the model looks for each one. The VLM Leaderboard compares their accuracy and speed on UL37, using real-world detection datasets.",
+        "The endpoint is POST https://api.ultralytics.com/v1/predict. It takes a multipart form with four fields:",
+        "model, file and classes are required. Other fields, including conf, iou and imgsz, are rejected with 400.",
+        "curl -X POST \\ -H \"Authorization: Bearer $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict With Python and requests:"
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "API de detecção de objetos sem treinamento",
+      "summary_pt": "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro. Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
+      "full_paragraphs_pt": [
+        "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro.",
+        "Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
+        "Use vlm-2b para a variante mais rápida ou vlm-4b para a variante de maior precisão. No Ultralytics VLM Leaderboard de 2 de dezembro de 2026, os dois pontuaram 0,435 e 0,460 mAP 50, com solicitações medianas por imagem de 0,31 se 0,39 s. Teste ambos se suas classes forem difíceis de distinguir. Ambos são executados na plataforma Ultralytics sem uma chave de provedor de terceiros.",
+        "Para um exemplo baseado em navegador, comece com a página do modelo VLM1 2B. O anúncio de lançamento do Ultralytics VLM mostra como as mesmas detecções podem se tornar rótulos para o treinamento Ultralytics YOLO.",
+        "Um modelo orientado por classe detecta as classes que você nomeia em texto no momento da solicitação, em vez de uma lista fixa aprendida durante o treinamento. Esta é uma detecção de vocabulário aberto e de disparo zero: escreva “empilhadeira” ou “pessoa com colete de alta visibilidade” e o modelo procura cada um deles. O VLM Leaderboard compara sua precisão e velocidade no UL37, usando conjuntos de dados de detecção do mundo real.",
+        "O ponto final é POST https://api.ultralytics.com/v1/predict. É necessário um formulário multipartes com quatro campos:",
+        "modelo, arquivo e classes são necessários. Outros campos, incluindo conf, iou e imgsz, são rejeitados com 400.",
+        "curl -X POST \\ -H \"Autorização: Portador $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict Com Python e solicitações:"
+      ]
+    },
+    {
+      "source": "Ultralytics (YOLO / Visão Industrial)",
+      "section": "industria",
+      "title": "Zero Shot Object Detection Models",
+      "url": "https://www.ultralytics.com/blog/zero-shot-object-detection-models",
+      "date": "Recente",
+      "summary": "Compare Ultralytics VLM, Grounding DINO, OWLv2, and SAM by detection accuracy, prompt type, output and deployment requirements. Start with Ultralytics VLM if you need bounding boxes for objects you can name or describe and have no labeled examples. Ultralytics VLM supports both single-image and Batch Annotation for detection datasets on Ultralytics Platform and through the Inference API. Grounding DINO and mask-first models answer different deployment and output needs. Use the same test images to see which approach",
+      "full_paragraphs": [
+        "Compare Ultralytics VLM, Grounding DINO, OWLv2, and SAM by detection accuracy, prompt type, output and deployment requirements.",
+        "Start with Ultralytics VLM if you need bounding boxes for objects you can name or describe and have no labeled examples. Ultralytics VLM supports both single-image and Batch Annotation for detection datasets on Ultralytics Platform and through the Inference API. Grounding DINO and mask-first models answer different deployment and output needs. Use the same test images to see which approach fits.",
+        "Choose by the kind of prompt you have, the output you need, and where inference must run.",
+        "For current accuracy and latency results, consult the Ultralytics VLM Leaderboard.",
+        "Grounded detectors pair an image encoder with a text encoder, so a phrase such as \"red car\" points the detector at matching regions.",
+        "Consider these models when you want established open models with text prompts, then measure accuracy and latency in your intended deployment.",
+        "SAM 3 adds text prompts to the Segment Anything family: give it a short noun phrase and it returns matching instances as masks. SAM 3 and SAM 3.1 support text-prompted image segmentation in the Ultralytics Python package, and both run as hosted models in Platform.",
+        "Platform’s class-prompted detection workflow saves boxes. For masks from text prompts, use the SAM 3 Python segmentation workflow."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Modelos de detecção de objetos Zero Shot",
+      "summary_pt": "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação. Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem",
+      "full_paragraphs_pt": [
+        "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação.",
+        "Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem se adapta.",
+        "Escolha o tipo de prompt que você possui, a saída11 necessária e onde a inferência deve ser executada.",
+        "Para obter resultados atuais de precisão e latência, consulte o Ultralytics VLM Leaderboard.",
+        "Os detectores aterrados emparelham um codificador de imagem com um codificador de texto, de modo que uma frase como “carro vermelho” aponta o detector para regiões correspondentes.",
+        "Considere esses modelos quando quiser estabelecer modelos abertos com prompts de texto e, em seguida, meça a precisão e a latência na implantação pretendida.",
+        "O SAM 3 adiciona prompts de texto à família Segment Anything: forneça um sintagma nominal curto e ele retornará instâncias correspondentes como máscaras. SAM 3 e SAM 3.1 oferecem suporte à segmentação de imagens solicitadas por texto no pacote Ultralytics Python e ambos são executados como modelos hospedados no Platform.",
+        "O fluxo de trabalho de detecção solicitado por classe da plataforma economiza caixas. Para máscaras de prompts de texto, use o fluxo de trabalho de segmentação Python do SAM 3."
+      ]
+    },
+    {
+      "source": "Ultralytics (YOLO / Visão Industrial)",
+      "section": "industria",
+      "title": "Auto Label Images From Class Names",
+      "url": "https://www.ultralytics.com/blog/auto-label-images-from-class-names",
+      "date": "Recente",
+      "summary": "Auto-label images from class names with Ultralytics VLM. Test representative images, review and correct the boxes, and train an Ultralytics YOLO26 model. Upload representative images to Ultralytics Platform, name the objects you want to find, and let Ultralytics VLM draw your first set of boxes. With Ultralytics VLM1, you can test classes on individual images, scale to a dataset in Batch Annotation, and review the results before you train Ultralytics YOLO26. You can see the first detections without collecting label",
+      "full_paragraphs": [
+        "Auto-label images from class names with Ultralytics VLM. Test representative images, review and correct the boxes, and train an Ultralytics YOLO26 model.",
+        "Upload representative images to Ultralytics Platform, name the objects you want to find, and let Ultralytics VLM draw your first set of boxes. With Ultralytics VLM1, you can test classes on individual images, scale to a dataset in Batch Annotation, and review the results before you train Ultralytics YOLO26. You can see the first detections without collecting labeled training examples.",
+        "It covers object detection, where each label is a bounding box and a class. For background on why labeled data matters, see our data labeling glossary entry.",
+        "Before labeling thousands of images, check that the model sees your objects the way you do.",
+        "Class-prompted models return boxes without confidence scores, so review the results visually. If the model misses objects or draws loose boxes, try a clearer class name and compare both sizes on the same images. On the December 2, 2026 Ultralytics VLM Leaderboard, 2B took 0.31 s per image at the median and scored 0.435 mAP 50. The 4B variant took 0.39 s and scored 0.460. Use those results to choose what to test first.",
+        "Batch Annotation preserves existing labels. Where dataset versioning is supported, Platform saves a version before the run so you can restore it if needed.",
+        "The launch example uses “empty shelf space” as a class description. Test the wording on your own images before running a batch.",
+        "Auto-labels are a first draft. Review and validation help determine whether the corrected labels are suitable for training."
+      ],
+      "published_ts": 1796462045,
+      "title_pt": "Rotular automaticamente imagens de nomes de classes",
+      "summary_pt": "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26. Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar rótulo",
+      "full_paragraphs_pt": [
+        "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26.",
+        "Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar exemplos de treinamento rotulados.",
+        "Abrange a detecção de objetos, onde cada rótulo é uma caixa delimitadora e uma classe. Para saber por que os dados rotulados são importantes, consulte nossa entrada no glossário de rotulagem de dados.",
+        "Antes de rotular milhares de imagens, verifique se o modelo vê seus objetos da mesma forma que você.",
+        "Os modelos solicitados pela classe retornam caixas sem pontuações de confiança, portanto, revise os resultados visualmente. Se o modelo perder objetos ou desenhar caixas soltas, tente um nome de classe mais claro e compare os dois tamanhos nas mesmas imagens. No Ultralytics VLM Leaderboard de 2 de dezembro de 2026, 2B levou 0,31 s por imagem na mediana e marcou 0,435 mAP 50. A variante 4B levou 0,39 s e marcou 0,460. Use esses resultados para escolher o que testar primeiro.",
+        "A anotação de lote preserva os rótulos existentes. Onde o controle de versão do conjunto de dados é compatível, o Platform salva uma versão antes da execução para que você possa restaurá-la, se necessário.",
+        "O exemplo de lançamento usa “espaço de prateleira vazio” como descrição de classe. Teste o texto em suas próprias imagens antes de executar um lote.",
+        "As etiquetas automáticas são um primeiro rascunho. A revisão e a validação ajudam a determinar se os rótulos corrigidos são adequados para treinamento."
+      ]
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "jundot/omlx (+81 ⭐ hoje)",
+      "url": "https://github.com/jundot/omlx",
+      "date": "Trending",
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "jundot/omlx (+81 ⭐ hoje)",
+      "summary_pt": "Servidor de inferência LLM com lote contínuo e cache SSD para Apple Silicon — gerenciado na barra de menu do macOS",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "unslothai/unsloth (+181 ⭐ hoje)",
+      "url": "https://github.com/unslothai/unsloth",
+      "date": "Trending",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "unslothai/unsloth (+181 ⭐ hoje)",
+      "summary_pt": "UI local para executar e treinar LLMs e modelos de difusão. Suporta GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX e muito mais.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "Alishahryar1/free-claude-code (+397 ⭐ hoje)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "date": "Trending",
+      "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Alishahryar1/free-claude-code (+397 ⭐ hoje)",
+      "summary_pt": "Use Claude Code, Codex, Antigravity, VSCode, Pi e OpenCode (e 6 outros chicotes) gratuitamente (1,3B + tokens grátis) do seu terminal, aplicativo, IDE ou telefone, e agora do navegador com sessões de navegador nativas (multi-harness + multi-modelo) como OpenClaw (suportado por voz + compatível com ToS)",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "figma/mcp-server-guide (+14 ⭐ hoje)",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "date": "Trending",
+      "summary": "A guide on how to use the Figma MCP server",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "figma/mcp-server-guide (+14 ⭐ hoje)",
+      "summary_pt": "Um guia sobre como usar o servidor Figma MCP",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "andrewyng/openworker (+423 ⭐ hoje)",
+      "url": "https://github.com/andrewyng/openworker",
+      "date": "Trending",
+      "summary": "Repositório open-source em alta hoje no GitHub.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "andrewyng/openworker (+423 ⭐ hoje)",
+      "summary_pt": "Repositório open-source em alta hoje no GitHub.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "Infisical/infisical (+499 ⭐ hoje)",
+      "url": "https://github.com/Infisical/infisical",
+      "date": "Trending",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "Infisical/infisical (+499 ⭐ hoje)",
+      "summary_pt": "Infisical é a plataforma de código aberto para proteger segredos, certificados, acesso e agentes de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "cursor/plugins (+274 ⭐ hoje)",
+      "url": "https://github.com/cursor/plugins",
+      "date": "Trending",
+      "summary": "Cursor plugin specification and official plugins",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "cursor/plugins (+274 ⭐ hoje)",
+      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "thesysdev/openui (+964 ⭐ hoje)",
+      "url": "https://github.com/thesysdev/openui",
+      "date": "Trending",
+      "summary": "The Open Standard for Generative UI",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "thesysdev/openui (+964 ⭐ hoje)",
+      "summary_pt": "O padrão aberto para UI generativa",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "ChromeDevTools/chrome-devtools-mcp (+345 ⭐ hoje)",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "date": "Trending",
+      "summary": "Chrome DevTools for coding agents",
+      "full_paragraphs": [],
+      "published_ts": 1796462045,
+      "title_pt": "ChromeDevTools/chrome-devtools-mcp (+345 ⭐ hoje)",
+      "summary_pt": "Chrome DevTools para agentes de codificação",
+      "full_paragraphs_pt": []
     },
     {
       "source": "OpenAI News",
@@ -959,537 +1552,6 @@
       ]
     },
     {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Investing in the public benefit",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "date": "Oficial",
-      "summary": "Today, we’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new wholly owned entity with a structure that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion for every 50% increase in the company’s value above a set baseline. As a public benefit corporation, most of our work in pursuit of our mission takes place inside the company: research relevant to AI",
-      "full_paragraphs": [
-        "Today, we’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new wholly owned entity with a structure that increases the stake as the company grows. Subject to stockholder approval, 5% of Anthropic’s shares will be committed today, with an additional 2% added at the board’s discretion for every 50% increase in the company’s value above a set baseline.",
-        "As a public benefit corporation, most of our work in pursuit of our mission takes place inside the company: research relevant to AI safety and interpretability; applied biomedical research; discounts on Claude for nonprofits and scientific institutions. These activities have both a public benefit component and for-profit value, so we house them directly in the company.",
-        "The Anthropic Public Benefit Fund will have increased flexibility and scale, enabling us to pursue our mission in new ways: for example, we might explore large donations to traditional nonprofits or direct distributions to specific populations.",
-        "One example is labor market impacts. AI may generate enormous economic value, but it could also cause instability for many workers. Anthropic has already committed $200 million to studying and addressing this issue, but given the pace of AI progress, bolder approaches may be needed. The Fund will have the versatility to pursue them.",
-        "We’re establishing the Anthropic Public Benefit Fund as an LLC—rather than a 501(c)(3) or other format—to give adjustability between different forms of giving. None of the Anthropic equity held by the LLC will be used for lobbying or political giving, in the US or abroad.",
-        "Because of the way the Fund is structured, the more Anthropic grows, the larger the share of the company that can be dedicated expressly to the public good. It is common practice for tech companies to offer escalating compensation awards to their executives. We are instead directing that equity to the public benefit.",
-        "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
-        "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Investir no benefício público",
-      "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
-      "full_paragraphs_pt": [
-        "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida.",
-        "Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a segurança e interpretabilidade da IA; pesquisa biomédica aplicada; descontos em Claude para organizações sem fins lucrativos e instituições científicas. Estas atividades têm uma componente de benefício público e um valor lucrativo, pelo que as alojamos diretamente na empresa.",
-        "O Fundo Antrópico de Benefício Público terá maior flexibilidade e escala, permitindo-nos prosseguir a nossa missão de novas formas: por exemplo, poderemos explorar grandes doações para organizações sem fins lucrativos tradicionais ou distribuições diretas a populações específicas.",
-        "Um exemplo são os impactos no mercado de trabalho. A IA pode gerar um enorme valor económico, mas também pode causar instabilidade para muitos trabalhadores. A Anthropic já comprometeu 200 milhões de dólares para estudar e abordar esta questão, mas dado o ritmo do progresso da IA, poderão ser necessárias abordagens mais ousadas. O Fundo terá versatilidade para persegui-los.",
-        "Estamos estabelecendo o Fundo Antrópico de Benefício Público como uma LLC – em vez de um 501(c)(3) ou outro formato – para oferecer ajuste entre diferentes formas de doação. Nenhum patrimônio da Antrópico detido pela LLC será usado para lobby ou doações políticas, nos EUA ou no exterior.",
-        "Pela forma como o Fundo está estruturado, quanto mais a Antrópica cresce, maior é a parcela da empresa que pode ser dedicada expressamente ao bem público. É prática comum que as empresas de tecnologia ofereçam prêmios crescentes de remuneração aos seus executivos. Em vez disso, estamos direcionando essa equidade para o benefício público.",
-        "Isto se baseia em compromissos que nossos cofundadores e funcionários já assumiram. Quando a Anthropic foi fundada, nossos cofundadores se comprometeram a doar 80% de suas participações acionárias e, desde a fundação, também operamos um programa de equiparação de doações de ações que permite aos funcionários prometer ações equivalentes à Anthropic. Aproximadamente metade dos nossos funcionários participa deste programa. Quando combinado com o anúncio de hoje, cerca de 20% das ações da Anthropic serão dedicadas ao bem público, além de qualquer porcentagem adicional que possa ser adicionada se a empresa atingir marcos de avaliação específicos.",
-        "Nos próximos meses, compartilharemos mais sobre a estrutura e governança do Fundo Antrópico de Benefício Público, incluindo os marcos de avaliação que podem agregar à sua participação. Também informaremos sobre nosso progresso até o momento em relação à nossa missão em um próximo relatório de benefício público."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "date": "Oficial",
-      "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock. Anthropic intends to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” The number of shares of Class A common stock to be offered and the price range for the proposed offering have not yet been determined.",
-      "full_paragraphs": [
-        "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
-        "Anthropic intends to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.” The number of shares of Class A common stock to be offered and the price range for the proposed offering have not yet been determined.",
-        "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
-        "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
-      "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
-      "full_paragraphs_pt": [
-        "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A.",
-        "A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
-        "A oferta proposta será realizada somente por meio de prospecto. Cópias do prospecto preliminar, quando disponíveis, podem ser obtidas em: Goldman Sachs & Co. LLC, aos cuidados de: Prospectus Department, 200 West Street, New York, NY 10282, pelo telefone (866) 471-2526, ou por e-mail em prospectus-ny@ny.email.gs.com; ou Morgan Stanley & Co. LLC, Aos cuidados de: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
-        "Uma declaração de registro relativa a esses títulos foi protocolada na SEC, mas ainda não entrou em vigor. Estes títulos não poderão ser vendidos, nem poderão ser aceites ofertas de compra, antes da data de entrada em vigor da declaração de registo. O anúncio de hoje não constitui uma oferta de venda ou solicitação de oferta de compra desses valores mobiliários, nem deverá haver qualquer venda desses valores mobiliários em qualquer estado ou jurisdição em que tal oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer estado ou jurisdição."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "date": "Oficial",
-      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and w",
-      "full_paragraphs": [
-        "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
-        "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
-        "We strongly support the government’s call to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
-        "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
-        "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
-      "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
-      "full_paragraphs_pt": [
-        "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público.",
-        "Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e quando, enfatizando ao mesmo tempo a necessidade de agir de forma responsável e rápida. O governo referiu-se a estas descobertas no seu anúncio de 2 de dezembro.",
-        "Apoiamos fortemente o apelo do governo para acelerar a mudança para a criptografia pós-quântica – os novos padrões baseiam-se em princípios matemáticos diferentes que não partilham as mesmas fraquezas. Essas fraquezas também não estão relacionadas aos artigos recentes da Anthropic sobre criptografia de rede.",
-        "A IA está avançando rapidamente e os laboratórios americanos não são os únicos laboratórios de pesquisa. Nós e todos os outros podemos enfrentar estes desafios seguindo as medidas estabelecidas pela NSA. A Anthropic e a OpenAI estão antecipando agressivamente a migração de nossos próprios sistemas de vários anos para o primeiro semestre de 2027, com sistemas críticos concluindo a migração mais cedo.",
-        "Testamos as capacidades criptográficas dos nossos modelos para saber o que eles podem fazer antes de lançá-los e porque encontrar pontos fracos antecipadamente dá aos defensores tempo para agir. Esta é a melhor prática em criptografia: os sistemas ganham confiança ao sobreviver a repetidas tentativas de quebrá-los. Como escreveu esta semana o criptógrafo Shafi Goldwasser, vencedor do Prémio Turing, abrandar a investigação legítima não impedirá que os adversários façam descobertas semelhantes. Restringimos o acesso a essas descobertas, reforçamos a segurança em torno de nossos modelos mais capazes e não estamos publicando nossos métodos ou cronogramas exatos de descoberta. Ambas as empresas também estão a aumentar as salvaguardas em torno dos nossos modelos comerciais e internos para evitar que ajudem a desenvolver novos ataques à criptografia amplamente utilizada."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "date": "Oficial",
-      "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
-      "full_paragraphs": [
-        "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
-        "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
-      "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
-      "full_paragraphs_pt": [
-        "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle:",
-        "Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet."
-      ]
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,984 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,984 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Amazon-FMR/Ergo (text-generation)",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,327 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,327 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "baidu/Unlimited-SVG (image-text-to-text)",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,893 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,893 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,717 curtidas e 7,423,061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.717 curtidas e 7.423.061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,978 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,978 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,264 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,264 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 282 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 123 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Espaço: baidu/Unlimited-SVG",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: google/cellgemma",
-      "url": "https://huggingface.co/spaces/google/cellgemma",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 132 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Espaço: google/cellgemma",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: dlouapre/looped-transformers",
-      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 167 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Espaço: dlouapre/transformadores em loop",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Ultralytics (YOLO / Visão Industrial)",
-      "section": "industria",
-      "title": "Vlm Vs Open Vocabulary Object Detection",
-      "url": "https://www.ultralytics.com/blog/vlm-vs-open-vocabulary-object-detection",
-      "date": "Recente",
-      "summary": "Can VLMs detect objects? Compare prompted detection with open-vocabulary detectors and trained Ultralytics YOLO models, and learn when each approach fits. Yes. A vision-language model with grounding can return a bounding box and class label for objects you describe. Ultralytics VLM is designed for this type of zero-shot detection. Ask it to find “person in a high-vis vest” on your own image and it returns boxes for matching objects without task-specific training. If you need visual prompts or continuous video, the ",
-      "full_paragraphs": [
-        "Can VLMs detect objects? Compare prompted detection with open-vocabulary detectors and trained Ultralytics YOLO models, and learn when each approach fits.",
-        "Yes. A vision-language model with grounding can return a bounding box and class label for objects you describe. Ultralytics VLM is designed for this type of zero-shot detection. Ask it to find “person in a high-vis vest” on your own image and it returns boxes for matching objects without task-specific training. If you need visual prompts or continuous video, the requirements can point you to a different type of detector.",
-        "Use the examples below to decide which detector to test and how to measure the trade-off between accuracy, request time and deployment.",
-        "A vision-language model reads text and images together. A grounding-capable VLM can locate a named object and return pixel coordinates. Ultralytics VLM is built to return detection boxes and class labels.",
-        "This is zero-shot detection: you use a pretrained model without fine-tuning it on labeled examples for your task. It is also open-vocabulary detection, because you choose the classes in words at run time instead of picking from a fixed list set at training time.",
-        "These are practical approaches, not mutually exclusive categories: a VLM can perform open-vocabulary detection too.",
-        "Text-prompted inference works without task-specific labels. Visual prompts use example boxes. You can review detections from either prompted approach and use them to train a closed-set detector.",
-        "In the December 2, 2026 Ultralytics VLM Leaderboard snapshot, VLM1 2B and 4B were the two highest-scoring when it comes to speed. Some frontier VLMs scored higher on accuracy. The two VLM1 sizes give you a choice between faster requests and higher aggregate accuracy."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Detecção de objetos de vocabulário aberto Vlm vs.",
-      "summary_pt": "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada. Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, o",
-      "full_paragraphs_pt": [
-        "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada.",
-        "Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, os requisitos podem indicar um tipo diferente de detector.",
-        "Use os exemplos abaixo para decidir qual detector testar e como medir a compensação entre precisão, tempo de solicitação e implantação.",
-        "Um modelo de linguagem de visão lê texto e imagens juntos. Um VLM com capacidade de aterramento pode localizar um objeto nomeado e retornar coordenadas de pixel. O Ultralytics VLM foi desenvolvido para retornar caixas de detecção e rótulos de classe.",
-        "Esta é a detecção zero-shot: você usa um modelo pré-treinado sem ajustá-lo em exemplos rotulados para sua tarefa. Também é detecção de vocabulário aberto, porque você escolhe as classes de palavras em tempo de execução, em vez de escolher em uma lista fixa definida em tempo de treinamento.",
-        "Estas são abordagens práticas, não categorias mutuamente exclusivas: um VLM também pode realizar detecção de vocabulário aberto.",
-        "A inferência orientada por texto funciona sem rótulos específicos de tarefas. Os prompts visuais usam caixas de exemplo. Você pode revisar as detecções de qualquer abordagem orientada e usá-las para treinar um detector de conjunto fechado.",
-        "No instantâneo do Ultralytics VLM Leaderboard de 2 de dezembro de 2026, VLM1 2B e 4B foram os dois com maior pontuação quando se trata de velocidade. Alguns VLMs de fronteira obtiveram pontuação mais alta em precisão. Os dois tamanhos de VLM1 oferecem a opção entre solicitações mais rápidas e maior precisão agregada."
-      ]
-    },
-    {
-      "source": "Ultralytics (YOLO / Visão Industrial)",
-      "section": "industria",
-      "title": "Object Detection Api Without Training",
-      "url": "https://www.ultralytics.com/blog/object-detection-api-without-training",
-      "date": "Recente",
-      "summary": "Send an image and a list of class names to the Ultralytics Platform API and get bounding boxes and labels back, with no custom model to train first. Use Ultralytics VLM through Ultralytics Platform’s POST /v1/predict endpoint to get bounding boxes and labels from an image and a list of class names. You need a Platform API key and one image per request. You can make your first request without a project, dataset, deployment or custom training.",
-      "full_paragraphs": [
-        "Send an image and a list of class names to the Ultralytics Platform API and get bounding boxes and labels back, with no custom model to train first.",
-        "Use Ultralytics VLM through Ultralytics Platform’s POST /v1/predict endpoint to get bounding boxes and labels from an image and a list of class names. You need a Platform API key and one image per request. You can make your first request without a project, dataset, deployment or custom training.",
-        "Use vlm-2b for the faster variant or vlm-4b for the higher-accuracy variant. On the December 2, 2026 Ultralytics VLM Leaderboard, the two scored 0.435 and 0.460 mAP 50, with median per-image requests of 0.31 s and 0.39 s. Test both if your classes are hard to distinguish. Both run on Ultralytics Platform without a third-party provider key.",
-        "For a browser-based example, start with the VLM1 2B model page. The Ultralytics VLM launch announcement shows how the same detections can become labels for Ultralytics YOLO training.",
-        "A class-prompted model detects the classes you name in text at request time, instead of a fixed list learned during training. This is zero-shot, open-vocabulary detection: write \"forklift\" or \"person in a high-vis vest\" and the model looks for each one. The VLM Leaderboard compares their accuracy and speed on UL37, using real-world detection datasets.",
-        "The endpoint is POST https://api.ultralytics.com/v1/predict. It takes a multipart form with four fields:",
-        "model, file and classes are required. Other fields, including conf, iou and imgsz, are rejected with 400.",
-        "curl -X POST \\ -H \"Authorization: Bearer $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict With Python and requests:"
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "API de detecção de objetos sem treinamento",
-      "summary_pt": "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro. Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
-      "full_paragraphs_pt": [
-        "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro.",
-        "Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
-        "Use vlm-2b para a variante mais rápida ou vlm-4b para a variante de maior precisão. No Ultralytics VLM Leaderboard de 2 de dezembro de 2026, os dois pontuaram 0,435 e 0,460 mAP 50, com solicitações medianas por imagem de 0,31 se 0,39 s. Teste ambos se suas classes forem difíceis de distinguir. Ambos são executados na plataforma Ultralytics sem uma chave de provedor de terceiros.",
-        "Para um exemplo baseado em navegador, comece com a página do modelo VLM1 2B. O anúncio de lançamento do Ultralytics VLM mostra como as mesmas detecções podem se tornar rótulos para o treinamento Ultralytics YOLO.",
-        "Um modelo orientado por classe detecta as classes que você nomeia em texto no momento da solicitação, em vez de uma lista fixa aprendida durante o treinamento. Esta é uma detecção de vocabulário aberto e de disparo zero: escreva “empilhadeira” ou “pessoa com colete de alta visibilidade” e o modelo procura cada um deles. O VLM Leaderboard compara sua precisão e velocidade no UL37, usando conjuntos de dados de detecção do mundo real.",
-        "O ponto final é POST https://api.ultralytics.com/v1/predict. É necessário um formulário multipartes com quatro campos:",
-        "modelo, arquivo e classes são necessários. Outros campos, incluindo conf, iou e imgsz, são rejeitados com 400.",
-        "curl -X POST \\ -H \"Autorização: Portador $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict Com Python e solicitações:"
-      ]
-    },
-    {
-      "source": "Ultralytics (YOLO / Visão Industrial)",
-      "section": "industria",
-      "title": "Zero Shot Object Detection Models",
-      "url": "https://www.ultralytics.com/blog/zero-shot-object-detection-models",
-      "date": "Recente",
-      "summary": "Compare Ultralytics VLM, Grounding DINO, OWLv2, and SAM by detection accuracy, prompt type, output and deployment requirements. Start with Ultralytics VLM if you need bounding boxes for objects you can name or describe and have no labeled examples. Ultralytics VLM supports both single-image and Batch Annotation for detection datasets on Ultralytics Platform and through the Inference API. Grounding DINO and mask-first models answer different deployment and output needs. Use the same test images to see which approach",
-      "full_paragraphs": [
-        "Compare Ultralytics VLM, Grounding DINO, OWLv2, and SAM by detection accuracy, prompt type, output and deployment requirements.",
-        "Start with Ultralytics VLM if you need bounding boxes for objects you can name or describe and have no labeled examples. Ultralytics VLM supports both single-image and Batch Annotation for detection datasets on Ultralytics Platform and through the Inference API. Grounding DINO and mask-first models answer different deployment and output needs. Use the same test images to see which approach fits.",
-        "Choose by the kind of prompt you have, the output11 you need, and where inference must run.",
-        "For current accuracy and latency results, consult the Ultralytics VLM Leaderboard.",
-        "Grounded detectors pair an image encoder with a text encoder, so a phrase such as \"red car\" points the detector at matching regions.",
-        "Consider these models when you want established open models with text prompts, then measure accuracy and latency in your intended deployment.",
-        "SAM 3 adds text prompts to the Segment Anything family: give it a short noun phrase and it returns matching instances as masks. SAM 3 and SAM 3.1 support text-prompted image segmentation in the Ultralytics Python package, and both run as hosted models in Platform.",
-        "Platform’s class-prompted detection workflow saves boxes. For masks from text prompts, use the SAM 3 Python segmentation workflow."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Modelos de detecção de objetos Zero Shot",
-      "summary_pt": "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação. Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem",
-      "full_paragraphs_pt": [
-        "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação.",
-        "Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem se adapta.",
-        "Escolha o tipo de prompt que você possui, a saída11 necessária e onde a inferência deve ser executada.",
-        "Para obter resultados atuais de precisão e latência, consulte o Ultralytics VLM Leaderboard.",
-        "Os detectores aterrados emparelham um codificador de imagem com um codificador de texto, de modo que uma frase como “carro vermelho” aponta o detector para regiões correspondentes.",
-        "Considere esses modelos quando quiser estabelecer modelos abertos com prompts de texto e, em seguida, meça a precisão e a latência na implantação pretendida.",
-        "O SAM 3 adiciona prompts de texto à família Segment Anything: forneça um sintagma nominal curto e ele retornará instâncias correspondentes como máscaras. SAM 3 e SAM 3.1 oferecem suporte à segmentação de imagens solicitadas por texto no pacote Ultralytics Python e ambos são executados como modelos hospedados no Platform.",
-        "O fluxo de trabalho de detecção solicitado por classe da plataforma economiza caixas. Para máscaras de prompts de texto, use o fluxo de trabalho de segmentação Python do SAM 3."
-      ]
-    },
-    {
-      "source": "Ultralytics (YOLO / Visão Industrial)",
-      "section": "industria",
-      "title": "Auto Label Images From Class Names",
-      "url": "https://www.ultralytics.com/blog/auto-label-images-from-class-names",
-      "date": "Recente",
-      "summary": "Auto-label images from class names with Ultralytics VLM. Test representative images, review and correct the boxes, and train an Ultralytics YOLO26 model. Upload representative images to Ultralytics Platform, name the objects you want to find, and let Ultralytics VLM draw your first set of boxes. With Ultralytics VLM1, you can test classes on individual images, scale to a dataset in Batch Annotation, and review the results before you train Ultralytics YOLO26. You can see the first detections without collecting label",
-      "full_paragraphs": [
-        "Auto-label images from class names with Ultralytics VLM. Test representative images, review and correct the boxes, and train an Ultralytics YOLO26 model.",
-        "Upload representative images to Ultralytics Platform, name the objects you want to find, and let Ultralytics VLM draw your first set of boxes. With Ultralytics VLM1, you can test classes on individual images, scale to a dataset in Batch Annotation, and review the results before you train Ultralytics YOLO26. You can see the first detections without collecting labeled training examples.",
-        "It covers object detection, where each label is a bounding box and a class. For background on why labeled data matters, see our data labeling glossary entry.",
-        "Before labeling thousands of images, check that the model sees your objects the way you do.",
-        "Class-prompted models return boxes without confidence scores, so review the results visually. If the model misses objects or draws loose boxes, try a clearer class name and compare both sizes on the same images. On the December 2, 2026 Ultralytics VLM Leaderboard, 2B took 0.31 s per image at the median and scored 0.435 mAP 50. The 4B variant took 0.39 s and scored 0.460. Use those results to choose what to test first.",
-        "Batch Annotation preserves existing labels. Where dataset versioning is supported, Platform saves a version before the run so you can restore it if needed.",
-        "The launch example uses “empty shelf space” as a class description. Test the wording on your own images before running a batch.",
-        "Auto-labels are a first draft. Review and validation help determine whether the corrected labels are suitable for training."
-      ],
-      "published_ts": 1796429064,
-      "title_pt": "Rotular automaticamente imagens de nomes de classes",
-      "summary_pt": "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26. Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar rótulo",
-      "full_paragraphs_pt": [
-        "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26.",
-        "Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar exemplos de treinamento rotulados.",
-        "Abrange a detecção de objetos, onde cada rótulo é uma caixa delimitadora e uma classe. Para saber por que os dados rotulados são importantes, consulte nossa entrada no glossário de rotulagem de dados.",
-        "Antes de rotular milhares de imagens, verifique se o modelo vê seus objetos da mesma forma que você.",
-        "Os modelos solicitados pela classe retornam caixas sem pontuações de confiança, portanto, revise os resultados visualmente. Se o modelo perder objetos ou desenhar caixas soltas, tente um nome de classe mais claro e compare os dois tamanhos nas mesmas imagens. No Ultralytics VLM Leaderboard de 2 de dezembro de 2026, 2B levou 0,31 s por imagem na mediana e marcou 0,435 mAP 50. A variante 4B levou 0,39 s e marcou 0,460. Use esses resultados para escolher o que testar primeiro.",
-        "A anotação de lote preserva os rótulos existentes. Onde o controle de versão do conjunto de dados é compatível, o Platform salva uma versão antes da execução para que você possa restaurá-la, se necessário.",
-        "O exemplo de lançamento usa “espaço de prateleira vazio” como descrição de classe. Teste o texto em suas próprias imagens antes de executar um lote.",
-        "As etiquetas automáticas são um primeiro rascunho. A revisão e a validação ajudam a determinar se os rótulos corrigidos são adequados para treinamento."
-      ]
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "Infisical/infisical (+513 ⭐ hoje)",
-      "url": "https://github.com/Infisical/infisical",
-      "date": "Trending",
-      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Infisical/infisical (+513 ⭐ hoje)",
-      "summary_pt": "Infisical é a plataforma de código aberto para proteger segredos, certificados, acesso e agentes de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "cursor/plugins (+276 ⭐ hoje)",
-      "url": "https://github.com/cursor/plugins",
-      "date": "Trending",
-      "summary": "Cursor plugin specification and official plugins",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "cursor/plugins (+276 ⭐ hoje)",
-      "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "thesysdev/openui (+969 ⭐ hoje)",
-      "url": "https://github.com/thesysdev/openui",
-      "date": "Trending",
-      "summary": "The Open Standard for Generative UI",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "thesysdev/openui (+969 ⭐ hoje)",
-      "summary_pt": "O padrão aberto para UI generativa",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "ChromeDevTools/chrome-devtools-mcp (+346 ⭐ hoje)",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "date": "Trending",
-      "summary": "Chrome DevTools for coding agents",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "ChromeDevTools/chrome-devtools-mcp (+346 ⭐ hoje)",
-      "summary_pt": "Chrome DevTools para agentes de codificação",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "jundot/omlx (+75 ⭐ hoje)",
-      "url": "https://github.com/jundot/omlx",
-      "date": "Trending",
-      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "jundot/omlx (+75 ⭐ hoje)",
-      "summary_pt": "Servidor de inferência LLM com lote contínuo e cache SSD para Apple Silicon — gerenciado na barra de menu do macOS",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "unslothai/unsloth (+175 ⭐ hoje)",
-      "url": "https://github.com/unslothai/unsloth",
-      "date": "Trending",
-      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "unslothai/unsloth (+175 ⭐ hoje)",
-      "summary_pt": "UI local para executar e treinar LLMs e modelos de difusão. Suporta GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX e muito mais.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "Alishahryar1/free-claude-code (+388 ⭐ hoje)",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "date": "Trending",
-      "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "Alishahryar1/free-claude-code (+388 ⭐ hoje)",
-      "summary_pt": "Use Claude Code, Codex, Antigravity, VSCode, Pi e OpenCode (e 6 outros chicotes) gratuitamente (1,3B + tokens grátis) do seu terminal, aplicativo, IDE ou telefone, e agora do navegador com sessões de navegador nativas (multi-harness + multi-modelo) como OpenClaw (suportado por voz + compatível com ToS)",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "figma/mcp-server-guide (+36 ⭐ hoje)",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "date": "Trending",
-      "summary": "A guide on how to use the Figma MCP server",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "figma/mcp-server-guide (+36 ⭐ hoje)",
-      "summary_pt": "Um guia sobre como usar o servidor Figma MCP",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "andrewyng/openworker (+456 ⭐ hoje)",
-      "url": "https://github.com/andrewyng/openworker",
-      "date": "Trending",
-      "summary": "Repositório open-source em alta hoje no GitHub.",
-      "full_paragraphs": [],
-      "published_ts": 1796429064,
-      "title_pt": "andrewyng/openworker (+456 ⭐ hoje)",
-      "summary_pt": "Repositório open-source em alta hoje no GitHub.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "Fri, 04 Dec 2026 22:07:35",
-      "published_ts": 1796422055,
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide. The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory.",
-      "full_paragraphs": [
-        "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide.",
-        "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory.",
-        "“Well, thank you for…the signal to me,” Wei said during a livestream, in response to cheers at the groundbreaking ceremony following his announcement. “I mean that every time if you meet with supporters, you need to add $100 billion. That’s quite a deal. Anyway, I’m committed to build a most advanced ecosystem in the U.S.”",
-        "The buyers of those chips were also on stage, although as CNBC noted in its report, Nvidia CEO Jensen Huang was notably absent. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks.",
-        "In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion, according to the company.",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight.",
-        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
-      ],
-      "title_pt": "TSMC adiciona US$ 100 bilhões à fábrica do Arizona porque todo mundo está sedento por chips",
-      "summary_pt": "CEO da Taiwan Semiconductor Manufacturing Company (TSMC), C.C. Wei sabe que todo mundo quer – desejos, cobiças, desejos – por mais fichas. A gigante taiwanesa de chips, líder mundial na fabricação de chips avançados, está aqui para fornecer. A empresa disse na sexta-feira que investirá outros US$ 100 bilhões em seu enorme campus de fabricação de chips no Arizona, que já abriga cinco fábricas. O anúncio foi feito na sexta-feira durante a cerimônia de inauguração da quinta fábrica de wafers.",
-      "full_paragraphs_pt": [
-        "CEO da Taiwan Semiconductor Manufacturing Company (TSMC), C.C. Wei sabe que todo mundo quer – desejos, cobiças, desejos – por mais fichas. A gigante taiwanesa de chips, líder mundial na fabricação de chips avançados, está aqui para fornecer.",
-        "A empresa disse na sexta-feira que investirá outros US$ 100 bilhões em seu enorme campus de fabricação de chips no Arizona, que já abriga cinco fábricas. O anúncio foi feito na sexta-feira durante a cerimônia de inauguração da quinta fábrica de wafers.",
-        "“Bem, obrigado por… o sinal para mim”, disse Wei durante uma transmissão ao vivo, em resposta aos aplausos na cerimônia de inauguração após seu anúncio. \"Quero dizer que toda vez que você se reúne com apoiadores, você precisa adicionar US$ 100 bilhões. Isso é um grande negócio. De qualquer forma, estou comprometido em construir um ecossistema mais avançado nos EUA.\"",
-        "Os compradores desses chips também estiveram no palco, embora, como observou a CNBC em seu relatório, o CEO da Nvidia, Jensen Huang, estivesse notavelmente ausente. Tim Cook da Apple, Lisa Su, CEO da AMD, Hock Tan, CEO da Broadcom, e Cristiano Amon, CEO da Qualcomm, estiveram presentes e fizeram comentários.",
-        "Em 2020, a TSMC selecionou Phoenix para sua primeira unidade avançada de fabricação de chips nos EUA, uma decisão que começou com um investimento de US$ 12 bilhões e desde então cresceu para US$ 265 bilhões, de acordo com a empresa.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
-        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "Fri, 04 Dec 2026 21:02:42",
-      "published_ts": 1796418162,
-      "summary": "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program. Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.” Outside experts say that will leave the safety organization unable to credibly evaluate whether OpenAI’s models are aligned with their developers.",
-      "full_paragraphs": [
-        "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program.",
-        "Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.” Outside experts say that will leave the safety organization unable to credibly evaluate whether OpenAI’s models are aligned with their developers.",
-        "OpenAI has resisted the idea of publicly-led AI regulation, saying that the US government currently lacks the expertise and capacity to evaluate frontier models.",
-        "Instead, OpenAI executives argue that the industry is capable of ensuring safe practices by hosting third-party organizations like Apollo, which might adopt government-set standards in the future. Failure to establish confidence in pilot programs with hand-picked evaluators like these could invite further skepticism from lawmakers about frontier labs’ commitment to transparency and safety.",
-        "Mark Chen, OpenAI’s head of research, said in a post that Meinke’s statement was “mischaracterization of the initial access we were intending on giving Apollo and we are disappointed at this attempt to influence decision making while discussions are still on-going.”",
-        "TechCrunch has asked OpenAI what specifically Meinke mischaracterized; Apollo did not respond to our questions about its evaluation.",
-        "Asked about Meinke’s comments last night, OpenAI CFO Sarah Friar told Axios that “we have leaned into safety and walked the walk on it, not just talked about what we would do, but we’ve actually done it.”",
-        "Nightingale, a non-profit AI safety group, disagreed. In a memo, the lab’s researchers write “this access is less than what OpenAI promised in their announcement, and that announcement already did not live up to Altman’s promise of ’employee-like’ access. …as we understand it, this access is insufficient to assess the claims scoped for Apollo’s assessment.”"
-      ],
-      "title_pt": "OpenAI está restringindo seus avaliadores independentes, diz executivo da Apollo Research",
-      "summary_pt": "Um avaliador independente escolhido pela OpenAI para testar a segurança de seus modelos no mês passado disse que o laboratório de fronteira não está cumprindo suas promessas de acesso durante o programa piloto. Alex Meinke, chefe de pesquisa da Apollo Research, disse nas redes sociais que “a OpenAI interpretou todo o escopo de nossa avaliação como parte do treinamento de um modelo”. Especialistas externos dizem que isso deixará a organização de segurança incapaz de avaliar com credibilidade se os modelos da OpenAI estão alinhados com seus desenvolvedores.",
-      "full_paragraphs_pt": [
-        "Um avaliador independente escolhido pela OpenAI para testar a segurança de seus modelos no mês passado disse que o laboratório de fronteira não está cumprindo suas promessas de acesso durante o programa piloto.",
-        "Alex Meinke, chefe de pesquisa da Apollo Research, disse nas redes sociais que “a OpenAI interpretou todo o escopo de nossa avaliação como parte do treinamento de um modelo”. Especialistas externos dizem que isso deixará a organização de segurança incapaz de avaliar com credibilidade se os modelos da OpenAI estão alinhados com seus desenvolvedores.",
-        "A OpenAI resistiu à ideia de regulamentação da IA ​​liderada publicamente, dizendo que o governo dos EUA atualmente não tem experiência e capacidade para avaliar modelos de fronteira.",
-        "Em vez disso, os executivos da OpenAI argumentam que a indústria é capaz de garantir práticas seguras hospedando organizações terceirizadas como a Apollo, que poderão adotar padrões estabelecidos pelo governo no futuro. A falha em estabelecer confiança em programas piloto com avaliadores escolhidos a dedo como estes poderia provocar ainda mais cepticismo por parte dos legisladores sobre o compromisso dos laboratórios fronteiriços com a transparência e a segurança.",
-        "Mark Chen, chefe de pesquisa da OpenAI, disse em um post que a declaração de Meinke era “uma descaracterização do acesso inicial que pretendíamos dar à Apollo e estamos desapontados com esta tentativa de influenciar a tomada de decisões enquanto as discussões ainda estão em andamento”.",
-        "O TechCrunch perguntou à OpenAI o que especificamente Meinke descaracterizou; A Apollo não respondeu às nossas perguntas sobre a sua avaliação.",
-        "Questionada sobre os comentários de Meinke na noite passada, a CFO da OpenAI, Sarah Friar, disse à Axios que “nós nos apoiamos na segurança e fizemos o mesmo, não apenas conversamos sobre o que faríamos, mas realmente fizemos”.",
-        "Nightingale, um grupo sem fins lucrativos de segurança de IA, discordou. Num memorando, os investigadores do laboratório escrevem que \"este acesso é inferior ao que a OpenAI prometeu no seu anúncio, e esse anúncio já não cumpriu a promessa de Altman de acesso 'semelhante ao de um funcionário'. ... tal como o entendemos, este acesso é insuficiente para avaliar as reivindicações abrangidas pela avaliação da Apollo\"."
-      ]
-    },
-    {
       "source": "The Verge AI",
       "section": "newsletters",
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -1525,37 +1587,6 @@
       "summary_pt": "Quando um novo modelo aberto é lançado, as equipes de inferência precisam colocá-lo em produção de forma rápida e eficiente. Isso significa selecionar um ponto de verificação compatível,...",
       "full_paragraphs_pt": [
         "Quando um novo modelo aberto é lançado, as equipes de inferência precisam colocá-lo em produção de forma rápida e eficiente. Isso significa selecionar um ponto de verificação, precisão e mecanismo de inferência compatíveis e, em seguida, ajustar o cache de valor-chave (KV), tamanhos de lote, gráficos NVIDIA CUDA, kernels e decodificação especulativa para atender às metas de latência e rendimento em cada GPU. Ajustar cada modelo pode levar semanas…"
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "date": "2026-12-04T12:11:26-05:00",
-      "published_ts": 1796404286,
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers.",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using “automated AI tools,” and users who have had their information exposed have been directly contacted.",
-        "“The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,” DoorDash said. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed.”",
-        "No full banking information or passwords were accessed during the incident. DoorDash said it “responded immediately” to contain and patch the affected systems after the attack was identified. DoorDash didn’t indicate the scale of how many users were impacted, or how long their data had been exposed prior to detecting the breach. We have reached out to DoorDash for clarification.",
-        "DoorDash users are being advised to “stay alert for phishing and suspicious activity” on their accounts, but the company says there’s no need to update passwords, and that it’s working with law enforcement and an independent cybersecurity firm to further respond to the incident and bolster the security of its systems. It’s also using AI to further its security efforts:",
-        "“AI is changing how attacks happen and how companies defend against them. We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure.”"
-      ],
-      "title_pt": "Os sistemas DoorDash foram hackeados usando ‘ferramentas automatizadas de IA’",
-      "summary_pt": "DoorDash revelou uma violação de dados que expôs o endereço e as informações de contato de seus usuários após ser atingido por um ataque cibernético em novembro. De acordo com o aviso divulgado pela DoorDash, os hackers acessaram seus sistemas usando “ferramentas automatizadas de IA”, e os usuários que tiveram suas informações expostas foram contatados diretamente. \"Os dados do usuário impactaram […]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "O ataque cibernético expôs as informações de contato dos usuários do DoorDash, incluindo endereços e números de telefone.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "DoorDash revelou uma violação de dados que expôs o endereço e as informações de contato de seus usuários após ser atingido por um ataque cibernético em novembro. De acordo com o aviso divulgado pela DoorDash, os hackers acessaram seus sistemas usando “ferramentas automatizadas de IA” e os usuários que tiveram suas informações expostas foram contatados diretamente.",
-        "“Os dados do usuário impactados variaram, mas a grande maioria eram informações de contato, como nomes, endereços de e-mail, números de telefone e endereços de entrega ou locais de entrega”, disse DoorDash. “Para um subconjunto relativamente pequeno de Dashers, o número de entregas feitas ou atribuídas, a data da primeira entrega e informações sobre determinados valores de bônus de indicação podem ter sido acessados.”",
-        "Nenhuma informação bancária completa ou senha foi acessada durante o incidente. DoorDash disse que “respondeu imediatamente” para conter e corrigir os sistemas afetados após a identificação do ataque. O DoorDash não indicou a escala de quantos usuários foram afetados ou por quanto tempo seus dados ficaram expostos antes da detecção da violação. Entramos em contato com o DoorDash para esclarecimentos.",
-        "Os usuários do DoorDash estão sendo aconselhados a “ficar alertas contra phishing e atividades suspeitas” em suas contas, mas a empresa afirma que não há necessidade de atualizar as senhas e que está trabalhando com as autoridades policiais e uma empresa independente de segurança cibernética para responder ainda mais ao incidente e reforçar a segurança de seus sistemas. Também está usando IA para promover seus esforços de segurança:",
-        "\"A IA está a mudar a forma como os ataques acontecem e a forma como as empresas se defendem contra eles. Já usávamos a IA para encontrar e corrigir vulnerabilidades e estamos a expandir esse trabalho e a aplicar as lições deste incidente para ajudar a tornar os nossos sistemas mais seguros.\""
       ]
     },
     {
@@ -1605,27 +1636,6 @@
       ]
     },
     {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "date": "2026-12-04T08:20:48-05:00",
-      "published_ts": 1796390448,
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-      "full_paragraphs": [
-        "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles?",
-        "In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera.",
-        "For better and for worse, these videos feel a lot more real than something …"
-      ],
-      "title_pt": "O vídeo de IA agora pode reformular a realidade, tornando mais difícil do que nunca dizer o que é real",
-      "summary_pt": "O vídeo gerado por IA não é real. Mas como você se sentiria com um vídeo que começasse com imagens reais, mostrasse pessoas reais, mas também as apresentasse a partir de ângulos de câmera falsos? Em 2026, essa não é uma ideia hipotética. As ferramentas de vídeo mais recentes podem usar imagens reais filmadas no mundo real para ancorar o vídeo que criam, [...]",
-      "full_paragraphs_pt": [
-        "O vídeo gerado por IA não é real. Mas como você se sentiria com um vídeo que começasse com imagens reais, mostrasse pessoas reais, mas também as apresentasse a partir de ângulos de câmera falsos?",
-        "Em 2026, essa não é uma ideia hipotética. As ferramentas de vídeo mais recentes podem usar imagens reais filmadas no mundo real para ancorar o vídeo que criam, resultando em algo que não é totalmente real nem totalmente falso por IA. Um cara com um iPhone agora pode gravar um vídeo selfie a partir de um tripé, jogá-lo em uma plataforma de vídeo de IA e gerar vários ângulos de câmera e até mesmo fotos aéreas sem nunca mover a câmera.",
-        "Para o bem e para o mal, esses vídeos parecem muito mais reais do que qualquer coisa…"
-      ]
-    },
-    {
       "source": "The Rundown AI",
       "section": "newsletters",
       "title": "AI discoveries trigger Big Tech’s encryption alarm",
@@ -1655,6 +1665,19 @@
         "As agências dos EUA disseram que as descobertas não representam “ameaça imediata e generalizada”, enquanto a agência cibernética do Reino Unido chamou a descoberta de “nova” e “válida”.",
         "Alguns líderes tecnológicos adotaram um tom mais urgente, com o CEO da Cloudflare, Matthew Prince, dizendo aos usuários “não ignorem isso” e Elon Musk postando “protocolos mais antigos não são mais seguros”."
       ]
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "LangChain announces December 10 webinar on ‘knowledge factories’ for AI agents - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhU0ZTYlJDRGxJekRuNy1FRkRqNm9QRjJUdEQ5MHNwSnJOcDVSZFFyN0ppSGFaR2VFRmFFdE92OFVXQQ?oc=5",
+      "date": "Fri, 04 Dec 2026 08:13:20",
+      "published_ts": 1796372000,
+      "summary": "LangChain announces December 10 webinar on ‘knowledge factories’ for AI agents Digg",
+      "full_paragraphs": [],
+      "title_pt": "LangChain anuncia webinar em 10 de dezembro sobre ‘fábricas de conhecimento’ para agentes de IA - Digg",
+      "summary_pt": "LangChain anuncia webinar em 10 de dezembro sobre ‘fábricas de conhecimento’ para agentes de IA Digg",
+      "full_paragraphs_pt": []
     },
     {
       "source": "OpenAI News",
@@ -1706,11 +1729,11 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04",
-      "summary": "Discussão técnica em alta no Hacker News com 860 votos e 477 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 870 votos e 482 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1796342400,
       "title_pt": "I quit big tech to build with AI",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 860 votos e 477 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 870 votos e 482 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -1922,29 +1945,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "date": "Thu, 03 Dec 2026 17:00:00",
       "published_ts": 1796317200,
-      "summary": "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI ",
-      "full_paragraphs": [
-        "Here’s a recap of some of our biggest updates from November, including the launch of Gemini 4 Neon, Carbon, and Hydrogen.",
-        "For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news.",
-        "Here’s a look back at some of our AI announcements from November.",
-        "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily routines simpler — powering richer responses in Search, virtual tasks in Google Workspace, and hands-free convenience on Pixel 10, Apple CarPlay, and our new intelligent eyewear. To cap it all off, we marked critical breakthroughs in science and infrastructure, expanded our eighth-generation TPU lineup, and showed how we’re accelerating disease research with AlphaGenome.",
-        "Put Gemini 4 Carbon to work on your toughest projects. Gemini 4 Carbon — our most powerful model that helps on your hardest long-horizon projects and deep research — is now available for developers, enterprises, scientists, and consumers alike. Developers can start building with Carbon across Google AI Studio and Android Studio, alongside a new /swarm preview in Google Antigravity to coordinate a team of collaborative agents from a single prompt. If you are looking for inspiration, discover what five builders are already creating with Gemini 4 Carbon.",
-        "Bring cutting-edge intelligence to everyday work with Gemini 4 Hydrogen. Designed for speed and efficiency in everyday coding and agentic workflows, Gemini 4 Hydrogen delivers significant leaps in both speed and intelligence, outperforming other models in its class across many developer and enterprise workflows. For those shipping software, Gemini 4 Hydrogen speeds up everyday coding, debugging, and live web prototyping across four configurable thinking levels — running solo or right alongside frontier models like Carbon.",
-        "Generate longer, more consistent AI videos with Gemini Omni 1.2 Flash. Now generally available across the Gemini API and Gemini for Google Workspace, Gemini Omni 1.2 Flash introduces native 15-second video creation, stronger visual consistency, and multi-turn conversational editing — all at a 30% lower cost. You don’t need to be a developer to try it, either: anyone with a Google account or Workspace subscription can generate up to three 15-second Omni 1.2 Flash videos per month in Google Vids at no cost.",
-        "Navigate nuanced and multi-step questions with ease with Gemini 4 Hydrogen in Search. In our biggest model upgrade to Google Search yet, Gemini 4 Hydrogen is available globally. By more deeply understanding your intent (hard-to-understand typos and all) and improving query fan out, Search now delivers richer, even more visual responses complete with helpful charts, tables, and a broader range of direct links to explore further."
-      ],
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "full_paragraphs": [],
       "title_pt": "As últimas notícias sobre IA que anunciamos em novembro de 2026",
       "summary_pt": "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen. Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, estamos fazendo um resumo regular da IA ​​mais recente do Google",
-      "full_paragraphs_pt": [
-        "Aqui está um resumo de algumas das nossas maiores atualizações de novembro, incluindo o lançamento do Gemini 4 Neon, Carbon e Hydrogen.",
-        "Por mais de 20 anos, investimos em aprendizado de máquina e pesquisa, ferramentas e infraestrutura de IA para criar produtos que melhorem a vida cotidiana de mais pessoas. As equipes do Google estão trabalhando em maneiras de aproveitar os benefícios da IA ​​em áreas tão amplas como saúde, resposta a crises e educação. Para mantê-lo informado sobre nosso progresso, fazemos um resumo regular das notícias mais recentes sobre IA do Google.",
-        "Aqui está uma retrospectiva de alguns de nossos anúncios de IA de novembro.",
-        "O título deste mês pertence à nossa série Gemini 4 em expansão, com a introdução do Gemini 4 Neon, Carbon e Hydrogen. Projetados para equilibrar execução rápida com raciocínio profundo, esses modelos abordam tudo, desde codificação complexa e fluxos de trabalho de segurança autônomos até a conclusão rápida de tarefas diárias. Também adicionamos novas fronteiras criativas e espaciais com geração de mundo em tempo real no Genie 4 e criação estendida de vídeo no Gemini Omni 1.2 Flash. Em todo o nosso ecossistema de consumo, a Gemini está simplificando as rotinas diárias, proporcionando respostas mais ricas na Pesquisa, tarefas virtuais no Google Workspace e conveniência do viva-voz no Pixel 10, no Apple CarPlay e em nossos novos óculos inteligentes. Para finalizar, marcamos avanços críticos na ciência e na infraestrutura, expandimos nossa linha de TPU de oitava geração e mostramos como estamos acelerando a pesquisa de doenças com o AlphaGenome.",
-        "Coloque o Gemini 4 Carbon para trabalhar em seus projetos mais difíceis. Gemini 4 Carbon — nosso modelo mais poderoso que ajuda em seus projetos mais difíceis de longo prazo e em pesquisas profundas — agora está disponível para desenvolvedores, empresas, cientistas e consumidores. Os desenvolvedores podem começar a construir com o Carbon no Google AI Studio e no Android Studio, juntamente com uma nova visualização do /swarm no Google Antigravity para coordenar uma equipe de agentes colaborativos a partir de um único prompt. Se você está procurando inspiração, descubra o que cinco construtores já estão criando com o Gemini 4 Carbon.",
-        "Traga inteligência de ponta para o trabalho diário com Gemini 4 Hydrogen. Projetado para velocidade e eficiência na codificação diária e fluxos de trabalho de agente, o Gemini 4 Hydrogen oferece saltos significativos em velocidade e inteligência, superando outros modelos de sua classe em muitos fluxos de trabalho de desenvolvedores e empresariais. Para os softwares de remessa, o Gemini 4 Hydrogen acelera a codificação diária, a depuração e a prototipagem web ao vivo em quatro níveis de pensamento configuráveis ​​– executando sozinho ou ao lado de modelos de fronteira como o Carbon.",
-        "Gere vídeos de IA mais longos e consistentes com Gemini Omni 1.2 Flash. Agora disponível para todos na API Gemini e Gemini para Google Workspace, o Gemini Omni 1.2 Flash apresenta criação de vídeo nativa de 15 segundos, consistência visual mais forte e edição de conversação em várias voltas, tudo a um custo 30% menor. Você também não precisa ser um desenvolvedor para experimentar: qualquer pessoa com uma conta do Google ou assinatura do Workspace pode gerar até três vídeos Omni 1.2 Flash de 15 segundos por mês no Google Vids sem nenhum custo.",
-        "Navegue por questões diferenciadas e de várias etapas com facilidade com Gemini 4 Hydrogen in Search. Em nossa maior atualização de modelo para a Pesquisa Google, o Gemini 4 Hydrogen está disponível globalmente. Ao compreender mais profundamente sua intenção (erros de digitação difíceis de entender e tudo mais) e melhorar a distribuição das consultas, a Pesquisa agora oferece respostas mais ricas e ainda mais visuais, completas com gráficos e tabelas úteis e uma gama mais ampla de links diretos para explorar mais."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "NVIDIA Industrial & AI",
@@ -2134,19 +2139,6 @@
       "full_paragraphs": [],
       "title_pt": "Gemini 4 Live 🎙️, aumento de US$ 1,2 bilhão de Jeff Dean 💰, sistemas de arquivos MCP 🌐",
       "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "LangChain announces December 10 webinar on ‘knowledge factories’ for AI agents - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBhU0ZTYlJDRGxJekRuNy1FRkRqNm9QRjJUdEQ5MHNwSnJOcDVSZFFyN0ppSGFaR2VFRmFFdE92OFVXQQ?oc=5",
-      "date": "Wed, 02 Dec 2026 19:51:56",
-      "published_ts": 1796241116,
-      "summary": "LangChain announces December 10 webinar on ‘knowledge factories’ for AI agents Digg",
-      "full_paragraphs": [],
-      "title_pt": "LangChain anuncia webinar em 10 de dezembro sobre ‘fábricas de conhecimento’ para agentes de IA - Digg",
-      "summary_pt": "LangChain anuncia webinar em 10 de dezembro sobre ‘fábricas de conhecimento’ para agentes de IA Digg",
       "full_paragraphs_pt": []
     },
     {
@@ -2446,19 +2438,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "LangChain's Sydney Runkle: The Next AI Agent Battle Is Over Your Attention, Not the Model - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZR01pTWZDTlljZGtkbTJKVVpDS242amVmRE1rX2l5Q1BrdW9FdUwwV05rdFVtY29xTDFNUk1PZVhzRXpjamdrVTJkNS1KYlVpRjBiU0NEcFVIcEE?oc=5",
-      "date": "Mon, 30 Nov 2026 16:08:00",
-      "published_ts": 1796054880,
-      "summary": "LangChain's Sydney Runkle: The Next AI Agent Battle Is Over Your Attention, Not the Model BigGo Finance",
-      "full_paragraphs": [],
-      "title_pt": "Sydney Runkle da LangChain: a próxima batalha do agente de IA acabou com sua atenção, não com o modelo - BigGo Finance",
-      "summary_pt": "Sydney Runkle da LangChain: a próxima batalha do agente de IA acabou com sua atenção, não com o modelo BigGo Finance",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
@@ -2550,6 +2529,19 @@
       "published_ts": 1794614400,
       "title_pt": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
       "summary_pt": "Discussão técnica em alta no Hacker News com 96 votos e 56 comentários de engenheiros e pesquisadores.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "AI agent startup LangChain hits $3B valuation - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5",
+      "date": "Fri, 13 Nov 2026 08:00:00",
+      "published_ts": 1794556800,
+      "summary": "AI agent startup LangChain hits $3B valuation TechCrunch",
+      "full_paragraphs": [],
+      "title_pt": "A startup do agente de IA LangChain atinge avaliação de US$ 3 bilhões – TechCrunch",
+      "summary_pt": "LangChain, startup de agente de IA, atinge avaliação de US$ 3 bilhões TechCrunch",
       "full_paragraphs_pt": []
     },
     {
@@ -2680,6 +2672,19 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5",
+      "date": "Sat, 26 Sep 2026 07:00:00",
+      "published_ts": 1790406000,
+      "summary": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
+      "full_paragraphs": [],
+      "title_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
+      "summary_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
@@ -2706,6 +2711,19 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5",
+      "date": "Fri, 11 Sep 2026 07:00:00",
+      "published_ts": 1789110000,
+      "summary": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs": [],
+      "title_pt": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "summary_pt": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Build apps in Copilot Cowork and Copilot Studio - Microsoft",
@@ -2729,32 +2747,6 @@
       "full_paragraphs": [],
       "title_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
       "summary_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5",
-      "date": "Thu, 28 May 2026 07:00:00",
-      "published_ts": 1779951600,
-      "summary": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
-      "full_paragraphs": [],
-      "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0lSSVEzNE94TmtzUkZXYnpfNUtpR285MW5FQUppbkJyclVPMVJONm5FamdRT3I5VjNaR096bmgtdUpJTjJOa1l0eUd4RkN4VzV4X2o1cFJoMjQ1a1RmY2FsbUNBVHFqczVkU1RrU3laTDNkdU1qM08zT3lHZ2UxSm5Mb2ZkajdOSFZVVEl5d2JCQm8wS1lEYlRqYno4R0Z6azl6U2s4V2h5bmdMeTNkUF9LLS0tVnB6RjVOZzJBSDZPUG41WXQwYWg3UVAxdw?oc=5",
-      "date": "Wed, 21 Jan 2026 08:00:00",
-      "published_ts": 1768982400,
-      "summary": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
-      "full_paragraphs": [],
-      "title_pt": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
-      "summary_pt": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
       "full_paragraphs_pt": []
     }
   ]

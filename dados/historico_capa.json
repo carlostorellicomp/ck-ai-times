@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-11-22": [
-      "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "https://openai.com/index/perplexity-and-intelligence"
-    ],
     "2026-11-23": [
       "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
       "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
@@ -55,31 +51,13 @@
     "2026-12-05": [
       "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    ],
+    "2026-12-06": [
+      "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/": "2026-11-22",
-    "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/": "2026-11-22",
-    "https://www.theverge.com/tech/1039554/un-regulations-killer-robots": "2026-11-22",
-    "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/": "2026-11-22",
-    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF": "2026-11-22",
-    "https://huggingface.co/inworld/voice-isolator": "2026-11-22",
-    "https://huggingface.co/apple/FastFrames-L": "2026-11-22",
-    "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/": "2026-11-22",
-    "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWi12TEYxTHdRYTRqUXlHVlBVZHpSTm43OUEyWnpQdWtXTHFaNHh4V2pCTkVxT3Q2Y0lMQzVwVWVwSEc1cDZqMlB3VzFFRXB4RjB6elJfcV84Rms1alRJbUpucEFmYVN4eGY2TWo2SnZYdWN0eWY0X2ZuaDJHYjRiSmtvQjV1Q25SQ3BsM0k3X0xfUy13cDZWcG1vb0g4QzY5VGJ5ZA?oc=5": "2026-11-22",
-    "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0RPR3hOb1hkX2ZWYTJLY0IwNG5Pd2J5S3BhNllISHBhMVZGdnB0OVJBTkktMUVveXJGMHJ3akotQ0NPYVdDUkFOZjRPZGxiRFhNbC05dlFvbGtSSWM2Wi16cnAxRW54bDg4NnpNRU1jVldpekxIcV9hTEx4MS1oNXNNX3p1ekt0cWJMZUJSOE9UemtCS24ta2xsQ00zdk93aHVv?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUU1fTU1iOWtQRm1ZUmdnOHFJeEItSWU2OWoxdmpPU192VkdRWE1iT3ZkM2gxdHYwQkVXWFlnZzVmd1dUTE1WMWxhZ0I5Y2tfOXE0NDl3WXZERUoyLU5Td1FxemowTlFrWDhqdTJIRkRWYnl3RE8taXdOUzZURWU4dm90cFBBS3M?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME9pWWVWX0JYdXUyajg4Y2w3b1pVRHZwMWxCVnRRV3BzQ0dWbU1xM1NUdVhrV0c3THd0NHVTM1ZqZ2dGamJZME9mcEgxVDdhMnc1QzB6R1ZhQ01ZQTRsZkx1MHpubUMtRFRJbjRFN1czelBUaElpVFZ0c0ZjOXcwU09sUWthRDEtS1ZoZkM2WW13MG9QT0lKVDE0bjY?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTExQ3Y3Q3JBV2Z1WGtJbmpzZWdJbTV1UjlDZ21BenEzUWhOTW1pc2doRlhDRktWZFNDT1lhWjROcE9UZUQzQmQxRFBYZW9kYTBockNoUEtzWFhVbDBTb2pZNXFpSnAtU2tMRVdySzA5Y2d4bmY1WFhvQV9Fd3dTbHVmTFhNNXVxcEN2UXFrenhpUy1jdVJ0UHVUUTRpS2djV3lZZ185MXB3QQ?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlNLbW92WmpoLXJQU1EtWWRfZ1RwTlpfNU5BNmtyUmpSNzZWYXgwdFphU2VaWGVXcnJaSFpoODVnZ3lZeTktNk5QZmNyMmlEOFhjc0pEM3RZaU1nS3ZER0Jsc2R3Sk96c1pmc3VGMzFlTVlZMVNxWmtWdlluWGpKQWN0OGlqTV9MWC1oRzJBYldSSER6RjRRT2lFZ3lQVkJRSDV6ZWJhY3QtYUZMZ2d3M0IxUFpURWFMWHV6c0ZOUU41T2lxVzg3azVWSVRHeGpXelNSTFlhakQyQQ?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaWxyWWhpZ1l3RjJId1BCclVHREJrWjkwemkwRThZWU1YRjBXSFo4WmpSOElXTGVwQVpvdm9hOEFJRFlSVF9VcVVtS1BQLXhjVmRybVRjSm16XzRVdFJKX0NyYWdyLWdxcHMydUhnQ3ZETVE1QlM4cnhNcFJMdWZySXl0ZTNTMXVkOHplMUQ1cE00V1ZSUGl5c0tvS1hmRDRKUHJfeW1TcEhIT3RCZ1JKaWJtUWwwelhvNTNLUVc1SW1LVkwwSlQycUREbWlrbXVuVC1xXw?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVM2RXRpd3VReXgtdHVHeXItOFVsQ0w1RmhnOHQyOHBmbTNaVl91cUh1WHNEbUNXZjFGNTc5cjZvUGN4djNSSkpYWlBFWEpiSEEySXNkREtHcjhCWjNTT0tpTjhaZ21lUkM3MzV4TndSenVRaUw1S1RHVXBSa0ljVWNoSS16LXNzUEp6bzNQQ3g5eUtnN3Y2ZXZCbmdYV0xm?oc=5": "2026-11-22",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd0poX0xqWkgzRl9aWEFHVExtMm1IUWNKRUpwZFdMUU1LVkoyVGtwOERjcTdpWHYzRHIzaEFOdi1MejcxYkNobVdUaFlMeG1oNHZyTks2OFJBeW5hak5KWUVJcEZZR1UxRmloTXNYOGw2NlJaRGwxQVo0aEZLQWRDcUtPaWE4dXJyQTc3U2k2TTFpZ3lCN0ZKSFI2a1lUSE9MOWc?oc=5": "2026-11-22",
-    "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera": "2026-11-22",
-    "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music": "2026-11-22",
-    "https://openai.com/index/perplexity-and-intelligence": "2026-11-22",
     "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/": "2026-11-23",
     "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/": "2026-11-23",
     "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return": "2026-11-23",
@@ -408,6 +386,13 @@
     "https://github.com/jundot/omlx": "2026-12-05",
     "https://github.com/unslothai/unsloth": "2026-12-05",
     "https://github.com/Alishahryar1/free-claude-code": "2026-12-05",
-    "https://github.com/figma/mcp-server-guide": "2026-12-05"
+    "https://github.com/figma/mcp-server-guide": "2026-12-05",
+    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "2026-12-06",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "2026-12-06",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "2026-12-06",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "2026-12-06",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5": "2026-12-06",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5": "2026-12-06",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5": "2026-12-06"
   }
 }
