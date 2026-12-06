@@ -1,29 +1,29 @@
 {
-  "generated_at": "06/12/2026 às 00:14 (BRT)",
+  "generated_at": "06/12/2026 às 01:18 (BRT)",
   "date": "2026-12-06",
   "total_items": 94,
   "sources_status": {
     "Ars Technica AI": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
-    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
+    "TLDR AI": "OK (5 itens)",
     "Hugging Face Models": "OK (6 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
-    "The Rundown AI": "OK (4 itens)",
+    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Google AI Blog": "OK (4 itens)",
     "NVIDIA Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "Ultralytics Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
-    "Hacker News AI": "OK (5 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
     "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
@@ -1001,11 +1001,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,262 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,284 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,262 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,284 curtidas e 63,617 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1014,11 +1014,11 @@
       "title": "Amazon-FMR/Ergo (text-generation)",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,388 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,391 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,388 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,391 curtidas e 20,274 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1027,11 +1027,11 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,852 curtidas e 7,423,061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,857 curtidas e 7,423,061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.852 curtidas e 7.423.061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.857 curtidas e 7.423.061 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1040,11 +1040,11 @@
       "title": "baidu/Unlimited-SVG (image-text-to-text)",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,950 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,983 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,950 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,983 curtidas e 24,016 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1053,11 +1053,11 @@
       "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,013 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,035 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,013 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,035 curtidas e 335,645 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1066,11 +1066,11 @@
       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,305 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,306 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,305 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,306 curtidas e 1,100,607 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1090,7 +1090,7 @@
         "This builds on commitments our co-founders and employees have already made. When Anthropic was founded, our co-founders pledged to donate 80% of their equity holdings, and since founding we have also operated an equity donation match program that allows employees to pledge equity which Anthropic matches. Approximately half of our employees participate in this program. When combined with today’s announcement, roughly 20% of Anthropic shares will be dedicated to the public good, plus any additional percentage that could be added if the company reaches specific valuation milestones.",
         "In the coming months, we will share more about the Anthropic Public Benefit Fund’s structure and governance, including the valuation milestones that may add to its stake. We will also report on our progress to date against our mission in an upcoming public benefit report."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Investir no benefício público",
       "summary_pt": "Hoje, estamos comprometendo parte das ações da Anthropic com o Fundo de Benefício Público da Anthropic, uma nova entidade integral com uma estrutura que aumenta a participação à medida que a empresa cresce. Sujeito à aprovação dos acionistas, 5% das ações da Anthropic serão comprometidas hoje, com 2% adicionais adicionados a critério do conselho para cada aumento de 50% no valor da empresa acima de uma linha de base definida. Como uma empresa de utilidade pública, a maior parte do nosso trabalho na prossecução da nossa missão ocorre dentro da empresa: investigação relevante para a IA",
       "full_paragraphs_pt": [
@@ -1117,7 +1117,7 @@
         "The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus, when available, may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.",
         "A registration statement relating to these securities has been filed with the SEC but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Anthropic arquiva S-1 junto à SEC para proposta de oferta pública inicial",
       "summary_pt": "Hoje, a Anthropic, PBC apresentou uma declaração de registro no Formulário S-1 junto à Comissão de Valores Mobiliários dos EUA relativa à sua proposta de oferta pública inicial de suas ações ordinárias Classe A. A Anthropic pretende listar suas ações ordinárias Classe A no Nasdaq Global Select Market sob o símbolo “ANT”. A quantidade de ações ordinárias Classe A a serem ofertadas e a faixa de preço da oferta proposta ainda não foram determinadas.",
       "full_paragraphs_pt": [
@@ -1141,7 +1141,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1163,7 +1163,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1177,9 +1177,9 @@
       "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 284 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 285 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1190,9 +1190,9 @@
       "title": "Space: baidu/Unlimited-SVG",
       "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 125 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 126 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Espaço: baidu/Unlimited-SVG",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1203,9 +1203,9 @@
       "title": "Space: google/cellgemma",
       "url": "https://huggingface.co/spaces/google/cellgemma",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 133 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 135 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Espaço: google/cellgemma",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1216,9 +1216,9 @@
       "title": "Space: dlouapre/looped-transformers",
       "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 169 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 170 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Espaço: dlouapre/transformadores em loop",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1240,7 +1240,7 @@
         "Text-prompted inference works without task-specific labels. Visual prompts use example boxes. You can review detections from either prompted approach and use them to train a closed-set detector.",
         "In the December 2, 2026 Ultralytics VLM Leaderboard snapshot, VLM1 4B and 2B were the two most accurate hosted models, and both answered faster than every frontier VLM that scored higher. Some frontier VLMs scored higher on accuracy. The two VLM1 sizes give you a choice between faster requests and higher aggregate accuracy."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Detecção de objetos de vocabulário aberto Vlm vs.",
       "summary_pt": "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada. Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, o",
       "full_paragraphs_pt": [
@@ -1271,7 +1271,7 @@
         "model, file and classes are required. Other fields, including conf, iou and imgsz, are rejected with 400.",
         "curl -X POST \\ -H \"Authorization: Bearer $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict With Python and requests:"
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "API de detecção de objetos sem treinamento",
       "summary_pt": "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro. Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
       "full_paragraphs_pt": [
@@ -1302,7 +1302,7 @@
         "SAM 3 adds text prompts to the Segment Anything family: give it a short noun phrase and it returns matching instances as masks. SAM 3 and SAM 3.1 support text-prompted image segmentation in the Ultralytics Python package, and both run as hosted models in Platform.",
         "Platform’s class-prompted detection workflow saves boxes. For masks from text prompts, use the SAM 3 Python segmentation workflow."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Modelos de detecção de objetos Zero Shot",
       "summary_pt": "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação. Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem",
       "full_paragraphs_pt": [
@@ -1333,7 +1333,7 @@
         "The launch example uses “empty shelf space” as a class description. Test the wording on your own images before running a batch.",
         "Auto-labels are a first draft. Review and validation help determine whether the corrected labels are suitable for training."
       ],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Rotular automaticamente imagens de nomes de classes",
       "summary_pt": "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26. Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar rótulo",
       "full_paragraphs_pt": [
@@ -1355,7 +1355,7 @@
       "date": "Trending",
       "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "jundot/omlx (+81 ⭐ hoje)",
       "summary_pt": "Servidor de inferência LLM com lote contínuo e cache SSD para Apple Silicon — gerenciado na barra de menu do macOS",
       "full_paragraphs_pt": []
@@ -1368,7 +1368,7 @@
       "date": "Trending",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "unslothai/unsloth (+181 ⭐ hoje)",
       "summary_pt": "UI local para executar e treinar LLMs e modelos de difusão. Suporta GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX e muito mais.",
       "full_paragraphs_pt": []
@@ -1381,7 +1381,7 @@
       "date": "Trending",
       "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Alishahryar1/free-claude-code (+397 ⭐ hoje)",
       "summary_pt": "Use Claude Code, Codex, Antigravity, VSCode, Pi e OpenCode (e 6 outros chicotes) gratuitamente (1,3B + tokens grátis) do seu terminal, aplicativo, IDE ou telefone, e agora do navegador com sessões de navegador nativas (multi-harness + multi-modelo) como OpenClaw (suportado por voz + compatível com ToS)",
       "full_paragraphs_pt": []
@@ -1394,7 +1394,7 @@
       "date": "Trending",
       "summary": "A guide on how to use the Figma MCP server",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "figma/mcp-server-guide (+14 ⭐ hoje)",
       "summary_pt": "Um guia sobre como usar o servidor Figma MCP",
       "full_paragraphs_pt": []
@@ -1407,7 +1407,7 @@
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "andrewyng/openworker (+423 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
@@ -1420,7 +1420,7 @@
       "date": "Trending",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "Infisical/infisical (+499 ⭐ hoje)",
       "summary_pt": "Infisical é a plataforma de código aberto para proteger segredos, certificados, acesso e agentes de IA.",
       "full_paragraphs_pt": []
@@ -1433,7 +1433,7 @@
       "date": "Trending",
       "summary": "Cursor plugin specification and official plugins",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "cursor/plugins (+274 ⭐ hoje)",
       "summary_pt": "Especificação do plugin de cursor e plugins oficiais",
       "full_paragraphs_pt": []
@@ -1446,7 +1446,7 @@
       "date": "Trending",
       "summary": "The Open Standard for Generative UI",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "thesysdev/openui (+964 ⭐ hoje)",
       "summary_pt": "O padrão aberto para UI generativa",
       "full_paragraphs_pt": []
@@ -1459,7 +1459,7 @@
       "date": "Trending",
       "summary": "Chrome DevTools for coding agents",
       "full_paragraphs": [],
-      "published_ts": 1796462045,
+      "published_ts": 1796465896,
       "title_pt": "ChromeDevTools/chrome-devtools-mcp (+345 ⭐ hoje)",
       "summary_pt": "Chrome DevTools para agentes de codificação",
       "full_paragraphs_pt": []
@@ -1729,11 +1729,11 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04",
-      "summary": "Discussão técnica em alta no Hacker News com 870 votos e 482 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 871 votos e 483 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1796342400,
       "title_pt": "I quit big tech to build with AI",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 870 votos e 482 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 871 votos e 483 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -2672,19 +2672,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5",
-      "date": "Sat, 26 Sep 2026 07:00:00",
-      "published_ts": 1790406000,
-      "summary": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
-      "full_paragraphs": [],
-      "title_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
-      "summary_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
@@ -2711,19 +2698,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5",
-      "date": "Fri, 11 Sep 2026 07:00:00",
-      "published_ts": 1789110000,
-      "summary": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
-      "full_paragraphs": [],
-      "title_pt": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
-      "summary_pt": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Build apps in Copilot Cowork and Copilot Studio - Microsoft",
@@ -2747,6 +2721,32 @@
       "full_paragraphs": [],
       "title_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
       "summary_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5",
+      "date": "Thu, 28 May 2026 07:00:00",
+      "published_ts": 1779951600,
+      "summary": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
+      "full_paragraphs": [],
+      "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
+      "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0lSSVEzNE94TmtzUkZXYnpfNUtpR285MW5FQUppbkJyclVPMVJONm5FamdRT3I5VjNaR096bmgtdUpJTjJOa1l0eUd4RkN4VzV4X2o1cFJoMjQ1a1RmY2FsbUNBVHFqczVkU1RrU3laTDNkdU1qM08zT3lHZ2UxSm5Mb2ZkajdOSFZVVEl5d2JCQm8wS1lEYlRqYno4R0Z6azl6U2s4V2h5bmdMeTNkUF9LLS0tVnB6RjVOZzJBSDZPUG41WXQwYWg3UVAxdw?oc=5",
+      "date": "Wed, 21 Jan 2026 08:00:00",
+      "published_ts": 1768982400,
+      "summary": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
+      "full_paragraphs": [],
+      "title_pt": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
+      "summary_pt": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
       "full_paragraphs_pt": []
     }
   ]
