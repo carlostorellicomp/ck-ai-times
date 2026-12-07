@@ -53,8 +53,8 @@
       "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     ],
     "2026-12-07": [
-      "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     ]
   },
   "seen_urls": {
@@ -380,6 +380,30 @@
     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "2026-12-07",
     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "2026-12-07",
     "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": "2026-12-07",
-    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZkxVNFFxeklPZzBoR2RaN2dPSEFKQ19GU1YzMlFzdFlmR1Y3djFUOTV6ZV9xU0p0WmVlUlN2LW9CcVpTVi1LRzNXbkxJX1J5eS1fUkg3X0EweWIyS1hOSExsY3YyRjI4SVJXZDROTm9pMFZMV01jSHJqQzZ2SEJmWlVkT1FUT21IQVJKTndJTG1NUkxUNlMtWHRuVlR0Vkd1RWRjVGFOdTlrdUQ3OHdxZVp1eEdWYnpmRkpFVlNPaWFhRkw3QTJDcnVMaXNMMmxEUm5HcTFsUHE4bDVUR1FpTHlRdVpfdV9QaXNqeWhTTTdqN0RaN2laVzMwMEFJVVHSAcgBQVVfeXFMTk9oazgtT05ud1k0eURLQVRhSGJyalk4MW41emFMSUxLdHlkRWhlQ2p2TkZsZmlST1laa2cybDlPWkpnRGNMTE5XMU9BekxWZVZsaWJfcTVWbFNKU0lrdVRpZDNma0hLOElXTTA0SnQ4REZCcWVhNGpMT0R3ZTdOY3RGTlRPLVZRMkdzcFBXSlBfei1yMGY1ckVMMmlfT3RsOW92YWJyNmxDWmkzSFdDTTFqU0dqRGFiS0R3UmNILWdsa2Eya0VHTmo?oc=5": "2026-12-07"
+    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZkxVNFFxeklPZzBoR2RaN2dPSEFKQ19GU1YzMlFzdFlmR1Y3djFUOTV6ZV9xU0p0WmVlUlN2LW9CcVpTVi1LRzNXbkxJX1J5eS1fUkg3X0EweWIyS1hOSExsY3YyRjI4SVJXZDROTm9pMFZMV01jSHJqQzZ2SEJmWlVkT1FUT21IQVJKTndJTG1NUkxUNlMtWHRuVlR0Vkd1RWRjVGFOdTlrdUQ3OHdxZVp1eEdWYnpmRkpFVlNPaWFhRkw3QTJDcnVMaXNMMmxEUm5HcTFsUHE4bDVUR1FpTHlRdVpfdV9QaXNqeWhTTTdqN0RaN2laVzMwMEFJVVHSAcgBQVVfeXFMTk9oazgtT05ud1k0eURLQVRhSGJyalk4MW41emFMSUxLdHlkRWhlQ2p2TkZsZmlST1laa2cybDlPWkpnRGNMTE5XMU9BekxWZVZsaWJfcTVWbFNKU0lrdVRpZDNma0hLOElXTTA0SnQ4REZCcWVhNGpMT0R3ZTdOY3RGTlRPLVZRMkdzcFBXSlBfei1yMGY1ckVMMmlfT3RsOW92YWJyNmxDWmkzSFdDTTFqU0dqRGFiS0R3UmNILWdsa2Eya0VHTmo?oc=5": "2026-12-07",
+    "https://blogs.nvidia.com/blog/neurips-open-models-research/": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": "2026-12-07",
+    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": "2026-12-07",
+    "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/": "2026-12-07",
+    "https://blog.n8n.io/skill-sync-in-n8n/": "2026-12-07",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": "2026-12-07",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": "2026-12-07",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": "2026-12-07",
+    "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai": "2026-12-07",
+    "https://huggingface.co/spaces/harness-hub/harness-leaderboard": "2026-12-07",
+    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": "2026-12-07",
+    "https://www.ultralytics.com/blog/mcp-server-claude-ultralytics": "2026-12-07",
+    "https://www.ultralytics.com/blog/aerial-object-detection-obb": "2026-12-07",
+    "https://www.ultralytics.com/blog/export-labeled-datasets": "2026-12-07",
+    "https://www.ultralytics.com/blog/on-premise-annotation-tool": "2026-12-07",
+    "https://github.com/ayghri/i-have-adhd": "2026-12-07",
+    "https://github.com/yamadashy/repomix": "2026-12-07",
+    "https://tldr.tech/ai/2026-12-07": "2026-12-07",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3ZVA0bVZEcmtKaWJ6Ykx6VzVtOTdBa2FOdzh4b2pQREdJOWRZbmUtWEFLajV6Ymg4MjJPa1pJZkVXZw?oc=5": "2026-12-07",
+    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "2026-12-07"
   }
 }
