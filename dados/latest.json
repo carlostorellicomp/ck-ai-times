@@ -1,31 +1,31 @@
 {
-  "generated_at": "06/12/2026 às 14:56 (BRT)",
-  "date": "2026-12-06",
+  "generated_at": "07/12/2026 às 00:27 (BRT)",
+  "date": "2026-12-07",
   "total_items": 94,
   "sources_status": {
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
-    "Ars Technica AI": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
     "OpenAI News": "OK (4 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
     "Hacker News AI": "OK (5 itens)",
+    "n8n Blog": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
@@ -812,6 +812,130 @@
     {
       "source": "TechCrunch AI",
       "section": "newsletters",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "date": "Sun, 06 Dec 2026 21:42:49",
+      "published_ts": 1796593369,
+      "summary": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline.",
+      "full_paragraphs": [
+        "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation.",
+        "The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline.",
+        "Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said.",
+        "On its website, Anything is recommending that users migrate their apps to rival vibe-coding platform Replit. Users can alternatively export their code, databases, assets, and secrets in a single ZIP file and transfer their domains to another registrar.",
+        "Anything competes with the likes of Lovable and Replit in the crowded vibe-coding market, where users can build apps by describing what they want in plain English. Founded by Dhruv Amin and Marcus Lowe, the startup raised $11 million at a $100 million valuation last year from investors including Footwork, Uncork Capital, Bessemer Venture Partners, and M13. At the time, it said it had hit a $2 million revenue run rate within two weeks of launching its vibe-coding platform.",
+        "The startup also spent $2 million in December last year just to acquire the Anything.com domain as part of its push to help users build apps and make money online.",
+        "Earlier this year, Anything clashed with Apple, as the iPhone maker twice removed the startup’s app from the App Store. Anything publicly criticized Apple in April after months of unsuccessful attempts to resolve the dispute. The startup also began exploring alternative ways for users to build iPhone apps, including through iMessage.",
+        "Anything expanded beyond vibe coding in August with the launch of Skydive, a platform that lets users build and deploy AI agents. However, in a separate announcement late last week, Skydive said it had decided to take the product in a new direction and would wind down its existing platform on January 4."
+      ],
+      "title_pt": "A startup Vibe-coding Anything encerra seu construtor de aplicativos de IA um ano depois de atingir uma avaliação de US$ 100 milhões",
+      "summary_pt": "A Anything, uma startup de codificação de vibrações com sede em São Francisco, está encerrando seu construtor de aplicativos com tecnologia de IA pouco mais de um ano depois de levantar financiamento com uma avaliação de US$ 100 milhões. A startup notificou os usuários sobre o desligamento por e-mail no fim de semana. Em comunicado em seu site, a empresa também informou que desativará seu editor de aplicativos em 11 de dezembro e descontinuará os serviços de hospedagem em 4 de janeiro de 2027, deixando off-line os aplicativos executados na plataforma.",
+      "full_paragraphs_pt": [
+        "A Anything, uma startup de codificação de vibrações com sede em São Francisco, está encerrando seu construtor de aplicativos com tecnologia de IA pouco mais de um ano depois de levantar financiamento com uma avaliação de US$ 100 milhões.",
+        "A startup notificou os usuários sobre o desligamento por e-mail no fim de semana. Em comunicado em seu site, a empresa também informou que desativará seu editor de aplicativos em 11 de dezembro e descontinuará os serviços de hospedagem em 4 de janeiro de 2027, deixando off-line os aplicativos executados na plataforma.",
+        "Os usuários terão até 4 de março para exportar ou migrar seus projetos antes que seu código, bancos de dados e outros ativos sejam excluídos permanentemente, disse a startup.",
+        "Em seu site, a Anything recomenda que os usuários migrem seus aplicativos para a plataforma rival de codificação de vibração Replit. Os usuários podem exportar alternativamente seu código, bancos de dados, ativos e segredos em um único arquivo ZIP e transferir seus domínios para outro registrador.",
+        "Qualquer coisa compete com empresas como Lovable e Replit no concorrido mercado de vibe-coding, onde os usuários podem criar aplicativos descrevendo o que desejam em inglês simples. Fundada por Dhruv Amin e Marcus Lowe, a startup arrecadou US$ 11 milhões com uma avaliação de US$ 100 milhões no ano passado de investidores como Footwork, Uncork Capital, Bessemer Venture Partners e M13. Na época, ela disse que atingiu uma taxa de receita de US$ 2 milhões duas semanas após o lançamento de sua plataforma de codificação de vibração.",
+        "A startup também gastou US$ 2 milhões em dezembro do ano passado apenas para adquirir o domínio Anything.com como parte de seu esforço para ajudar os usuários a criar aplicativos e ganhar dinheiro online.",
+        "No início deste ano, a Anything entrou em conflito com a Apple, já que a fabricante do iPhone removeu duas vezes o aplicativo da startup da App Store. Qualquer coisa criticou publicamente a Apple em abril, após meses de tentativas frustradas de resolver a disputa. A startup também começou a explorar formas alternativas para os usuários criarem aplicativos para iPhone, inclusive por meio do iMessage.",
+        "Tudo foi expandido além da codificação vibratória em agosto com o lançamento do Skydive, uma plataforma que permite aos usuários criar e implantar agentes de IA. No entanto, num anúncio separado no final da semana passada, a Skydive disse que decidiu levar o produto numa nova direção e encerraria a sua plataforma existente no dia 4 de janeiro."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "date": "Sun, 06 Dec 2026 21:03:40",
+      "published_ts": 1796591020,
+      "summary": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate. SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch.",
+      "full_paragraphs": [
+        "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate.",
+        "SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch.",
+        "The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold.",
+        "First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.”",
+        "Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatically revealed to be played by Kate McKinnon.",
+        "“Yeah, I’m back, kiddos,” she says. “I’ve been waiting a long time for this one. This [is] my GTA VI.”",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight."
+      ],
+      "title_pt": "SNL satiriza o ‘grito bipartidário’ da audiência de Jensen Huang no Senado",
+      "summary_pt": "Provavelmente era inevitável que o episódio deste fim de semana do Saturday Night Live abrisse com um esboço sobre a audiência do CEO da Nvidia, Jensen Huang, com o Senado dos EUA. SNL tem prestado mais atenção aos executivos de tecnologia nesta temporada, apresentando impressões de Dario Amodei, Elon Musk e até mesmo reunindo todos os maiores nomes em um único esboço.",
+      "full_paragraphs_pt": [
+        "Provavelmente era inevitável que o episódio deste fim de semana do Saturday Night Live abrisse com um esboço sobre a audiência do CEO da Nvidia, Jensen Huang, com o Senado dos EUA.",
+        "SNL tem prestado mais atenção aos executivos de tecnologia nesta temporada, apresentando impressões de Dario Amodei, Elon Musk e até mesmo reunindo todos os maiores nomes em um único esboço.",
+        "A versão do programa da audiência de Huang é um pouco menos mordaz - na verdade, é uma bagunça, talvez porque a audiência real já fosse tão exagerada. Mas, no mínimo, é uma desculpa para o SNL receber de volta alguns ex-membros populares do elenco.",
+        "Primeiro, temos Bowen Yang retornando como Huang, que em sua declaração de abertura declara: \"Ao longo de todo o meu testemunho de hoje, deixarei dois pontos muito claros: primeiro, sou a única pessoa que pode dirigir minha empresa. E segundo, não tenho ideia de como essa empresa funciona\".",
+        "Yang logo cede os holofotes para a senadora Elizabeth Warren - que dramaticamente revelou ser interpretada por Kate McKinnon.",
+        "“Sim, estou de volta, crianças”, diz ela. \"Esperei muito tempo por este. Este é o meu GTA VI.\"",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "date": "Sun, 06 Dec 2026 20:29:22",
+      "published_ts": 1796588962,
+      "summary": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press.",
+      "full_paragraphs": [
+        "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.",
+        "“I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press.",
+        "His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warren suggested that Huang lied to Congress and should be prosecuted.",
+        "Blanche, who was previously a defense lawyer for Huang’s ally Donald Trump, said that “based on watching the hearing,” he did not believe either Nvidia or Huang had broken any laws. He also said the Justice Department is conducting multiple investigations seeking to answer, “How are these companies getting these servers to China?” In his view, “To do that, they have to lie to Nvidia.”",
+        "As for Alice Huang, the Megaspeed executive with whom Jensen Huang confessed to having an affair, Blanche said on Face the Nation, “I don’t even know that she is a spy, right?”",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight.",
+        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
+      ],
+      "title_pt": "O procurador-geral Todd Blanche não acredita que a Nvidia tenha cometido nenhum crime",
+      "summary_pt": "O procurador-geral dos EUA, Todd Blanche, apareceu em vários noticiários de domingo para declarar que não viu nenhuma evidência de que a Nvidia tenha cometido quaisquer crimes. “Já disse isso várias vezes e direi novamente esta manhã: não temos evidências de que a Nvidia esteja violando nossas leis criminais e os vemos como bons cidadãos corporativos”, disse Blanche no Meet the Press.",
+      "full_paragraphs_pt": [
+        "O procurador-geral dos EUA, Todd Blanche, apareceu em vários noticiários de domingo para declarar que não viu nenhuma evidência de que a Nvidia tenha cometido quaisquer crimes.",
+        "“Já disse isso várias vezes e direi novamente esta manhã: não temos evidências de que a Nvidia esteja violando nossas leis criminais e os vemos como bons cidadãos corporativos”, disse Blanche no Meet the Press.",
+        "Seus comentários foram feitos depois que o CEO da Nvidia, Jensen Huang, compareceu perante a Câmara e o Senado esta semana, com presidentes de comitês na Câmara criticando-o por “cegueira intencional ao seu papel em nossa segurança nacional”, enquanto a senadora Elizabeth Warren sugeriu que Huang mentiu ao Congresso e deveria ser processado.",
+        "Blanche, que anteriormente foi advogada de defesa do aliado de Huang, Donald Trump, disse que “com base em assistir à audiência”, ele não acreditava que a Nvidia ou Huang tivessem violado qualquer lei. Ele também disse que o Departamento de Justiça está conduzindo diversas investigações buscando responder: “Como essas empresas estão levando esses servidores para a China?” Na sua opinião, “para fazer isso, eles têm que mentir para a Nvidia”.",
+        "Quanto a Alice Huang, a executiva da Megaspeed com quem Jensen Huang confessou ter um caso, Blanche disse no Face the Nation: “Nem sei que ela é uma espiã, certo?”",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
+        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "date": "2026-12-06T14:11:59-05:00",
+      "published_ts": 1796584319,
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.",
+        "This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.”",
+        "He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough:",
+        "The HomeView would be considerably more interesting if it were built around AI agents, serving as an autonomous household manager capable of proactively providing users with relevant information throughout the day and getting things done on their behalf, in part by sensing what’s happening around it. Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces.",
+        "Sign in to see your notifications or create an account to join the conversation."
+      ],
+      "title_pt": "A Apple poderia construir uma App Store para agentes de IA",
+      "summary_pt": "Sabemos que a Apple está correndo para transformar o Siri em um chatbot de IA totalmente agente e está trabalhando para integrá-lo a serviços de terceiros. Houve especulações de que essas extensões de terceiros poderiam ter sua própria seção na App Store. Mas as últimas notícias de Mark Gurman da Bloomberg sugerem que a empresa pode ir mais longe, essencialmente agrupando [...]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Mark Gurman da Bloomberg diz que a Apple está adotando uma ‘abordagem legada para software’",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Sabemos que a Apple está correndo para transformar o Siri em um chatbot de IA totalmente agente e está trabalhando para integrá-lo a serviços de terceiros. Houve especulações de que essas extensões de terceiros poderiam ter sua própria seção na App Store. Mas as últimas notícias de Mark Gurman, da Bloomberg, sugerem que a empresa pode ir mais longe, essencialmente agrupando um aplicativo com seu próprio agente de IA ao qual a Siri poderia se conectar.",
+        "Isso permitiria à Apple atualizar seu modelo para a era da IA, sem abandonar totalmente o modelo da App Store que tem feito tanto sucesso para ela. Mas Gurman sugere que isso pode não ser suficiente para ajudar a empresa a recuperar o atraso, chamando-a de “abordagem legada ao software”.",
+        "Ele diz que o HomeView é um exemplo perfeito de como a empresa não está pensando no futuro o suficiente:",
+        "O HomeView seria consideravelmente mais interessante se fosse construído em torno de agentes de IA, servindo como um gestor doméstico autónomo, capaz de fornecer proativamente aos utilizadores informações relevantes ao longo do dia e realizar tarefas em seu nome, em parte ao sentir o que está a acontecer à sua volta. Em vez disso, o sistema operacional do HomeView é um mashup de iOS, tvOS e CarPlay, completo com uma grade de aplicativos, widgets e interfaces de aplicativos de toque semelhantes às do iPhone.",
+        "Faça login para ver suas notificações ou crie uma conta para participar da conversa."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "date": "Sun, 06 Dec 2026 16:32:36",
@@ -883,14 +1007,92 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,907 curtidas e 102,783 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,907 curtidas e 102,783 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Amazon-FMR/Ergo (text-generation)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,495 curtidas e 22,534 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "Amazon-FMR/Ergo (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,495 curtidas e 22,534 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,155 curtidas e 11,246,009 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,155 curtidas e 11,246,009 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "baidu/Unlimited-SVG (image-text-to-text)",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,499 curtidas e 25,432 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,499 curtidas e 25,432 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,030 curtidas e 350,195 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,030 curtidas e 350,195 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,110 curtidas e 1,876,298 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,110 curtidas e 1,876,298 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
       "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 294 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 306 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -901,9 +1103,9 @@
       "title": "Space: baidu/Unlimited-SVG",
       "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 136 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 147 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Espaço: baidu/Unlimited-SVG",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -914,9 +1116,9 @@
       "title": "Space: google/cellgemma",
       "url": "https://huggingface.co/spaces/google/cellgemma",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 139 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 142 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Espaço: google/cellgemma",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -924,92 +1126,14 @@
     {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
-      "title": "Space: dlouapre/looped-transformers",
-      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "title": "Space: traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+      "url": "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 176 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 191 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "Espaço: dlouapre/transformadores em loop",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 102 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,681 curtidas e 102,783 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 5,681 curtidas e 102,783 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Amazon-FMR/Ergo (text-generation)",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,458 curtidas e 22,534 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,458 curtidas e 22,534 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,032 curtidas e 11,246,009 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.032 curtidas e 11.246.009 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "baidu/Unlimited-SVG (image-text-to-text)",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,443 curtidas e 25,432 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,443 curtidas e 25,432 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,007 curtidas e 350,195 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "thinkingmachines/Inkling-2-Mini (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,007 curtidas e 350,195 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 997 curtidas e 1,876,298 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 997 curtidas e 1,876,298 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "published_ts": 1796549253,
+      "title_pt": "Espaço: traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 191 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
     },
     {
@@ -1026,7 +1150,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1048,7 +1172,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1071,7 +1195,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1096,7 +1220,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -1123,7 +1247,7 @@
         "Text-prompted inference works without task-specific labels. Visual prompts use example boxes. You can review detections from either prompted approach and use them to train a closed-set detector.",
         "In the December 2, 2026 Ultralytics VLM Leaderboard snapshot, VLM1 4B and 2B were the two most accurate hosted models, and both answered faster than every frontier VLM that scored higher. Some frontier VLMs scored higher on accuracy. The two VLM1 sizes give you a choice between faster requests and higher aggregate accuracy."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Detecção de objetos de vocabulário aberto Vlm vs.",
       "summary_pt": "Os VLMs podem detectar objetos? Compare a detecção orientada com detectores de vocabulário aberto e modelos Ultralytics YOLO treinados e saiba quando cada abordagem é adequada. Sim. Um modelo de linguagem de visão com aterramento pode retornar uma caixa delimitadora e um rótulo de classe para os objetos que você descreve. O Ultralytics VLM foi projetado para esse tipo de detecção de disparo zero. Peça para encontrar “pessoa com colete de alta visibilidade” em sua própria imagem e ele retornará caixas para combinar objetos sem treinamento específico para a tarefa. Se você precisar de avisos visuais ou vídeo contínuo, o",
       "full_paragraphs_pt": [
@@ -1154,7 +1278,7 @@
         "model, file and classes are required. Other fields, including conf, iou and imgsz, are rejected with 400.",
         "curl -X POST \\ -H \"Authorization: Bearer $ULTRALYTICS_API_KEY\" \\ -F \"model=vlm-4b\" \\ -F \"file=@image.jpg\" \\ -F \"classes=forklift\" \\ -F \"classes=person\" \\ https://api.ultralytics.com/v1/predict With Python and requests:"
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "API de detecção de objetos sem treinamento",
       "summary_pt": "Envie uma imagem e uma lista de nomes de classes para a API da plataforma Ultralytics e receba caixas delimitadoras e rótulos de volta, sem nenhum modelo personalizado para treinar primeiro. Use o Ultralytics VLM por meio do endpoint POST /v1/predict da plataforma Ultralytics para obter caixas delimitadoras e rótulos de uma imagem e uma lista de nomes de classes. Você precisa de uma chave de API da plataforma e de uma imagem por solicitação. Você pode fazer sua primeira solicitação sem projeto, conjunto de dados, implantação ou treinamento personalizado.",
       "full_paragraphs_pt": [
@@ -1185,7 +1309,7 @@
         "SAM 3 adds text prompts to the Segment Anything family: give it a short noun phrase and it returns matching instances as masks. SAM 3 and SAM 3.1 support text-prompted image segmentation in the Ultralytics Python package, and both run as hosted models in Platform.",
         "Platform’s class-prompted detection workflow saves boxes. For masks from text prompts, use the SAM 3 Python segmentation workflow."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Modelos de detecção de objetos Zero Shot",
       "summary_pt": "Compare Ultralytics VLM, Grounding DINO, OWLv2 e SAM por precisão de detecção, tipo de prompt, saída e requisitos de implantação. Comece com o Ultralytics VLM se precisar de caixas delimitadoras para objetos que você pode nomear ou descrever e não tiver exemplos rotulados. O Ultralytics VLM suporta anotação de imagem única e em lote para conjuntos de dados de detecção na plataforma Ultralytics e por meio da API de inferência. Os modelos DINO de aterramento e máscara primeiro atendem a diferentes necessidades de implantação e saída. Use as mesmas imagens de teste para ver qual abordagem",
       "full_paragraphs_pt": [
@@ -1216,7 +1340,7 @@
         "The launch example uses “empty shelf space” as a class description. Test the wording on your own images before running a batch.",
         "Auto-labels are a first draft. Review and validation help determine whether the corrected labels are suitable for training."
       ],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Rotular automaticamente imagens de nomes de classes",
       "summary_pt": "Rotule automaticamente imagens de nomes de classes com Ultralytics VLM. Teste imagens representativas, revise e corrija as caixas e treine um modelo Ultralytics YOLO26. Faça upload de imagens representativas para a plataforma Ultralytics, nomeie os objetos que deseja encontrar e deixe o Ultralytics VLM desenhar seu primeiro conjunto de caixas. Com o Ultralytics VLM1, você pode testar classes em imagens individuais, dimensionar para um conjunto de dados na anotação em lote e revisar os resultados antes de treinar o Ultralytics YOLO26. Você pode ver as primeiras detecções sem coletar rótulo",
       "full_paragraphs_pt": [
@@ -1233,52 +1357,39 @@
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "andrewyng/openworker (+498 ⭐ hoje)",
+      "title": "andrewyng/openworker (+427 ⭐ hoje)",
       "url": "https://github.com/andrewyng/openworker",
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "andrewyng/openworker (+498 ⭐ hoje)",
+      "published_ts": 1796549253,
+      "title_pt": "andrewyng/openworker (+427 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "jundot/omlx (+307 ⭐ hoje)",
+      "title": "jundot/omlx (+306 ⭐ hoje)",
       "url": "https://github.com/jundot/omlx",
       "date": "Trending",
       "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "jundot/omlx (+307 ⭐ hoje)",
+      "published_ts": 1796549253,
+      "title_pt": "jundot/omlx (+306 ⭐ hoje)",
       "summary_pt": "Servidor de inferência LLM com lote contínuo e cache SSD para Apple Silicon — gerenciado na barra de menu do macOS",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "debpalash/VoiceStudio (+736 ⭐ hoje)",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "date": "Trending",
-      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "debpalash/VoiceStudio (+736 ⭐ hoje)",
-      "summary_pt": "VoiceStudio é a alternativa ElevenLabs de código aberto e totalmente local - clonagem de voz, design de voz, dublagem de vídeo, ditado, transcrição e criação de audiolivro em 646 idiomas.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "RinDig/icm-architect (+2,810 ⭐ hoje)",
+      "title": "RinDig/icm-architect (+2,723 ⭐ hoje)",
       "url": "https://github.com/RinDig/icm-architect",
       "date": "Trending",
       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "RinDig/icm-architect (+2.810 ⭐ hoje)",
+      "published_ts": 1796549253,
+      "title_pt": "RinDig/icm-architect (+2.723 ⭐ hoje)",
       "summary_pt": "Habilidade do agente: projetar qualquer processo, ideia ou problema em um espaço de trabalho ICM (estrutura de pastas como arquitetura do agente) ou reestruturar uma pasta existente em uma",
       "full_paragraphs_pt": []
     },
@@ -1290,9 +1401,22 @@
       "date": "Trending",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "unslothai/unsloth (+476 ⭐ hoje)",
       "summary_pt": "UI local para executar e treinar LLMs e modelos de difusão. Suporta GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX e muito mais.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "BitterSecurity/Decepticon (+73 ⭐ hoje)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "date": "Trending",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "full_paragraphs": [],
+      "published_ts": 1796549253,
+      "title_pt": "BitterSecurity/Decepticon (+73 ⭐ hoje)",
+      "summary_pt": "Agente de hacking autônomo para Red Team",
       "full_paragraphs_pt": []
     },
     {
@@ -1303,7 +1427,7 @@
       "date": "Trending",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "Infisical/infisical (+702 ⭐ hoje)",
       "summary_pt": "Infisical é a plataforma de código aberto para proteger segredos, certificados, acesso e agentes de IA.",
       "full_paragraphs_pt": []
@@ -1316,7 +1440,7 @@
       "date": "Trending",
       "summary": "Chrome DevTools for coding agents",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "ChromeDevTools/chrome-devtools-mcp (+405 ⭐ hoje)",
       "summary_pt": "Chrome DevTools para agentes de codificação",
       "full_paragraphs_pt": []
@@ -1324,13 +1448,13 @@
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "thesysdev/openui (+1,055 ⭐ hoje)",
+      "title": "thesysdev/openui (+1,056 ⭐ hoje)",
       "url": "https://github.com/thesysdev/openui",
       "date": "Trending",
       "summary": "The Open Standard for Generative UI",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
-      "title_pt": "thesysdev/openui (+1.055 ⭐ hoje)",
+      "published_ts": 1796549253,
+      "title_pt": "thesysdev/openui (+1.056 ⭐ hoje)",
       "summary_pt": "O padrão aberto para UI generativa",
       "full_paragraphs_pt": []
     },
@@ -1342,9 +1466,9 @@
       "date": "Trending",
       "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "full_paragraphs": [],
-      "published_ts": 1796514985,
+      "published_ts": 1796549253,
       "title_pt": "ArnasDon/wacrm (+357 ⭐ hoje)",
-      "summary_pt": "Modelo de CRM auto-hospedável para WhatsApp – caixa de entrada compartilhada, contatos, pipelines de vendas, transmissões e automações sem código. Bifurque, marque, hospede.",
+      "summary_pt": "Modelo de CRM auto-hospedado para WhatsApp – caixa de entrada compartilhada, contatos, pipelines de vendas, transmissões e automações sem código. Bifurque, marque, hospede.",
       "full_paragraphs_pt": []
     },
     {
@@ -1441,99 +1565,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "date": "Sat, 05 Dec 2026 18:51:03",
-      "published_ts": 1796496663,
-      "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform. Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”",
-      "full_paragraphs": [
-        "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform.",
-        "Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”",
-        "This focus on music that’s been entirely generated by AI — as opposed to songs that may have AI-generated elements — echoes a distinction made by Tidal when it banned such tracks last month.",
-        "The announcement doesn’t say anything about cutting off ad revenue. Variety, which broke the news, noted that YouTube’s monetization policies declare that channels with ads should be “original and ‘authentic’,” but they don’t specifically prohibit AI.",
-        "In addition, YouTube said it’s introducing a tool that will allow artists to scan YouTube for songs that appear to use an AI-generated simulation of their voice and request removal. The company also said it will continue working to prioritize “high quality music made by humans” in its recommendations.",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight.",
-        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
-      ],
-      "title_pt": "O YouTube diz que está cortando faixas ‘totalmente IA’ dos pagamentos de assinaturas",
-      "summary_pt": "O YouTube disse na sexta-feira que está tomando várias medidas para proteger os músicos humanos do impacto da IA – embora não tenha conseguido remover da plataforma a música gerada pela IA. Em vez disso, o YouTube disse que excluirá qualquer música que seja “totalmente IA” quando pagar a receita de assinaturas aos artistas. A empresa disse: “Quando os fãs pagam por uma assinatura de música no YouTube, esse dinheiro deve beneficiar as pessoas que fazem a música”.",
-      "full_paragraphs_pt": [
-        "O YouTube disse na sexta-feira que está tomando várias medidas para proteger os músicos humanos do impacto da IA ​​– embora não tenha conseguido remover da plataforma a música gerada pela IA.",
-        "Em vez disso, o YouTube disse que excluirá qualquer música que seja “totalmente IA” quando pagar a receita de assinaturas aos artistas. A empresa disse: “Quando os fãs pagam por uma assinatura de música no YouTube, esse dinheiro deve beneficiar as pessoas que fazem a música”.",
-        "Este foco na música que foi inteiramente gerada pela IA – em oposição às músicas que podem ter elementos gerados pela IA – ecoa uma distinção feita pelo Tidal quando proibiu tais faixas no mês passado.",
-        "O anúncio não diz nada sobre o corte da receita publicitária. A Variety, que deu a notícia, observou que as políticas de monetização do YouTube declaram que os canais com anúncios devem ser “originais e ‘autênticos’”, mas não proíbem especificamente a IA.",
-        "Além disso, o YouTube disse que está introduzindo uma ferramenta que permitirá aos artistas procurar músicas no YouTube que pareçam usar uma simulação de voz gerada por IA e solicitar a remoção. A empresa também disse que continuará trabalhando para priorizar “música de alta qualidade feita por humanos” em suas recomendações.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
-        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "date": "Sat, 05 Dec 2026 16:45:11",
-      "published_ts": 1796489111,
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee. After Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic questions. Now the full transcript is available for the public to read for themselves.",
-      "full_paragraphs": [
-        "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee.",
-        "After Huang’s testimony on Tuesday, Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic questions. Now the full transcript is available for the public to read for themselves.",
-        "In one exchange, John Moolenaar (the Republican chairman of the House Select Committee on the Chinese Communist Party) asked Huang if he holds a national security clearance, to which he replied, “From time to time, sir.”",
-        "When Mast asked about the specific clearance that Huang holds, the executive said, “I’m not certain, sir.” Mast then brought up specific clearance levels, with Huang replying each time, “I don’t know,” “I’m not familiar with those,” or “I don’t recall.”",
-        "Similarly, when Huang was asked about Megaspeed — where Alice Huang was an executive — he said Nvidia had done a standard “customer screening” before approving the Singaporean chip company as a cloud access partner. But when pressed on whether he’d actually seen any diligence materials, he repeatedly replied, “Not that I recall.”",
-        "There were also questions about Jensen Huang’s relationship with Alice Huang. (When Mast remarked, “You did more than meet Alice Huang,” Huang’s lawyer Joshua Levy interjected, “I just would like the tone to be appropriate,” to which Mast said, “It is appropriate.”)",
-        "The CEO acknowledged that he’d had an affair with Alice Huang, and that he’d likely had a government security clearance during that time. But when asked for the dates of his interactions with Alice Huang, he repeatedly said, “I don’t recall.”",
-        "Huang did give a more specific answer when pressed about “reports that Alice Huang was in communication with Chinese intelligence,” claiming, “I never thought she was a Chinese intelligence asset or a spy. No one in the U.S. government gave me a defensive briefing.”"
-      ],
-      "title_pt": "Jensen Huang não se lembra",
-      "summary_pt": "O CEO da Nvidia, Jensen Huang, disse: “Não me lembro” 138 vezes e “Não sei” 122 vezes durante seu depoimento a portas fechadas no Comitê de Relações Exteriores da Câmara, de acordo com uma nova declaração do comitê. Após o depoimento de Huang na terça-feira, o presidente do comitê, Brian Mast (um republicano), criticou o executivo em apuros por “cegueira intencional” e disse que Huang repetidamente alegou ignorância quando questionado sobre questões básicas. Agora a transcrição completa está disponível para o público ler por si mesmo.",
-      "full_paragraphs_pt": [
-        "O CEO da Nvidia, Jensen Huang, disse: “Não me lembro” 138 vezes e “Não sei” 122 vezes durante seu depoimento a portas fechadas no Comitê de Relações Exteriores da Câmara, de acordo com uma nova declaração do comitê.",
-        "Após o depoimento de Huang na terça-feira, o presidente do comitê, Brian Mast (um republicano), criticou o executivo em apuros por “cegueira intencional” e disse que Huang repetidamente alegou ignorância quando questionado sobre questões básicas. Agora a transcrição completa está disponível para o público ler por si mesmo.",
-        "Numa conversa, John Moolenaar (o presidente republicano do Comité Seleto da Câmara para o Partido Comunista Chinês) perguntou a Huang se ele possuía uma autorização de segurança nacional, ao que ele respondeu: “De vez em quando, senhor”.",
-        "Quando Mast perguntou sobre a autorização específica que Huang possui, o executivo disse: “Não tenho certeza, senhor”. Mast então mencionou níveis de autorização específicos, com Huang respondendo a cada vez: “Não sei”, “Não estou familiarizado com eles” ou “Não me lembro”.",
-        "Da mesma forma, quando Huang foi questionado sobre a Megaspeed – onde Alice Huang era executiva – ele disse que a Nvidia havia feito uma “triagem de clientes” padrão antes de aprovar a empresa de chips de Cingapura como parceira de acesso à nuvem. Mas quando questionado sobre se ele realmente tinha visto algum material de diligência, ele respondeu repetidamente: “Não que eu me lembre”.",
-        "Houve também questões sobre a relação de Jensen Huang com Alice Huang. (Quando Mast comentou: “Você fez mais do que conhecer Alice Huang”, o advogado de Huang, Joshua Levy, interrompeu: “Eu só gostaria que o tom fosse apropriado”, ao que Mast disse: “É apropriado”.)",
-        "O CEO reconheceu que teve um caso com Alice Huang e que provavelmente teve autorização de segurança do governo durante esse período. Mas quando questionado sobre as datas de suas interações com Alice Huang, ele disse repetidamente: “Não me lembro”.",
-        "Huang deu uma resposta mais específica quando pressionado sobre \"relatos de que Alice Huang estava em comunicação com a inteligência chinesa\", alegando: \"Nunca pensei que ela fosse um agente da inteligência chinesa ou uma espiã. Ninguém no governo dos EUA me deu um briefing defensivo\"."
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "date": "2026-12-05T09:09:12-05:00",
-      "published_ts": 1796479752,
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-      "full_paragraphs": [
-        "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.",
-        "Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software.",
-        "As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene.",
-        "Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home.",
-        "I also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China.",
-        "Oliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff.",
-        "This interview has been lightly edited by length and clarity.",
-        "Hey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey."
-      ],
-      "title_pt": "Como treinar seu robô, com Oliver Cameron, CEO da Odyssey",
-      "summary_pt": "Hoje temos um episódio divertido de Decoder – uma gravação ao vivo que fizemos na conferência AWS re:Invent com Oliver Cameron. Ele é o CEO da Odyssey, uma empresa de IA que constrói os chamados modelos mundiais que podem controlar robôs e outros dispositivos mecânicos no mundo real. Oliver passou anos trabalhando na direção autônoma [...]",
-      "full_paragraphs_pt": [
-        "Hoje temos um episódio divertido de Decoder – uma gravação ao vivo que fizemos na conferência AWS re:Invent com Oliver Cameron. Ele é o CEO da Odyssey, uma empresa de IA que constrói os chamados modelos mundiais que podem controlar robôs e outros dispositivos mecânicos no mundo real.",
-        "Oliver passou anos trabalhando em carros autônomos, e você o ouvirá dizer que acha que a indústria fez tudo errado - que os sistemas usados ​​para dirigir sozinho são bastante estreitos. E os modelos mundiais treinados em grandes quantidades de vídeo seriam muito mais robustos, da mesma forma que grandes modelos de linguagem treinados em grandes quantidades de texto são muito mais flexíveis do que o software tradicional.",
-        "Na opinião de Oliver, este pode ser o segredo para desbloquear uma explosão robótica, e o mercado de dados de vídeo para treinar esses modelos mundiais é enorme e está crescendo. Depois da nossa conversa, um fornecedor de dados literalmente escapou aos bastidores para convencer Oliver a obter quaisquer dados de vídeo que ele quisesse a uma taxa de US$ 100 por hora de vídeo, o que aparentemente é bastante alto. Foi uma cena notável.",
-        "Claro, eu também tinha muitas perguntas sobre o que poderia significar construir robôs como este. Existe o cenário óbvio do Terminator, mas também preocupações mais prosaicas de segurança e alinhamento, especialmente para robôs domésticos.",
-        "Eu também queria saber onde ficaria a computação desses robôs, que outros tipos de tecnologias precisaríamos inventar para fazer isso funcionar e se isso é possível no nosso clima político atual, dado que a maioria dos robôs do mundo são atualmente fabricados na China.",
-        "Oliver estava disposto a ir fundo em tudo isso. Terminamos falando sobre como será a aparência de um computador daqui a cinco anos. Era uma coisa real do Decoder.",
-        "Esta entrevista foi ligeiramente editada em termos de extensão e clareza.",
-        "Ei, pessoal. Estou muito animado em receber no palco Oliver Cameron, CEO da Odyssey."
-      ]
-    },
-    {
       "source": "OpenAI News",
       "section": "labs",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -1556,37 +1587,6 @@
         "Apoiamos fortemente o apelo do governo ⁠ (abre em uma nova janela) para acelerar a mudança para a criptografia pós-quântica – os novos padrões baseiam-se em princípios matemáticos diferentes que não compartilham as mesmas fraquezas. Essas fraquezas também não estão relacionadas aos artigos recentes da Anthropic sobre criptografia de rede ⁠ (abre em uma nova janela).",
         "A IA está avançando rapidamente e os laboratórios americanos não são os únicos laboratórios de pesquisa. Nós e todos os outros podemos enfrentar estes desafios seguindo as medidas estabelecidas pela NSA. OpenAI e Anthropic estão antecipando agressivamente a migração de nossos próprios sistemas de vários anos até o primeiro semestre de 2027, com sistemas críticos concluindo a migração mais cedo.",
         "Testamos as capacidades criptográficas dos nossos modelos para saber o que eles podem fazer antes de lançá-los e porque encontrar pontos fracos antecipadamente dá aos defensores tempo para agir. Esta é a melhor prática em criptografia: os sistemas ganham confiança ao sobreviver a repetidas tentativas de quebrá-los. Como escreveu esta semana o criptógrafo vencedor do Prêmio Turing Shafi Goldwasser ⁠ (abre em uma nova janela), desacelerar pesquisas legítimas não impedirá que adversários façam descobertas semelhantes. Restringimos o acesso a essas descobertas, reforçamos a segurança em torno de nossos modelos mais capazes e não estamos publicando nossos métodos ou cronogramas exatos de descoberta. Ambas as empresas também estão a aumentar as salvaguardas em torno dos nossos modelos comerciais e internos para evitar que ajudem a desenvolver novos ataques à criptografia amplamente utilizada."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "date": "Sat, 05 Dec 2026 01:29:08",
-      "published_ts": 1796434148,
-      "summary": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time. The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals.",
-      "full_paragraphs": [
-        "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time.",
-        "The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals.",
-        "Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. Huang has acknowledged the affair and resigned in November, but was later reinstated and testified before Congress on Thursday. Nvidia also said it’s investigating “whether such relationship resulted in any violation of U.S. law or its policies.”",
-        "Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this year been accused of smuggling chips to China.",
-        "Puri dated a Super Micro executive for several years and married her earlier this year, the Wall Street Journal reported. He resigned in July, Nvidia said.",
-        "But wait! There’s more. Nvidia said the investigation is also looking into possible “violations of export control rules,” the laws limiting which technology can be sent to countries such as China. It also disclosed “material weaknesses” in its internal control over financial reporting, meaning flaws in its safeguards serious enough that a major accounting error might not be caught in time. One reason, it said was that “NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top.”",
-        "According to the notice, senior management didn’t report relationships as company policies require. Those policies call for disclosing relationships that could “give rise to the appearance of, or an actual, conflict of interest.”",
-        "The notice also says reports to the company’s internal “Speak Up Hotline” involving “the former executive” were not “escalated to the appropriate personnel.”"
-      ],
-      "title_pt": "Em novo documento da SEC, a Nvidia culpa seus próprios chefes enquanto a investigação de Huang continua",
-      "summary_pt": "Na sexta-feira, a Nvidia perdeu oficialmente o prazo rotineiro para apresentar seu 10-Q, o relatório financeiro trimestral que as empresas públicas enviam à SEC. Ao contrário de um relatório anual, um 10-Q não é auditado. Em vez disso, a CFO da Nvidia, Colette Kress, apresentou uma “notificação de arquivamento tardio” solicitando mais tempo. O atraso não deveria chocar ninguém na comunidade financeira, como dizia o aviso. Não fez rodeios e não se contentou com uma vaga referência corporativa aos escândalos da empresa.",
-      "full_paragraphs_pt": [
-        "Na sexta-feira, a Nvidia perdeu oficialmente o prazo rotineiro para apresentar seu 10-Q, o relatório financeiro trimestral que as empresas públicas enviam à SEC. Ao contrário de um relatório anual, um 10-Q não é auditado. Em vez disso, a CFO da Nvidia, Colette Kress, apresentou uma “notificação de arquivamento tardio” solicitando mais tempo.",
-        "O atraso não deveria chocar ninguém na comunidade financeira, como dizia o aviso. Não fez rodeios e não se contentou com uma vaga referência corporativa aos escândalos da empresa.",
-        "Em vez disso, disse que a empresa ainda está investigando ativamente o CEO Jensen Huang sobre seu caso com um suposto espião chinês, ex-executivo da Megaspeed. Essa é a empresa que está sendo investigada por suposto contrabando de chips Nvidia para a China. Afirmou também que está investigando “se tal relacionamento resultou em qualquer violação da lei dos EUA ou de suas políticas”.",
-        "Em seguida, disse que também está investigando o ex-chefe de vendas da Nvidia, Ajay Puri, sobre seu “relacionamento com um ex-líder de vendas da Super Micro Computer, Inc”. Um dos cofundadores da Super Micro, juntamente com outros associados a essa empresa, também foram acusados ​​no início deste ano de contrabandear chips para a China.",
-        "Puri namorou a executiva da Super Micro por vários anos e se casou com ela no início deste ano, informou o Wall Street Journal. Ele renunciou em julho, disse a Nvidia.",
-        "Mas espere! Há mais. A Nvidia disse que a investigação também está investigando possíveis “violações das regras de controle de exportação”, as leis que limitam quais tecnologias podem ser enviadas para países como a China. Também revelou “fraquezas materiais” no seu controlo interno sobre os relatórios financeiros, o que significa falhas nas suas salvaguardas suficientemente graves para que um erro contabilístico grave possa não ser detectado a tempo. Um dos motivos, dizia: “A NVIDIA não projetou e manteve um ambiente de controle eficaz, pois a alta administração não conseguiu estabelecer um tom apropriado no topo”.",
-        "De acordo com o aviso, a alta administração não relatou os relacionamentos conforme exigido pelas políticas da empresa. Essas políticas exigem a divulgação de relações que possam “dar origem à aparência ou a um conflito de interesses real”.",
-        "O aviso também diz que os relatórios para a “Linha direta de denúncia” interna da empresa envolvendo “o ex-executivo” não foram “encaminhados ao pessoal apropriado”."
       ]
     },
     {
@@ -1684,19 +1684,6 @@
       ]
     },
     {
-      "source": "TLDR AI",
-      "section": "newsletters",
-      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
-      "url": "https://tldr.tech/ai/2026-12-04",
-      "date": "Fri, 04 Dec 2026 00:00:00",
-      "published_ts": 1796342400,
-      "summary": "",
-      "full_paragraphs": [],
-      "title_pt": "Qwen 4 🤖, Cognição atinge US$ 78 bilhões 💰, honeytokens da Antrópico 🍯",
-      "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "OpenAI News",
       "section": "labs",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -1728,16 +1715,29 @@
       ]
     },
     {
+      "source": "TLDR AI",
+      "section": "newsletters",
+      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+      "url": "https://tldr.tech/ai/2026-12-04",
+      "date": "Fri, 04 Dec 2026 00:00:00",
+      "published_ts": 1796342400,
+      "summary": "",
+      "full_paragraphs": [],
+      "title_pt": "Qwen 4 🤖, Cognição atinge US$ 78 bilhões 💰, honeytokens da Antrópico 🍯",
+      "summary_pt": "",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Hacker News (Engenharia IA)",
       "section": "labs",
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04",
-      "summary": "Discussão técnica em alta no Hacker News com 874 votos e 490 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 878 votos e 494 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1796342400,
       "title_pt": "I quit big tech to build with AI",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 874 votos e 490 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 878 votos e 494 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -2286,19 +2286,6 @@
       ]
     },
     {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "7 Best Rust Packages for Building AI Agents in 2026 - KDnuggets",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUl0RG52anljcUl4ajlSb2NXeF80S0ZsWksyWkZuWUFMNEV2cVY3dzhGb3d1OW5USGxPMXJFT2gzV3Q3SkVDcXloSHluMW14VV9SLXN5SmN1bk4wTGhCcmtoQWFTaUZqX0Y0Y3N6SUotM2taQ0k4VHpwRHNUN0ljZk9Ucw?oc=5",
-      "date": "Tue, 01 Dec 2026 13:07:17",
-      "published_ts": 1796130437,
-      "summary": "7 Best Rust Packages for Building AI Agents in 2026 KDnuggets",
-      "full_paragraphs": [],
-      "title_pt": "7 melhores pacotes Rust para construção de agentes de IA em 2026 - KDnuggets",
-      "summary_pt": "7 melhores pacotes Rust para construção de agentes de IA em 2026 KDnuggets",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "MIT Technology Review AI",
       "section": "newsletters",
       "title": "Securing the enterprise with AI detection and response",
@@ -2528,6 +2515,19 @@
       "published_ts": 1794614400,
       "title_pt": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
       "summary_pt": "Discussão técnica em alta no Hacker News com 96 votos e 56 comentários de engenheiros e pesquisadores.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "AI agent startup LangChain hits $3B valuation - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5",
+      "date": "Fri, 13 Nov 2026 08:00:00",
+      "published_ts": 1794556800,
+      "summary": "AI agent startup LangChain hits $3B valuation TechCrunch",
+      "full_paragraphs": [],
+      "title_pt": "A startup do agente de IA LangChain atinge avaliação de US$ 3 bilhões – TechCrunch",
+      "summary_pt": "LangChain, startup de agente de IA, atinge avaliação de US$ 3 bilhões TechCrunch",
       "full_paragraphs_pt": []
     },
     {
