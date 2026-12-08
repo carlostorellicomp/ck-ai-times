@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
     ],
     "2026-12-08": [
-      "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
-      "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
     ]
   },
   "seen_urls": {
@@ -379,6 +379,36 @@
     "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iNXBrRGJOYWZiOWJHTnJ3dng5WHE3eDZaWC0xcmZYbEVtODRodkV3Rnh1UW4zLVhnT0NCd1h2d1BDQQ?oc=5": "2026-12-08",
     "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/": "2026-12-08",
     "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-12-08"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": "2026-12-08",
+    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/": "2026-12-08",
+    "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": "2026-12-08",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": "2026-12-08",
+    "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/": "2026-12-08",
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": "2026-12-08",
+    "https://openai.com/index/vulnerability-response-with-ai": "2026-12-08",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "2026-12-08",
+    "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/": "2026-12-08",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "2026-12-08",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08",
+    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-08",
+    "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/": "2026-12-08",
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": "2026-12-08",
+    "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment": "2026-12-08",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "2026-12-08",
+    "https://openai.com/index/millennium-expands-openai-access": "2026-12-08",
+    "https://www.ultralytics.com/blog/crop-disease-detection-model-without-code": "2026-12-08",
+    "https://www.ultralytics.com/blog/stereo-vision-vs-monocular-depth": "2026-12-08",
+    "https://github.com/ruvnet/ruflo": "2026-12-08",
+    "https://github.com/nrwl/nx": "2026-12-08",
+    "https://github.com/rohitg00/ai-engineering-from-scratch": "2026-12-08",
+    "https://tldr.tech/ai/2026-12-08": "2026-12-08",
+    "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/": "2026-12-08",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWmMwN3JVd0dVemhSaWxsaVJsa2hHV0NLVnRaV2JzTzk1U3laTXd1RmN3azB0TkdmUXRROTNZa2N2VE1yYW85TFdtMjZhYU1TQ2FscURYSHR4eTlId2I5ZGFJejFRMHU3RUk0ejQwTzJPX1U?oc=5": "2026-12-08"
   }
 }
