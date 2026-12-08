@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-11-24": [
-      "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
-    ],
     "2026-11-25": [
       "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
       "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
@@ -55,40 +51,13 @@
     "2026-12-07": [
       "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    ],
+    "2026-12-08": [
+      "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
     ]
   },
   "seen_urls": {
-    "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/": "2026-11-24",
-    "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": "2026-11-24",
-    "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/": "2026-11-24",
-    "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/": "2026-11-24",
-    "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/": "2026-11-24",
-    "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": "2026-11-24",
-    "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/": "2026-11-24",
-    "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": "2026-11-24",
-    "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/": "2026-11-24",
-    "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes": "2026-11-24",
-    "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers/": "2026-11-24",
-    "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/": "2026-11-24",
-    "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": "2026-11-24",
-    "https://blog.n8n.io/production-ai-playbook-audit-trace-for-ai-agents/": "2026-11-24",
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/": "2026-11-24",
-    "https://openai.com/index/searching-for-distant-planets-with-astra": "2026-11-24",
-    "https://therundownai.beehiiv.com/p/jensen-huang-returns-to-nvidia": "2026-11-24",
-    "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/": "2026-11-24",
-    "https://huggingface.co/spaces/Lakonik/pi-H3": "2026-11-24",
-    "https://www.ultralytics.com/blog/yolo-tensorrt-int8-entropy-calibration": "2026-11-24",
-    "https://www.ultralytics.com/blog/stm32n6-yolo26-st-edge-ai": "2026-11-24",
-    "https://openai.com/business/customer-stories/intentful-dots": "2026-11-24",
-    "https://openai.com/business/customer-stories/ifood": "2026-11-24",
-    "https://tldr.tech/ai/2026-11-24": "2026-11-24",
-    "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/": "2026-11-24",
-    "https://openai.com/index/introducing-shirudo": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJaa0t4blY2blZCVlB4QkRsRV84WXRMdlRVb1FnSnhvVFNISlkwX3lmQjZCV1lXYXAzTlVyczB4WXlOY0IteFdmQXN5QU1WdEt1Z3lNbzBTN0IxeXZWc2hIUGUwelMtVThlcnZCUG9ZYTc1cUQ4WGczUkFSckgxQ0ZsVHAyRV9ValJjckhpWmV6WkdtMFBQMEtOVkFuYTVYMW1DaFJ1aUkwUnUxVVFBWlRjTlNZajJ2Tm5EQUVpeGNodGZNWkNTSmZZMi01RGs?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-11-24",
-    "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkhNUTQ4eXNuSmFrbnoyQWlhQlRLSVFFYkp2ODNBd3RhSlpIczFDdkd5Nnd1SUR4ekxDNDhuOHUxaS1uQUJ3UEE0dHFnSzl3eXMwY0JlODVjQU5WYVN6T255Qkw3cFlWRVpDcEVMaVhHYzFGdkdBT0FhSVc4bGNKYzVjRDlDWHBaOFd6akJwdTM4TVlFMVVnS3FpMU10MmFabFY2Uw?oc=5": "2026-11-24",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUWF1VnV5ZnFoYVdNZWJ0STVjUk56NVR4THZCbEgyWXY0ZGdybWRwX0N1N1ZnTzI0dkdrcjZHUkpEVS01dmJqelZxMVBIQTlEVXpIYWw3M2ppdVhfblNrNEF6WTByUGNGYWVPeUZRTW5BQXpvRlZZUElvYUhKNXRJYldoZHNQUVJ0UjVjR1BMOHdsUDdyYUxwag?oc=5": "2026-11-24",
     "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/": "2026-11-25",
     "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/": "2026-11-25",
     "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": "2026-11-25",
@@ -404,6 +373,9 @@
     "https://github.com/yamadashy/repomix": "2026-12-07",
     "https://tldr.tech/ai/2026-12-07": "2026-12-07",
     "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3ZVA0bVZEcmtKaWJ6Ykx6VzVtOTdBa2FOdzh4b2pQREdJOWRZbmUtWEFLajV6Ymg4MjJPa1pJZkVXZw?oc=5": "2026-12-07",
-    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "2026-12-07"
+    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "2026-12-07",
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": "2026-12-08",
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": "2026-12-08",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iNXBrRGJOYWZiOWJHTnJ3dng5WHE3eDZaWC0xcmZYbEVtODRodkV3Rnh1UW4zLVhnT0NCd1h2d1BDQQ?oc=5": "2026-12-08"
   }
 }
