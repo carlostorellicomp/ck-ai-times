@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-11-25": [
-      "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
-    ],
     "2026-11-26": [
       "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "https://blog.n8n.io/ai-test-case-generation/"
@@ -55,33 +51,13 @@
     "2026-12-08": [
       "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    ],
+    "2026-12-09": [
+      "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
     ]
   },
   "seen_urls": {
-    "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/": "2026-11-25",
-    "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/": "2026-11-25",
-    "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal": "2026-11-25",
-    "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/": "2026-11-25",
-    "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/": "2026-11-25",
-    "https://therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future": "2026-11-25",
-    "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/": "2026-11-25",
-    "https://huggingface.co/SulphurAI/Sulphur-3": "2026-11-25",
-    "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF": "2026-11-25",
-    "https://tldr.tech/ai/2026-11-25": "2026-11-25",
-    "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware": "2026-11-25",
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": "2026-11-25",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY1J4RXlUdkZGVkxMbHVYLXZJU3lLa3dSTkdoZHhVa2M2Y1JNb3JJeXFvMEYzS2pOb2hGQW4taC1KdjFzSktHa2VqVWRncjlKdEpBbTl6SzBFWlZjRmFDZ3dFU09EUFh5Ulk1X2xaR3FyRWFCR0ZjcnBxVEcwOGFEUlFmTWNMOWwzUC1qbHo5dUJsQ0haTmZlUUlCNlZJT2NNQzFnSVNkd0lrV2JQS3ROcXd5V0hqY29Wa2dTNWFtN1ZpQkpjamdCNUU5c1g?oc=5": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/": "2026-11-25",
-    "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/": "2026-11-25",
-    "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/": "2026-11-25",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1BucFVCdWRuYWFZb1YwMDNWVmNYV3FxeFhkTkZtY3Y5WHhOWU1XR3BmSFFKdWk2S3g2LTJEWE8zaHhKZF8tUlN0b0pNV3N2SGZRZEdILUYzQk1ESHdkWDRfZXBtRW8xNlp1MlE1Q3FwTkdISGc3SDJudWF1UWUyRTd0Y1lEWUszeVlqRGxB?oc=5": "2026-11-25",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUdZZExlVndjSEpTdXBheWFCeGplcGVudFpsQ25XWWtBekpuSGRwdWk3aVJZbEl4eUJKbk05S0hoal83SkFaWUQ0MlZsdWtKODNxSUw3VGZhR09zY2liSWhyMWhYc1lQbnNFaWg0cHhLLVliMi1nOUM0WkQ4b0ZRVnRFZ3pscmhQc3FHaHVB?oc=5": "2026-11-25",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5": "2026-11-25",
     "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/": "2026-11-26",
     "https://blog.n8n.io/ai-test-case-generation/": "2026-11-26",
     "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/": "2026-11-26",
@@ -409,6 +385,13 @@
     "https://tldr.tech/ai/2026-12-08": "2026-12-08",
     "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/": "2026-12-08",
     "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWmMwN3JVd0dVemhSaWxsaVJsa2hHV0NLVnRaV2JzTzk1U3laTXd1RmN3azB0TkdmUXRROTNZa2N2VE1yYW85TFdtMjZhYU1TQ2FscURYSHR4eTlId2I5ZGFJejFRMHU3RUk0ejQwTzJPX1U?oc=5": "2026-12-08"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWmMwN3JVd0dVemhSaWxsaVJsa2hHV0NLVnRaV2JzTzk1U3laTXd1RmN3azB0TkdmUXRROTNZa2N2VE1yYW85TFdtMjZhYU1TQ2FscURYSHR4eTlId2I5ZGFJejFRMHU3RUk0ejQwTzJPX1U?oc=5": "2026-12-08",
+    "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": "2026-12-09",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": "2026-12-09",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "2026-12-09",
+    "https://www.deeplearning.ai/the-batch/tag/letters": "2026-12-09",
+    "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro": "2026-12-09",
+    "https://www.deeplearning.ai/the-batch/issue-286": "2026-12-09",
+    "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1": "2026-12-09"
   }
 }
