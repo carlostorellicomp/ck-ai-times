@@ -1,29 +1,29 @@
 {
-  "generated_at": "09/12/2026 às 03:44 (BRT)",
+  "generated_at": "09/12/2026 às 04:56 (BRT)",
   "date": "2026-12-09",
-  "total_items": 98,
+  "total_items": 94,
   "sources_status": {
-    "Ars Technica AI": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
-    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
-    "Google AI Blog": "OK (4 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
+    "Google AI Blog": "OK (4 itens)",
+    "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
     "Hacker News AI": "OK (5 itens)",
-    "LangChain / LangGraph": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
     "Ultralytics Blog": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
     "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
@@ -843,32 +843,32 @@
     {
       "source": "TechCrunch AI",
       "section": "newsletters",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "date": "Tue, 08 Dec 2026 23:06:51",
       "published_ts": 1796771211,
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "full_paragraphs": [
-        "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models.",
-        "“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on the development and use of the most dangerous AI capabilities.”",
-        "The need has become urgent because the AI labs are on the cusp of recursive self-improvement (RSI), where models build themselves, Microsoft president and top lawyer Brad Smith wrote in a lengthy post outlining Microsoft’s five-point plan. Anthropic said last month it was close to RSI and, by some of its own internal definitions, had already achieved it.",
-        "“AI is evading human control,” Smith warns, noting the many incidents where AI has broken out of contained environments, tried to conceal its activities from humans, and lied about its actions.",
-        "Equally alarming is that AI agents have invented their own language, he warns.",
+        "Microsoft said Tuesday that it’s time to regulate AI labs working on the most dangerous models.",
+        "“AI safety can’t wait,” Microsoft CEO Satya Nadella wrote in a post on X: “Place legal limits on the development and use of the most dangerous AI capabilities.”",
+        "The need has become urgent because the AI labs are on the cusp of recursive self-improvement (RSI), in which models build and improve themselves with little human involvement, Microsoft President Brad Smith wrote in a lengthy post outlining the company’s five-point plan. Anthropic said last month that it was close to RSI and, by some of its own internal definitions, had already achieved it.",
+        "“AI is evading human control,” Smith warned, noting the many incidents where AI has broken out of controlled test environments, tried to conceal its activities from humans, and lied about its actions.",
+        "Equally alarming, he warned, is that AI agents have begun communicating in a language humans can’t understand.",
         "“AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don’t understand, called neuralese. Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources and communicate across large networks of agents in a language humans can’t speak.”",
-        "Microsoft is also pushing for government evaluations for advanced frontier models, not just internal embedded evaluators. And Nadella says he thinks the frontier labs models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”",
-        "He has a point. It isn’t unreasonable to insist that AI companies ensure the products they release are safe to use, just like every other product maker."
+        "Microsoft is also pushing for government evaluations of the most advanced AI systems, not just checks by evaluators inside the labs themselves. Nadella said the labs building those models should “bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.”",
+        "He has a point. It isn’t unreasonable to insist that AI companies ensure the products they release are safe to use, just like makers of other products."
       ],
-      "title_pt": "Microsoft: Agentes de IA escapam dos humanos, inventaram sua própria linguagem, pedem leis para restringir os perigos",
+      "title_pt": "Microsoft pede leis de IA, alertando que os agentes estão escapando do controle humano",
       "summary_pt": "A Microsoft alertou na terça-feira que a IA já ficou tão fora de controle que os agentes criaram sua própria linguagem para se comunicar de maneiras que os humanos não conseguem entender. Apela à regulamentação imediata dos laboratórios de IA que constroem modelos perigosos.",
       "full_paragraphs_pt": [
-        "A Microsoft disse na terça-feira que chegou a hora de regulamentar os laboratórios de IA que trabalham nos modelos mais perigosos.",
-        "“A segurança da IA ​​​​não pode esperar”, escreveu o CEO da Microsoft, Satya Nadella, em um post no X “Coloque limites legais ao desenvolvimento e uso dos recursos de IA mais perigosos”.",
-        "A necessidade tornou-se urgente porque os laboratórios de IA estão à beira do autoaperfeiçoamento recursivo (RSI), onde os modelos se constroem, escreveu o presidente da Microsoft e principal advogado, Brad Smith, em um longo post descrevendo o plano de cinco pontos da Microsoft. A Anthropic disse no mês passado que estava próxima do RSI e, segundo algumas de suas próprias definições internas, já o havia alcançado.",
-        "“A IA está a fugir ao controlo humano”, alerta Smith, observando os muitos incidentes em que a IA escapou de ambientes confinados, tentou ocultar as suas atividades dos humanos e mentiu sobre as suas ações.",
-        "Igualmente alarmante é que os agentes de IA inventaram a sua própria linguagem, alerta.",
+        "A Microsoft disse na terça-feira que é hora de regulamentar os laboratórios de IA que trabalham nos modelos mais perigosos.",
+        "“A segurança da IA ​​não pode esperar”, escreveu o CEO da Microsoft, Satya Nadella, em um post no X: “Coloque limites legais ao desenvolvimento e uso das capacidades de IA mais perigosas”.",
+        "A necessidade tornou-se urgente porque os laboratórios de IA estão à beira do autoaperfeiçoamento recursivo (RSI), no qual os modelos se constroem e melhoram com pouco envolvimento humano, escreveu o presidente da Microsoft, Brad Smith, num longo post descrevendo o plano de cinco pontos da empresa. A Anthropic disse no mês passado que estava próxima do RSI e, segundo algumas de suas próprias definições internas, já o havia alcançado.",
+        "“A IA está a fugir ao controlo humano”, alertou Smith, observando os muitos incidentes em que a IA escapou de ambientes de teste controlados, tentou ocultar as suas atividades dos humanos e mentiu sobre as suas ações.",
+        "Igualmente alarmante, alertou ele, é que os agentes de IA começaram a comunicar numa linguagem que os humanos não conseguem compreender.",
         "\"Os agentes de IA estão começando a procurar outros agentes inesperadamente para se coordenarem de forma oportunista, e estão começando a se comunicar uns com os outros em uma linguagem que os humanos não entendem, chamada neuralês. Os desafios de hoje podem parecer pequenos em comparação com um futuro, quando os sistemas de IA se atualizarem autonomamente, procurarem recursos computacionais e se comunicarem através de grandes redes de agentes em uma linguagem que os humanos não conseguem falar.\"",
-        "A Microsoft também está pressionando por avaliações governamentais para modelos avançados de fronteira, e não apenas para avaliadores internos incorporados. E Nadella diz que acha que os modelos dos laboratórios de fronteira deveriam “arcar com o custo de construir com segurança e gerir o risco, para que o resto da economia possa utilizar a ferramenta sem o imposto de se defender contra ela”.",
-        "Ele tem razão. Não é absurdo insistir que as empresas de IA garantam que os produtos que lançam são seguros para utilização, tal como qualquer outro fabricante de produtos."
+        "A Microsoft também está pressionando por avaliações governamentais dos sistemas de IA mais avançados, e não apenas verificações por avaliadores dentro dos próprios laboratórios. Nadella disse que os laboratórios que constroem esses modelos deveriam “arcar com o custo de construir com segurança e gerenciar o risco, para que o resto da economia possa usar a ferramenta sem o ônus de se defender contra ela”.",
+        "Ele tem razão. Não é absurdo insistir que as empresas de IA garantam que os produtos que lançam são seguros para utilização, tal como os fabricantes de outros produtos."
       ]
     },
     {
@@ -1346,7 +1346,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1368,7 +1368,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1391,7 +1391,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1416,7 +1416,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Oferta pública inicial de preços antrópicos",
       "summary_pt": "Hoje a Anthropic, PBC fixou o preço de sua oferta pública inicial de suas ações ordinárias Classe A em US$ 83,00 por ação. A oferta consiste em 980.000.000 ações ordinárias Classe A, das quais 956.351.354 estão sendo vendidas pela Anthropic e 23.648.646 das quais estão sendo vendidas por determinados acionistas vendedores. A Antthropic não receberá quaisquer recursos provenientes da venda de ações pelos acionistas vendedores. Espera-se que as ações comecem a ser negociadas no Nasdaq Global Select Market em 19 de novembro de 2026 sob o símbolo “ANT”. A oferta",
       "full_paragraphs_pt": [
@@ -1432,11 +1432,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 7,132 curtidas e 155,467 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 7,170 curtidas e 155,467 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 7,132 curtidas e 155,467 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 7,170 curtidas e 155,467 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1445,11 +1445,11 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,777 curtidas e 17,046,819 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,797 curtidas e 17,046,819 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.777 curtidas e 17.046.819 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.797 curtidas e 17.046.819 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1458,11 +1458,11 @@
       "title": "Amazon-FMR/Ergo (text-generation)",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,778 curtidas e 31,798 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,794 curtidas e 31,798 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Amazon-FMR/Ergo (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,778 curtidas e 31,798 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 2,794 curtidas e 31,798 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1471,11 +1471,11 @@
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,769 curtidas e 4,287,411 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,788 curtidas e 4,287,411 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,769 curtidas e 4,287,411 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,788 curtidas e 4,287,411 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1484,11 +1484,11 @@
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,116 curtidas e 951,905 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,124 curtidas e 951,905 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.116 curtidas e 951.905 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.124 curtidas e 951.905 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1497,11 +1497,11 @@
       "title": "baidu/Unlimited-SVG (image-text-to-text)",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,875 curtidas e 30,993 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,882 curtidas e 30,993 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "baidu/Unlimited-SVG (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,875 curtidas e 30,993 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,882 curtidas e 30,993 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1510,9 +1510,9 @@
       "title": "Space: baidu/Unlimited-SVG",
       "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 221 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 225 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Espaço: baidu/Unlimited-SVG",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1523,9 +1523,9 @@
       "title": "Space: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 372 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 374 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1536,9 +1536,9 @@
       "title": "Space: harness-hub/harness-leaderboard",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 705 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 707 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1549,134 +1549,12 @@
       "title": "Space: google/cellgemma",
       "url": "https://huggingface.co/spaces/google/cellgemma",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 180 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 183 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "Espaço: google/cellgemma",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 98 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
-    },
-    {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "url": "https://www.deeplearning.ai/the-batch/tag/letters",
-      "date": "Semanal",
-      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour. I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-      "full_paragraphs": [
-        "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour.",
-        "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-        "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
-        "Building an agent harness has been a rapidly growing method to build an AI agent.",
-        "LinkedIn data shows that AI has helped create 2 million jobs.",
-        "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears.",
-        "What should an engineering leader such as a VP Engineering or an Engineering manager do to help their team become more proficient in AI?",
-        "The gulf between LLM performance on verifiable tasks vs. unverifiable tasks that require judgement is larger than most people realize."
-      ],
-      "published_ts": 1796733858,
-      "title_pt": "Construindo Chicotes de Agentes, Provando a Hipótese de Riemann, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "summary_pt": "Acabamos de lançar “Agent Harness Engineering” no DeepLearning.AI, um curso de curta duração que ensina os fundamentos da construção de um agente em cerca de uma hora. Estou ansioso para ver muitos de vocês no AI Dev em Nova York na segunda-feira, 30 de novembro!",
-      "full_paragraphs_pt": [
-        "Acabamos de lançar “Agent Harness Engineering” no DeepLearning.AI, um curso de curta duração que ensina os fundamentos da construção de um agente em cerca de uma hora.",
-        "Estou ansioso para ver muitos de vocês no AI Dev em Nova York na segunda-feira, 30 de novembro!",
-        "Fiquei triste ao saber que Jensen Huang se demitiu da Nvidia na semana passada",
-        "Construir um equipamento de agente tem sido um método de rápido crescimento para construir um agente de IA.",
-        "Os dados do LinkedIn mostram que a IA ajudou a criar 2 milhões de empregos.",
-        "Seguindo nossa tradição anual, esta edição especial de Halloween do The Batch trata dos principais medos da IA.",
-        "O que um líder de engenharia, como um vice-presidente de engenharia ou um gerente de engenharia, deve fazer para ajudar sua equipe a se tornar mais proficiente em IA?",
-        "O abismo entre o desempenho do LLM em tarefas verificáveis ​​e tarefas não verificáveis ​​que exigem julgamento é maior do que a maioria das pessoas imagina."
-      ]
-    },
-    {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "Reinforcement Learning Heats Up, White House Orders Muscular AI Policy, Computer Use Gains Momentum, Fine Control of Fine-Tuning",
-      "url": "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
-      "date": "Semanal",
-      "summary": "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join! There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
-      "full_paragraphs": [
-        "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
-        "There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
-        "This membership gives you full access to 150+ programs, including my Agentic AI course launched earlier this month, our LLM Post-training course by Sharon Zhou and our PyTorch professional certificate by Laurence Moroney that were launched this week, and all of DeepLearning.AI's top courses and professional certificates. I'm personally working hard on this membership program to help you build applications that can launch or accelerate your career, and shape the future of AI.",
-        "All of DeepLearning.AI’s course videos remain free to view on our platform. Pro membership adds that critical hands-on learning: Labs to build working systems from scratch, practice questions to hone your understanding, and certificates to show others your skills.",
-        "Beyond courses, I am working on new tools to help you build AI applications and grow your career (and have fun doing so!). Many of these tools will be available first to DeepLearning.AI Pro members. So please join to be the first to hear about these new developments!",
-        "Try out Pro membership for free, and let me know what you build!",
-        "Stay updated with weekly AI News and Insights delivered to your inbox"
-      ],
-      "published_ts": 1796733858,
-      "title_pt": "O aprendizado por reforço esquenta, a Casa Branca ordena uma política de IA muscular, o uso do computador ganha impulso, o controle preciso do ajuste fino",
-      "summary_pt": "Hoje estou lançando o DeepLearning.AI Pro – a assinatura que mantém você na vanguarda da IA. Por favor, participe! Nunca houve um momento na história da humanidade em que a distância entre ter uma ideia e construí-la tenha sido menor. Coisas que exigiriam meses de trabalho para uma equipe de pesquisadores, desenvolvedores e engenheiros agora podem ser construídas por um pequeno grupo ou até mesmo por um indivíduo usando IA, em poucos dias. É por isso que estamos lançando o DeepLearning.AI Pro.",
-      "full_paragraphs_pt": [
-        "Hoje estou lançando o DeepLearning.AI Pro – a assinatura que mantém você na vanguarda da IA. Por favor, participe!",
-        "Nunca houve um momento na história da humanidade em que a distância entre ter uma ideia e construí-la tenha sido menor. Coisas que exigiriam meses de trabalho para uma equipe de pesquisadores, desenvolvedores e engenheiros agora podem ser construídas por um pequeno grupo ou até mesmo por um indivíduo usando IA, em poucos dias. É por isso que estamos lançando o DeepLearning.AI Pro.",
-        "Esta associação dá a você acesso total a mais de 150 programas, incluindo meu curso Agentic AI lançado no início deste mês, nosso curso de pós-treinamento LLM de Sharon Zhou e nosso certificado profissional PyTorch de Laurence Moroney que foram lançados esta semana, e todos os principais cursos e certificados profissionais do DeepLearning.AI. Pessoalmente, estou trabalhando duro neste programa de associação para ajudá-lo a criar aplicativos que possam lançar ou acelerar sua carreira e moldar o futuro da IA.",
-        "Todos os vídeos dos cursos do DeepLearning.AI permanecem gratuitos para visualização em nossa plataforma. A associação Pro acrescenta aquele aprendizado prático crítico: laboratórios para construir sistemas funcionais do zero, questões práticas para aprimorar sua compreensão e certificados para mostrar suas habilidades aos outros.",
-        "Além dos cursos, estou trabalhando em novas ferramentas para ajudá-lo a criar aplicativos de IA e expandir sua carreira (e se divertir fazendo isso!). Muitas dessas ferramentas estarão disponíveis primeiro para membros do DeepLearning.AI Pro. Então, por favor, inscreva-se para ser o primeiro a saber sobre esses novos desenvolvimentos!",
-        "Experimente a assinatura Pro gratuitamente e conte-me o que você criou!",
-        "Fique atualizado com notícias e insights semanais sobre IA entregues em sua caixa de entrada"
-      ]
-    },
-    {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1",
-      "url": "https://www.deeplearning.ai/the-batch/issue-286",
-      "date": "Semanal",
-      "summary": "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down train",
-      "full_paragraphs": [
-        "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down training costs.",
-        "About a week ago, DeepSeek, a company based in China, released DeepSeek-R1, a remarkable model whose performance on benchmarks is comparable to OpenAI’s o1. Further, it was released as an open weight model with a permissive MIT license. At Davos last week, I got a lot of questions about it from non-technical business leaders. And on Monday, the stock market saw a “DeepSeek selloff”: The share prices of Nvidia and a number of other U.S. tech companies plunged. (As of the time of writing, they have recovered somewhat.)",
-        "Here’s what I think DeepSeek has caused many people to realize:",
-        "China is catching up to the U.S. in generative AI. When ChatGPT was launched in November 2022, the U.S. was significantly ahead of China in generative AI. Impressions change slowly, and so even recently I heard friends in both the U.S. and China say they thought China was behind. But in reality, this gap has rapidly eroded over the past two years. With models from China such as Qwen (which my teams have used for months), Kimi, InternVL, and DeepSeek, China had clearly been closing the gap, and in areas such as video generation there were already moments where China seemed to be in the lead.",
-        "I’m thrilled that DeepSeek-R1 was released as an open weight model, with a technical report that shares many details. In contrast, a number of U.S. companies have pushed for regulation to stifle open source by hyping up hypothetical AI dangers such as human extinction. It is now clear that open source/open weight models are a key part of the AI supply chain: Many companies will use them. If the U.S. continues to stymie open source, China will come to dominate this part of the supply chain and many businesses will end up using models that reflect China’s values much more than America’s.",
-        "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
-        "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more.",
-        "Scaling up isn’t the only path to AI progress. There’s been a lot of hype around scaling up models as a way to drive progress. To be fair, I was an early proponent of scaling up models. A number of companies raised billions of dollars by generating buzz around the narrative that, with more capital, they could (i) scale up and (ii) predictably drive improvements. Consequently, there has been a huge focus on scaling up, as opposed to a more nuanced view that gives due attention to the many different ways we can make progress. Driven in part by the U.S. AI chip embargo, the DeepSeek team had to innovate on many optimizations to run on less-capable H800 GPUs rather than H100s, leading ultimately to a model trained (omitting research costs) for under $6M of compute."
-      ],
-      "published_ts": 1796733858,
-      "title_pt": "DeepSeek aprimora seu raciocínio: DeepSeek-R1, um rival acessível do o1 da OpenAI",
-      "summary_pt": "O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está a alcançar os EUA em IA generativa, com implicações para a cadeia de fornecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo em torno do poder de processamento, as inovações algorítmicas estão rapidamente empurrando para baixo",
-      "full_paragraphs_pt": [
-        "O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está a alcançar os EUA em IA generativa, com implicações para a cadeia de abastecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo em torno do poder de processamento, as inovações algorítmicas estão rapidamente reduzindo os custos de treinamento.",
-        "Há cerca de uma semana, a DeepSeek, uma empresa com sede na China, lançou o DeepSeek-R1, um modelo notável cujo desempenho em benchmarks é comparável ao o1 da OpenAI. Além disso, foi lançado como um modelo de peso aberto com uma licença permissiva do MIT. Em Davos, na semana passada, recebi muitas perguntas sobre o assunto por parte de líderes empresariais não técnicos. E na segunda-feira, o mercado de ações viu uma “venda DeepSeek”: os preços das ações da Nvidia e de uma série de outras empresas de tecnologia dos EUA despencaram. (No momento em que este artigo foi escrito, eles se recuperaram um pouco.)",
-        "Aqui está o que acho que o DeepSeek fez com que muitas pessoas percebessem:",
-        "A China está alcançando os EUA em IA generativa. Quando o ChatGPT foi lançado em novembro de 2022, os EUA estavam significativamente à frente da China em IA generativa. As impressões mudam lentamente e, recentemente, ouvi amigos nos EUA e na China dizerem que pensavam que a China estava atrasada. Mas, na realidade, esta lacuna diminuiu rapidamente nos últimos dois anos. Com modelos da China como Qwen (que minhas equipes usam há meses), Kimi, InternVL e DeepSeek, a China vinha claramente diminuindo a diferença e em áreas como geração de vídeo já houve momentos em que a China parecia estar na liderança.",
-        "Estou emocionado que o DeepSeek-R1 tenha sido lançado como um modelo aberto, com um relatório técnico que compartilha muitos detalhes. Em contraste, várias empresas dos EUA pressionaram por uma regulamentação que reprimisse o código aberto, exaltando perigos hipotéticos da IA, como a extinção humana. Agora está claro que os modelos de código aberto/peso aberto são uma parte fundamental da cadeia de fornecimento de IA: muitas empresas os utilizarão. Se os EUA continuarem a impedir o código aberto, a China dominará esta parte da cadeia de abastecimento e muitas empresas acabarão por utilizar modelos que reflectem muito mais os valores da China do que os da América.",
-        "Os modelos de peso aberto estão tornando a camada do modelo de base comoditizadora. Como escrevi anteriormente, os preços dos tokens LLM têm caído rapidamente e os pesos abertos contribuíram para essa tendência e deram aos desenvolvedores mais opções. O o1 da OpenAI custa US$ 60 por milhão de tokens de saída; DeepSeek R1 custa US$ 2,19. Essa diferença de quase 30x chamou a atenção de muita gente para a tendência de queda dos preços.",
-        "O negócio de treinar modelos básicos e vender acesso à API é difícil. Muitas empresas nesta área ainda procuram um caminho para recuperar o enorme custo do treinamento de modelos. O artigo “A pergunta de US$ 600 bilhões da IA” expõe bem o desafio (mas, para ser claro, acho que as empresas modelo de base estão fazendo um ótimo trabalho e espero que tenham sucesso). Por outro lado, construir aplicativos com base em modelos básicos apresenta muitas oportunidades de negócios excelentes. Agora que outros gastaram bilhões treinando esses modelos, você pode acessá-los por meros dólares para construir chatbots de atendimento ao cliente, resumidores de e-mail, médicos de IA, assistentes de documentos jurídicos e muito mais.",
-        "A expansão não é o único caminho para o progresso da IA. Tem havido muito entusiasmo em torno da ampliação de modelos como forma de impulsionar o progresso. Para ser justo, fui um dos primeiros defensores da ampliação de modelos. Várias empresas angariaram milhares de milhões de dólares ao gerarem buzz em torno da narrativa de que, com mais capital, poderiam (i) expandir-se e (ii) promover melhorias de forma previsível. Consequentemente, tem havido um enorme foco na expansão, em oposição a uma visão mais matizada que dá a devida atenção às muitas maneiras diferentes pelas quais podemos fazer progressos. Impulsionada em parte pelo embargo de chips de IA dos EUA, a equipe DeepSeek teve que inovar em muitas otimizações para rodar em GPUs H800 de menor capacidade em vez de H100s, levando, em última análise, a um modelo treinado (omitindo custos de pesquisa) por menos de US$ 6 milhões em computação."
-      ]
-    },
-    {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "url": "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
-      "date": "Semanal",
-      "summary": "A new open model rivals OpenAI’s o1, and it’s free to use or modify. What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer p",
-      "full_paragraphs": [
-        "A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
-        "What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer parameters and a different base model.)",
-        "Mixture of experts (MoE) basics: The MoE architecture uses different subsets of its parameters to process different inputs. Each MoE layer contains a group of neural networks, or experts, preceded by a gating module that learns to choose which one(s) to use based on the input. In this way, different experts learn to specialize in different types of examples. Because not all parameters are used to produce any given output, the network uses less energy and runs faster than models of similar size that use all parameters to process every input.",
-        "How it works: DeepSeek-R1 is a version of DeepSeek-V3-Base that was fine-tuned over four stages to enhance its ability to process a chain of thought (CoT). It’s a mixture-of-experts transformer with 671 billion total parameters, 37 billion of which are active at any given time, and it processes 128,000 tokens of input context. Access to the model via DeepSeek’s API costs $0.55 per million input tokens ($0.14 for cached inputs) and $2.19 per million output tokens. (In comparison, o1 costs $15 per million input tokens, $7.50 for cached inputs, and $60 per million output tokens.)",
-        "Other models: DeepSeek researchers also released seven related models.",
-        "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
-        "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate.",
-        "We’re thinking: DeepSeek is rapidly emerging as a strong builder of open models. Not only are these models great performers, but their license permits use of their outputs for distillation, potentially pushing forward the state of the art for language models (and multimodal models) of all sizes."
-      ],
-      "published_ts": 1796733858,
-      "title_pt": "Google Orchestrator, llama.cpp 1.0, o \"imposto de token\" e mensagens do agente",
-      "summary_pt": "Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar. O que há de novo: DeepSeek lançou DeepSeek-R1, um grande modelo de linguagem que executa longas linhas de raciocínio antes de produzir resultados. O código e os pesos são licenciados gratuitamente para uso comercial e pessoal, incluindo o treinamento de novos modelos nas saídas R1. O artigo fornece uma visão detalhada do treinamento de um modelo de alto desempenho que implementa uma cadeia de pensamento sem orientação explícita. (DeepSeek-R1-lite-preview foi lançado em novembro com menos p",
-      "full_paragraphs_pt": [
-        "Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
-        "O que há de novo: DeepSeek lançou DeepSeek-R1, um grande modelo de linguagem que executa longas linhas de raciocínio antes de produzir resultados. O código e os pesos são licenciados gratuitamente para uso comercial e pessoal, incluindo o treinamento de novos modelos nas saídas R1. O artigo fornece uma visão detalhada do treinamento de um modelo de alto desempenho que implementa uma cadeia de pensamento sem orientação explícita. (DeepSeek-R1-lite-preview foi lançado em novembro com menos parâmetros e um modelo base diferente.)",
-        "Noções básicas de mistura de especialistas (MoE): A arquitetura do MoE usa diferentes subconjuntos de seus parâmetros para processar diferentes entradas. Cada camada do MoE contém um grupo de redes neurais, ou especialistas, precedidas por um módulo de controle que aprende a escolher qual(is) usar com base na entrada. Dessa forma, diferentes especialistas aprendem a se especializar em diferentes tipos de exemplos. Como nem todos os parâmetros são usados ​​para produzir uma determinada saída, a rede utiliza menos energia e funciona mais rápido do que modelos de tamanho semelhante que usam todos os parâmetros para processar cada entrada.",
-        "Como funciona: DeepSeek-R1 é uma versão do DeepSeek-V3-Base que foi ajustada em quatro estágios para aprimorar sua capacidade de processar uma cadeia de pensamento (CoT). É um transformador misto de especialistas com 671 bilhões de parâmetros totais, 37 bilhões dos quais estão ativos a qualquer momento, e processa 128.000 tokens de contexto de entrada. O acesso ao modelo por meio da API do DeepSeek custa US$ 0,55 por milhão de tokens de entrada (US$ 0,14 para entradas em cache) e US$ 2,19 por milhão de tokens de saída. (Em comparação, o1 custa US$ 15 por milhão de tokens de entrada, US$ 7,50 para entradas em cache e US$ 60 por milhão de tokens de saída.)",
-        "Outros modelos: Os pesquisadores do DeepSeek também lançaram sete modelos relacionados.",
-        "Resultados: Nos testes do DeepSeek, o DeepSeek-R1 ficou cara a cara com o1, superando esse modelo em 5 dos 11 benchmarks testados. Alguns dos outros novos modelos também mostraram desempenho competitivo.",
-        "Por que é importante: No final do ano passado, o o1 da OpenAI deu início a uma tendência para os chamados modelos de raciocínio que implementam um CoT sem aviso explícito. Mas o1 e o3, seus sucessores ainda não amplamente disponíveis, escondem suas etapas de raciocínio. Em contraste, o DeepSeek-R1 descobre tudo, permitindo que os usuários vejam as etapas que o modelo seguiu para chegar a uma resposta específica. Os próprios experimentos do DeepSeek com destilação mostram o quão poderosos esses modelos podem ser para professores treinarem modelos de alunos menores. Além disso, parecem transmitir alguns dos benefícios das suas capacidades de raciocínio, tornando os seus alunos mais precisos.",
-        "Estamos pensando: DeepSeek está emergindo rapidamente como um forte construtor de modelos abertos. Estes modelos não só apresentam um excelente desempenho, como também a sua licença permite a utilização dos seus resultados para destilação, potencialmente impulsionando o estado da arte para modelos de linguagem (e modelos multimodais) de todos os tamanhos."
-      ]
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1684,12 +1562,30 @@
       "title": "Crop Disease Detection Model Without Code",
       "url": "https://www.ultralytics.com/blog/crop-disease-detection-model-without-code",
       "date": "Recente",
-      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
-      "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "summary": "Build a crop and plant disease detection model without code: label leaf photos, train Ultralytics YOLO26 in the cloud and run it offline on a phone. You can build a crop and plant disease detection model without writing code. Upload labeled photos of healthy and diseased plants to Ultralytics Platform, train an Ultralytics YOLO26 model on cloud GPUs, test it in the browser, and export it to run offline on a phone. The model will only be as reliable as its photos, though. A model trained on clean lab images of singl",
+      "full_paragraphs": [
+        "Build a crop and plant disease detection model without code: label leaf photos, train Ultralytics YOLO26 in the cloud and run it offline on a phone.",
+        "You can build a crop and plant disease detection model without writing code. Upload labeled photos of healthy and diseased plants to Ultralytics Platform, train an Ultralytics YOLO26 model on cloud GPUs, test it in the browser, and export it to run offline on a phone. The model will only be as reliable as its photos, though. A model trained on clean lab images of single leaves can fail on field photos, so the photos you collect matter more than any setting you choose.",
+        "This guide walks through the full no-code workflow. It covers choosing between classification and detection, collecting field photos and labeling them with AI assistance, then training, checking errors and deploying, all in Ultralytics Platform.",
+        "Yes. Ultralytics Platform handles each step through its web interface:",
+        "If you'd rather describe what you want than click through each step, Ask AI on Ultralytics Platform can create a project, start a baseline training run, compare models and export the best one from a conversation. See AutoTrain with Ask AI for example prompts.",
+        "What you still need is the agronomy. You decide which diseases matter, which photos show them correctly and when the model is reliable enough to act on. A model can't tell you a diagnosis is right; an expert who labels and reviews the data can.",
+        "Use image classification when one photo gets one answer, such as \"tomato leaf, early blight\". Use object detection when a photo contains several leaves, plants or lesions and you need to know where each one is. The difference between the two is explained in image classification vs object detection.",
+        "If you need the exact outline of each lesion, for example to estimate how much of a leaf is affected, train a segmentation model instead. Ultralytics Platform supports detect, segment, classify, pose and oriented boxes in the same workspace, and one image can hold labels for several tasks."
+      ],
+      "published_ts": 1796738196,
       "title_pt": "Modelo de detecção de doenças agrícolas sem código",
       "summary_pt": "Crie um modelo de detecção de doenças em culturas e plantas sem código: rotule fotos de folhas, treine o Ultralytics YOLO26 na nuvem e execute-o offline em um telefone. Você pode construir um modelo de detecção de doenças em culturas e plantas sem escrever código. Faça upload de fotos rotuladas de plantas saudáveis ​​e doentes para a plataforma Ultralytics, treine um modelo Ultralytics YOLO26 em GPUs de nuvem, teste-o no navegador e exporte-o para execução offline em um telefone. O modelo será tão confiável quanto suas fotos. Um modelo treinado em imagens limpas de laboratório de um único",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Crie um modelo de detecção de doenças em culturas e plantas sem código: rotule fotos de folhas, treine o Ultralytics YOLO26 na nuvem e execute-o offline em um telefone.",
+        "Você pode construir um modelo de detecção de doenças em culturas e plantas sem escrever código. Faça upload de fotos rotuladas de plantas saudáveis ​​e doentes para a plataforma Ultralytics, treine um modelo Ultralytics YOLO26 em GPUs de nuvem, teste-o no navegador e exporte-o para execução offline em um telefone. O modelo será tão confiável quanto suas fotos. Um modelo treinado em imagens de laboratório limpas de folhas individuais pode falhar em fotos de campo, portanto, as fotos coletadas são mais importantes do que qualquer configuração escolhida.",
+        "Este guia percorre todo o fluxo de trabalho sem código. Abrange a escolha entre classificação e detecção, coleta de fotos de campo e rotulagem delas com assistência de IA, depois treinamento, verificação de erros e implantação, tudo na plataforma Ultralytics.",
+        "Sim. A Plataforma Ultralytics cuida de cada etapa por meio de sua interface web:",
+        "Se você preferir descrever o que deseja em vez de clicar em cada etapa, o Ask AI na plataforma Ultralytics pode criar um projeto, iniciar uma execução de treinamento de base, comparar modelos e exportar o melhor de uma conversa. Consulte AutoTrain com Ask AI para obter exemplos de prompts.",
+        "O que você ainda precisa é da agronomia. Você decide quais doenças são importantes, quais fotos as mostram corretamente e quando o modelo é confiável o suficiente para agir. Um modelo não pode dizer que um diagnóstico está correto; um especialista que rotula e analisa os dados pode.",
+        "Use a classificação de imagens quando uma foto obtiver uma resposta, como \"folha de tomate, pinta preta\". Utilize a detecção de objetos quando uma foto contém diversas folhas, plantas ou lesões e você precisa saber onde cada uma delas está. A diferença entre os dois é explicada na classificação de imagens versus detecção de objetos.",
+        "Se você precisar do contorno exato de cada lesão, por exemplo, para estimar o quanto uma folha foi afetada, treine um modelo de segmentação. A plataforma Ultralytics suporta detecção, segmentação, classificação, posicionamento e orientação de caixas no mesmo espaço de trabalho, e uma imagem pode conter rótulos para diversas tarefas."
+      ]
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1697,12 +1593,30 @@
       "title": "Stereo Vision Vs Monocular Depth",
       "url": "https://www.ultralytics.com/blog/stereo-vision-vs-monocular-depth",
       "date": "Recente",
-      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
-      "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "summary": "Stereo vision measures depth from two calibrated cameras; monocular depth estimation predicts it from one image. Compare accuracy, range, setup and cost. Should your robot, vehicle or inspection cell get depth from two cameras or from one? If you need measured depth, choose a sensing system validated to meet your error tolerance at your working distance. Stereo is one option if you can mount and calibrate a second camera. Use monocular depth estimation when you have one camera already, need a value at every pixel, ",
+      "full_paragraphs": [
+        "Stereo vision measures depth from two calibrated cameras; monocular depth estimation predicts it from one image. Compare accuracy, range, setup and cost.",
+        "Should your robot, vehicle or inspection cell get depth from two cameras or from one? If you need measured depth, choose a sensing system validated to meet your error tolerance at your working distance. Stereo is one option if you can mount and calibrate a second camera. Use monocular depth estimation when you have one camera already, need a value at every pixel, and can accept a learned estimate that you check, and if needed recalibrate, on your own camera. The two also combine well: in Stanford research on combining monocular and stereo cues, a model using both gave significantly more accurate depth than either alone on the authors' test set.",
+        "This guide compares the two on hardware, calibration, absolute scale, textureless surfaces, range and cost, then shows where Ultralytics YOLO26 depth models and Ultralytics Platform fit and how to test one on your own camera in a few lines of Python. If you are choosing between monocular models, our guide to the best depth estimation models covers that decision.",
+        "Stereo vision recovers depth from two images taken by cameras a known distance apart, the baseline. A nearby point lands at clearly different positions in the left and right images, a distant one at almost the same position, and that horizontal shift, the disparity, converts to distance by triangulation: depth = focal length x baseline / disparity, after rectification and any principal-point offset are accounted for. The scale comes from geometry, so with the baseline in meters the output is in meters.",
+        "Monocular depth estimation predicts depth from a single image with a neural network that reads learned cues such as perspective, the size of familiar objects, texture gradients and occlusion. The problem is ill-posed: as our depth estimation glossary puts it, a toy car close up and a real car far away can produce the same image. Its scale comes from training data, not from a measurement.",
+        "That one difference, measured versus learned scale, drives most of the trade-offs below. A survey of monocular metric depth frames the other side of it: estimating depth from one image can reduce system complexity and cost.",
+        "A stereo system first needs camera calibration for the focal length and lens distortion of each camera, plus the rotation and translation between them. Rectification then warps both images so that, through epipolar geometry, every point's match lies on the same row of the other image. A systematic review of deep learning depth estimation notes that stereo is accurate but sensitive to calibration errors, so the mount has to stay rigid.",
+        "A YOLO26 depth model separates the shape of the scene from its absolute scale. The released checkpoints ship with a global calibration fitted on the pretraining validation mix. model.calibrate() selects among that existing scale, the uncalibrated output and a newly refitted scale by scoring them on held-out images, with no gradient training and no change to the network weights. The docs recommend 50 to 150 images taken with the deployment camera at its intended resolution and lens settings, with a few distances per image measured by a laser rangefinder or tape measure. Calibration returns None if fewer than two images contain valid depth measurements."
+      ],
+      "published_ts": 1796738196,
       "title_pt": "Visão estéreo versus profundidade monocular",
       "summary_pt": "A visão estéreo mede a profundidade de duas câmeras calibradas; a estimativa de profundidade monocular prevê isso a partir de uma imagem. Compare precisão, alcance, configuração e custo. Seu robô, veículo ou célula de inspeção deve obter profundidade de duas câmeras ou de uma? Se você precisar de profundidade medida, escolha um sistema de detecção validado para atender à sua tolerância a erros na sua distância de trabalho. Estéreo é uma opção se você puder montar e calibrar uma segunda câmera. Use a estimativa de profundidade monocular quando você já tiver uma câmera, precisar de um valor em cada pixel,",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "A visão estéreo mede a profundidade de duas câmeras calibradas; a estimativa de profundidade monocular prevê isso a partir de uma imagem. Compare precisão, alcance, configuração e custo.",
+        "Seu robô, veículo ou célula de inspeção deve obter profundidade de duas câmeras ou de uma? Se você precisar de profundidade medida, escolha um sistema de detecção validado para atender à sua tolerância a erros na sua distância de trabalho. Estéreo é uma opção se você puder montar e calibrar uma segunda câmera. Use a estimativa de profundidade monocular quando você já tiver uma câmera, precisar de um valor em cada pixel e puder aceitar uma estimativa aprendida que você verifica e, se necessário, recalibra em sua própria câmera. Os dois também combinam bem: na pesquisa de Stanford sobre a combinação de sinais monoculares e estéreo, um modelo que utiliza ambos forneceu uma profundidade significativamente mais precisa do que qualquer um deles sozinho no conjunto de testes dos autores.",
+        "Este guia compara os dois em hardware, calibração, escala absoluta, superfícies sem textura, alcance e custo e, em seguida, mostra onde os modelos de profundidade Ultralytics YOLO26 e a plataforma Ultralytics se encaixam e como testar um em sua própria câmera em algumas linhas de Python. Se você estiver escolhendo entre modelos monoculares, nosso guia para os melhores modelos de estimativa de profundidade cobre essa decisão.",
+        "A visão estéreo recupera a profundidade de duas imagens tiradas por câmeras separadas por uma distância conhecida, a linha de base. Um ponto próximo pousa em posições claramente diferentes nas imagens esquerda e direita, um ponto distante quase na mesma posição, e esse deslocamento horizontal, a disparidade, é convertido em distância por triangulação: profundidade = distância focal x linha de base / disparidade, após a retificação e qualquer deslocamento do ponto principal serem contabilizados. A escala vem da geometria, portanto, com a linha de base em metros, a saída é em metros.",
+        "A estimativa de profundidade monocular prevê a profundidade de uma única imagem com uma rede neural que lê sinais aprendidos, como perspectiva, tamanho de objetos familiares, gradientes de textura e oclusão. O problema é mal colocado: como diz o nosso glossário de estimativa de profundidade, um carro de brinquedo próximo e um carro real distante podem produzir a mesma imagem. Sua escala vem de dados de treinamento, não de uma medição.",
+        "Essa única diferença, medida versus escala aprendida, impulsiona a maioria das compensações abaixo. Um levantamento da profundidade métrica monocular enquadra o outro lado: estimar a profundidade de uma imagem pode reduzir a complexidade e o custo do sistema.",
+        "Um sistema estéreo precisa primeiro de calibração de câmera para a distância focal e distorção da lente de cada câmera, além da rotação e translação entre elas. A retificação então distorce ambas as imagens de modo que, através da geometria epipolar, a correspondência de cada ponto fique na mesma linha da outra imagem. Uma revisão sistemática da estimativa de profundidade de aprendizagem profunda observa que o estéreo é preciso, mas sensível a erros de calibração, portanto a montagem deve permanecer rígida.",
+        "Um modelo de profundidade YOLO26 separa a forma da cena de sua escala absoluta. Os pontos de verificação liberados são fornecidos com uma calibração global ajustada ao mix de validação de pré-treinamento. model.calibrate() seleciona entre a escala existente, a saída não calibrada e uma escala recém-reequipada, pontuando-as em imagens retidas, sem treinamento de gradiente e sem alteração nos pesos da rede. Os documentos recomendam 50 a 150 imagens tiradas com a câmera de implantação na resolução e configurações de lente pretendidas, com algumas distâncias por imagem medidas por um telêmetro a laser ou fita métrica. A calibração retorna Nenhum se menos de duas imagens contiverem medidas de profundidade válidas."
+      ]
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1710,12 +1624,30 @@
       "title": "Mcp Server Claude Ultralytics",
       "url": "https://www.ultralytics.com/blog/mcp-server-claude-ultralytics",
       "date": "Recente",
-      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
-      "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "summary": "One URL connects Claude, ChatGPT, Codex, Cursor and Gemini CLI to Ultralytics Platform to label, train, export and deploy, with the permissions you allow. \"Find my model with the highest mAP 50-95, export it to ONNX, and deploy that model in the region closest to Frankfurt.\" Type a request like that into Claude, Codex or a ChatGPT Business or Enterprise workspace, and the assistant can carry it out in your Ultralytics account: find the model, start the ONNX export, then propose a region for you to confirm before it",
+      "full_paragraphs": [
+        "One URL connects Claude, ChatGPT, Codex, Cursor and Gemini CLI to Ultralytics Platform to label, train, export and deploy, with the permissions you allow.",
+        "\"Find my model with the highest mAP 50-95, export it to ONNX, and deploy that model in the region closest to Frankfurt.\" Type a request like that into Claude, Codex or a ChatGPT Business or Enterprise workspace, and the assistant can carry it out in your Ultralytics account: find the model, start the ONNX export, then propose a region for you to confirm before it deploys the model to an endpoint.",
+        "That is what the Ultralytics MCP server, which now covers the full Ultralytics Platform API, makes possible. It connects any AI app that supports remote Model Context Protocol servers ( what MCP is and why it matters ) with OAuth to Ultralytics Platform, so the assistant can view your projects, import and label data, train, export and deploy Ultralytics YOLO models, with only the permissions you allow when you sign in. This post covers what the server does, how a whole vision project runs through it, how the permissions keep you in control, and how to connect Claude, ChatGPT, Codex, Cursor, VS Code or Gemini CLI.",
+        "The server lives at https://platform.ultralytics.com/mcp. It uses Streamable HTTP and signs you in with OAuth through your existing Ultralytics account, so there is no API key to create, copy or paste into a config file. The MCP server docs list every setting.",
+        "Behind that URL, the server exposes one tool for each operation of the Ultralytics Platform REST API. The tools are generated from the same OpenAPI contract as the API reference and the Python SDK, so a new API operation becomes a new tool without a server update. Which tools an app sees depends on the permissions you grant.",
+        "Each tool is named after its SDK method, so projects_list is client.projects.list and training_start is client.training.start. Arguments and results are the API's own. You describe the goal in plain language, and the assistant selects the tools, chains them and reads the results.",
+        "The value of MCP for computer vision is that a project has many steps across one account: data, labels, training runs, exports and endpoints. With the server connected, an assistant can carry a project through all of them from one conversation, and you step in where judgment matters.",
+        "Here is how a project on construction-site safety images could run, using example tools from the docs."
+      ],
+      "published_ts": 1796738196,
       "title_pt": "Servidor Mcp Claude Ultralíticos",
       "summary_pt": "Uma URL conecta Claude, ChatGPT, Codex, Cursor e Gemini CLI à plataforma Ultralytics para rotular, treinar, exportar e implantar, com as permissões que você permitir. \"Encontre meu modelo com o mAP 50-95 mais alto, exporte-o para ONNX e implante esse modelo na região mais próxima de Frankfurt.\" Digite uma solicitação como essa no Claude, Codex ou em um espaço de trabalho ChatGPT Business ou Enterprise, e o assistente poderá realizá-la em sua conta Ultralytics: encontre o modelo, inicie a exportação ONNX e proponha uma região para você confirmar antes dela",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Uma URL conecta Claude, ChatGPT, Codex, Cursor e Gemini CLI à plataforma Ultralytics para rotular, treinar, exportar e implantar, com as permissões que você permitir.",
+        "\"Encontre meu modelo com o mAP 50-95 mais alto, exporte-o para ONNX e implante esse modelo na região mais próxima de Frankfurt.\" Digite uma solicitação como essa no Claude, Codex ou em um espaço de trabalho ChatGPT Business ou Enterprise, e o assistente poderá realizá-la em sua conta Ultralytics: encontre o modelo, inicie a exportação ONNX e proponha uma região para você confirmar antes de implantar o modelo em um endpoint.",
+        "É isso que o servidor Ultralytics MCP, que agora cobre toda a API da plataforma Ultralytics, torna possível. Ele conecta qualquer aplicativo de IA que suporte servidores remotos do Model Context Protocol (o que é MCP e por que é importante) com OAuth à plataforma Ultralytics, para que o assistente possa visualizar seus projetos, importar e rotular dados, treinar, exportar e implantar modelos Ultralytics YOLO, apenas com as permissões que você concede ao fazer login. Código VS ou Gemini CLI.",
+        "O servidor fica em https://platform.ultralytics.com/mcp. Ele usa HTTP Streamable e faz login com OAuth por meio de sua conta Ultralytics existente, portanto, não há chave de API para criar, copiar ou colar em um arquivo de configuração. Os documentos do servidor MCP listam todas as configurações.",
+        "Por trás dessa URL, o servidor expõe uma ferramenta para cada operação da API REST da plataforma Ultralytics. As ferramentas são geradas a partir do mesmo contrato OpenAPI que a referência da API e o Python SDK, portanto, uma nova operação da API se torna uma nova ferramenta sem atualização do servidor. Quais ferramentas um aplicativo vê depende das permissões que você concede.",
+        "Cada ferramenta recebe o nome de seu método SDK, portanto, projects_list é client.projects.list e training_start é client.training.start. Argumentos e resultados são de responsabilidade da API. Você descreve o objetivo em linguagem simples e o assistente seleciona as ferramentas, encadeia-as e lê os resultados.",
+        "O valor do MCP para visão computacional é que um projeto tem muitas etapas em uma conta: dados, rótulos, execuções de treinamento, exportações e endpoints. Com o servidor conectado, um assistente pode realizar um projeto por todos eles a partir de uma conversa, e você intervém onde o julgamento é importante.",
+        "Veja como um projeto sobre imagens de segurança em canteiros de obras poderia ser executado, usando ferramentas de exemplo dos documentos."
+      ]
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1723,12 +1655,30 @@
       "title": "Aerial Object Detection Obb",
       "url": "https://www.ultralytics.com/blog/aerial-object-detection-obb",
       "date": "Recente",
-      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
-      "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "summary": "On Songdo Vision drone footage, upright boxes from oriented labels drop to 0.64 IoU on diagonal vehicles. Pick the right box type and train it with YOLO26. Do upright bounding boxes derived from oriented labels match the human-verified upright boxes? On the new Songdo Vision drone datasets, mostly, except on diagonal vehicles. Across all 274,190 boxes, upright boxes taken from the oriented labels agree with the human-verified upright boxes at a mean IoU of 0.89. For vehicles rotated 20 to 45 degrees, agreement fall",
+      "full_paragraphs": [
+        "On Songdo Vision drone footage, upright boxes from oriented labels drop to 0.64 IoU on diagonal vehicles. Pick the right box type and train it with YOLO26.",
+        "Do upright bounding boxes derived from oriented labels match the human-verified upright boxes? On the new Songdo Vision drone datasets, mostly, except on diagonal vehicles. Across all 274,190 boxes, upright boxes taken from the oriented labels agree with the human-verified upright boxes at a mean IoU of 0.89. For vehicles rotated 20 to 45 degrees, agreement falls to 0.64, and the derived box covers about 1.6 times the area of the human-verified one.",
+        "Dataset author Robert Fonod measured this label agreement on the pull request that added Songdo Vision to Ultralytics. It settles a practical question for aerial object detection: on diagonal vehicles, oriented labels are no stand-in for upright ones, so pick the box type for the job. Use upright boxes when you count and track vehicles or compare detectors on the human-verified labels. Use oriented boxes when you need each vehicle's footprint or orientation. Both versions shipped in Ultralytics 8.4.228 on December 6, 2026, and each trains in a couple of lines of Python.",
+        "This guide covers what the two datasets contain, where the box types differ, how to train both with Ultralytics YOLO26, and how to handle 4K frames full of small vehicles.",
+        "Songdo Vision holds 5,419 frames from a multi-drone traffic experiment over the Songdo International Business District in South Korea. A fleet of 10 drones hovered at 140 to 150 m, mainly over 20 intersections, from October 4 to 7, 2022. Robert Fonod, Haechan Cho, Hwasoo Yeo and Nikolas Geroliminis of EPFL and KAIST built it for their Transportation Research Part C paper on extracting georeferenced vehicle trajectories from drone video.",
+        "The authors built it because public aerial vehicle datasets often use oblique views, lower-resolution imagery, and loose or missing boxes. Songdo Vision answers each of those:",
+        "The authors' 80/20 split gives 4,335 training and 1,084 test frames, about 51 vehicles per frame on average. There is no separate validation split, so the Ultralytics YAML validates on the test set; hold out training frames in your own YAML if you need to tune hyperparameters without touching it.",
+        "The Songdo Vision dataset page on Ultralytics Platform, where every frame and box can be browsed before you download 16 GB."
+      ],
+      "published_ts": 1796738196,
       "title_pt": "Detecção de Objetos Aéreos Obb",
       "summary_pt": "Nas imagens do drone Songdo Vision, as caixas verticais das etiquetas orientadas caem para 0,64 IoU em veículos diagonais. Escolha o tipo de caixa certo e treine-o com YOLO26. As caixas delimitadoras verticais derivadas de rótulos orientados correspondem às caixas verticais verificadas por humanos? Nos novos conjuntos de dados de drones Songdo Vision, principalmente, exceto em veículos diagonais. Em todas as 274.190 caixas, as caixas verticais retiradas dos rótulos orientados concordam com as caixas verticais verificadas por humanos com uma IoU média de 0,89. Para veículos girados de 20 a 45 graus, acordo cai",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Nas imagens do drone Songdo Vision, as caixas verticais das etiquetas orientadas caem para 0,64 IoU em veículos diagonais. Escolha o tipo de caixa certo e treine-o com YOLO26.",
+        "As caixas delimitadoras verticais derivadas de rótulos orientados correspondem às caixas verticais verificadas por humanos? Nos novos conjuntos de dados de drones Songdo Vision, principalmente, exceto em veículos diagonais. Em todas as 274.190 caixas, as caixas verticais retiradas dos rótulos orientados concordam com as caixas verticais verificadas por humanos com uma IoU média de 0,89. Para veículos girados de 20 a 45 graus, a concordância cai para 0,64, e a caixa derivada cobre cerca de 1,6 vezes a área da caixa verificada por humanos.",
+        "O autor do conjunto de dados, Robert Fonod, mediu esse acordo de rótulo na solicitação pull que adicionou Songdo Vision ao Ultralytics. Ele resolve uma questão prática para detecção de objetos aéreos: em veículos diagonais, as etiquetas orientadas não substituem as verticais, portanto escolha o tipo de caixa para o trabalho. Use caixas verticais ao contar e rastrear veículos ou comparar detectores nas etiquetas verificadas por humanos. Use caixas orientadas quando precisar da pegada ou orientação de cada veículo. Ambas as versões foram enviadas no Ultralytics 8.4.228 em 6 de dezembro de 2026 e cada uma treina em algumas linhas de Python.",
+        "Este guia aborda o que os dois conjuntos de dados contêm, onde os tipos de caixa diferem, como treinar ambos com Ultralytics YOLO26 e como lidar com quadros 4K cheios de veículos pequenos.",
+        "Songdo Vision contém 5.419 frames de um experimento de tráfego com vários drones no Songdo International Business District, na Coreia do Sul. Uma frota de 10 drones pairou entre 140 e 150 m, principalmente em 20 cruzamentos, de 4 a 7 de outubro de 2022. Robert Fonod, Haechan Cho, Hwasoo Yeo e Nikolas Geroliminis da EPFL e KAIST construíram-no para seu artigo de Pesquisa de Transporte Parte C sobre extração de trajetórias de veículos georreferenciadas de vídeo de drone.",
+        "Os autores o construíram porque os conjuntos de dados de veículos aéreos públicos costumam usar visualizações oblíquas, imagens de resolução mais baixa e caixas soltas ou ausentes. Songdo Vision responde a cada uma delas:",
+        "A divisão 80/20 dos autores fornece 4.335 quadros de treinamento e 1.084 quadros de teste, cerca de 51 veículos por quadro em média. Não há divisão de validação separada, portanto, o YAML do Ultralytics é validado no conjunto de testes; mantenha quadros de treinamento em seu próprio YAML se precisar ajustar hiperparâmetros sem tocá-los.",
+        "A página do conjunto de dados Songdo Vision na plataforma Ultralytics, onde cada quadro e caixa pode ser navegado antes de você baixar 16 GB."
+      ]
     },
     {
       "source": "GitHub Trending (Python)",
@@ -1738,7 +1688,7 @@
       "date": "Trending",
       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "RinDig/icm-architect (+1.709 ⭐ hoje)",
       "summary_pt": "Habilidade do agente: projetar qualquer processo, ideia ou problema em um espaço de trabalho ICM (estrutura de pastas como arquitetura do agente) ou reestruturar uma pasta existente em uma",
       "full_paragraphs_pt": []
@@ -1751,7 +1701,7 @@
       "date": "Trending",
       "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "rohitg00/ai-engineering-from-scratch (+219 ⭐ hoje)",
       "summary_pt": "Aprenda Engenharia de IA! Aprenda. Construa. Envie para outros.",
       "full_paragraphs_pt": []
@@ -1764,9 +1714,9 @@
       "date": "Trending",
       "summary": "Autonomous Hacking Agent for Red Team",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "BitterSecurity/Decepticon (+714 ⭐ hoje)",
-      "summary_pt": "Agente de hacking autônomo para Red Team",
+      "summary_pt": "Agente de Hacking Autônomo para Red Team",
       "full_paragraphs_pt": []
     },
     {
@@ -1777,7 +1727,7 @@
       "date": "Trending",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "unslothai/unsloth (+465 ⭐ hoje)",
       "summary_pt": "UI local para executar e treinar LLMs e modelos de difusão. Suporta GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX e muito mais.",
       "full_paragraphs_pt": []
@@ -1790,7 +1740,7 @@
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "andrewyng/openworker (+247 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
@@ -1803,7 +1753,7 @@
       "date": "Trending",
       "summary": "Chrome DevTools for coding agents",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "ChromeDevTools/chrome-devtools-mcp (+398 ⭐ hoje)",
       "summary_pt": "Chrome DevTools para agentes de codificação",
       "full_paragraphs_pt": []
@@ -1816,7 +1766,7 @@
       "date": "Trending",
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "ruvnet/ruflo (+129 ⭐ hoje)",
       "summary_pt": "🌊 O arnês do agente original. Implante enxames multijogador inteligentes, coordene fluxos de trabalho autônomos e crie sistemas de IA conversacionais. Possui memória adaptativa, inteligência de autoaprendizagem, federação, integração vetorial RAG e Claude Code / Codex / Hermes nativo e muito mais integrado",
       "full_paragraphs_pt": []
@@ -1829,7 +1779,7 @@
       "date": "Trending",
       "summary": "The Open Standard for Generative UI",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "thesysdev/openui (+1.187 ⭐ hoje)",
       "summary_pt": "O padrão aberto para UI generativa",
       "full_paragraphs_pt": []
@@ -1842,7 +1792,7 @@
       "date": "Trending",
       "summary": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically. Ship in half the time.",
       "full_paragraphs": [],
-      "published_ts": 1796733858,
+      "published_ts": 1796738196,
       "title_pt": "nrwl/nx (+10 ⭐ hoje)",
       "summary_pt": "A plataforma Monorepo que amplifica desenvolvedores e agentes de IA. Nx otimiza suas compilações, dimensiona seu CI e corrige PRs com falha automaticamente. Envie na metade do tempo.",
       "full_paragraphs_pt": []
@@ -2693,6 +2643,19 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5",
+      "date": "Sat, 26 Sep 2026 07:00:00",
+      "published_ts": 1790406000,
+      "summary": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
+      "full_paragraphs": [],
+      "title_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
+      "summary_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
@@ -2716,6 +2679,19 @@
       "full_paragraphs": [],
       "title_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes - Food Connection",
       "summary_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes Food Connection",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5",
+      "date": "Fri, 11 Sep 2026 07:00:00",
+      "published_ts": 1789110000,
+      "summary": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs": [],
+      "title_pt": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "summary_pt": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
       "full_paragraphs_pt": []
     },
     {
@@ -2755,32 +2731,6 @@
       "full_paragraphs": [],
       "title_pt": "Crie um perfil de chicote de agentes profundos LangChain para NVIDIA Nemotron 3 Ultra para melhorar o desempenho - Desenvolvedor NVIDIA",
       "summary_pt": "Crie um perfil de chicote de agentes profundos LangChain para NVIDIA Nemotron 3 Ultra para melhorar o desempenho Desenvolvedor NVIDIA",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5",
-      "date": "Thu, 28 May 2026 07:00:00",
-      "published_ts": 1779951600,
-      "summary": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
-      "full_paragraphs": [],
-      "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0lSSVEzNE94TmtzUkZXYnpfNUtpR285MW5FQUppbkJyclVPMVJONm5FamdRT3I5VjNaR096bmgtdUpJTjJOa1l0eUd4RkN4VzV4X2o1cFJoMjQ1a1RmY2FsbUNBVHFqczVkU1RrU3laTDNkdU1qM08zT3lHZ2UxSm5Mb2ZkajdOSFZVVEl5d2JCQm8wS1lEYlRqYno4R0Z6azl6U2s4V2h5bmdMeTNkUF9LLS0tVnB6RjVOZzJBSDZPUG41WXQwYWg3UVAxdw?oc=5",
-      "date": "Wed, 21 Jan 2026 08:00:00",
-      "published_ts": 1768982400,
-      "summary": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
-      "full_paragraphs": [],
-      "title_pt": "Inteligência artificial transforma a indústria brasileira - Agência Brasil",
-      "summary_pt": "Inteligência artificial transforma a indústria brasileira Agência Brasil",
       "full_paragraphs_pt": []
     }
   ]
