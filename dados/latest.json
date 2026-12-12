@@ -1,32 +1,32 @@
 {
-  "generated_at": "12/12/2026 às 08:50 (BRT)",
+  "generated_at": "12/12/2026 às 09:29 (BRT)",
   "date": "2026-12-12",
   "total_items": 94,
   "sources_status": {
-    "Ars Technica AI": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "OpenAI News": "OK (4 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
-    "Hugging Face Models": "OK (6 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Google AI Blog": "OK (4 itens)",
     "NVIDIA Blog": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
-    "LangChain / LangGraph": "OK (4 itens)",
-    "LocalLLaMA & Open Source": "OK (0 itens)",
+    "Hacker News AI": "OK (5 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "LangChain / LangGraph": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "GitHub Trending TypeScript": "OK (4 itens)",
+    "LocalLLaMA & Open Source": "OK (0 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -889,6 +889,37 @@
     {
       "source": "The Verge AI",
       "section": "newsletters",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "date": "2026-12-11T17:14:33-05:00",
+      "published_ts": 1797027273,
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies.",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "Most of this year’s bigger AI “films” like Odysseus: The Fall have just been pale imitations of studio blockbusters. They’ve been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch.",
+        "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated videos inspired by DC Comics’ Batman. The videos range anywhere from 1-5 minutes, they all appear to be most generated with consumer-grade AI tools, and they each reportedly cost between 2,500–5,000 rupees ($24–57) to produce. Rather than focusing on Bruce Wayne gallivanting across Gotham City in his Batmobile, Jaiswar’s Desi Batman series centers a masked, Indian man protecting his rural village while riding on the back of a massive bull. Desi Batman receives calls for help via an old Nokia cellphone instead of a Bat-Signal, and he has a much more easygoing relationship with the citizens who see him as a local hero.",
+        "Keeping his identity a secret doesn’t seem like all that much of a concern for Desi Batman — a pair of kids are able to steal his mask and suit while he’s bathing in a river, and he casually flirts with a group of women while riding through the streets in broad daylight. Desi Batman pops up at people’s weddings and gets into silly shenanigans vaguely reminiscent of the live-action Batman series of the late ‘60s, but he also gets into brawls with a version of the Joker who looks very much like he could be based on Gotham ’s take on the character.",
+        "Watching Desi Batman, it’s clear that Jaiswar (or at least the programs he’s using) took some stylistic cues from big studio projects like Warner Bros. Discovery’s previous Batman features. One of Desi Batman ’s more striking sequences — a two-tone shot of Desi Batman floating in a room rendered in deep blacks and reds — bears a strong resemblance to the camera test that revealed Robert Pattinson’s Batsuit from The Batman. You can also see some visual similarities between Harley Quinn’s coke-fueled fight sequence in Birds of Prey and the character’s introduction in Desi Batman.",
+        "Other details are just straight up confusing. At one point, Desi Batman teams up with another costumed vigilante who looks like a person in a homemade Iron Man costume. The ersatz Iron Man’s inclusion feels more like an intentional bit of humor on Jaiswar’s part rather than the kind of AI-generated mistake you might expect to see in videos like these. But because the series doesn’t feature any dialog, it’s hard to get a sense of what that joke is meant to add to Desi Batman ’s story and whether there’s a cohesive story at all."
+      ],
+      "title_pt": "Os filmes de fãs de IA não têm nenhum charme humano de seus antecessores de baixo orçamento",
+      "summary_pt": "A maioria dos maiores “filmes” de IA deste ano, como Odysseus: The Fall, foram apenas pálidas imitações de sucessos de bilheteria de estúdio. Eles foram desleixados, mas você pode ver como seus criadores estavam tentando imitar a aparência de recursos de prestígio produzidos profissionalmente. Mas uma das últimas séries de produções de IA a chegar à internet […]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Projetos como Desi Batman destacam como os filmes de IA ainda não conseguem corresponder ao coração dos filmes de fãs produzidos tradicionalmente.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "A maioria dos maiores “filmes” de IA deste ano, como Odysseus: The Fall, foram apenas pálidas imitações de sucessos de bilheteria de estúdio. Eles foram desleixados, mas você pode ver como seus criadores estavam tentando imitar a aparência de recursos de prestígio produzidos profissionalmente. Mas uma das mais recentes séries de produções de IA a chegar à Internet parece ser inspirada nos tipos de projetos de baixo orçamento feitos por fãs que costumavam se tornar virais a cada poucos meses. Mas esses vídeos mais recentes de IA carecem da coragem e da engenhosidade caseira que podem tornar os tributos amadores agradáveis ​​de assistir.",
+        "Algumas semanas atrás, Sujal Jaiswar, de 23 anos, começou a postar uma série de vídeos gerados por IA inspirados no Batman da DC Comics. Os vídeos variam de 1 a 5 minutos, todos parecem ser gerados principalmente com ferramentas de IA de nível consumidor e custam entre 2.500 e 5.000 rúpias (US$ 24 a 57) para serem produzidos. Em vez de focar em Bruce Wayne vagando por Gotham City em seu Batmóvel, a série Desi Batman de Jaiswar centra um homem indiano mascarado protegendo sua vila rural enquanto montava nas costas de um enorme touro. Desi Batman recebe pedidos de ajuda por meio de um antigo celular Nokia em vez de um Bat-Signal, e tem um relacionamento muito mais tranquilo com os cidadãos que o veem como um herói local.",
+        "Manter sua identidade em segredo não parece ser uma grande preocupação para Desi Batman - duas crianças conseguem roubar sua máscara e terno enquanto ele toma banho no rio, e ele flerta casualmente com um grupo de mulheres enquanto anda pelas ruas em plena luz do dia. Desi Batman aparece nos casamentos das pessoas e se envolve em travessuras bobas que lembram vagamente a série de ação ao vivo do Batman do final dos anos 60, mas ele também se envolve em brigas com uma versão do Coringa que parece muito parecida com a versão de Gotham do personagem.",
+        "Assistindo Desi Batman, fica claro que Jaiswar (ou pelo menos os programas que ele está usando) pegou algumas dicas estilísticas de grandes projetos de estúdio, como os filmes anteriores do Batman da Warner Bros. Uma das sequências mais marcantes de Desi Batman – uma foto em dois tons de Desi Batman flutuando em uma sala renderizada em pretos e vermelhos profundos – tem uma forte semelhança com o teste de câmera que revelou o Batsuit de Robert Pattinson de O Batman. Você também pode ver algumas semelhanças visuais entre a sequência de luta movida a cocaína de Harley Quinn em Aves de Rapina e a introdução do personagem em Desi Batman.",
+        "Outros detalhes são simplesmente confusos. A certa altura, Desi Batman se une a outro vigilante fantasiado que parece uma pessoa fantasiada de Homem de Ferro feita em casa. A inclusão do substituto do Homem de Ferro parece mais um pouco de humor intencional da parte de Jaiswar, em vez do tipo de erro gerado por IA que você esperaria ver em vídeos como esses. Mas como a série não apresenta nenhum diálogo, é difícil ter uma noção do que essa piada pretende acrescentar à história de Desi Batman e se há alguma história coesa."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "date": "2026-12-11T16:05:42-05:00",
@@ -1011,115 +1042,6 @@
       ]
     },
     {
-      "source": "MIT Technology Review AI",
-      "section": "newsletters",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "date": "Fri, 11 Dec 2026 18:23:07",
-      "published_ts": 1797013387,
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-      "full_paragraphs": [
-        "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching.",
-        "The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it.",
-        "Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence.",
-        "A typical response to ensuring code is ready to ship is having a “human in the loop” to check it. Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. But when AI agents create 10 or 100 times the code, reviewers can’t read everything, and they start deferring to AI to check it for them. In Wharton research, participants followed AI’s advice 93% of the time when it was right and still followed it 80% of the time when it was wrong. Human review alone can’t be the safety net.",
-        "Engineer Addy Osmani describes two ends of a spectrum. In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn’t hold up at agent volume. In a dark factory, agents ship code that nobody reads, which can be a serious concern in regulated industries.",
-        "While only 5% of developers and engineering managers use agentic software factories today, 34% expect their teams to adopt them within a year. Most of those teams will end up building what I call a “dim” factory: people are involved at the key stages, where they can make a difference, and quality is engineered into everything else. This design scales with agents and still leaves someone accountable for what ships.",
-        "Toyota’s factory floor had another practice that carries over: anyone could stop the line. A worker who spotted a problem could pull a cord and halt production. It looked expensive, but it actually made the factory faster, because a defect caught at its station never compounded at the next one.",
-        "Agents need this practice even more than people do. They don’t hesitate and they don’t get tired, so they keep building on whatever came before, and small errors pile up. Short benchmark tasks hide this problem, which is why a recent analysis found that benchmarks overstate how well agents perform on real-world codebases by 20x or more. Because errors build on one another, the line has to stop the moment an error is introduced, instead of at the end of the process. We can’t rely on the agent’s own judgment to catch these defects."
-      ],
-      "title_pt": "Por que fábricas de software obscuras são o caminho a seguir",
-      "summary_pt": "Na década de 1980, a maioria dos automóveis não era construída tão bem como é hoje. Muitas vezes, as peças não se encaixavam perfeitamente e saíam da linha de montagem ainda precisando de reparos. Os fabricantes estavam construindo para o volume, com uma mentalidade de “consertar no final”. Então, em 1992, a Lexus (marca de luxo da Toyota) publicou um comercial mostrando um rolamento de esferas rolando…",
-      "full_paragraphs_pt": [
-        "Na década de 1980, a maioria dos automóveis não era construída tão bem como é hoje. Muitas vezes, as peças não se encaixavam perfeitamente e saíam da linha de montagem ainda precisando de reparos. Os fabricantes estavam construindo para o volume, com uma mentalidade de “consertar no final”. Então, em 1992, a Lexus (marca de luxo da Toyota) publicou um comercial mostrando um rolamento de esferas rolando pelas costuras da carroceria de um carro sem prender.",
-        "O anúncio anunciava uma mudança: a Toyota não estava simplesmente construindo uma inspeção melhor no final da linha. Ela havia reformulado todo o seu sistema de fábrica, passando da construção por volume e consertando o que quebrava para acertar na primeira vez, sem necessidade de retrabalho. A qualidade não era um imposto sobre a velocidade; foi a fonte disso.",
-        "O software está enfrentando desafios semelhantes com agentes de codificação. Um estudo publicado pelo National Bureau of Economic Research descobriu que depois que os desenvolvedores adotaram agentes autônomos, as linhas de código aumentaram 2.450%, enquanto os lançamentos aumentaram apenas 30%. Ficamos muito bons na produção de código com IA, mas ainda não descobrimos como enviá-lo com confiança.",
-        "Uma resposta típica para garantir que o código esteja pronto para envio é ter um “humano no circuito” para verificá-lo. Muitos líderes empresariais com quem converso ainda exigem que um ser humano revise cada linha de código, e alguns regulamentos exigem isso. Mas quando os agentes de IA criam 10 ou 100 vezes o código, os revisores não conseguem ler tudo e começam a recorrer à IA para verificar isso para eles. Na pesquisa da Wharton, os participantes seguiram os conselhos da IA ​​93% das vezes quando estavam certos e ainda os seguiram 80% das vezes quando estavam errados. A revisão humana por si só não pode ser uma rede de segurança.",
-        "A engenheira Addy Osmani descreve dois extremos de um espectro. No que é conhecido como fábrica leve, as pessoas ficam por dentro e revisam o trabalho, o que retarda tudo e não se sustenta no volume do agente. Numa fábrica escura, os agentes enviam códigos que ninguém lê, o que pode ser uma séria preocupação em indústrias regulamentadas.",
-        "Embora apenas 5% dos desenvolvedores e gerentes de engenharia usem fábricas de software agênticas atualmente, 34% esperam que suas equipes as adotem dentro de um ano. A maioria dessas equipes acabará construindo o que chamo de fábrica “dimensionada”: as pessoas estão envolvidas nos estágios principais, onde podem fazer a diferença, e a qualidade é incorporada em todo o resto. Esse design se adapta aos agentes e ainda deixa alguém responsável pelo que é enviado.",
-        "O chão de fábrica da Toyota tinha outra prática que continua: qualquer um poderia parar a linha. Um trabalhador que detectasse um problema poderia puxar a corda e interromper a produção. Parecia caro, mas na verdade tornou a fábrica mais rápida, porque um defeito detectado em sua estação nunca se agravava na estação seguinte.",
-        "Os agentes precisam dessa prática ainda mais do que as pessoas. Eles não hesitam e não se cansam, então continuam construindo sobre o que veio antes, e pequenos erros se acumulam. Tarefas curtas de benchmark escondem esse problema, e é por isso que uma análise recente descobriu que os benchmarks exageram em 20 vezes ou mais o desempenho dos agentes em bases de código do mundo real. Como os erros se acumulam, a linha deve parar no momento em que um erro é introduzido, e não no final do processo. Não podemos confiar no julgamento do próprio agente para detectar esses defeitos."
-      ]
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 8,723 curtidas e 269,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 8,723 curtidas e 269,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,510 curtidas e 26,277,564 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 3.510 curtidas e 26.277.564 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,838 curtidas e 3,618,347 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.838 curtidas e 3.618.347 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,160 curtidas e 8,804,525 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,160 curtidas e 8,804,525 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 863 curtidas e 5,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 863 curtidas e 5,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition)",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 894 curtidas e 23,495 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 894 curtidas e 23,495 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -1133,7 +1055,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1161,7 +1083,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1186,7 +1108,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1209,7 +1131,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1229,7 +1151,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 785 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1240,9 +1162,9 @@
       "title": "Space: hf-Asdqqq/wan2-2-i2v-v3",
       "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 263 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 264 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Espaço: hf-Asdqqq/wan2-2-i2v-v3",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 209 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1253,9 +1175,9 @@
       "title": "Space: baidu/Unlimited-SVG",
       "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 300 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 301 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Espaço: baidu/Unlimited-SVG",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 86 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1268,9 +1190,87 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 431 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Espaço: kandinskylab/Kandinsky-ImageSR-2.0-Demo",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 8,729 curtidas e 269,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 8,729 curtidas e 269,386 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,515 curtidas e 26,277,564 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 3.515 curtidas e 26.277.564 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,843 curtidas e 3,618,347 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 1.843 curtidas e 3.618.347 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,165 curtidas e 8,804,525 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,165 curtidas e 8,804,525 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 866 curtidas e 5,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 866 curtidas e 5,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition)",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 895 curtidas e 23,495 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "CohereLabs/cohere-transcribe-2.0 (automatic-speech-recognition)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 895 curtidas e 23,495 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1290,7 +1290,7 @@
         "If I had to sum up the hardest part in one word, it would be data. Not the amount, but the balance between data and the resources to train on it.",
         "Large AI labs solve this with scale: massive data centers and general-purpose models trained on broad web data. We took a more focused approach. Every image we added to training had to earn its place, and a lot of the work was finding the right balance between the data we were adding and the resources we had."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Construindo a perspectiva dos desenvolvedores do Ultralytics Vlm A",
       "summary_pt": "Sou um dos engenheiros que construiu o Ultralytics VLM. Nosso anúncio de lançamento cobriu o que o Ultralytics VLM faz. Esta postagem aborda por que o construímos e como: as decisões que tomamos e o que foi mais difícil do que o esperado. Ultralytics VLM é nosso primeiro modelo de linguagem de visão e realiza uma tarefa: detecção de objetos de disparo zero. Você digita um nome ou uma breve descrição do que está procurando em uma imagem (\"capacete\", \"empilhadeira carregando um palete\", \"porta aberta do contêiner\") e ela retorna uma caixa delimitadora rotulada para cada um em segundos.",
       "full_paragraphs_pt": [
@@ -1321,7 +1321,7 @@
         "A polygon passed to ObjectCounter counts a tracked vehicle once when its center is inside the area, including a track that starts inside it, and it also catches a fast vehicle whose center jumps over the polygon between two frames. IN and OUT describe the track's direction of movement along one axis, not separate entry and exit events: tall regions use horizontal motion and wide regions vertical motion. Use a polygon where a thin line would sit on vehicles that jostle or merge.",
         "Region Counting answers a different question. RegionCounter resets its counts every frame, so its number is occupancy, not a total. That suits a trailer yard, a queue at a weighbridge, or the free-slot question of parking management."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Contagem de veículos",
       "summary_pt": "Uma linha de contagem registra cada veículo rastreado uma vez ao cruzar. Aprenda contagem de linhas versus zonas, posicionamento de câmeras e correções de chaves de ID com Ultralytics YOLO26. A contagem de veículos com uma câmera se resume a duas decisões: onde um veículo conta, ao cruzar uma linha ou enquanto está dentro de uma zona, e quão confiável o rastreador mantém uma identificação em cada veículo. Com o Ultralytics YOLO, uma região de dois pontos transforma o ObjectCounter em um contador de linha que contabiliza cada veículo rastreado uma vez, por direção. Um polígono conta cada veículo em",
       "full_paragraphs_pt": [
@@ -1352,7 +1352,7 @@
         "For bare-board surface defects, you can test a trained model before you label anything. Ultralytics Platform hosts PCB Defect Detection YOLO26s, a public example model trained on the DsPCBSD+ PCB surface defect dataset. That dataset contains 10,259 close-up AOI images of etched inner and outer PCB layers, captured on a production line with a 16K line-scan system, and is published under CC BY 4.0.",
         "On the model page, Ultralytics Platform reports these metrics: 68.1% mAP 50, 36.3% mAP 50-95, 70.4% precision and 65.4% recall. The low mAP 50-95 makes sense. Defects such as spurs and mouse bites are a few pixels wide, so tight box placement is hard even when the model finds the defect."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Detecção de defeitos de PCB",
       "summary_pt": "Sim, você pode treinar um modelo de detecção para inspeção de PCB. Encontre defeitos de placa nua e peças faltantes ou extraviadas com YOLO26 e Ultralytics Platform. Sim, você pode treinar um modelo de detecção para inspecionar placas de circuito impresso (PCBs) e abrange duas tarefas diferentes. Em uma placa nua, o modelo encontra defeitos superficiais no cobre, como curtos, esporas e arranhões. Em uma placa montada, ele encontra todos os componentes, portanto, uma simples verificação de regras pode sinalizar aqueles que estão faltando, foram deslocados ou foram girados.",
       "full_paragraphs_pt": [
@@ -1383,7 +1383,7 @@
         "This sketch combines all four for one zone. It assumes a detector trained with two classes, person (0) and vehicle (1):",
         "from collections import defaultdict import cv2 import numpy as np from ultralytics import YOLO model = YOLO(\"best.pt\") # your YOLO26 detector: 0 = person, 1 = vehicle zone = np.array([(150, 150), (1130, 150), (1130, 570), (150, 570)], dtype=np.int32) min_conf = {0: 0.5, 1: 0.6} # stricter per-class thresholds for this zone min_frames = 15 # frames an object must stay in the zone before it alerts frames_in_zone = defaultdict(int) alerted = set() for result in model.track(source=\"rtsp://your-camera/stream\", classes=[0, 1], conf=0.25, stream=True): if not result.boxes.is_track: continue for (x, y, w, h), tid, cls, conf in zip( result.boxes.xywh.tolist(), result.boxes.id.int().tolist(), result.boxes.cls.int().tolist(), result.boxes.conf.tolist(), ): foot = (float(x), float(y + h / 2)) # bottom center of the box if cv2.pointPolygonTest(zone, foot, False) >= 0 and conf >= min_conf[cls]: frames_in_zone[tid] += 1 else: frames_in_zone[tid] = 0 if frames_in_zone[tid] >= min_frames and tid not in alerted: alerted.add(tid) print(f\"Alert: track {tid}, class {cls}\") Tune min_frames to the shortest event you must catch, and add schedules and debouncing as the retrofit guide describes. The tracker's own settings, such as new_track_thresh and max_age (seconds an unseen track is kept) for the default Ultralytics Tracker, are documented in the tracker configuration reference."
       ],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "Reduza a análise da câmera de alarmes falsos",
       "summary_pt": "Reduza alarmes falsos na análise de câmeras em duas camadas: restrinja zonas e regras de enquadramento e, em seguida, treine novamente o YOLO26 em negativos rígidos de suas próprias câmeras. A análise da câmera que alerta sobre sombras, faróis, galhos balançando e chuva geralmente falha em dois lugares, e a correção vem em duas camadas. Comece com as regras que transformam as detecções em alarmes: zonas, um número mínimo de quadros, limites de confiança por zona e filtros de classe. Em seguida, treine novamente o detector em sua própria filmagem: colete os quadros errados, adicione os",
       "full_paragraphs_pt": [
@@ -1398,71 +1398,6 @@
       ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "langbot-app/LangBot (+926 ⭐ hoje)",
-      "url": "https://github.com/langbot-app/LangBot",
-      "date": "Trending",
-      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "langbot-app/LangBot (+926 ⭐ hoje)",
-      "summary_pt": "Agentes de IA que trabalham em seus bate-papos - Deixe a IA trabalhar em conversas / Fluxo de trabalho, Agente, arranjo de base de conhecimento, sistema de plug-in / Bots para Discord / Slack / LINE / Telegram / WeChat (Enterprise WeChat, Qiwei Intelligent Robot, Conta Oficial) / Feishu / DingTalk / QQ / WhatsApp / Matrix, por exemplo. Integrado com ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, agente openclaw/hermes, Multica",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "NousResearch/hermes-agent (+336 ⭐ hoje)",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "date": "Trending",
-      "summary": "The agent that grows with you",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "NousResearch/agente-hermes (+336 ⭐ hoje)",
-      "summary_pt": "O agente que cresce com você",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "forcedotcom/sf-skills (+143 ⭐ hoje)",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "date": "Trending",
-      "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "forçadotcom/sf-skills (+143 ⭐ hoje)",
-      "summary_pt": "Coleção selecionada de habilidades de agentes do Salesforce para a criação de aplicativos. Otimizado para Agentforce Vibes, compatível com todas as ferramentas de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "KKKKhazix/khazix-skills (+321 ⭐ hoje)",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "date": "Trending",
-      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "KKKKhazix/khazix-skills (+321 ⭐ hoje)",
-      "summary_pt": "Coleção de habilidades de IA de código aberto da Digital Life Khazik | agente-elenco (colaboração multimodelo), líder, analisador de armazenamento, aihot, puro-freak, análise hv, escritor khazix — Claude Code, Codex e mais de 40 agentes",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "hindsightai/hindsight (+1,059 ⭐ hoje)",
-      "url": "https://github.com/hindsightai/hindsight",
-      "date": "Trending",
-      "summary": "Hindsight: Agent Memory That Learns",
-      "full_paragraphs": [],
-      "published_ts": 1797011459,
-      "title_pt": "retrospectiva/retrospectiva (+1.059 ⭐ hoje)",
-      "summary_pt": "Retrospectiva: memória do agente que aprende",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
       "title": "koala73/worldmonitor (+608 ⭐ hoje)",
@@ -1470,7 +1405,7 @@
       "date": "Trending",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "koala73/worldmonitor (+608 ⭐ hoje)",
       "summary_pt": "Painel de inteligência global de código aberto em tempo real, API REST e servidor MCP — geopolítica ao vivo, conflitos, gargalos de remessa, mercados e risco do país.",
       "full_paragraphs_pt": []
@@ -1483,7 +1418,7 @@
       "date": "Trending",
       "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "CopilotKit/OpenBot (+223 ⭐ hoje)",
       "summary_pt": "A alternativa aberta e auto-hospedada aos bots fechados de IA. Pronto para produção, totalmente personalizável e se conecta a qualquer pilha: qualquer agente, qualquer modelo, qualquer ferramenta.",
       "full_paragraphs_pt": []
@@ -1496,7 +1431,7 @@
       "date": "Trending",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "twobirdsfly/Hentai-Park (+1,638 ⭐ hoje)",
       "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
       "full_paragraphs_pt": []
@@ -1509,10 +1444,106 @@
       "date": "Trending",
       "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real.docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "full_paragraphs": [],
-      "published_ts": 1797011459,
+      "published_ts": 1797013766,
       "title_pt": "genspark-ai/genoffice (+445 ⭐ hoje)",
       "summary_pt": "Pacote AI Office gratuito e de código aberto: editores de documentos, planilhas, slides, PDF, Markdown e HTML com um agente de IA integrado, além de uma CLI `genoffice` e habilidade de agente para que Claude Code, Codex e Cursor possam criar e editar arquivos reais.docx/.xlsx/.pptx localmente. Traga sua própria chave. MacOS, Windows e Linux.",
       "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "langbot-app/LangBot (+926 ⭐ hoje)",
+      "url": "https://github.com/langbot-app/LangBot",
+      "date": "Trending",
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "langbot-app/LangBot (+926 ⭐ hoje)",
+      "summary_pt": "Agentes de IA que trabalham em seus bate-papos - Deixe a IA trabalhar em conversas / Fluxo de trabalho, Agente, arranjo de base de conhecimento, sistema de plug-in / Bots para Discord / Slack / LINE / Telegram / WeChat (Enterprise WeChat, Qiwei Intelligent Robot, Conta Oficial) / Feishu / DingTalk / QQ / WhatsApp / Matrix, por exemplo. Integrado com ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, agente openclaw/hermes, Multica",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "NousResearch/hermes-agent (+336 ⭐ hoje)",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "date": "Trending",
+      "summary": "The agent that grows with you",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "NousResearch/agente-hermes (+336 ⭐ hoje)",
+      "summary_pt": "O agente que cresce com você",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "forcedotcom/sf-skills (+143 ⭐ hoje)",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "date": "Trending",
+      "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "forçadotcom/sf-skills (+143 ⭐ hoje)",
+      "summary_pt": "Coleção selecionada de habilidades de agentes do Salesforce para a criação de aplicativos. Otimizado para Agentforce Vibes, compatível com todas as ferramentas de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "KKKKhazix/khazix-skills (+321 ⭐ hoje)",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "date": "Trending",
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "KKKKhazix/khazix-skills (+321 ⭐ hoje)",
+      "summary_pt": "Coleção de habilidades de IA de código aberto da Digital Life Khazik | agente-elenco (colaboração multimodelo), líder, analisador de armazenamento, aihot, puro-freak, análise hv, escritor khazix — Claude Code, Codex e mais de 40 agentes",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "hindsightai/hindsight (+1,059 ⭐ hoje)",
+      "url": "https://github.com/hindsightai/hindsight",
+      "date": "Trending",
+      "summary": "Hindsight: Agent Memory That Learns",
+      "full_paragraphs": [],
+      "published_ts": 1797013766,
+      "title_pt": "retrospectiva/retrospectiva (+1.059 ⭐ hoje)",
+      "summary_pt": "Retrospectiva: memória do agente que aprende",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "section": "newsletters",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "date": "Fri, 11 Dec 2026 18:23:07",
+      "published_ts": 1797013387,
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "full_paragraphs": [
+        "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching.",
+        "The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it.",
+        "Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence.",
+        "A typical response to ensuring code is ready to ship is having a “human in the loop” to check it. Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. But when AI agents create 10 or 100 times the code, reviewers can’t read everything, and they start deferring to AI to check it for them. In Wharton research, participants followed AI’s advice 93% of the time when it was right and still followed it 80% of the time when it was wrong. Human review alone can’t be the safety net.",
+        "Engineer Addy Osmani describes two ends of a spectrum. In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn’t hold up at agent volume. In a dark factory, agents ship code that nobody reads, which can be a serious concern in regulated industries.",
+        "While only 5% of developers and engineering managers use agentic software factories today, 34% expect their teams to adopt them within a year. Most of those teams will end up building what I call a “dim” factory: people are involved at the key stages, where they can make a difference, and quality is engineered into everything else. This design scales with agents and still leaves someone accountable for what ships.",
+        "Toyota’s factory floor had another practice that carries over: anyone could stop the line. A worker who spotted a problem could pull a cord and halt production. It looked expensive, but it actually made the factory faster, because a defect caught at its station never compounded at the next one.",
+        "Agents need this practice even more than people do. They don’t hesitate and they don’t get tired, so they keep building on whatever came before, and small errors pile up. Short benchmark tasks hide this problem, which is why a recent analysis found that benchmarks overstate how well agents perform on real-world codebases by 20x or more. Because errors build on one another, the line has to stop the moment an error is introduced, instead of at the end of the process. We can’t rely on the agent’s own judgment to catch these defects."
+      ],
+      "title_pt": "Por que fábricas de software obscuras são o caminho a seguir",
+      "summary_pt": "Na década de 1980, a maioria dos automóveis não era construída tão bem como é hoje. Muitas vezes, as peças não se encaixavam perfeitamente e saíam da linha de montagem ainda precisando de reparos. Os fabricantes estavam construindo para o volume, com uma mentalidade de “consertar no final”. Então, em 1992, a Lexus (marca de luxo da Toyota) publicou um comercial mostrando um rolamento de esferas rolando…",
+      "full_paragraphs_pt": [
+        "Na década de 1980, a maioria dos automóveis não era construída tão bem como é hoje. Muitas vezes, as peças não se encaixavam perfeitamente e saíam da linha de montagem ainda precisando de reparos. Os fabricantes estavam construindo para o volume, com uma mentalidade de “consertar no final”. Então, em 1992, a Lexus (marca de luxo da Toyota) publicou um comercial mostrando um rolamento de esferas rolando pelas costuras da carroceria de um carro sem prender.",
+        "O anúncio anunciava uma mudança: a Toyota não estava simplesmente construindo uma inspeção melhor no final da linha. Ela havia reformulado todo o seu sistema de fábrica, passando da construção por volume e consertando o que quebrava para acertar na primeira vez, sem necessidade de retrabalho. A qualidade não era um imposto sobre a velocidade; foi a fonte disso.",
+        "O software está enfrentando desafios semelhantes com agentes de codificação. Um estudo publicado pelo National Bureau of Economic Research descobriu que depois que os desenvolvedores adotaram agentes autônomos, as linhas de código aumentaram 2.450%, enquanto os lançamentos aumentaram apenas 30%. Ficamos muito bons na produção de código com IA, mas ainda não descobrimos como enviá-lo com confiança.",
+        "Uma resposta típica para garantir que o código esteja pronto para envio é ter um “humano no circuito” para verificá-lo. Muitos líderes empresariais com quem converso ainda exigem que um ser humano revise cada linha de código, e alguns regulamentos exigem isso. Mas quando os agentes de IA criam 10 ou 100 vezes o código, os revisores não conseguem ler tudo e começam a recorrer à IA para verificar isso para eles. Na pesquisa da Wharton, os participantes seguiram os conselhos da IA ​​93% das vezes quando estavam certos e ainda os seguiram 80% das vezes quando estavam errados. A revisão humana por si só não pode ser uma rede de segurança.",
+        "A engenheira Addy Osmani descreve dois extremos de um espectro. No que é conhecido como fábrica leve, as pessoas ficam por dentro e revisam o trabalho, o que retarda tudo e não se sustenta no volume do agente. Numa fábrica escura, os agentes enviam códigos que ninguém lê, o que pode ser uma séria preocupação em indústrias regulamentadas.",
+        "Embora apenas 5% dos desenvolvedores e gerentes de engenharia usem fábricas de software agênticas atualmente, 34% esperam que suas equipes as adotem dentro de um ano. A maioria dessas equipes acabará construindo o que chamo de fábrica “dimensionada”: as pessoas estão envolvidas nos estágios principais, onde podem fazer a diferença, e a qualidade é incorporada em todo o resto. Esse design se adapta aos agentes e ainda deixa alguém responsável pelo que é enviado.",
+        "O chão de fábrica da Toyota tinha outra prática que continua: qualquer um poderia parar a linha. Um trabalhador que detectasse um problema poderia puxar a corda e interromper a produção. Parecia caro, mas na verdade tornou a fábrica mais rápida, porque um defeito detectado em sua estação nunca se agravava na estação seguinte.",
+        "Os agentes precisam dessa prática ainda mais do que as pessoas. Eles não hesitam e não se cansam, então continuam construindo sobre o que veio antes, e pequenos erros se acumulam. Tarefas curtas de benchmark escondem esse problema, e é por isso que uma análise recente descobriu que os benchmarks exageram em 20 vezes ou mais o desempenho dos agentes em bases de código do mundo real. Como os erros se acumulam, a linha deve parar no momento em que um erro é introduzido, e não no final do processo. Não podemos confiar no julgamento do próprio agente para detectar esses defeitos."
+      ]
     },
     {
       "source": "n8n (Automação & Orquestração)",
@@ -1762,27 +1793,6 @@
       ]
     },
     {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "date": "2026-12-10T17:08:20-05:00",
-      "published_ts": 1796940500,
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-      "full_paragraphs": [
-        "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for.",
-        "I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't mediated by Apple or Google. But as for, like, real people? I'm confused. The Muse Charm looks like an oversized smartwatch without a strap, but it doesn't do many of the things I use my smartwatch for, like relaying my notifications when my phone is somewhere else.",
-        "It's a little machine designed to run one app: Meta's Muse agent. It has a 2-inch OLED display and cameras on both the front …"
-      ],
-      "title_pt": "Muse Charm da Meta é um pouco fofo demais",
-      "summary_pt": "O Muse Charm faz jus ao seu nome: é charmoso. Mas depois de usá-lo por uma semana, não consigo de jeito nenhum dizer para quem é. Quer dizer, eu sei para quem é. É para Mark Zuckerberg, que quer colocar em suas mãos um pedaço de hardware que não é […]",
-      "full_paragraphs_pt": [
-        "O Muse Charm faz jus ao seu nome: é charmoso. Mas depois de usá-lo por uma semana, não consigo de jeito nenhum dizer para quem é.",
-        "Quer dizer, eu sei para quem é. É para Mark Zuckerberg, que quer colocar em suas mãos um hardware que não seja mediado pela Apple ou pelo Google. Mas quanto a pessoas reais? Estou confuso. O Muse Charm parece um smartwatch enorme sem pulseira, mas não faz muitas das coisas para as quais uso meu smartwatch, como retransmitir minhas notificações quando meu telefone está em outro lugar.",
-        "É uma pequena máquina projetada para executar um aplicativo: o agente Muse da Meta. Ele tem uma tela OLED de 2 polegadas e câmeras na parte frontal…"
-      ]
-    },
-    {
       "source": "NVIDIA Developer (Jetson/Omniverse)",
       "section": "industria",
       "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
@@ -1854,15 +1864,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "date": "Thu, 10 Dec 2026 17:00:00",
       "published_ts": 1796922000,
-      "summary": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.",
-      "full_paragraphs": [
-        "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API."
-      ],
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "full_paragraphs": [],
       "title_pt": "Novas atualizações no SynthID Detector",
       "summary_pt": "O SynthID Detector agora verifica imagens, vídeos e áudio carregados em busca de credenciais de conteúdo C2PA junto com marcas d’água SynthID imperceptíveis do Google e de parceiros, incluindo OpenAI, NVIDIA, Kakao, Apple e o novo parceiro HeyGen – oferecendo mais contexto em um só lugar. Hoje, o Google Cloud também está disponibilizando a API Verify AI para imagens, reunindo credenciais de conteúdo C2PA e detecção de imagem de IA mais ampla em uma única API.",
-      "full_paragraphs_pt": [
-        "O SynthID Detector agora verifica imagens, vídeos e áudio carregados em busca de credenciais de conteúdo C2PA junto com marcas d’água SynthID imperceptíveis do Google e de parceiros, incluindo OpenAI, NVIDIA, Kakao, Apple e o novo parceiro HeyGen – oferecendo mais contexto em um só lugar. Hoje, o Google Cloud também está disponibilizando a API Verify AI para imagens, reunindo credenciais de conteúdo C2PA e detecção de imagem de IA mais ampla em uma única API."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "Google AI / DeepMind",
@@ -2586,19 +2592,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks - Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5",
-      "date": "Mon, 02 Nov 2026 08:00:00",
-      "published_ts": 1793606400,
-      "summary": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks Microsoft Source",
-      "full_paragraphs": [],
-      "title_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA - Microsoft Source",
-      "summary_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA Microsoft Source",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "30 Months on the Exponential (in Charts)",
@@ -2628,6 +2621,19 @@
         "E, mesmo com o aumento da capacidade, os preços caíram. Meu antigo benchmark de IA favorito, o exame de perguntas e respostas do Google, que fornece os problemas de IA que regularmente confundem os alunos de pós-graduação, costumava custar 30 centavos no uso de IA para obter uma única resposta correta. Agora, custa quatro centésimos de centavo para obter o mesmo resultado.",
         "A forma como os humanos trabalham com a IA está a mudar Apesar de todo o progresso, a fronteira da capacidade da IA ​​ainda é irregular, tal como era há 30 meses. Algumas áreas permaneceram teimosamente fracas (a IA ainda é uma péssima escritora de textos longos), enquanto outras, como a resolução de problemas de matemática, passaram de terríveis a sobre-humanas no mesmo período. E, como discuto no livro, mesmo onde a IA é excelente, pequenas lacunas criam grandes necessidades para os humanos, pelo menos por enquanto."
       ]
+    },
+    {
+      "source": "Microsoft Copilot & Azure AI",
+      "section": "labs",
+      "title": "Build apps, workflows, and agents together | New in Copilot Studio, September 2026 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5",
+      "date": "Wed, 07 Oct 2026 07:00:00",
+      "published_ts": 1791356400,
+      "summary": "Build apps, workflows, and agents together | New in Copilot Studio, September 2026 Microsoft",
+      "full_paragraphs": [],
+      "title_pt": "Crie aplicativos, fluxos de trabalho e agentes juntos | Novidade no Copilot Studio, setembro de 2026 – Microsoft",
+      "summary_pt": "Crie aplicativos, fluxos de trabalho e agentes juntos | Novidade no Copilot Studio, setembro de 2026 Microsoft",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Radar IA Brasil (Empresas & Indústria)",
@@ -2682,19 +2688,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZV9RWFNqRmpDMG14MlFsZWtiSGlsVGNVcHg2a1VLeV9EU3BaakZMc0tRMExBTDE5OVRXd1VLQ1FCTHR1X2Fad3pCdlBnbllYbXNvYlhYYzhtRFV0U29OdE9kZDlJaWFpWmZpZnRVN2JvcWZRTHNDS1U4X21XSlZVcG1XR1YtUDZMaWNGMzhNUnlXUDUweUVtS25lQl9HTFBWTjNvZ0x5QzMwaTB2dHA4YlFiX2ZTV3d4S2E5SkxyVmRIcUVjNFZON1ZVaDJtNkpkeWJYMW5vaVljSUxSSXFWZlEyQ3V5VnllMDdBVFlZWTMyR3gtUVHSAYQCQVVfeXFMTkFzN0NPdzZBS1Z3amdKTlBoSE5SNWpDbjhUTnRaaDJJdHF3NnJTM3ZnbnlWenMzcWR5NmllRHZUZ0RFSG1KRUU1SVdEZ2oxR2ZvNTd0eVRlLTM5SUptQzI3b0huc1c0YTNRcW5kV1JVSjVKbnA4Y0I4dVZvTVRTZWxkVENOTGNVQkZRMGJfdWdoYjc2QTJtbi15UjVjQ2pEY3FSS2hrdXQtbXNzTzZwbmE5a2FUMDNQZG4wb1JyeE5tV2xfdmJaRkY4dzBpTkNGbXBSM2VEenlaTlNnQlJKRXNWOTA4N1JwVmhObTRBWVZtMHBWNnNwaVFVcE9PdnN2LTdOMjk?oc=5",
-      "date": "Wed, 29 Jul 2026 07:00:00",
-      "published_ts": 1785308400,
-      "summary": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs": [],
-      "title_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle - G1",
-      "summary_pt": "Mais de mil profissionais da indústria de IA pedem freio no avanço da tecnologia; temor é perder o controle G1",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "LangChain / LangGraph",
       "section": "industria",
       "title": "Create a LangChain Deep Agents Harness Profile for NVIDIA Nemotron 3 Ultra to Improve Performance - NVIDIA Developer",
@@ -2718,6 +2711,19 @@
       "full_paragraphs": [],
       "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
       "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos - G1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT05KV05ackJ0dC1VbC00YUdDb092Sl9SVE5JRlFrSlRxX1lILTdoT0wtOEdPTWxJc3IzZlJmUE0tbjJXd0ZKOGFkbU5vajVLT1pLQ1ZLWUM5dTZWYmNRNTJ4c2Z6WXZhUnhpZVUzZHo0RlpiaFFkeHVaVENrakllWGd6V3ZUVk9JaXJFMlg4SnVNMk5JclNqQ1Z1TE1aRGlTN3Q4a1ZQT0VETWIzRE1fQldpcWE3d9IBxAFBVV95cUxNOW5PLTFaSUFZcXJsRS1IWG5kbFJjNEpOeVpWdG1IV3pJNE16S0c5cTJFZW9hMFdOZ2hOeFBEY25HV3RYWVAyWG1pSW0yX0RjRVhieV83bTJMYlZ6MWVoUEZxeG8zTF9fTE9OTVhRRmVBNHZ4eHBiMVNtcEVIUnAycks4N2lrNDZzNEZ3TWw0RjFMUm1RNi12MVhTNzJRT3ZZRDNzS0l5N2h1Nl9DUS15SnpWQ0V3Sk82WWxncS1TZzNVaElh?oc=5",
+      "date": "Thu, 19 Feb 2026 08:00:00",
+      "published_ts": 1771488000,
+      "summary": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos G1",
+      "full_paragraphs": [],
+      "title_pt": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos - G1",
+      "summary_pt": "Indústria criativa do Brasil defende diálogo com empresas de IA sobre uso de conteúdos protegidos G1",
       "full_paragraphs_pt": []
     },
     {
