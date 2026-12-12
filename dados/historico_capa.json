@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-11-28": [
-      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "https://www.anthropic.com/news/public-benefit-fund"
-    ],
     "2026-11-29": [
       "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
@@ -55,12 +51,13 @@
     "2026-12-11": [
       "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    ],
+    "2026-12-12": [
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": "2026-11-28",
-    "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped": "2026-11-28",
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5": "2026-11-28",
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": "2026-11-29",
     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "2026-11-29",
     "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": "2026-11-29",
@@ -462,6 +459,8 @@
     "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": "2026-12-11",
     "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11",
     "https://tldr.tech/ai/2026-12-11": "2026-12-11",
-    "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": "2026-12-11"
+    "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": "2026-12-11",
+    "https://github.com/CopilotKit/OpenBot": "2026-12-12",
+    "https://github.com/twobirdsfly/Hentai-Park": "2026-12-12"
   }
 }
