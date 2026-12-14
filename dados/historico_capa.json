@@ -53,8 +53,8 @@
       "https://www.anthropic.com/news/risk-report-updates"
     ],
     "2026-12-14": [
-      "https://blog.n8n.io/agent-channels/",
-      "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
+      "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     ]
   },
   "seen_urls": {
@@ -433,6 +433,14 @@
     "https://github.com/antoniaci/blackbird": "2026-12-13",
     "https://github.com/KeygraphHQ/shannon": "2026-12-13",
     "https://github.com/lidge-jun/opencodex": "2026-12-13",
-    "https://blog.n8n.io/agent-channels/": "2026-12-14"
+    "https://blog.n8n.io/agent-channels/": "2026-12-14",
+    "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd": "2026-12-14",
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "2026-12-14",
+    "https://github.com/openai/skills": "2026-12-14",
+    "https://github.com/k2-fsa/OmniVoice": "2026-12-14",
+    "https://github.com/heygen-com/hyperframes": "2026-12-14",
+    "https://github.com/paperclipai/paperclip": "2026-12-14",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-14",
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": "2026-12-14"
   }
 }
