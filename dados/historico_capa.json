@@ -53,8 +53,8 @@
       "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     ],
     "2026-12-13": [
-      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "https://www.anthropic.com/news/risk-report-updates"
     ]
   },
   "seen_urls": {
@@ -461,6 +461,14 @@
     "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": "2026-12-12",
     "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": "2026-12-12",
     "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0": "2026-12-12",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5": "2026-12-12"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5": "2026-12-12",
+    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": "2026-12-13",
+    "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": "2026-12-13",
+    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": "2026-12-13",
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": "2026-12-13",
+    "https://github.com/shiyu-coder/Kronos": "2026-12-13",
+    "https://github.com/antoniaci/blackbird": "2026-12-13",
+    "https://github.com/KeygraphHQ/shannon": "2026-12-13",
+    "https://github.com/lidge-jun/opencodex": "2026-12-13"
   }
 }
