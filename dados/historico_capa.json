@@ -53,8 +53,8 @@
       "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     ],
     "2026-12-15": [
-      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
     ]
   },
   "seen_urls": {
@@ -453,6 +453,26 @@
     "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/": "2026-12-15",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85OXlyRGlPTjBvNmxSM3MtQnF0R2UtNi13d0FYU203dkhnaGtOa0Rjb2FvZ2xEX0ZZQTdLWUQzWmJxc0I0Z1ZZMG5QTG5sSURr?oc=5": "2026-12-15",
     "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/": "2026-12-15",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajcyRFpUOG85OWxQbkd1ZDRxMWRiZGUyZ0xBRlg2TDVMS3dKUXJ0RzQxSG5ZMU9aaVNIa1M5SXdEV05NWmZ6WXVqalJtV05sUnVFcjA3LWFTenRISXVGMG00cHZiRXJnT05NYlRncWE2MWFLSU94cDZFdElZS2JBdjhvV2cwZjBiaXRfZzJJR1gwSjZEZkNjdU1zaUJUc2hTaERmZWNEVUlZeUtEM1FfaDdHVUdMeDhJemhkeTN2VTZfNmtf0gHTAUFVX3lxTE9heDNWUG5BWVN4TWpqN2RNQU0yN29wNGhQekFQaUdPeUtGZ25iYkhUbmhZLTNQQmRDYjZ4NG5lSGw3QzFNa3lNNlhpeGw0Q1hsd01wWUc5dnBlLTVzWVNucDgyYVJ3cHpQZTM4b1RjaDRVa0Q4OFJGZVNaVUlhTEdOc0hheUlRWFNKMDJVejZEMXdoVjBqaEpodXFEMUJoaDFBbTJsM3ZBOHc5MnFKSDlsRnp2dk5FZzM3cGFFQU5mTVFYLWpTTGJwbWp4UTNTS0VTQ1U?oc=5": "2026-12-15"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajcyRFpUOG85OWxQbkd1ZDRxMWRiZGUyZ0xBRlg2TDVMS3dKUXJ0RzQxSG5ZMU9aaVNIa1M5SXdEV05NWmZ6WXVqalJtV05sUnVFcjA3LWFTenRISXVGMG00cHZiRXJnT05NYlRncWE2MWFLSU94cDZFdElZS2JBdjhvV2cwZjBiaXRfZzJJR1gwSjZEZkNjdU1zaUJUc2hTaERmZWNEVUlZeUtEM1FfaDdHVUdMeDhJemhkeTN2VTZfNmtf0gHTAUFVX3lxTE9heDNWUG5BWVN4TWpqN2RNQU0yN29wNGhQekFQaUdPeUtGZ25iYkhUbmhZLTNQQmRDYjZ4NG5lSGw3QzFNa3lNNlhpeGw0Q1hsd01wWUc5dnBlLTVzWVNucDgyYVJ3cHpQZTM4b1RjaDRVa0Q4OFJGZVNaVUlhTEdOc0hheUlRWFNKMDJVejZEMXdoVjBqaEpodXFEMUJoaDFBbTJsM3ZBOHc5MnFKSDlsRnp2dk5FZzM3cGFFQU5mTVFYLWpTTGJwbWp4UTNTS0VTQ1U?oc=5": "2026-12-15",
+    "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": "2026-12-15",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": "2026-12-15",
+    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": "2026-12-15",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": "2026-12-15",
+    "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": "2026-12-15",
+    "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": "2026-12-15",
+    "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": "2026-12-15",
+    "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": "2026-12-15",
+    "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": "2026-12-15",
+    "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15",
+    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/": "2026-12-15",
+    "https://tldr.tech/ai/2026-12-15": "2026-12-15",
+    "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": "2026-12-15",
+    "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6": "2026-12-15",
+    "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image": "2026-12-15",
+    "https://github.com/microsoft/markitdown": "2026-12-15",
+    "https://github.com/Anjok07/ultimatevocalremovergui": "2026-12-15",
+    "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": "2026-12-15",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0NBUUZMUjNmT2hzT3BRYnd3QktaQlF5SVN5WDdVaHczRDZrTE96QTE2ZlRmZWJBZGgwTXp3VG11aWExZ2oybTc0WXVjTjZVVXp3dXRSblQ3RzZham1yV1E4ZHQ3SnliQjBqc3J3Yk1ITDllSWZhVlJpaE5Eci1OTUM2d1psYlJabUxpc20zNnU2Mk54ampQVV9BUDR3VVZLb3RiWkUzS0lkLUo3Yy1lNDJ4R3dlYWM4aE5Gd05XYWJfWThRZkFZcWx3YmNkMHdmNERDbnFfUDYyYS13dUtRYXItOVZOUUNnX1dyMWRn0gH8AUFVX3lxTE42X3R2bk5nNjF0NzFhQW9kT245X1FRb0w0VVV6OC1XMFpsYzFJWXBRS0J3TVlPdkpFMER1d0kzYVExbUVWQ3VGU0JkVzF1U3dBUDY2TEJiVjdwWUhydDE3eXBXLVpxODluSnRtejBCVmZWUUZkSDI1clVGQk5mUHZyMmNDSnRjY0ZxUWdBMXhPRGpuZW0yOTBTTTR6dXkzMlVzbDhNekh1SVJSUEpzUC0teFZGSF8ycWtCaUxOSzhGcmdMY0xBRDlUQ1hLT2F2Zk1EcWZFbUVOQnpoVElEcmxmOUJ5R0JZUkdXNGtCVzdsWENkNk1iRHJ1cXF4RA?oc=5": "2026-12-15"
   }
 }
