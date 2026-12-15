@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-01": [
-      "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
-    ],
     "2026-12-02": [
       "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/"
@@ -55,26 +51,13 @@
     "2026-12-14": [
       "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
       "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    ],
+    "2026-12-15": [
+      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
     ]
   },
   "seen_urls": {
-    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": "2026-12-01",
-    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": "2026-12-01",
-    "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": "2026-12-01",
-    "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": "2026-12-01",
-    "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": "2026-12-01",
-    "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/": "2026-12-01",
-    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": "2026-12-01",
-    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": "2026-12-01",
-    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": "2026-12-01",
-    "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5": "2026-12-01",
-    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": "2026-12-01",
-    "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVNMLVBqS3lmajRkMXhZdm1peE10ZlhfZHJ5cjNialJORGVQSGdjRmJVTVJCdG95RU41c1BxMmg5UldxbDNET3ZqYk8zRGdRUmdEMkZtVm45WWpWcUFaaC1OLWNoZEhwa1k0Z1ZrR01LTGoyOU5aYXlNRk41QV8wUXBSQldKQUE1TEk0NTV1YWF5bE5EdzgyYTJvVGFfcUpieTJTbVJ3?oc=5": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0RWNjI4RFNZOThQSDk2bWFiRHl3YkxURjZ3SHVQYVhUNGFfWENUYkoxS2JrZlJRczVhaHVjbWEzbk8wN1RWN2xMRDRmRXBUSlpzYzRSeUlFQXlDN3NielNBUmRENksyeW1UUE8tVFFaamlzMTd4WW9qV0VnMUdlSE91aTQxZnAybTIzSzd4MW5DQklBZnRPOWNqX1IzRHJuRnc?oc=5": "2026-12-01",
-    "https://huggingface.co/baidu/Unlimited-SVG": "2026-12-01",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzVHWFRacFo2Nzd1dTFUdmhKM1IzM0tKQ0FmQUVpQjFtZXlvdmw4T2lqUkg5a01NSHZrb2ZiOWdYY2lORnZNMkVFV3NrZi1zbjBkMXNBamtxZUR3WEV3dENBNXBjcGJMN2RpSjBTWDVWQjlVWWFobXNMaDFJclJtODUtZnFEeGpad21BMlFMVjFrWHBUQkxGLXBWWWl4b1kt?oc=5": "2026-12-01",
     "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": "2026-12-02",
     "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": "2026-12-02",
     "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": "2026-12-02",
@@ -441,6 +424,35 @@
     "https://github.com/heygen-com/hyperframes": "2026-12-14",
     "https://github.com/paperclipai/paperclip": "2026-12-14",
     "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-14",
-    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": "2026-12-14"
+    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": "2026-12-14",
+    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": "2026-12-15",
+    "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/": "2026-12-15",
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": "2026-12-15",
+    "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": "2026-12-15",
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-15",
+    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": "2026-12-15",
+    "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-15",
+    "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": "2026-12-15",
+    "https://openai.com/index/meet-skydive": "2026-12-15",
+    "https://openai.com/index/is-insurance-the-answer": "2026-12-15",
+    "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": "2026-12-15",
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-15",
+    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": "2026-12-15",
+    "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/": "2026-12-15",
+    "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/": "2026-12-15",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-15",
+    "https://www.ultralytics.com/blog/data-drift-detection": "2026-12-15",
+    "https://www.ultralytics.com/blog/rdk-x5-yolo26": "2026-12-15",
+    "https://www.ultralytics.com/blog/segmentation-annotation-tool": "2026-12-15",
+    "https://openai.com/index/preserving-human-understanding": "2026-12-15",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVFJMRGtHdy12TThIX2V1TDF0NldzR1M2ejZfQ004NUtFVzhIa2h1Q1VSUHZQdGNGVmhXUFRUR0FXX3B2akF3bFY2QkhFR1ZUVm1hcWRhV0huV05EZVV3ZmpFOEl5QWF1Q1lzWDc0cVZpbVF6bFEwb2JuRjI3amtVaDV4M1k5UUJnQUEycmVGYXVaZzJubWNZRXdZeTk2NVZ4NzU3MmRKalZUcGpmcFpjOGxabmliZlNSMVBicVZyOUJZWjlPLXAzcG5UVWJhRDA5eGxGU2liRlpOa1FxS2ZHbEF5RFc5S2VVeDBnRWM2XzVyTVAtN0E?oc=5": "2026-12-15",
+    "https://tldr.tech/ai/2026-12-14": "2026-12-15",
+    "https://news.ycombinator.com/item?id=50891739": "2026-12-15",
+    "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/": "2026-12-15",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85OXlyRGlPTjBvNmxSM3MtQnF0R2UtNi13d0FYU203dkhnaGtOa0Rjb2FvZ2xEX0ZZQTdLWUQzWmJxc0I0Z1ZZMG5QTG5sSURr?oc=5": "2026-12-15",
+    "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/": "2026-12-15",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajcyRFpUOG85OWxQbkd1ZDRxMWRiZGUyZ0xBRlg2TDVMS3dKUXJ0RzQxSG5ZMU9aaVNIa1M5SXdEV05NWmZ6WXVqalJtV05sUnVFcjA3LWFTenRISXVGMG00cHZiRXJnT05NYlRncWE2MWFLSU94cDZFdElZS2JBdjhvV2cwZjBiaXRfZzJJR1gwSjZEZkNjdU1zaUJUc2hTaERmZWNEVUlZeUtEM1FfaDdHVUdMeDhJemhkeTN2VTZfNmtf0gHTAUFVX3lxTE9heDNWUG5BWVN4TWpqN2RNQU0yN29wNGhQekFQaUdPeUtGZ25iYkhUbmhZLTNQQmRDYjZ4NG5lSGw3QzFNa3lNNlhpeGw0Q1hsd01wWUc5dnBlLTVzWVNucDgyYVJ3cHpQZTM4b1RjaDRVa0Q4OFJGZVNaVUlhTEdOc0hheUlRWFNKMDJVejZEMXdoVjBqaEpodXFEMUJoaDFBbTJsM3ZBOHc5MnFKSDlsRnp2dk5FZzM3cGFFQU5mTVFYLWpTTGJwbWp4UTNTS0VTQ1U?oc=5": "2026-12-15"
   }
 }
