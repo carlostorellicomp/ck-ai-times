@@ -1,5 +1,5 @@
 {
-  "generated_at": "15/12/2026 às 13:00 (BRT)",
+  "generated_at": "15/12/2026 às 14:02 (BRT)",
   "date": "2026-12-15",
   "total_items": 94,
   "sources_status": {
@@ -8,25 +8,25 @@
     "MIT Technology Review AI": "OK (4 itens)",
     "Ars Technica AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
-    "TLDR AI": "OK (5 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Google AI Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
+    "TLDR AI": "OK (5 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Google AI Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
+    "n8n Blog": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "Hacker News AI": "OK (5 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -810,6 +810,65 @@
   },
   "items": [
     {
+      "source": "NVIDIA Developer (Jetson/Omniverse)",
+      "section": "industria",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "date": "2026-12-15T16:57:18Z",
+      "published_ts": 1797353838,
+      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+      "full_paragraphs": [
+        "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a larger model or get escalated to a person? Each one is a bounded choice from a short list of options, and they multiply with every step. If a large language model has to reason through and write out every…"
+      ],
+      "title_pt": "A decisão NVIDIA Nemotron 3.5 traz decisões rápidas e precisas para agentes de IA",
+      "summary_pt": "Cada passo que um agente de IA dá envolve pequenos julgamentos. Qual ferramenta esta etapa deve usar? Esta ação é segura para ser executada? Esta passagem recuperada é realmente...",
+      "full_paragraphs_pt": [
+        "Cada passo que um agente de IA dá envolve pequenos julgamentos. Qual ferramenta esta etapa deve usar? Esta ação é segura para ser executada? Esta passagem recuperada é realmente relevante? Essa solicitação deve ir para um modelo maior ou ser encaminhada para uma pessoa? Cada uma é uma escolha limitada de uma pequena lista de opções e elas se multiplicam a cada passo. Se um grande modelo de linguagem tiver que raciocinar e escrever cada…"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "date": "2026-12-15T11:46:04-05:00",
+      "published_ts": 1797353164,
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+      "full_paragraphs": [
+        "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.",
+        "Increases in traffic from AI bots and scrapers are making the situation even worse:",
+        "\"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed …"
+      ],
+      "title_pt": "A Wikimedia afirma que seus custos de hardware ‘triplicaram’ e o tráfego de bots de IA não está ajudando",
+      "summary_pt": "A Wikimedia Foundation, organização sem fins lucrativos que hospeda a Wikipedia, disse em um blog que os aumentos de preços devido à contínua escassez de RAM e outros componentes triplicaram seus custos de hardware no ano passado. Suas compras de hardware agora custam US$ 13 milhões anualmente, acima dos US$ 4 a US$ 5 milhões em anos anteriores, além de seu […]",
+      "full_paragraphs_pt": [
+        "A Wikimedia Foundation, organização sem fins lucrativos que hospeda a Wikipedia, disse em um blog que os aumentos de preços devido à contínua escassez de RAM e outros componentes triplicaram seus custos de hardware no ano passado. Suas compras de hardware agora custam US$ 13 milhões anualmente, acima dos US$ 4 a US$ 5 milhões dos anos anteriores, além de outros custos operacionais.",
+        "O aumento no tráfego de bots e scrapers de IA está tornando a situação ainda pior:",
+        "\"Ao mesmo tempo, o dispendioso tráfego de bots e scrapers está sobrecarregando nossa infraestrutura. Isso teve um impacto significativo no orçamento da Fundação - investimento na tecnologia por trás da Wikipédia, incluindo a equipe necessária..."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "date": "2026-12-15T11:03:16-05:00",
+      "published_ts": 1797350596,
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "full_paragraphs": [
+        "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.",
+        "In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard.",
+        "The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil …"
+      ],
+      "title_pt": "A nova plataforma de negociação do Public é construída em torno de IA",
+      "summary_pt": "A corretora digital Public está lançando a lista de espera para uma nova plataforma de negociação com recursos de IA integrados. A plataforma, chamada Public Pro, permite que os traders falem com um assistente de IA para obter ações e revelar indicadores de tendência, bem como para criar ferramentas de negociação personalizadas. Num exemplo partilhado pelo Público, os comerciantes poderiam [...]",
+      "full_paragraphs_pt": [
+        "A corretora digital Public está lançando a lista de espera para uma nova plataforma de negociação com recursos de IA integrados. A plataforma, chamada Public Pro, permite que os traders falem com um assistente de IA para obter ações e revelar indicadores de tendência, bem como para criar ferramentas de negociação personalizadas.",
+        "Em um exemplo compartilhado pelo Public, os traders poderiam pedir ao seu assistente de IA para “criar um mapa de calor de opções ao vivo para Tesla, sinalizando volumes incomuns e grandes saltos em contratos em aberto”, e ele construirá um módulo que aparecerá em um painel de negociação totalmente personalizável.",
+        "A atualização ocorre no momento em que as plataformas de negociação digital impulsionam as ferramentas de negociação de IA, com o Public dando aos traders a capacidade…"
+      ]
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -869,6 +928,37 @@
         "Os cientistas não dependem de uma IA que sirva para todos. Eles estão usando chatbots, agentes e ferramentas especializadas para realizar trabalhos muito diferentes. Chatbots e agentes os ajudam na geração, codificação, análise e redação de hipóteses, enquanto ferramentas especializadas lidam com previsões específicas de domínios, como estruturas de proteínas ou previsões meteorológicas.",
         "Eles também estão começando a usar essas ferramentas em conjunto. Quase 12% dos fluxos de trabalho científicos do Google Antigravity mencionam ferramentas especializadas – incluindo AlphaFold 2 e 3 ou AlphaGenome nas ciências da vida – dando-nos uma visão antecipada de como as pessoas podem usar agentes “orquestradores” de uso geral para operar ferramentas específicas de domínio.",
         "Nossas descobertas mostram que os cientistas estão usando o Gemini em uma proporção maior do que pessoas em outras profissões. A IA abrange agora cerca de 94% dos subcampos científicos e pouco mais de metade de todas as tarefas científicas (54%) – aumentando para quase 4 em cada 5 (79%) para as tarefas mais comuns na investigação publicada. Ainda assim, a adoção varia entre os campos: campos mais formais e computacionais, como ciência da computação e matemática, usam IA em até 8 de 10 tarefas de pesquisa, em comparação com apenas 3 de 10 para alguns campos baseados em laboratório, como farmacologia e toxicologia."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "date": "2026-12-15T09:48:54-05:00",
+      "published_ts": 1797346134,
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Joe and his son are launching Galileo, an experimental app that aims to organize your chats across Gemini, ChatGPT, Claude, and Copilot — not replace them.",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "There’s a new AI chat app on the scene — but it’s not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.",
+        "Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master’s student at Stanford University, built the app in less than a year using Claude Code and OpenAI’s Codex. Now it’s launching to the public in beta. In an interview with The Verge, Joe calls the app a “science project” developed in response to the lack of innovation in the AI chat app space. While Joe describes Galileo as a chat app at its core, it’s much more than that, letting you categorize the conversations you’ve already had, trim the details you don’t need, and review AI-generated “knowledge pages” that put key information at the front and center of your chat experience.",
+        "“Until Muse shipped, it felt like there was no innovation in end-user chat apps,” Joe says, referring to the AI assistant Meta launched in September. “Where is the level of depth and innovation in an AI chat app that matches the browser or the mail client or, you know, a word processor or a note-taking app? In ChatGPT, I cannot multi-select three conversations and press delete. It’s crazy, in my opinion.”",
+        "Getting started with Galileo can be a little tedious. You have to import your chats from the AI apps you use, and the steps involved with pulling your data out of each one are a bit different. It took days for OpenAI to send me an export of my ChatGPT data, for instance, while Gemini relies on a browser extension the Belfiores set up. There currently isn’t a way to continuously pull information from external chat apps into Galileo, which means you’ll either have to keep importing your chats, or move all your chatting over to Galileo. Joe says he’s working on a feature that can send individual conversations to Galileo.",
+        "At first glance, Galileo looks like your typical AI chat app, featuring a clean column with your conversations on the left side and your main chat taking up the majority of your window."
+      ],
+      "title_pt": "O ex-executivo da Microsoft Joe Belfiore está de volta com um novo aplicativo de IA",
+      "summary_pt": "Há um novo aplicativo de bate-papo com IA em cena – mas ele não está tentando substituir totalmente ChatGPT, Claude, Copilot ou Gemini. Em vez disso, Galileo, um aplicativo experimental desenvolvido pelo ex-executivo da Microsoft Joe Belfiore e seu filho Alexander, tem como objetivo conectar bate-papos espalhados por plataformas, criando um banco de dados de informações que você pode extrair […]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Joe e seu filho estão lançando o Galileo, um aplicativo experimental que visa organizar seus bate-papos no Gemini, ChatGPT, Claude e Copilot – e não substituí-los.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Há um novo aplicativo de bate-papo com IA em cena – mas ele não está tentando substituir totalmente ChatGPT, Claude, Copilot ou Gemini. Em vez disso, o Galileo, um aplicativo experimental desenvolvido pelo ex-executivo da Microsoft Joe Belfiore e seu filho Alexander, tem como objetivo conectar bate-papos espalhados por plataformas, criando um banco de dados de informações que você pode extrair ou perguntar.",
+        "Joe, que liderou a experiência do usuário do Windows Phone e do Windows 10 na Microsoft antes de se aposentar em 2023, e Alexander, um estudante de mestrado na Universidade de Stanford, criaram o aplicativo em menos de um ano usando Claude Code e o Codex da OpenAI. Agora está sendo lançado ao público em versão beta. Em entrevista ao The Verge, Joe chama o aplicativo de “projeto científico” desenvolvido em resposta à falta de inovação no espaço de aplicativos de bate-papo de IA. Embora Joe descreva o Galileo como um aplicativo de bate-papo em sua essência, ele é muito mais do que isso, permitindo categorizar as conversas que você já teve, cortar os detalhes desnecessários e revisar “páginas de conhecimento” geradas por IA que colocam informações importantes na frente e no centro de sua experiência de bate-papo.",
+        "“Até o lançamento do Muse, parecia que não havia inovação nos aplicativos de bate-papo do usuário final”, diz Joe, referindo-se ao assistente de IA Meta lançado em setembro. \"Onde está o nível de profundidade e inovação em um aplicativo de bate-papo com IA que corresponda ao navegador ou ao cliente de e-mail ou, você sabe, a um processador de texto ou a um aplicativo de anotações? No ChatGPT, não consigo selecionar três conversas e pressionar excluir. É uma loucura, na minha opinião.\"",
+        "Começar a usar o Galileo pode ser um pouco entediante. Você precisa importar seus bate-papos dos aplicativos de IA que usa, e as etapas envolvidas na extração de dados de cada um são um pouco diferentes. Demorou dias para o OpenAI me enviar uma exportação dos meus dados ChatGPT, por exemplo, enquanto o Gemini depende de uma extensão de navegador configurada pelo Belfiores. Atualmente não há uma maneira de extrair continuamente informações de aplicativos de bate-papo externos para o Galileo, o que significa que você terá que continuar importando seus bate-papos ou transferir todas as suas conversas para o Galileo. Joe diz que está trabalhando em um recurso que pode enviar conversas individuais para o Galileo.",
+        "À primeira vista, o Galileo parece um típico aplicativo de bate-papo com IA, apresentando uma coluna limpa com suas conversas no lado esquerdo e seu bate-papo principal ocupando a maior parte da janela."
       ]
     },
     {
@@ -1027,37 +1117,6 @@
       ]
     },
     {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "date": "2026-12-15T06:30:59-05:00",
-      "published_ts": 1797334259,
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "Installing anything besides official software may ‘damage’ your camera, Fujifilm says.﻿",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than “Genuine Software” on its digital cameras may “cause damage” to the device or void its warranty.",
-        "“It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specifications, are being made available and distributed,” Fujifilm said in its notice. “Please note that we have not verified, and will not verify, the content, operation, or safety of any third-party software or tools, other than the software officially provided by Fujifilm Corporation.”",
-        "Fujifilm said unauthorized firmware can cause damage including photo and video data becoming corrupted or lost, or losing the ability to install or update official software. Fujifilm also warned that cameras may fail to start up or operate normally, and can suffer unspecified “permanent damage.”",
-        "People have been hacking digital camera firmware for decades, but it was a pretty niche movement until fairly recently. DPReview reported in November that “many of the latest cameras” have had their firmware hacked “in the past month or two,” and points to the rapidly growing capabilities and availability of AI tools for driving the spike, enabling photographers to add or modify camera features like filters and autofocus.",
-        "Fujifilm’s notice follows a similar statement from Ricoh earlier this month, warning customers that using unofficial firmware may compromise the “intended performance, reliability, or safety” of its cameras. These modifications can be hit or miss, and while camera companies aren’t addressing vibe- coding specifically, they’re making the point that they don’t approve of unauthorized tinkering."
-      ],
-      "title_pt": "Fujifilm emite aviso quando firmware codificado por vibração se torna viral",
-      "summary_pt": "A popularidade do firmware de câmera personalizado explodiu com o advento de ferramentas de codificação de IA acessíveis, mas a Fujifilm está dissuadindo os fotógrafos de seguirem a tendência. Em comunicado divulgado nesta segunda-feira, a Fujifilm alerta que usuários que modificarem especificações ou instalarem qualquer coisa que não seja “Software Genuíno” em suas câmeras digitais podem “causar danos” ao aparelho […]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Instalar qualquer coisa além do software oficial pode ‘danificar’ sua câmera, diz a Fujifilm.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "A popularidade do firmware de câmera personalizado explodiu com o advento de ferramentas de codificação de IA acessíveis, mas a Fujifilm está dissuadindo os fotógrafos de seguirem a tendência. Em comunicado divulgado na segunda-feira, a Fujifilm alerta que os usuários que modificarem as especificações ou instalarem qualquer coisa que não seja “Software Genuíno” em suas câmeras digitais podem “causar danos” ao dispositivo ou anular sua garantia.",
-        "“Chegou ao nosso conhecimento que, em certos sites, plataformas de mídia social, quadros de avisos on-line e outras fontes da Internet, versões modificadas do software integrado (firmware) das câmeras digitais Fujifilm, bem como ferramentas projetadas para modificar suas especificações, estão sendo disponibilizadas e distribuídas”, disse a Fujifilm em seu aviso. “Observe que não verificamos e não iremos verificar o conteúdo, operação ou segurança de qualquer software ou ferramenta de terceiros, exceto o software fornecido oficialmente pela Fujifilm Corporation.”",
-        "A Fujifilm disse que firmware não autorizado pode causar danos, incluindo dados de fotos e vídeos corrompidos ou perdidos, ou perda da capacidade de instalar ou atualizar software oficial. A Fujifilm também alertou que as câmeras podem não iniciar ou operar normalmente e podem sofrer “danos permanentes” não especificados.",
-        "As pessoas vêm hackeando firmware de câmeras digitais há décadas, mas até recentemente era um movimento bastante específico. DPReview relatou em novembro que “muitas das câmeras mais recentes” tiveram seu firmware hackeado “nos últimos dois meses” e aponta para o rápido crescimento das capacidades e da disponibilidade de ferramentas de IA para impulsionar o pico, permitindo aos fotógrafos adicionar ou modificar recursos da câmera, como filtros e foco automático.",
-        "O aviso da Fujifilm segue uma declaração semelhante da Ricoh no início deste mês, alertando os clientes que o uso de firmware não oficial pode comprometer o “desempenho, confiabilidade ou segurança pretendidos” de suas câmeras. Essas modificações podem ser um sucesso ou um fracasso e, embora as empresas de câmeras não estejam abordando especificamente a codificação de vibração, elas estão afirmando que não aprovam ajustes não autorizados."
-      ]
-    },
-    {
       "source": "The Rundown AI",
       "section": "newsletters",
       "title": "OpenAI's Skydive runs your computer by voice",
@@ -1151,23 +1210,6 @@
       ]
     },
     {
-      "source": "NVIDIA Developer (Jetson/Omniverse)",
-      "section": "industria",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "date": "2026-12-15T00:00:09Z",
-      "published_ts": 1797292809,
-      "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-      "full_paragraphs": [
-        "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a larger model or get escalated to a person? Each one is a bounded choice from a short list of options, and they multiply with every step. If a large language model has to reason through and write out every…"
-      ],
-      "title_pt": "A decisão NVIDIA Nemotron 3.5 traz decisões rápidas e precisas para agentes de IA",
-      "summary_pt": "Cada passo que um agente de IA dá envolve pequenos julgamentos. Qual ferramenta esta etapa deve usar? Esta ação é segura para ser executada? Esta passagem recuperada é realmente...",
-      "full_paragraphs_pt": [
-        "Cada passo que um agente de IA dá envolve pequenos julgamentos. Qual ferramenta esta etapa deve usar? Esta ação é segura para ser executada? Esta passagem recuperada é realmente relevante? Essa solicitação deve ir para um modelo maior ou ser encaminhada para uma pessoa? Cada uma é uma escolha limitada de uma pequena lista de opções e elas se multiplicam a cada passo. Se um grande modelo de linguagem tiver que raciocinar e escrever cada…"
-      ]
-    },
-    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
@@ -1190,11 +1232,11 @@
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,659 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,683 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,659 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,683 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1203,11 +1245,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 9,828 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 9,838 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 9,828 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 9,838 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1216,11 +1258,11 @@
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,764 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,768 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,764 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,768 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1229,11 +1271,11 @@
       "title": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,167 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,170 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,167 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,170 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1242,11 +1284,11 @@
       "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,231 curtidas e 4,766,974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,233 curtidas e 4,766,974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.231 curtidas e 4.766.974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.233 curtidas e 4.766.974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1255,11 +1297,11 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,961 curtidas e 31,858,394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,967 curtidas e 31,858,394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 3.961 curtidas e 31.858.394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 3.967 curtidas e 31.858.394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1270,7 +1312,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 827 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1281,9 +1323,9 @@
       "title": "Space: hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,355 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,358 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1296,7 +1338,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 81 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Espaço: ideograma-ai/ideograma-4.6",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 81 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1307,63 +1349,11 @@
       "title": "Space: MiniMaxAI/minimax-h3-image",
       "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 643 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "heygen-com/hyperframes (+3,188 ⭐ hoje)",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "date": "Trending",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "heygen-com/hyperframes (+3.188 ⭐ hoje)",
-      "summary_pt": "Editor de vídeo de IA de código aberto: edite suas próprias filmagens ou crie e refaça qualquer vídeo com Claude Code, Codex ou o aplicativo Studio gratuito. Escreva HTML, renderize MP4. Por Hey Gen.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "twobirdsfly/Hentai-Park (+2,655 ⭐ hoje)",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "date": "Trending",
-      "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "twobirdsfly/Hentai-Park (+2.655 ⭐ hoje)",
-      "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "paperclipai/paperclip (+283 ⭐ hoje)",
-      "url": "https://github.com/paperclipai/paperclip",
-      "date": "Trending",
-      "summary": "The open-source app everyone uses to manage agents at work",
-      "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "paperclip/paperclip (+283 ⭐ hoje)",
-      "summary_pt": "O aplicativo de código aberto que todos usam para gerenciar agentes no trabalho",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "KeygraphHQ/shannon (+608 ⭐ hoje)",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "date": "Trending",
-      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "KeygraphHQ/shannon (+608 ⭐ hoje)",
-      "summary_pt": "Shannon é um pentester de IA para aplicações web e APIs. Ele analisa seu código-fonte, identifica vetores de ataque e executa explorações reais para provar vulnerabilidades antes que elas cheguem à produção.",
       "full_paragraphs_pt": []
     },
     {
@@ -1380,7 +1370,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1408,7 +1398,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1433,7 +1423,7 @@
         "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:",
         "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Declaração conjunta sobre a transição para a criptografia pós-quântica",
       "summary_pt": "Uma declaração conjunta da Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle: Apoiamos fortemente a orientação emitida pelo governo dos EUA instando as organizações a migrarem para os algoritmos dos padrões de criptografia pós-quântica (PQC) do Instituto Nacional de Padrões e Tecnologia (NIST) e a acelerarem a migração o mais rápido possível. Estamos trabalhando para apoiar organizações e governos na implementação dessa mudança na Internet.",
       "full_paragraphs_pt": [
@@ -1456,7 +1446,7 @@
         "A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.",
         "Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Anthropic anuncia fechamento de oferta pública inicial, incluindo exercício integral da opção dos subscritores de compra de ações adicionais, e fechamento de…",
       "summary_pt": "Hoje a Antrópico, PBC anunciou o fechamento de sua oferta pública inicial de um total de 1.127.000.000 ações ordinárias Classe A a um preço de oferta pública de US$ 83,00 por ação, incluindo o exercício integral pelos subscritores de sua opção de comprar 147.000.000 ações ordinárias Classe A adicionais da Antrópico ao preço da oferta pública inicial. A oferta consistiu em 1.103.351.354 ações vendidas pela Anthropic e 23.648.646 ações vendidas por determinados acionistas vendedores. O valor bruto agregado",
       "full_paragraphs_pt": [
@@ -1469,68 +1459,55 @@
       ]
     },
     {
-      "source": "GitHub Trending (Python)",
+      "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "BitterSecurity/Decepticon (+1,689 ⭐ hoje)",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "title": "heygen-com/hyperframes (+3,188 ⭐ hoje)",
+      "url": "https://github.com/heygen-com/hyperframes",
       "date": "Trending",
-      "summary": "Autonomous Hacking Agent for Red Team",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "BitterSecurity/Decepticon (+1.689 ⭐ hoje)",
-      "summary_pt": "Agente de Hacking Autônomo para Red Team",
+      "published_ts": 1797289369,
+      "title_pt": "heygen-com/hyperframes (+3.188 ⭐ hoje)",
+      "summary_pt": "Editor de vídeo de IA de código aberto: edite suas próprias filmagens ou crie e refaça qualquer vídeo com Claude Code, Codex ou o aplicativo Studio gratuito. Escreva HTML, renderize MP4. Por Hey Gen.",
       "full_paragraphs_pt": []
     },
     {
-      "source": "GitHub Trending (Python)",
+      "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "NousResearch/hermes-agent (+671 ⭐ hoje)",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "title": "twobirdsfly/Hentai-Park (+2,655 ⭐ hoje)",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
       "date": "Trending",
-      "summary": "The agent that grows with you",
+      "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "NousResearch/agente-hermes (+671 ⭐ hoje)",
-      "summary_pt": "O agente que cresce com você",
+      "published_ts": 1797289369,
+      "title_pt": "twobirdsfly/Hentai-Park (+2.655 ⭐ hoje)",
+      "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
       "full_paragraphs_pt": []
     },
     {
-      "source": "GitHub Trending (Python)",
+      "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "shiyu-coder/Kronos (+321 ⭐ hoje)",
-      "url": "https://github.com/shiyu-coder/Kronos",
+      "title": "paperclipai/paperclip (+283 ⭐ hoje)",
+      "url": "https://github.com/paperclipai/paperclip",
       "date": "Trending",
-      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "summary": "The open-source app everyone uses to manage agents at work",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "shiyu-coder/Kronos (+321 ⭐ hoje)",
-      "summary_pt": "Kronos: um modelo básico para a linguagem dos mercados financeiros",
+      "published_ts": 1797289369,
+      "title_pt": "paperclip/paperclip (+283 ⭐ hoje)",
+      "summary_pt": "O aplicativo de código aberto que todos usam para gerenciar agentes no trabalho",
       "full_paragraphs_pt": []
     },
     {
-      "source": "GitHub Trending (Python)",
+      "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "microsoft/markitdown (+299 ⭐ hoje)",
-      "url": "https://github.com/microsoft/markitdown",
+      "title": "KeygraphHQ/shannon (+608 ⭐ hoje)",
+      "url": "https://github.com/KeygraphHQ/shannon",
       "date": "Trending",
-      "summary": "Python tool for converting files and office documents to Markdown.",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "microsoft/markitdown (+299 ⭐ hoje)",
-      "summary_pt": "Ferramenta Python para converter arquivos e documentos de escritório em Markdown.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "Anjok07/ultimatevocalremovergui (+137 ⭐ hoje)",
-      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-      "date": "Trending",
-      "summary": "GUI for a Vocal Remover that uses Deep Neural Networks.",
-      "full_paragraphs": [],
-      "published_ts": 1797285633,
-      "title_pt": "Anjok07/ultimatevocalremovergui (+137 ⭐ hoje)",
-      "summary_pt": "GUI para um removedor vocal que usa redes neurais profundas.",
+      "published_ts": 1797289369,
+      "title_pt": "KeygraphHQ/shannon (+608 ⭐ hoje)",
+      "summary_pt": "Shannon é um pentester de IA para aplicações web e APIs. Ele analisa seu código-fonte, identifica vetores de ataque e executa explorações reais para provar vulnerabilidades antes que elas cheguem à produção.",
       "full_paragraphs_pt": []
     },
     {
@@ -1550,7 +1527,7 @@
         "Drift has a shape over time, too. It can be sudden, like a camera replacement, gradual, like dirt building up on a lens, or recurring, like snow every winter. That shape decides how you compare time windows, which we come back to below.",
         "A loading dock at dusk, when low light and long shadows change how the scene looks."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Detecção de desvio de dados",
       "summary_pt": "Detecção de desvio de dados sem rótulos: compare cinco sinais de previsão na plataforma Ultralytics e verifique a perda de precisão nas imagens de produção rotuladas. O tempo de atividade, a latência e as taxas de erro indicam que um endpoint de visão está funcionando. Eles não dizem se as imagens que chegam hoje ainda se parecem com aquelas com as quais o modelo aprendeu. Uma lente de reposição, uma montagem quebrada alguns graus, luz de inverno às 16h. ou um rótulo de produto redesenhado podem alterar a entrada sem uma única solicitação com falha.",
       "full_paragraphs_pt": [
@@ -1581,11 +1558,11 @@
         "D-Robotics' RDK Model Zoo already provided a conversion workflow and board samples for Ultralytics YOLO. What 8.4.236 adds is the conversion inside Ultralytics itself: the same export mode that writes ONNX or TensorRT now drives D-Robotics' hb_mapper compiler, sets up its X5 configuration and calibration files, and collects the results. The contribution came from D-Robotics engineers in PR #24019, and our team rebuilt it around the existing exporter before merging.",
         "One export writes one directory, yolo26n_rdk_model/ for a YOLO26n checkpoint:"
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Rdk X5 Yolo26",
-      "summary_pt": "Exporte Ultralytics YOLO26 para a BPU D-Robotics RDK X5 com format=rdk ou da Plataforma Ultralytics: um modelo INT8 calibrado, com decodificação de caixa na CPU. Ultralytics 8.4.236, lançado em 12 de dezembro de 2026, adiciona format=rdk, que compila Ultralytics YOLO26 em um modelo INT8 calibrado para a BPU (Brain Processing Unit) do D-Robotics RDK X5 e mantém a decodificação da caixa de detecção em FP32 na CPU. Você também pode executar a exportação a partir da guia Exportar de um modelo no Ultralytics Platform, sem configuração de compilador local. D-Robótica m",
+      "summary_pt": "Exporte o Ultralytics YOLO26 para a BPU D-Robotics RDK X5 com format=rdk ou da Plataforma Ultralytics: um modelo INT8 calibrado, com decodificação de caixa na CPU. Ultralytics 8.4.236, lançado em 12 de dezembro de 2026, adiciona format=rdk, que compila Ultralytics YOLO26 em um modelo INT8 calibrado para a BPU (Brain Processing Unit) do D-Robotics RDK X5 e mantém a decodificação da caixa de detecção em FP32 na CPU. Você também pode executar a exportação a partir da guia Exportar de um modelo no Ultralytics Platform, sem configuração de compilador local. D-Robótica m",
       "full_paragraphs_pt": [
-        "Exporte Ultralytics YOLO26 para a BPU D-Robotics RDK X5 com format=rdk ou da Plataforma Ultralytics: um modelo INT8 calibrado, com decodificação de caixa na CPU.",
+        "Exporte o Ultralytics YOLO26 para a BPU D-Robotics RDK X5 com format=rdk ou da Plataforma Ultralytics: um modelo INT8 calibrado, com decodificação de caixa na CPU.",
         "Ultralytics 8.4.236, lançado em 12 de dezembro de 2026, adiciona format=rdk, que compila Ultralytics YOLO26 em um modelo INT8 calibrado para a BPU (Brain Processing Unit) do D-Robotics RDK X5 e mantém a decodificação da caixa de detecção em FP32 na CPU. Você também pode executar a exportação a partir da guia Exportar de um modelo no Ultralytics Platform, sem configuração de compilador local. A D-Robotics mediu o modelo de detecção YOLO26n compilado em 15,37 ms para uma solicitação por vez, excluindo preparação de imagem, transferência de saída, decodificação de CPU e NMS.",
         "A exportação é construída em torno de uma descoberta. Em um teste inicial, a detecção YOLO26n compilada em uma única peça marcou 0,262 mAP 50-95 em um subconjunto COCO val2017 de 500 imagens no simulador x86 do X5. Com sua decodificação de caixa final dividida para rodar na CPU, o método de calibração fixo e atenção Softmax na CPU, obteve pontuação de 0,418; a configuração fornecida, com Softmax no BPU, obteve pontuação de 0,415. Esta postagem cobre o que a exportação produz, por que ela divide o trabalho entre a BPU e a CPU, por que a atenção da Softmax mudou para a BPU e como as imagens de calibração moldam a precisão que você obtém. O procedimento passo a passo está nos documentos de exportação do RDK.",
         "O RDK X5 é o kit de desenvolvimento de robôs da D-Robotics, construído em seu chip Sunrise 5. De acordo com as especificações da D-Robotics, ele emparelha oito núcleos Arm Cortex-A55 a 1,5 GHz com um BPU avaliado em até 10 TOPS (INT8), 4 GB ou 8 GB de LPDDR4, duas entradas de câmera MIPI CSI de 4 pistas, CAN FD e Gigabit Ethernet com suporte PoE, em uma placa de 100 mm × 80 mm que suporta Ubuntu 22.04.",
@@ -1612,7 +1589,7 @@
         "Both sizes run on Ultralytics Platform GPUs with no third-party provider key; see Ultralytics pricing for current plans.",
         "Ultralytics Platform gives segmentation and OBB projects three AI-assisted starting points. They differ in what you supply and what comes back."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Ferramenta de anotação de segmentação",
       "summary_pt": "Rotule automaticamente polígonos de segmentação e caixas giradas de nomes de classes com Ultralytics VLM. A plataforma Ultralytics cria rótulos a partir de máscaras SAM 3.1. Agora você pode rotular automaticamente um conjunto de dados de segmentação de instância apenas com nomes de classes. Ultralytics VLM, nosso próprio modelo de linguagem de visão para anotação automática, segmentação de rótulos e conjuntos de dados de caixa delimitadora orientada (OBB) na plataforma Ultralytics, não apenas conjuntos de dados de detecção: ele encontra objetos a partir de seus nomes de classe, o SAM 3.1 descreve cada um deles e a plataforma Ultralytics salva o contorno como",
       "full_paragraphs_pt": [
@@ -1643,7 +1620,7 @@
         "If I had to sum up the hardest part in one word, it would be data. Not the amount, but the balance between data and the resources to train on it.",
         "Large AI labs solve this with scale: massive data centers and general-purpose models trained on broad web data. We took a more focused approach. Every image we added to training had to earn its place, and a lot of the work was finding the right balance between the data we were adding and the resources we had."
       ],
-      "published_ts": 1797285633,
+      "published_ts": 1797289369,
       "title_pt": "Construindo a perspectiva dos desenvolvedores do Ultralytics Vlm A",
       "summary_pt": "Sou um dos engenheiros que construiu o Ultralytics VLM. Nosso anúncio de lançamento cobriu o que o Ultralytics VLM faz. Esta postagem aborda por que o construímos e como: as decisões que tomamos e o que foi mais difícil do que o esperado. Ultralytics VLM é nosso primeiro modelo de linguagem de visão e realiza uma tarefa: detecção de objetos de disparo zero. Você digita um nome ou uma breve descrição do que está procurando em uma imagem (\"capacete\", \"empilhadeira carregando um palete\", \"porta aberta do contêiner\") e ela retorna uma caixa delimitadora rotulada para cada um em segundos.",
       "full_paragraphs_pt": [
@@ -1656,6 +1633,71 @@
         "Grandes laboratórios de IA resolvem isso em escala: data centers massivos e modelos de uso geral treinados em dados da Web ampla. Adotamos uma abordagem mais focada. Cada imagem que adicionamos ao treinamento tinha que merecer seu lugar, e muito do trabalho consistia em encontrar o equilíbrio certo entre os dados que estávamos adicionando e os recursos que tínhamos.",
         "O que mais me orgulha é o que essa restrição produziu. Alguns dos modelos com os quais comparamos são cerca de 600 vezes maiores que os nossos, e treinamos os nossos em três servidores com os dados que tínhamos disponíveis. Esta primeira versão levou cerca de três a quatro semanas para treinar e já nos coloca no mesmo nível daqueles modelos de fronteira. Se é aqui que a primeira versão chega, estou animado para saber aonde mais pesquisa e desenvolvimento nos levarão."
       ]
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "BitterSecurity/Decepticon (+1,689 ⭐ hoje)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "date": "Trending",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "full_paragraphs": [],
+      "published_ts": 1797289369,
+      "title_pt": "BitterSecurity/Decepticon (+1.689 ⭐ hoje)",
+      "summary_pt": "Agente de Hacking Autônomo para Red Team",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "NousResearch/hermes-agent (+671 ⭐ hoje)",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "date": "Trending",
+      "summary": "The agent that grows with you",
+      "full_paragraphs": [],
+      "published_ts": 1797289369,
+      "title_pt": "NousResearch/agente-hermes (+671 ⭐ hoje)",
+      "summary_pt": "O agente que cresce com você",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "shiyu-coder/Kronos (+109 ⭐ hoje)",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "date": "Trending",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "full_paragraphs": [],
+      "published_ts": 1797289369,
+      "title_pt": "shiyu-coder/Kronos (+109 ⭐ hoje)",
+      "summary_pt": "Kronos: um modelo básico para a linguagem dos mercados financeiros",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "microsoft/markitdown (+299 ⭐ hoje)",
+      "url": "https://github.com/microsoft/markitdown",
+      "date": "Trending",
+      "summary": "Python tool for converting files and office documents to Markdown.",
+      "full_paragraphs": [],
+      "published_ts": 1797289369,
+      "title_pt": "microsoft/markitdown (+299 ⭐ hoje)",
+      "summary_pt": "Ferramenta Python para converter arquivos e documentos de escritório em Markdown.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "Anjok07/ultimatevocalremovergui (+106 ⭐ hoje)",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "date": "Trending",
+      "summary": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "full_paragraphs": [],
+      "published_ts": 1797289369,
+      "title_pt": "Anjok07/ultimatevocalremovergui (+106 ⭐ hoje)",
+      "summary_pt": "GUI para um removedor vocal que usa redes neurais profundas.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ars Technica AI",
@@ -1708,56 +1750,6 @@
       ]
     },
     {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "date": "2026-12-14T14:34:24-05:00",
-      "published_ts": 1797276864,
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.",
-        "Anthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better.",
-        "In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.",
-        "Unlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well.",
-        "The images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI. However, OpenAI may save a transcript of interactions with Skydive, a text-based summary of what’s on screen, or a record of Skydive’s actions, if built-in safeguards flag a potentially unsafe action, which it can block. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports."
-      ],
-      "title_pt": "OpenAI afirma que ChatGPT usará seu computador mais rápido do que você pode com Skydive",
-      "summary_pt": "A OpenAI está lançando uma grande atualização para o aplicativo de desktop macOS do ChatGPT, dizendo que agora ele pode controlar seu computador para realizar tarefas “em uma fração do tempo que um ser humano levaria”. Ele chama a interface mais rápida de Skydive e opera usando o novo modelo GPT-6.1 Terra da OpenAI, permitindo clicar em aplicativos, [...]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "A interface Skydive mais rápida do ChatGPT também pode colocar desenhos ou sobreposições de texto na tela para mostrar o que está fazendo.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "A OpenAI está lançando uma grande atualização para o aplicativo de desktop macOS do ChatGPT, dizendo que agora ele pode controlar seu computador para realizar tarefas “em uma fração do tempo que um ser humano levaria”. Ele chama a interface mais rápida de Skydive e opera usando o novo modelo GPT-6.1 Terra da OpenAI, permitindo clicar em aplicativos, editar arquivos e trabalhar em seu navegador a uma velocidade 17 vezes maior que suas capacidades anteriores.",
-        "Anthropic, Perplexity, Google e Microsoft lançaram seus próprios recursos de controle de computador de IA nos últimos anos, mas OpenAI diz que os avanços na família de modelos GPT-6 ajudaram a acelerar o Skydive além do que era possível anteriormente. Em vez de um sistema que depende da interpretação de uma série de capturas de tela da sua área de trabalho, o GPT-6.1 Terra agora é capaz de receber um feed de vídeo ao vivo da sua tela enquanto processa sua voz diretamente para melhorar a capacidade de resposta e entender melhor o contexto.",
-        "Nas avaliações do OSWorld 2.1, um benchmark que mede o desempenho dos modelos de IA ao concluir tarefas em software de desktop, o Skydive levava cerca de dois minutos para concluir uma tarefa, em comparação com 11 minutos com a configuração antiga.",
-        "Ao contrário do recurso anterior de controle de computador do ChatGPT, o Skydive pode apontar detalhes usando texto, desenhos e anotações que aparecem como sobreposições na tela. Se precisar de ajuda para criar máscaras de camada em uma ferramenta de edição de fotos, por exemplo, a OpenAI diz que o Skydive pode circular onde você precisa clicar. Você pode assistir ao Skydive enquanto ele usa aplicativos e navegadores em seu computador, fornecer feedback ou instruções, ajustar a velocidade do cursor e desligá-lo a qualquer momento usando o botão “parar” na tela ou pressionando a tecla Escape duas vezes. O Skydive pedirá sua permissão antes de realizar determinadas ações, como enviar uma mensagem ou excluir arquivos permanentemente.",
-        "As imagens, vídeos e áudio capturados pelo Skydive “nunca são armazenados ou retidos”, segundo a OpenAI. No entanto, a OpenAI pode salvar uma transcrição das interações com o Skydive, um resumo baseado em texto do que está na tela ou um registro das ações do Skydive, se as salvaguardas integradas sinalizarem uma ação potencialmente insegura, que pode bloquear. A OpenAI também planeja trazer o Skydive para o Windows, relata a Bloomberg."
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "date": "2026-12-14T13:32:19-05:00",
-      "published_ts": 1797273139,
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "full_paragraphs": [
-        "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone's 20th anniversary.",
-        "With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to …"
-      ],
-      "title_pt": "A atualização iOS 27.3 da Apple expande Siri AI",
-      "summary_pt": "A Apple acaba de lançar o iOS 27.3, introduzindo recursos expandidos para Siri AI junto com atualizações adicionais para os aplicativos Safari, Health e Apple TV em iPhones. É outra grande atualização de software desde que a Apple lançou sua tão esperada revisão da Siri AI com iOS 27 em setembro, com a Bloomberg relatando que atualizações ainda maiores com foco em multitarefa são esperadas para iOS [...]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial."
-      ]
-    },
-    {
       "source": "MIT Technology Review AI",
       "section": "newsletters",
       "title": "We might be easier to clone than we think",
@@ -1795,11 +1787,29 @@
       "url": "https://openai.com/index/meet-skydive",
       "date": "Mon, 14 Dec 2026 18:00:00",
       "published_ts": 1797271200,
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "full_paragraphs": [],
+      "summary": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS. With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with ",
+      "full_paragraphs": [
+        "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.",
+        "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.",
+        "Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.",
+        "This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.",
+        "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.",
+        "To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.",
+        "After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.",
+        "To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working."
+      ],
       "title_pt": "Conheça o paraquedismo",
       "summary_pt": "Skydive é uma nova interface para o seu computador que transforma palavras em ações. Basta dizer o que você deseja, falando ou digitando, e observar isso acontecer em tempo real em velocidades 10 vezes mais rápidas ⁠ do que os recursos existentes de uso de computador do ChatGPT. Você pode acessar o Skydive por meio do aplicativo de desktop ChatGPT para macOS. Com o Skydive, você pode ver o que está na tela e clicar, digitar e navegar pelos aplicativos na área de trabalho. Você pode observar o que está acontecendo, dar feedback e mudar de direção conforme avança. Ao usar o Skydive com",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Skydive é uma nova interface para o seu computador que transforma palavras em ações. Basta dizer o que você deseja, falando ou digitando, e observar isso acontecer em tempo real em velocidades 10 vezes mais rápidas ⁠ do que os recursos existentes de uso de computador do ChatGPT. Você pode acessar o Skydive por meio do aplicativo de desktop ChatGPT para macOS.",
+        "Com o Skydive, você pode ver o que está na tela e clicar, digitar e navegar pelos aplicativos na área de trabalho. Você pode observar o que está acontecendo, dar feedback e mudar de direção conforme avança. Ao usar o Skydive com sua voz, você pode realizar qualquer tarefa no seu computador apenas falando com ele.",
+        "A velocidade do Skydive permite que você trabalhe no ritmo de suas ideias. Você toma as decisões criativas enquanto o Skydive cuida da execução. Ao observar sua ideia tomar forma, você pode intervir a qualquer momento para orientá-la, refiná-la ou levá-la em uma direção totalmente nova. O Skydive também pode sobrepor gráficos na parte superior da tela para informar o que está fazendo, desenhar recursos visuais simples ou fazer anotações em aplicativos enquanto vocês trabalham juntos.",
+        "Isso é possível graças aos recentes avanços na velocidade de uso do computador, na precisão e no alinhamento da família de modelos GPT‑6. Essas inovações permitem que o Skydive conclua tarefas complexas em uma fração do tempo que um ser humano levaria.",
+        "Estamos lançando o Skydive hoje no aplicativo de desktop ChatGPT para macOS para todos os usuários Pro fora do Espaço Econômico Europeu, Reino Unido e Suíça, e todos os usuários Business Premium em todo o mundo. Estamos trabalhando para trazê-lo para usuários Pro nessas áreas e para o Windows em breve.",
+        "Para usar o Skydive pela primeira vez, clique no novo ícone no canto inferior esquerdo do aplicativo ChatGPT para desktop, à direita do seu perfil.",
+        "Depois disso, você pode iniciar uma sessão a qualquer momento clicando no ícone do Skydive no ChatGPT, o mesmo ícone no seu dock, ou usando um atalho de teclado.",
+        "Para começar a trabalhar com o Skydive, basta dizer o que fazer. Você pode digitar ou usar sua voz para uma colaboração rápida e natural. O Skydive pode acompanhar o seu ritmo e muitas vezes começará a trabalhar na primeira etapa de uma tarefa enquanto você ainda descreve a solicitação completa. Você também pode alternar entre texto e voz durante a mesma sessão, para que nunca precise se comprometer com uma forma de trabalhar."
+      ]
     },
     {
       "source": "NVIDIA Industrial & AI",
@@ -2630,19 +2640,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "'Em dois anos, toda a indústria será robôs': marcas de roupa querem substituir modelos por imagens de IA - G1",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0NBUUZMUjNmT2hzT3BRYnd3QktaQlF5SVN5WDdVaHczRDZrTE96QTE2ZlRmZWJBZGgwTXp3VG11aWExZ2oybTc0WXVjTjZVVXp3dXRSblQ3RzZham1yV1E4ZHQ3SnliQjBqc3J3Yk1ITDllSWZhVlJpaE5Eci1OTUM2d1psYlJabUxpc20zNnU2Mk54ampQVV9BUDR3VVZLb3RiWkUzS0lkLUo3Yy1lNDJ4R3dlYWM4aE5Gd05XYWJfWThRZkFZcWx3YmNkMHdmNERDbnFfUDYyYS13dUtRYXItOVZOUUNnX1dyMWRn0gH8AUFVX3lxTE42X3R2bk5nNjF0NzFhQW9kT245X1FRb0w0VVV6OC1XMFpsYzFJWXBRS0J3TVlPdkpFMER1d0kzYVExbUVWQ3VGU0JkVzF1U3dBUDY2TEJiVjdwWUhydDE3eXBXLVpxODluSnRtejBCVmZWUUZkSDI1clVGQk5mUHZyMmNDSnRjY0ZxUWdBMXhPRGpuZW0yOTBTTTR6dXkzMlVzbDhNekh1SVJSUEpzUC0teFZGSF8ycWtCaUxOSzhGcmdMY0xBRDlUQ1hLT2F2Zk1EcWZFbUVOQnpoVElEcmxmOUJ5R0JZUkdXNGtCVzdsWENkNk1iRHJ1cXF4RA?oc=5",
-      "date": "Thu, 29 Oct 2026 07:00:00",
-      "published_ts": 1793257200,
-      "summary": "'Em dois anos, toda a indústria será robôs': marcas de roupa querem substituir modelos por imagens de IA G1",
-      "full_paragraphs": [],
-      "title_pt": "'Em dois anos, toda a indústria será robô': marcas de roupas querem substituir modelos por imagens de IA - G1",
-      "summary_pt": "'Em dois anos, toda a indústria será robô': marcas de roupas querem substituir modelos por imagens de IA G1",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "30 Months on the Exponential (in Charts)",
@@ -2723,6 +2720,19 @@
       "full_paragraphs": [],
       "title_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio - Microsoft",
       "summary_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio Microsoft",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Maiores empresas de IA falham em combater 'ameaças existenciais' ao homem, diz relatório global - G1",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajcyRFpUOG85OWxQbkd1ZDRxMWRiZGUyZ0xBRlg2TDVMS3dKUXJ0RzQxSG5ZMU9aaVNIa1M5SXdEV05NWmZ6WXVqalJtV05sUnVFcjA3LWFTenRISXVGMG00cHZiRXJnT05NYlRncWE2MWFLSU94cDZFdElZS2JBdjhvV2cwZjBiaXRfZzJJR1gwSjZEZkNjdU1zaUJUc2hTaERmZWNEVUlZeUtEM1FfaDdHVUdMeDhJemhkeTN2VTZfNmtf0gHTAUFVX3lxTE9heDNWUG5BWVN4TWpqN2RNQU0yN29wNGhQekFQaUdPeUtGZ25iYkhUbmhZLTNQQmRDYjZ4NG5lSGw3QzFNa3lNNlhpeGw0Q1hsd01wWUc5dnBlLTVzWVNucDgyYVJ3cHpQZTM4b1RjaDRVa0Q4OFJGZVNaVUlhTEdOc0hheUlRWFNKMDJVejZEMXdoVjBqaEpodXFEMUJoaDFBbTJsM3ZBOHc5MnFKSDlsRnp2dk5FZzM3cGFFQU5mTVFYLWpTTGJwbWp4UTNTS0VTQ1U?oc=5",
+      "date": "Wed, 08 Jul 2026 07:00:00",
+      "published_ts": 1783494000,
+      "summary": "Maiores empresas de IA falham em combater 'ameaças existenciais' ao homem, diz relatório global G1",
+      "full_paragraphs": [],
+      "title_pt": "Maiores empresas de IA falham em combater 'ameaças existenciais' ao homem, diz relatório global - G1",
+      "summary_pt": "Maiores empresas de IA falham em combater 'ameaças existenciais' ao homem, diz relatório global G1",
       "full_paragraphs_pt": []
     },
     {
