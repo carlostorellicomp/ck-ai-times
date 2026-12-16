@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     ],
     "2026-12-16": [
-      "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
-      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
     ]
   },
   "seen_urls": {
@@ -461,6 +461,34 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5": "2026-12-16",
     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGhWdndBeGtwdDRQVmFmNE5qU3otWnlFenlJc0VDaDJBQXJaNkRiU0pFZTFieWZwT0I4RWotYkx6TXFRdDRjemg4NHBSc3gwQlJYSGdMVUhHNTJhdDlLbDJoYVFoTXNvX0t3cU4xRVdEOTdFcnB4NGN4cVZHWVA0YmsxNjMwMVlDR2UzNVdLWDQzRGZDOVp1S1FJaEZ6MWNYeXp2MTZyczV0TnF2d25LWXoyM2FYaVYxaFRNNHQ3YnZTMDk0aTljSWtIRmhjNlN2V0ZmMHRiMTAzdnhfTXo5UmFlZHFHN1k?oc=5": "2026-12-16",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5": "2026-12-16",
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16"
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16",
+    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/": "2026-12-16",
+    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "2026-12-16",
+    "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/": "2026-12-16",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": "2026-12-16",
+    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/": "2026-12-16",
+    "https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod/": "2026-12-16",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "2026-12-16",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "2026-12-16",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": "2026-12-16",
+    "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana": "2026-12-16",
+    "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/": "2026-12-16",
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash": "2026-12-16",
+    "https://www.anthropic.com/news/model-hardware-standard-arm": "2026-12-16",
+    "https://github.com/jamwithai/production-agentic-rag-course": "2026-12-16",
+    "https://github.com/vllm-project/vllm-ascend": "2026-12-16",
+    "https://github.com/beenuar/AiSOC": "2026-12-16",
+    "https://github.com/wshobson/agents": "2026-12-16",
+    "https://github.com/motiondivision/motion": "2026-12-16",
+    "https://github.com/jitsi/jitsi-meet": "2026-12-16",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16",
+    "https://tldr.tech/ai/2026-12-16": "2026-12-16",
+    "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/": "2026-12-16",
+    "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/": "2026-12-16"
   }
 }
