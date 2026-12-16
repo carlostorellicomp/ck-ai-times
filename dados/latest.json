@@ -1,32 +1,32 @@
 {
-  "generated_at": "16/12/2026 às 06:49 (BRT)",
+  "generated_at": "16/12/2026 às 07:18 (BRT)",
   "date": "2026-12-16",
   "total_items": 94,
   "sources_status": {
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
-    "OpenAI News": "OK (4 itens)",
     "Ars Technica AI": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
+    "OpenAI News": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "n8n Blog": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -872,6 +872,37 @@
       ]
     },
     {
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "Wed, 16 Dec 2026 00:00:00",
+      "published_ts": 1797379200,
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "full_paragraphs": [
+        "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
+        "For decades, Deutsche Telekom ⁠ (opens in a new window) has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.",
+        "The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.",
+        "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”",
+        "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026.",
+        "Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.",
+        "For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.",
+        "Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic."
+      ],
+      "title_pt": "Como a Deutsche Telekom transforma conversação em conexão",
+      "summary_pt": "Descubra como a Deutsche Telekom usa modelos OpenAI e Codex para construir tradução de IA em tempo real em chamadas telefônicas, quebrando barreiras linguísticas e acelerando a inovação.",
+      "full_paragraphs_pt": [
+        "A Deutsche Telekom usa modelos OpenAI e Codex para construir o Magenta AI Assistant, ajudando as pessoas a serem compreendidas por meio de tradução ao vivo e muito mais.",
+        "Durante décadas, a Deutsche Telekom ⁠ (abre em uma nova janela) ajudou as pessoas a se conectarem. Como uma das principais empresas de telecomunicações integradas do mundo, construiu redes e serviços que permitem que milhões de pessoas comuniquem entre cidades, países e continentes. Mas a conexão por si só nem sempre significa que as pessoas possam se entender.",
+        "O problema se torna mais aparente quando a conversa é importante. Muitas vezes as pessoas pegam o telefone quando algo é complexo, pessoal ou urgente. No entanto, esses são precisamente os momentos em que a barreira linguística pode ser mais difícil de ultrapassar.",
+        "“Imagine que você precisa ligar urgentemente para o seu médico, mas não se sente confortável falando com ele no idioma dele”, diz Julia Blankenheim, Diretora de Produto da equipe de Consumer AI da Deutsche Telekom. “Como podemos resolver isso diretamente na ligação e permitir que os clientes usem sua escolha natural de comunicação?”",
+        "A resposta na qual a equipe está trabalhando é a tradução ao vivo diretamente integrada a uma chamada de celular. Isto funciona através da integração da IA ​​diretamente na rede. Portanto, nenhum aplicativo adicional ou telefone especial é necessário. Alimentado por modelos OpenAI por meio da API e desenvolvido em parte com Codex, ele foi projetado, por exemplo, para traduzir fala em tempo real. O serviço foi lançado em dezembro de 2026.",
+        "Kartik Sheth, diretor de IA da Deutsche Telekom na Europa, já estava familiarizado com aplicativos e dispositivos especializados em tradução. Mas uma nova ideia começou a tomar forma depois que ele ouviu uma demonstração de voz da OpenAI.",
+        "Para a Deutsche Telekom, a OpenAI trouxe mais do que o modelo subjacente. O ritmo a que a tecnologia avançava — e a oportunidade para as duas equipas desenvolverem a experiência em conjunto — significava que o produto poderia evoluir juntamente com os modelos, em vez de esperar que a tecnologia amadurecesse.",
+        "O desenvolvimento de um produto de telecomunicações envolve tradicionalmente longos ciclos de planeamento e implementação. As equipes selecionariam tecnologia madura, estabeleceriam requisitos, garantiriam financiamento e construiriam com base em especificações relativamente fixas. “Levava facilmente um ano ou mais para construir um produto”, diz Mitic."
+      ]
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -1159,37 +1190,6 @@
     {
       "source": "OpenAI News",
       "section": "labs",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "date": "Tue, 15 Dec 2026 18:00:00",
-      "published_ts": 1797357600,
-      "summary": "Authors’ note: This is the third essay in our series on the next economy. It reflects our independent views, not those of OpenAI or our colleagues. Put the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else.",
-      "full_paragraphs": [
-        "Authors’ note: This is the third essay in our series on the next economy. It reflects our independent views, not those of OpenAI or our colleagues.",
-        "Put the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else.",
-        "There are economic limits on how much we can outsource our decisions. We believe these limits apply even to a superintelligence. Beyond where we choose not to use AI in our lives, there is much that simply cannot be delegated in a worthwhile way—where the costs outweigh any gains from being told what to do.",
-        "Let’s suppose AI indeed becomes the ultimate decisionmaker, the best counselor you can imagine. What, in theory, could this “superadvisor” be capable of?",
-        "Something so smart may know the sentence you should write better than you do, for maximal clarity to your audience. Indeed, it would know how to choreograph your entire conversation: what to say, which joke will land, when to soften your voice. It would seem able to direct actions throughout your life. On pure quality of rational judgement it beats you everywhere.",
-        "But better judgement doesn’t mean it can always substitute for your judgement. This, among other reasons, is because advice is never free.",
-        "Amongst humans, this is fairly obvious. People are scarce and have scarce time. It is very expensive to solicit advice from the world’s best lawyer, let alone have them dictate your every step. You need to bring them up to speed with the context of your situation. It’s also unclear how much better their decisions are over yours—they are human after all.",
-        "Superintelligent AI is more complicated. It wouldn’t be so scarce and costly. The AI can be in your ear at all times. Its competence and speed of thought could far exceed even the best humans. The world’s top human lawyer can’t prototype a hundred phrasings or search a thousand documents live in the courtroom, in the blink of an eye."
-      ],
-      "title_pt": "A bolha do julgamento",
-      "summary_pt": "Nota do autor: Este é o terceiro ensaio da nossa série sobre a próxima economia. Reflete as nossas opiniões independentes, não as da OpenAI ou dos nossos colegas. Ligue para nós dois com o melhor advogado do mundo e leve-nos ao tribunal. Melhoraríamos consideravelmente, mas você ainda deveria contratar outra pessoa.",
-      "full_paragraphs_pt": [
-        "Nota do autor: Este é o terceiro ensaio da nossa série sobre a próxima economia. Reflete as nossas opiniões independentes, não as da OpenAI ou dos nossos colegas.",
-        "Ligue para nós dois com o melhor advogado do mundo e leve-nos ao tribunal. Melhoraríamos consideravelmente, mas você ainda deveria contratar outra pessoa.",
-        "Existem limites econômicos sobre o quanto podemos terceirizar nossas decisões. Acreditamos que estes limites se aplicam até mesmo a uma superinteligência. Para além de decidirmos não utilizar a IA nas nossas vidas, há muitas coisas que simplesmente não podem ser delegadas de forma válida – onde os custos superam quaisquer ganhos decorrentes de nos dizerem o que fazer.",
-        "Suponhamos que a IA realmente se torne o tomador de decisões final, o melhor conselheiro que você possa imaginar. Do que, em teoria, esse “superconselheiro” poderia ser capaz?",
-        "Algo tão inteligente pode saber a frase que você deve escrever melhor do que você, para máxima clareza para o seu público. Na verdade, ele saberia coreografar toda a sua conversa: o que dizer, que piada vai acontecer, quando suavizar a voz. Parece capaz de direcionar ações ao longo de sua vida. Na pura qualidade do julgamento racional, ele vence você em todos os lugares.",
-        "Mas um melhor julgamento não significa que sempre possa substituir o seu julgamento. Isto, entre outras razões, ocorre porque o aconselhamento nunca é gratuito.",
-        "Entre os humanos, isso é bastante óbvio. As pessoas são escassas e têm pouco tempo. É muito caro solicitar aconselhamento do melhor advogado do mundo, muito menos fazer com que ele dite cada passo seu. Você precisa atualizá-los com o contexto da sua situação. Também não está claro o quanto as decisões deles são melhores do que as suas – afinal, eles são humanos.",
-        "A IA superinteligente é mais complicada. Não seria tão escasso e caro. A IA pode estar sempre no seu ouvido. Sua competência e velocidade de pensamento poderiam exceder em muito até mesmo os melhores humanos. O maior advogado humano do mundo não pode criar protótipos de cem frases ou pesquisar milhares de documentos ao vivo no tribunal, num piscar de olhos."
-      ]
-    },
-    {
-      "source": "OpenAI News",
-      "section": "labs",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "date": "Tue, 15 Dec 2026 18:00:00",
@@ -1216,6 +1216,37 @@
         "Quando começamos a construir o Aardvark há quase dois anos, aprendemos que encontrar bugs era muitas vezes muito mais fácil do que validá-los. Um defensor precisa saber se uma descoberta é real, o que um invasor pode fazer com ela e com que urgência agir. Produzir essas evidências tornou-se o núcleo do Aardvark, que evoluiu para o Codex Security, agora parte do Daybreak.",
         "Uma rubrica útil é: impacto ≈ confiabilidade da exploração × número de sistemas vulneráveis ​​na Internet × importância desses sistemas. Medir o primeiro termo significa cada vez mais pedir um modelo capaz de explorar o bug, com um pesquisador experiente guiando-o. Medimos o quão confiável ele é bem-sucedido, quais efeitos colaterais causa, quanto trabalho é necessário para escrever a exploração e quais alvos ela pode controlar. Compreender esses recursos é um aspecto fundamental para priorizar adequadamente os esforços defensivos.",
         "Essa questão se tornou concreta quando Ikotas Labs ⁠ (abre em uma nova janela), uma empresa japonesa de pesquisa de segurança, compartilhou uma vulnerabilidade NGINX HTTP/2 que descobriu usando o Codex, junto com uma exploração de execução remota de código funcional e correções propostas. Queríamos entender quais outras implantações poderiam ser exploradas fora do laboratório, com que confiabilidade e o que isso significava para proteger nossos próprios sistemas."
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "Tue, 15 Dec 2026 18:00:00",
+      "published_ts": 1797357600,
+      "summary": "Authors’ note: This is the third essay in our series on the next economy. It reflects our independent views, not those of OpenAI or our colleagues. Put the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else.",
+      "full_paragraphs": [
+        "Authors’ note: This is the third essay in our series on the next economy. It reflects our independent views, not those of OpenAI or our colleagues.",
+        "Put the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else.",
+        "There are economic limits on how much we can outsource our decisions. We believe these limits apply even to a superintelligence. Beyond where we choose not to use AI in our lives, there is much that simply cannot be delegated in a worthwhile way—where the costs outweigh any gains from being told what to do.",
+        "Let’s suppose AI indeed becomes the ultimate decisionmaker, the best counselor you can imagine. What, in theory, could this “superadvisor” be capable of?",
+        "Something so smart may know the sentence you should write better than you do, for maximal clarity to your audience. Indeed, it would know how to choreograph your entire conversation: what to say, which joke will land, when to soften your voice. It would seem able to direct actions throughout your life. On pure quality of rational judgement it beats you everywhere.",
+        "But better judgement doesn’t mean it can always substitute for your judgement. This, among other reasons, is because advice is never free.",
+        "Amongst humans, this is fairly obvious. People are scarce and have scarce time. It is very expensive to solicit advice from the world’s best lawyer, let alone have them dictate your every step. You need to bring them up to speed with the context of your situation. It’s also unclear how much better their decisions are over yours—they are human after all.",
+        "Superintelligent AI is more complicated. It wouldn’t be so scarce and costly. The AI can be in your ear at all times. Its competence and speed of thought could far exceed even the best humans. The world’s top human lawyer can’t prototype a hundred phrasings or search a thousand documents live in the courtroom, in the blink of an eye."
+      ],
+      "title_pt": "A bolha do julgamento",
+      "summary_pt": "Nota do autor: Este é o terceiro ensaio da nossa série sobre a próxima economia. Reflete as nossas opiniões independentes, não as da OpenAI ou dos nossos colegas. Ligue para nós dois com o melhor advogado do mundo e leve-nos ao tribunal. Melhoraríamos consideravelmente, mas você ainda deveria contratar outra pessoa.",
+      "full_paragraphs_pt": [
+        "Nota do autor: Este é o terceiro ensaio da nossa série sobre a próxima economia. Reflete as nossas opiniões independentes, não as da OpenAI ou dos nossos colegas.",
+        "Ligue para nós dois com o melhor advogado do mundo e leve-nos ao tribunal. Melhoraríamos consideravelmente, mas você ainda deveria contratar outra pessoa.",
+        "Existem limites econômicos sobre o quanto podemos terceirizar nossas decisões. Acreditamos que estes limites se aplicam até mesmo a uma superinteligência. Para além de decidirmos não utilizar a IA nas nossas vidas, há muitas coisas que simplesmente não podem ser delegadas de forma válida – onde os custos superam quaisquer ganhos decorrentes de nos dizerem o que fazer.",
+        "Suponhamos que a IA realmente se torne o tomador de decisões final, o melhor conselheiro que você possa imaginar. Do que, em teoria, esse “superconselheiro” poderia ser capaz?",
+        "Algo tão inteligente pode saber a frase que você deve escrever melhor do que você, para máxima clareza para o seu público. Na verdade, ele saberia coreografar toda a sua conversa: o que dizer, que piada vai acontecer, quando suavizar a voz. Parece capaz de direcionar ações ao longo de sua vida. Na pura qualidade do julgamento racional, ele vence você em todos os lugares.",
+        "Mas um melhor julgamento não significa que sempre possa substituir o seu julgamento. Isto, entre outras razões, ocorre porque o aconselhamento nunca é gratuito.",
+        "Entre os humanos, isso é bastante óbvio. As pessoas são escassas e têm pouco tempo. É muito caro solicitar aconselhamento do melhor advogado do mundo, muito menos fazer com que ele dite cada passo seu. Você precisa atualizá-los com o contexto da sua situação. Também não está claro o quanto as decisões deles são melhores do que as suas – afinal, eles são humanos.",
+        "A IA superinteligente é mais complicada. Não seria tão escasso e caro. A IA pode estar sempre no seu ouvido. Sua competência e velocidade de pensamento poderiam exceder em muito até mesmo os melhores humanos. O maior advogado humano do mundo não pode criar protótipos de cem frases ou pesquisar milhares de documentos ao vivo no tribunal, num piscar de olhos."
       ]
     },
     {
@@ -1282,58 +1313,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: harness-hub/harness-leaderboard",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 840 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: hugging-apps/bfs-best-face-swap",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,371 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: ideogram-ai/ideogram-4.6",
-      "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 94 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "Espaço: ideograma-ai/ideograma-4.6",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 81 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: MiniMaxAI/minimax-h3-image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 654 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -1347,7 +1326,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1375,7 +1354,7 @@
         "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.",
         "Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee."
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na Ucrânia",
       "summary_pt": "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, estamos a partilhar detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detectar e interromper futuras operações deste tipo como e",
       "full_paragraphs_pt": [
@@ -1406,7 +1385,7 @@
         "There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.",
         "IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law."
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Princípios políticos para incorporar avaliadores independentes em empresas de IA de ponta",
       "summary_pt": "À medida que os modelos de IA se tornam mais poderosos, o público não deveria ter que acreditar na palavra dos desenvolvedores de que esses sistemas são seguros. Em Junho, o nosso quadro político exigia uma avaliação independente obrigatória dos modelos de fronteira e, em Setembro, o nosso CEO, Dario Amodei, aproveitou esta ideia, instando os promotores a incorporar avaliadores nas suas empresas com acesso semelhante ao do pessoal de segurança interna. Desde então, incorporamos uma equipe do METR na Anthropic e estamos expandindo nosso trabalho também com outros avaliadores independentes. Acreditamos",
       "full_paragraphs_pt": [
@@ -1437,7 +1416,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1452,16 +1431,68 @@
       ]
     },
     {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 840 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: hugging-apps/bfs-best-face-swap",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,372 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: ideogram-ai/ideogram-4.6",
+      "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 94 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "Espaço: ideograma-ai/ideograma-4.6",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 81 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: MiniMaxAI/minimax-h3-image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 654 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Hugging Face Models",
       "section": "tempo_real",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,018 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,027 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,018 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,027 curtidas e 22,018 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1470,11 +1501,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,023 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,028 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,023 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,028 curtidas e 331,870 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1485,7 +1516,7 @@
       "date": "Trending",
       "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,245 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
       "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,245 curtidas e 7,989 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
@@ -1496,11 +1527,11 @@
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,910 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,916 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,910 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,916 curtidas e 12,116,254 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1511,7 +1542,7 @@
       "date": "Trending",
       "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,308 curtidas e 4,766,974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
       "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.308 curtidas e 4.766.974 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
@@ -1522,11 +1553,11 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,069 curtidas e 31,858,394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,070 curtidas e 31,858,394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 4.069 curtidas e 31.858.394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 4.070 curtidas e 31.858.394 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1546,7 +1577,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1577,7 +1608,7 @@
         "The Enterprise terms also state: “For the avoidance of doubt, any improvements, updates, derivatives, or enhancements to the Company Models that are not custom trained exclusively on Licensee Content shall be deemed Company Intellectual Property.”",
         "Our licensing page says: “Under Ultralytics AGPL-3.0 guidance, compliance means publicly releasing the complete corresponding source code for the entire derivative work, including the larger application, modifications, scripts, configuration files, and, where applicable, model weights. If you do not want to open-source the full project, you need an Enterprise License.”"
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Licença do conjunto de dados de treinamento Yolo",
       "summary_pt": "Dados de treinamento e licenciamento Ultralytics YOLO: o que nossa página de licenciamento e os termos empresariais dizem sobre modelos treinados e conteúdo do licenciado, citados. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1608,7 +1639,7 @@
         "The Enterprise terms state: “For clarity, the license is only granted to Licensee; it does not extend to any customers or end users of Licensee.”",
         "““License Scope” means, if applicable, the scope of Licensee’s authorized use of the Software, including project, deployments, territory, use case, environment, number of users or instances, business units, or any other limitations as set forth in the Order Form for which the Software is licensed.”"
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "OEMs de integradores de sistema de licença Yolo",
       "summary_pt": "Licenciamento Ultralytics YOLO para integradores de sistemas e OEMs: o que os termos empresariais dizem sobre licenciados, contratantes e produtos, palavra por palavra. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1639,7 +1670,7 @@
         "This license does not permit production deployment. The license may be exercised, and the Software may be downloaded and used, by Licensee's employees, contractors, subcontractors, consultants, and vendors solely in connection with their engagement with Licensee and solely for the development or deployment of Licensee's products or services in accordance with this Agreement.”",
         "The Enterprise terms state: “Upon activation in accordance with Section 3, the Company grants Licensee an additional non-exclusive, non-transferable license to deploy the Software in a live production environment, subject to the scope, tier, and volume limitations set out in the Order Form and any Production Activation Notice. The Production License does not expand the License Scope beyond what is specified in the Order Form — any new use case, territory, or deployment type requires a separate written amendment. The Production License is in addition to, and does not replace, the license granted under Section 2.1”"
       ],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "Protótipo de licença Yolo para produção",
       "summary_pt": "Licenciamento Ultralytics YOLO do protótipo à produção: a Licença de Desenvolvimento e Criação de IP e a Licença de Produção, citada em nossos termos. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1654,71 +1685,6 @@
       ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "BitterSecurity/Decepticon (+1,685 ⭐ hoje)",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "date": "Trending",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "BitterSecurity/Decepticon (+1.685 ⭐ hoje)",
-      "summary_pt": "Agente de Hacking Autônomo para Red Team",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "NousResearch/hermes-agent (+672 ⭐ hoje)",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "date": "Trending",
-      "summary": "The agent that grows with you",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "NousResearch/agente-hermes (+672 ⭐ hoje)",
-      "summary_pt": "O agente que cresce com você",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "shiyu-coder/Kronos (+76 ⭐ hoje)",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "date": "Trending",
-      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "shiyu-coder/Kronos (+76 ⭐ hoje)",
-      "summary_pt": "Kronos: um modelo básico para a linguagem dos mercados financeiros",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "microsoft/markitdown (+274 ⭐ hoje)",
-      "url": "https://github.com/microsoft/markitdown",
-      "date": "Trending",
-      "summary": "Python tool for converting files and office documents to Markdown.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "microsoft/markitdown (+274 ⭐ hoje)",
-      "summary_pt": "Ferramenta Python para converter arquivos e documentos de escritório em Markdown.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "Anjok07/ultimatevocalremovergui (+105 ⭐ hoje)",
-      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-      "date": "Trending",
-      "summary": "GUI for a Vocal Remover that uses Deep Neural Networks.",
-      "full_paragraphs": [],
-      "published_ts": 1797349784,
-      "title_pt": "Anjok07/ultimatevocalremovergui (+105 ⭐ hoje)",
-      "summary_pt": "GUI para um removedor vocal que usa redes neurais profundas.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
       "title": "heygen-com/hyperframes (+3,193 ⭐ hoje)",
@@ -1726,7 +1692,7 @@
       "date": "Trending",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "heygen-com/hyperframes (+3.193 ⭐ hoje)",
       "summary_pt": "Editor de vídeo de IA de código aberto: edite suas próprias filmagens ou crie e refaça qualquer vídeo com Claude Code, Codex ou o aplicativo Studio gratuito. Escreva HTML, renderize MP4. Por Hey Gen.",
       "full_paragraphs_pt": []
@@ -1739,7 +1705,7 @@
       "date": "Trending",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "twobirdsfly/Hentai-Park (+2.654 ⭐ hoje)",
       "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
       "full_paragraphs_pt": []
@@ -1752,7 +1718,7 @@
       "date": "Trending",
       "summary": "The open-source app everyone uses to manage agents at work",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "paperclip/paperclip (+265 ⭐ hoje)",
       "summary_pt": "O aplicativo de código aberto que todos usam para gerenciar agentes no trabalho",
       "full_paragraphs_pt": []
@@ -1765,9 +1731,74 @@
       "date": "Trending",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "full_paragraphs": [],
-      "published_ts": 1797349784,
+      "published_ts": 1797351509,
       "title_pt": "KeygraphHQ/shannon (+489 ⭐ hoje)",
       "summary_pt": "Shannon é um pentester de IA para aplicações web e APIs. Ele analisa seu código-fonte, identifica vetores de ataque e executa explorações reais para provar vulnerabilidades antes que elas cheguem à produção.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "BitterSecurity/Decepticon (+1,685 ⭐ hoje)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "date": "Trending",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "BitterSecurity/Decepticon (+1.685 ⭐ hoje)",
+      "summary_pt": "Agente de Hacking Autônomo para Red Team",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "NousResearch/hermes-agent (+672 ⭐ hoje)",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "date": "Trending",
+      "summary": "The agent that grows with you",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "NousResearch/agente-hermes (+672 ⭐ hoje)",
+      "summary_pt": "O agente que cresce com você",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "shiyu-coder/Kronos (+76 ⭐ hoje)",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "date": "Trending",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "shiyu-coder/Kronos (+76 ⭐ hoje)",
+      "summary_pt": "Kronos: um modelo básico para a linguagem dos mercados financeiros",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "microsoft/markitdown (+274 ⭐ hoje)",
+      "url": "https://github.com/microsoft/markitdown",
+      "date": "Trending",
+      "summary": "Python tool for converting files and office documents to Markdown.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "microsoft/markitdown (+274 ⭐ hoje)",
+      "summary_pt": "Ferramenta Python para converter arquivos e documentos de escritório em Markdown.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "Anjok07/ultimatevocalremovergui (+105 ⭐ hoje)",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "date": "Trending",
+      "summary": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "full_paragraphs": [],
+      "published_ts": 1797351509,
+      "title_pt": "Anjok07/ultimatevocalremovergui (+105 ⭐ hoje)",
+      "summary_pt": "GUI para um removedor vocal que usa redes neurais profundas.",
       "full_paragraphs_pt": []
     },
     {
@@ -1777,29 +1808,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "date": "Tue, 15 Dec 2026 15:00:00",
       "published_ts": 1797346800,
-      "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists. Scientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these ",
-      "full_paragraphs": [
-        "Google, Google DeepMind, and MIT FutureTech analyzed over 1 million scientific AI interactions, 185,000 Google Antigravity agentic scientific workflows, over 22,000 specialized AI models and tools, and surveyed more than 1,600 scientists.",
-        "Scientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools.",
-        "Today, we’re sharing a new set of findings as part of our AI in Science workstream: AI in Science: Early Insights, an empirical research paper from Google, Google DeepMind, and MIT FutureTech. These new findings build on our earlier insights and represent our ongoing commitment to explore how scientists are using AI. Using privacy-preserving methods, we brought together over 1 million de-identified Gemini (Gemini App, Google AI Mode, and Gemini API) science interactions, 185,000 Google Antigravity agentic scientific workflows, and 22,000 specialized AI tools for science, and we surveyed more than 1,600 active scientists globally.",
-        "The takeaway: Scientists use AI widely across fields for a range of tasks. Researchers report substantial time savings and say AI is helping them tackle scientific questions they couldn’t answer before.",
-        "Nearly 4 in 5 scientists using AI report saving time thanks to it: an average of 8 hours a week for AI users, and say they reinvest most of it into research. And two-thirds say they can now pursue questions they previously considered impractical or impossible. Thanks to AI, scientists report gains in cross-disciplinary insights (74%), more ambitious goals (69%), and expanded research breadth (66%). When AI helps researchers connect ideas across disciplines, it can accelerate the breakthroughs growth depends on.",
-        "Scientists aren’t relying on one-size-fits-all AI. They’re using chatbots, agents, and specialized tools to do very different jobs. Chatbots and agents help them with hypothesis generation, coding, analysis, and writing, while specialized tools handle domain-specific predictions, like protein structures or weather forecasts.",
-        "They’re also starting to use these tools in tandem. Nearly 12% of Google Antigravity’s science workflows mention specialized tools — including AlphaFold 2 and 3 or AlphaGenome in the life sciences — giving us an early glimpse of how people can use general-purpose “orchestrator” agents to operate domain-specific tools.",
-        "Our findings show scientists are using Gemini at a higher rate than people in other professions. AI now touches about 94% of scientific subfields and just over half of all scientific tasks (54%) — rising to nearly 4 in 5 (79%) for the tasks most common in published research. Still, adoption varies across fields: More formal and computational fields like computer science and mathematics use AI in up to 8 of 10 research tasks compared to just 3 of 10 for some lab-based fields like pharmacology and toxicology."
-      ],
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "full_paragraphs": [],
       "title_pt": "Como os cientistas realmente usam a IA, de acordo com novos dados",
       "summary_pt": "Google, Google DeepMind e MIT FutureTech analisaram mais de 1 milhão de interações científicas de IA, 185.000 fluxos de trabalho científicos de agentes antigravidade do Google, mais de 22.000 modelos e ferramentas especializados de IA e entrevistaram mais de 1.600 cientistas. A descoberta científica é um dos principais motores do crescimento económico a longo prazo. Embora continue a haver muito entusiasmo – e preocupação – sobre como a IA impactará a ciência, temos dados limitados disponíveis para entender melhor como os pesquisadores estão realmente usando esses recursos.",
-      "full_paragraphs_pt": [
-        "Google, Google DeepMind e MIT FutureTech analisaram mais de 1 milhão de interações científicas de IA, 185.000 fluxos de trabalho científicos de agentes antigravidade do Google, mais de 22.000 modelos e ferramentas especializados de IA e entrevistaram mais de 1.600 cientistas.",
-        "A descoberta científica é um dos principais motores do crescimento económico a longo prazo. Embora continue a haver muito entusiasmo – e preocupação – sobre como a IA irá impactar a ciência, temos dados limitados disponíveis para entender melhor como os pesquisadores estão realmente usando essas ferramentas.",
-        "Hoje, estamos compartilhando um novo conjunto de descobertas como parte de nosso fluxo de trabalho AI in Science: AI in Science: Early Insights, um artigo de pesquisa empírica do Google, Google DeepMind e MIT FutureTech. Estas novas descobertas baseiam-se nas nossas percepções anteriores e representam o nosso compromisso contínuo em explorar como os cientistas estão a utilizar a IA. Usando métodos de preservação de privacidade, reunimos mais de 1 milhão de interações científicas desidentificadas do Gemini (Gemini App, Google AI Mode e Gemini API), 185.000 fluxos de trabalho científicos agentes do Google Antigravity e 22.000 ferramentas de IA especializadas para ciência, e entrevistamos mais de 1.600 cientistas ativos em todo o mundo.",
-        "Conclusão: os cientistas usam amplamente a IA em vários campos para uma série de tarefas. Os investigadores relatam poupanças substanciais de tempo e dizem que a IA os está a ajudar a resolver questões científicas que antes não conseguiam responder.",
-        "Quase 4 em cada 5 cientistas que utilizam IA relatam poupar tempo graças a ela: uma média de 8 horas por semana para os utilizadores de IA, e dizem que reinvestem a maior parte desse tempo em investigação. E dois terços dizem que agora podem abordar questões que antes consideravam impraticáveis ​​ou impossíveis. Graças à IA, os cientistas relatam ganhos em insights interdisciplinares (74%), metas mais ambiciosas (69%) e maior amplitude de pesquisa (66%). Quando a IA ajuda os pesquisadores a conectar ideias entre disciplinas, ela pode acelerar os avanços dos quais depende o crescimento.",
-        "Os cientistas não dependem de uma IA que sirva para todos. Eles estão usando chatbots, agentes e ferramentas especializadas para realizar trabalhos muito diferentes. Chatbots e agentes os ajudam na geração, codificação, análise e redação de hipóteses, enquanto ferramentas especializadas lidam com previsões específicas de domínios, como estruturas de proteínas ou previsões meteorológicas.",
-        "Eles também estão começando a usar essas ferramentas em conjunto. Quase 12% dos fluxos de trabalho científicos do Google Antigravity mencionam ferramentas especializadas – incluindo AlphaFold 2 e 3 ou AlphaGenome nas ciências da vida – dando-nos uma visão antecipada de como as pessoas podem usar agentes “orquestradores” de uso geral para operar ferramentas específicas de domínio.",
-        "Nossas descobertas mostram que os cientistas estão usando o Gemini em uma proporção maior do que pessoas em outras profissões. A IA abrange agora cerca de 94% dos subcampos científicos e pouco mais de metade de todas as tarefas científicas (54%) – aumentando para quase 4 em cada 5 (79%) para as tarefas mais comuns na investigação publicada. Ainda assim, a adoção varia entre os campos: campos mais formais e computacionais, como ciência da computação e matemática, usam IA em até 8 de 10 tarefas de pesquisa, em comparação com apenas 3 de 10 para alguns campos baseados em laboratório, como farmacologia e toxicologia."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "Google AI / DeepMind",
@@ -1875,19 +1888,6 @@
         "Os robôs aprenderam a caminhar através da simulação. Aprender a andar significa cair e tentar novamente. O lugar mais seguro para fazer isso é um simulador, e também é o melhor lugar. Um robô pode cair milhares de vezes em um motor de física e entrar no mundo com segurança já conhecendo sua própria massa, dimensões e força. Durante anos, a simulação ensinou robôs humanóides e com pernas a andar e correr. Em nosso trabalho com esse tipo de robô, três horas de simulação nos proporcionaram cerca de cem dias de experiência. O mesmo método permite que um braço tente uma tarefa milhões de vezes com diferentes objetos, pesos, fricções e graus de suavidade. E podemos adicionar perturbações e falhas propositalmente, para que o controlador aprenda a se recuperar.",
         "Os sucessos mostram o que funcionou em uma ocasião, mas a simulação mostra por que as falhas acontecem e como evitá-las. Ninguém insere um cabo USB perfeitamente todas as vezes. O plugue pode ser inclinado, preso no aro ou preso até a metade. Uma pessoa sente essas diferenças e se ajusta a elas automaticamente, sem ter que pensar sobre isso. A menos que uma máquina consiga imitar essas reações, ela não poderá ser confiável, e não podemos aprender isso com uma demonstração bem-sucedida ou mesmo com milhares delas. Para construir um robô robusto apenas a partir de demonstrações, você precisaria de pessoas para organizar desalinhamentos, deslizes e travamentos aos milhões e, em seguida, mostrar a solução para cada um deles."
       ]
-    },
-    {
-      "source": "OpenAI News",
-      "section": "labs",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "Tue, 15 Dec 2026 08:00:00",
-      "published_ts": 1797321600,
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "full_paragraphs": [],
-      "title_pt": "Como o Meesho permite que a IA elimine solicitações pull de baixo risco",
-      "summary_pt": "Construído com GPT‑6.1 Sol e Codex SDK, o sistema de revisão de código do Meesho verifica bugs comprovados e sinaliza alterações de maior risco para revisão humana.",
-      "full_paragraphs_pt": []
     },
     {
       "source": "OpenAI News",
@@ -2256,6 +2256,19 @@
       ]
     },
     {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "LangChain Soars to $3 Billion Valuation with $300 Million Series C Led by CapitalG - Vocal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalAyaU1kR3NyQ3hBNXE1bHJibXAwMHlKbHJ2NWplZjNsRTd0UGVkd2xURDhkVHBOOEhCYUEwN2JsUG0zME5GbTdXUlRUWFdNVTVZckFWT2liQUFQM1Q1SGY0RUV3T042dmxYUlJ4Ykt1V3BCbHdFR2NTVlN5NFotLWNJYWgtRzNHYXRaOUJ0OVM5SVRZcGJqWm1zamxINXlSdnJUdy1EMmItSTcy?oc=5",
+      "date": "Fri, 11 Dec 2026 08:06:12",
+      "published_ts": 1796976372,
+      "summary": "LangChain Soars to $3 Billion Valuation with $300 Million Series C Led by CapitalG Vocal",
+      "full_paragraphs": [],
+      "title_pt": "LangChain sobe para avaliação de US$ 3 bilhões com US$ 300 milhões da Série C liderada pela CapitalG - Vocal",
+      "summary_pt": "LangChain sobe para avaliação de US$ 3 bilhões com US$ 300 milhões da Série C liderada pela CapitalG Vocal",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
@@ -2595,19 +2608,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI - Oracle Blogs",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00",
-      "published_ts": 1794297600,
-      "summary": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI Oracle Blogs",
-      "full_paragraphs": [],
-      "title_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI - Oracle Blogs",
-      "summary_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI Oracle Blogs",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "Fable 5.2 and Jagged AGI",
@@ -2748,6 +2748,19 @@
       "full_paragraphs_pt": []
     },
     {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5",
+      "date": "Fri, 11 Sep 2026 07:00:00",
+      "published_ts": 1789110000,
+      "summary": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs": [],
+      "title_pt": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "summary_pt": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Build apps in Copilot Cowork and Copilot Studio - Microsoft",
@@ -2758,19 +2771,6 @@
       "full_paragraphs": [],
       "title_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio - Microsoft",
       "summary_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio Microsoft",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5",
-      "date": "Thu, 28 May 2026 07:00:00",
-      "published_ts": 1779951600,
-      "summary": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
-      "full_paragraphs": [],
-      "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
-      "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
       "full_paragraphs_pt": []
     }
   ]
