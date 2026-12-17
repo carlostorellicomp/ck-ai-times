@@ -53,8 +53,8 @@
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     ],
     "2026-12-17": [
-      "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+      "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
     ]
   },
   "seen_urls": {
@@ -451,6 +451,29 @@
     "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": "2026-12-16",
     "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": "2026-12-16",
     "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": "2026-12-16",
-    "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash": "2026-12-16"
+    "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash": "2026-12-16",
+    "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": "2026-12-17",
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": "2026-12-17",
+    "https://blog.n8n.io/partner-ecosystem-2026/": "2026-12-17",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": "2026-12-17",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW4teXJjVDZ0UUVTQjFzeE9lOUtpTC1rYXktV0ZmOHhOUXpqaUM3VkhuVFlUcGUzaWdMTTZsX3A5U2VDNXQ1VlRmVTFuYVBHX0swWmpnZWpIX0pRLVRFVnZDUl9vS1pTZmExZFVLUURPdXFkV0lYalZqZmFGZ0h6eXVTSWxPaDlTY05hTE4wZFZlX09LUTA5TlJxZ3Y3SGIxUkhpR3oya0FqeUhsbG5mT2QwTm5oU0I1OWlJb2dyR3BDVzRBSEx4NV84YVloT3Y2NWZDM2NtVkwtNHlMNWVkdVhR?oc=5": "2026-12-17",
+    "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "2026-12-17",
+    "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/": "2026-12-17",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": "2026-12-17",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTk85V3kxVGhUOU9WN0JyMjg0VEZjUHlpeGFnV0ZjdXUyNVZLdm0xR1ZETkJZVnNFQkhtUEpNeHBvOTFHUjNITF95MTRtcjg3bl9lWDFlVXQ2SWNTVU90d3RRRG5IRTZoUUhzZ2syc0pDVENVdmljY2dGM194XzVRaGtkYw?oc=5": "2026-12-17",
+    "https://tldr.tech/ai/2026-12-17": "2026-12-17",
+    "https://openai.com/business/customer-stories/perfectted": "2026-12-17",
+    "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": "2026-12-17",
+    "https://www.ultralytics.com/blog/automated-optical-inspection-yolo": "2026-12-17",
+    "https://github.com/google-gemini/gemini-skills": "2026-12-17",
+    "https://github.com/commaai/openpilot": "2026-12-17",
+    "https://github.com/anthropics/knowledge-work-plugins": "2026-12-17",
+    "https://github.com/clash-verge-rev/clash-verge-rev": "2026-12-17",
+    "https://github.com/mermaid-js/mermaid": "2026-12-17",
+    "https://github.com/yikart/AiToEarn": "2026-12-17",
+    "https://github.com/morluto/rea": "2026-12-17",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5": "2026-12-17"
   }
 }
