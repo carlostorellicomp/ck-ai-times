@@ -1,31 +1,31 @@
 {
-  "generated_at": "16/12/2026 às 23:21 (BRT)",
-  "date": "2026-12-16",
+  "generated_at": "17/12/2026 às 00:32 (BRT)",
+  "date": "2026-12-17",
   "total_items": 98,
   "sources_status": {
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "Ars Technica AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "The Batch (Andrew Ng)": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
+    "The Batch (Andrew Ng)": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
-    "GitHub Trending Python": "OK (5 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
+    "GitHub Trending Python": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
@@ -851,10 +851,10 @@
       "full_paragraphs": [
         "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases.",
         "These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors. They also suggest that commercial pressures, financial incentives, and the desire to win the AI race could have allegedly influenced those decisions.",
-        "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts. OpenAI did not respond to a request for comment prior to publication. Anthropic directed TechCrunch to its previous statement, in which it agrees with states that AI needs strong government oversight, but disagrees with this lawsuit. Anthropic didn’t address the sworn statements provided by the former workers.",
+        "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts. OpenAI did not respond to a request for comment prior to publication. Anthropic directed TechCrunch to its previous statement, in which it agrees with states that AI needs strong government oversight but disagrees with this lawsuit. Anthropic didn’t address the sworn statements provided by the former workers.",
         "Both Anthropic and OpenAI have made considerable investments in safety over the last year, but the researchers’ accounts raise a crucial question: Can AI companies be trusted to determine what constitutes acceptable risk?",
         "According to Mrinank Sharma, a former Anthropic researcher who left earlier this year, Anthropic revised its safety policy a little more than a week before the launch of Opus 4, removing sophisticated insiders, including those compromised by nation-states, from the list of threats it needed to defend against. The requirements were intended to protect the model weights from being stolen by those who might use them to develop biological weapons, per Sharma.",
-        "Sharma said he worried, though he wasn’t certain, that the the company had changed its policy because it wanted to launch but couldn’t meet its own security requirements. In his statement, he cited an internal message from Anthropic CEO Dario Amodei saying that security was being held together with “bobby pins and duct tape.”",
+        "Sharma said he worried, though he wasn’t certain, that the company had changed its policy because it wanted to launch but couldn’t meet its own security requirements. In his statement, he cited an internal message from Anthropic CEO Dario Amodei saying that security was being held together with “bobby pins and duct tape.”",
         "“If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,” Sharma alleged in his sworn statement.",
         "Anthropic allegedly decided to launch despite unresolved questions about the model’s safeguards."
       ],
@@ -898,7 +898,7 @@
         "The company claims that, after it shared the model with five cybersecurity researchers and research groups, those parties were able to use it to uncover more than 100 zero-day vulnerabilities in “critical systems across the internet” in just 48 hours.",
         "Google also says Titanium outperforms its rivals — including OpenAI’s GPT Astra and Anthropic’s Claude Fable — on several prominent benchmarks designed to measure how well cyber tools work, including WebExploitBench, SRE Bench, and SEC-bench Pro.",
         "“As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” Google said in a blog post Wednesday. “Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.”",
-        "Titanium follows Gemini 4 Carbon, Google’s most recent frontier model, which was released in late October. That model — while not a dedicated cyber model — was engineered with enhanced cyber capabilities, and demonstrated significant powers in areas like finding and patching vulnerabilities.",
+        "Titanium follows Gemini 4 Carbon, Google’s most recent frontier model, which was released in late October. That model — while not a dedicated cyber model — was engineered with enhanced cyber capabilities and demonstrated significant powers in areas like finding and patching vulnerabilities.",
         "Google says that as part of Titanium’s limited release, it has expanded its Fairwind program — the selective group of trusted partners that are allowed to use its AI security software. An additional tier has been added to the program, dubbed Fairwind Beacon, that’s based around critical infrastructure defense and specialized security testing. Participation in Beacon is limited to select government, red team parties, and infrastructure operators.",
         "Titanium joins a growing market of other cyber models that have emerged over the past year — including OpenAI’s GPT Astra and Anthropic’s Claude Fable."
       ],
@@ -1276,34 +1276,117 @@
       ]
     },
     {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "n8n Assistant for Enterprise: more builders, same governance",
-      "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
-      "date": "Wed, 16 Dec 2026 08:48:54",
-      "published_ts": 1797410934,
-      "summary": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "Oficial",
+      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and w",
       "full_paragraphs": [
-        "Every enterprise has the same automation bottleneck: the people closest to the problem know exactly what they need, but the small team that knows how to build it is buried in requests. A finance analyst wants invoices from a shared inbox matched against the ERP, with any mismatches flagged in Slack. She knows exactly what the process should look like. She just doesn’t know which nodes to wire up or how to debug a failed run. So the request joins the platform team's never-ending queue.",
-        "Today, n8n Assistant is entering public beta for self-hosted Enterprise and Business plans (with Enterprise Cloud following in Q1 2027). It gives domain experts a way to clear their own backlogs without handing platform and security teams a governance nightmare.",
-        "Since we introduced n8n Assistant in September, it’s become a primary way people start building on Cloud, with nearly half of new users adopting it in their first week. Builders describe what they want in plain language, and the Assistant plans the workflow, builds it on the canvas, runs it, and fixes what breaks, all in the same conversation. Now, enterprise teams can put that same capability to work while keeping the exact same permissions, visibility, and controls required to roll it out safely.",
-        "Speed and control usually pull in opposite directions. Lock AI building down and teams route around it. Open it up and security loses sight of what runs.",
-        "An AI that builds automations can also touch production systems, credentials, and customer data. The platform and security teams who approve it answer for everything that runs on the instance, so until they know how a tool is governed, adoption stalls in review and builders keep waiting.",
-        "Some teams try to skip the queue by using a coding agent. That produces a script, which someone in engineering still has to review, host, and maintain. Usually, that’s the exact same team the request was waiting on.",
-        "The fix is changing where the work lands. When an automation is built directly on the platform that will run it, platform teams can review something they already know how to govern instead of inheriting a new codebase. n8n Assistant uses AI to build the workflow, but what runs in production is a deterministic workflow you can read step by step, not an agent improvising on every run.",
-        "Take the invoice request. Now, the finance analyst can describe the process in chat. The Assistant asks which ERP fields to match on, builds the workflow, runs it against a few sample invoices, and fixes any steps that fail. Before it goes live, a platform engineer opens it on the canvas and checks each step and its execution history."
+        "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+        "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
+        "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+        "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+        "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "title_pt": "n8n Assistant for Enterprise: mais construtores, mesma governança",
-      "summary_pt": "O n8n Assistant cria, executa e corrige fluxos de trabalho n8n a partir de linguagem simples. Agora em versão beta pública para Enterprise e Business auto-hospedados, com controles administrativos.",
+      "published_ts": 1797413574,
+      "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
+      "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
-        "Toda empresa tem o mesmo gargalo de automação: as pessoas mais próximas do problema sabem exatamente o que precisam, mas a pequena equipe que sabe como construí-lo está mergulhada em solicitações. Um analista financeiro deseja que as faturas de uma caixa de entrada compartilhada sejam comparadas com o ERP, com quaisquer incompatibilidades sinalizadas no Slack. Ela sabe exatamente como deve ser o processo. Ela simplesmente não sabe quais nós conectar ou como depurar uma execução com falha. Assim, a solicitação entra na fila interminável da equipe da plataforma.",
-        "Hoje, o n8n Assistant está entrando na versão beta pública para planos Enterprise e Business auto-hospedados (com Enterprise Cloud seguindo no primeiro trimestre de 2027). Ele oferece aos especialistas de domínio uma maneira de limpar seus próprios backlogs sem causar às equipes de plataforma e segurança um pesadelo de governança.",
-        "Desde que introduzimos o n8n Assistant em setembro, ele se tornou a principal forma de as pessoas começarem a construir na nuvem, com quase metade dos novos usuários adotando-o na primeira semana. Os construtores descrevem o que desejam em linguagem simples, e o Assistente planeja o fluxo de trabalho, cria-o na tela, executa-o e corrige o que quebra, tudo na mesma conversa. Agora, as equipes empresariais podem colocar esse mesmo recurso em funcionamento, mantendo exatamente as mesmas permissões, visibilidade e controles necessários para implementá-lo com segurança.",
-        "Velocidade e controle geralmente puxam em direções opostas. Bloqueie a construção da IA ​​e as equipes contornem-na. Abra-o e a segurança perderá de vista o que está sendo executado.",
-        "Uma IA que cria automações também pode afetar sistemas de produção, credenciais e dados de clientes. As equipes de plataforma e segurança que a aprovam respondem por tudo o que é executado na instância, portanto, até saberem como uma ferramenta é governada, a adoção fica parada na revisão e os construtores continuam esperando.",
-        "Algumas equipes tentam pular a fila usando um agente de codificação. Isso produz um script, que alguém da engenharia ainda precisa revisar, hospedar e manter. Normalmente, essa é exatamente a mesma equipe pela qual a solicitação estava aguardando.",
-        "A solução é mudar o destino do trabalho. Quando uma automação é construída diretamente na plataforma que irá executá-la, as equipes da plataforma podem revisar algo que já sabem governar, em vez de herdar uma nova base de código. O n8n Assistant usa IA para construir o fluxo de trabalho, mas o que é executado na produção é um fluxo de trabalho determinístico que você pode ler passo a passo, não um agente improvisando em cada execução.",
-        "Aceite a solicitação de fatura. Agora, o analista financeiro pode descrever o processo no chat. O Assistente pergunta quais campos do ERP devem ser correspondidos, cria o fluxo de trabalho, executa-o em alguns exemplos de faturas e corrige quaisquer etapas que falhem. Antes de entrar no ar, um engenheiro da plataforma abre-o no canvas e verifica cada etapa e seu histórico de execução."
+        "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público.",
+        "Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e quando, enfatizando ao mesmo tempo a necessidade de agir de forma responsável e rápida. O governo referiu-se a estas descobertas no seu anúncio de 2 de dezembro.",
+        "Apoiamos fortemente o apelo do governo para acelerar a mudança para a criptografia pós-quântica – os novos padrões baseiam-se em princípios matemáticos diferentes que não partilham as mesmas fraquezas. Essas fraquezas também não estão relacionadas aos artigos recentes da Anthropic sobre criptografia de rede.",
+        "A IA está avançando rapidamente e os laboratórios americanos não são os únicos laboratórios de pesquisa. Nós e todos os outros podemos enfrentar estes desafios seguindo as medidas estabelecidas pela NSA. A Anthropic e a OpenAI estão antecipando agressivamente a migração de nossos próprios sistemas de vários anos para o primeiro semestre de 2027, com sistemas críticos concluindo a migração mais cedo.",
+        "Testamos as capacidades criptográficas dos nossos modelos para saber o que eles podem fazer antes de lançá-los e porque encontrar pontos fracos antecipadamente dá aos defensores tempo para agir. Esta é a melhor prática em criptografia: os sistemas ganham confiança ao sobreviver a repetidas tentativas de quebrá-los. Como escreveu esta semana o criptógrafo Shafi Goldwasser, vencedor do Prémio Turing, abrandar a investigação legítima não impedirá que os adversários façam descobertas semelhantes. Restringimos o acesso a essas descobertas, reforçamos a segurança em torno de nossos modelos mais capazes e não estamos publicando nossos métodos ou cronogramas exatos de descoberta. Ambas as empresas também estão a aumentar as salvaguardas em torno dos nossos modelos comerciais e internos para evitar que ajudem a desenvolver novos ataques à criptografia amplamente utilizada."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "Oficial",
+      "summary": "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1",
+      "full_paragraphs": [
+        "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.",
+        "Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1",
+        "Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.",
+        "In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.",
+        "Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.",
+        "A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.",
+        "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
+        "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
+      ],
+      "published_ts": 1797413574,
+      "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
+      "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
+      "full_paragraphs_pt": [
+        "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir.",
+        "Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
+        "Alinhamento. A nossa avaliação mais recente é que o risco catastrófico de desalinhamento é “baixo”, mas aumentou desde Agosto. Em agosto, considerámos que as evidências sugeriam um risco “muito baixo”, embora o tenhamos classificado como “baixo” como precaução enquanto analisávamos vários incidentes de avaliação de segurança cibernética. Esta atualização não se baseia em nenhum incidente interno ou observação específica sobre comportamento relacionado ao alinhamento. Em vez disso, o nosso melhor modelo atual (referido como “Modelo 7” nas nossas atualizações) é substancialmente mais capaz do que os modelos abrangidos pelo nosso Relatório de Risco de agosto, o que torna inerentemente mais difícil do que antes ter confiança nas nossas avaliações.",
+        "No total, a nossa evidência deixa espaço para uma ampla gama de pontos de vista sobre o risco e, como resultado, a nossa nova avaliação baseia-se parcialmente em julgamentos subjetivos. Nossa atualização detalha como estamos melhorando nossas avaliações e mitigações para resolver isso. Também descrevemos alguns desses trabalhos abaixo.",
+        "P&D automatizado. No nosso Relatório de Risco de agosto, avaliámos que o risco catastrófico da automatização da I&D de IA – utilizando modelos de IA para treinar os seus sucessores – era “baixo”. Agora avaliamos o risco como “incerto”, o que significa que já não podemos dizer com segurança que o risco é baixo, embora pensemos que chamá-lo de “médio” ou “alto” seria um exagero.",
+        "Uma razão central para a mudança na nossa avaliação de risco é a segurança. Embora as medidas que tomamos tenham melhorado a força da nossa segurança (veja abaixo), como dissemos em agosto, não acreditamos que nenhum desenvolvedor de modelo de fronteira tenha atualmente medidas de segurança fortes o suficiente para impedir que os agentes de ameaças mais sofisticados e com bons recursos roubem pesos de modelos ou outros ativos importantes.",
+        "Não automatizamos totalmente a P&D de IA – ou seja, não atingimos um estágio em que os modelos construam com sucesso seus sucessores inteiramente do zero. No entanto, começamos a ver alguns casos em que os modelos desenvolvem por si próprios uma melhoria do início ao fim que é boa o suficiente para ser usada diretamente na produção. Sem esforços deliberados para acelerar as melhorias de capacidade, o desenvolvimento da IA ​​poderá acelerar ainda mais, o que poderá aumentar uma vasta gama de riscos.",
+        "Nossa Atualização de Risco de P&D de IA descreve dois esforços nos quais estamos focados para mitigar riscos: acompanhar o desenvolvimento de nossos modelos de IA de ponta (incluindo aqueles que implantamos internamente) e investir mais recursos em segurança e proteção."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "date": "Oficial",
+      "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. MHS, currently in research preview, lets agents control d",
+      "full_paragraphs": [
+        "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.",
+        "MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment.",
+        "Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them.",
+        "Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples:",
+        "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
+        "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
+      ],
+      "published_ts": 1797413574,
+      "title_pt": "Avançando o padrão de hardware do modelo com braço",
+      "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
+      "full_paragraphs_pt": [
+        "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS.",
+        "O MHS, atualmente em fase de pré-estudo, permite que os agentes controlem diferentes dispositivos a partir de uma única interface, com limites de segurança definidos para cada dispositivo. Empresas dos setores de ciências biológicas, manufatura avançada, robótica, aeroespacial e muito mais o utilizam para permitir que agentes de IA se conectem e operem seus equipamentos.",
+        "A Arm ajudou a levar o MHS de dispositivos únicos para grandes frotas, para que agentes autorizados possam encontrar e operar muitos dispositivos em uma rede. No chão de fábrica, por exemplo, um agente pode coordenar robôs e câmeras de diferentes fabricantes. O trabalho de Arm também se estende a dispositivos com memória e potência limitadas. Por exemplo, o MHS pode ser executado no chip dentro de um sensor de temperatura para que um agente possa fazer leituras sem precisar de um computador separado para retransmiti-las.",
+        "Nos últimos meses, a Anthropic e a Arm têm trabalhado com fornecedores de hardware e provedores de nuvem para integrar o MHS em seus produtos. Aqui estão alguns exemplos:",
+        "Para ter uma ideia do que os agentes podem fazer com o MHS, leia nossos estudos de caso, onde os pesquisadores compartilham como trabalharam com Claude em projetos em áreas como descoberta de medicamentos, neurociência e computação quântica. Você também pode aprender sobre as empresas que estão trazendo MHS para seus produtos no anúncio da Arm.",
+        "Durante a prévia da pesquisa, estamos testando e refinando o MHS com parceiros. Juntamente com Arm e HHMI Janelia, estamos nos preparando para tornar o código aberto padrão para que qualquer pessoa que construa hardware possa conectar seus dispositivos a agentes de IA. Teremos mais para compartilhar em breve."
+      ]
+    },
+    {
+      "source": "Anthropic News (Claude)",
+      "section": "labs",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "date": "Oficial",
+      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as e",
+      "full_paragraphs": [
+        "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.",
+        "The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.",
+        "In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.",
+        "They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.",
+        "Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.",
+        "According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.",
+        "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.",
+        "Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee."
+      ],
+      "published_ts": 1797413574,
+      "title_pt": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na Ucrânia",
+      "summary_pt": "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, estamos a partilhar detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detectar e interromper futuras operações deste tipo como e",
+      "full_paragraphs_pt": [
+        "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, partilhamos detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detetar e interromper futuras operações deste tipo o mais cedo possível.",
+        "O relatório abaixo concentra-se em como Claude foi usado na operação e inclui uma seção contribuída pela Meta sobre como os atores usaram suas plataformas e como a Meta respondeu. A OpenAI publicou seu próprio relatório detalhando as atividades encontradas e interrompidas.",
+        "Em setembro de 2026, os sistemas automatizados da Anthropic sinalizaram uma conta por violar nossa política de uso. Banimos a conta, que estava ativa há cerca de três meses e meio. Quando a nossa equipa de Inteligência de Ameaças investigou mais a fundo, descobriu que se tratava de uma das pelo menos 12 contas utilizadas numa operação maior para recrutar cidadãos estrangeiros para as Forças Armadas Russas. A operação foi dirigida por uma equipe de pelo menos 52 pessoas que trabalhavam para uma empresa de software registrada em Moscou, que nossa investigação descobriu estar servindo de fachada para a atividade de recrutamento. Os intervenientes visaram candidatos a emprego economicamente vulneráveis ​​em países de baixos rendimentos, como o Zimbabué, a República Democrática do Congo e o Equador.",
+        "Eles ofereceram trabalho não-combatente com as Forças Armadas Russas em funções como motoristas, encanadores e técnicos, prometendo um pagamento único de cerca de US$ 15.000 e um salário mensal de cerca de US$ 2.500. As ofertas eram enganosas: com base nos registos que analisámos, a operação nunca pretendeu efetuar o pagamento único integralmente e os recrutas deveriam ser alistados como soldados da linha da frente quando chegassem à Rússia.",
+        "Vários meios de comunicação noticiaram o recrutamento russo de cidadãos estrangeiros em África e na América Latina, e a Amnistia Internacional afirmou que a prática equivale a tráfico de seres humanos. Nosso relatório acrescenta uma visão interna de uma dessas operações e mostra como ela usou Claude para gerenciar sua campanha de recrutamento. As táticas que identificamos neste relatório são generalizadas e esta operação é uma das muitas que fazem uso de plataformas e serviços digitais e modelos de IA.",
+        "De acordo com Meta, que contribuiu com suas descobertas para este relatório, os atores usaram Facebook, Instagram, Threads e WhatsApp para atingir potenciais recrutas. Eles se passaram por recrutadores de empregos, agências de vistos e relocação e empregadores privados. Os intervenientes visaram principalmente indivíduos na África Austral, mas também tentaram recrutar pessoas na Ásia, Europa Oriental, América Latina e Médio Oriente. Eles tentaram transferir as pessoas das plataformas Meta para sites e canais do Telegram, muitos dos quais pareciam projetados para responder às perguntas de potenciais recrutas e coletar inscrições. A maioria das páginas da operação no Facebook são publicadas em apenas um ou dois dias, consistente com uma tática de substituição rápida de contas à medida que são retiradas.",
+        "Claude foi utilizado como parte do “back office” da operação, principalmente para o trabalho técnico e administrativo de gestão do negócio. Os atores usaram Claude para construir e manter software para rastrear recrutas desde o primeiro contato até sua chegada à Rússia. A empresa também orientou Claude a redigir os roteiros usados ​​pelos recrutadores para atrair alvos e a planejar rotas de viagem tortuosas projetadas para transportar recrutas de seus países de origem para a Rússia, ocultando seu destino. Claude também foi utilizado para produzir planilhas de folha de pagamento, relatórios diários e painéis de desempenho para a equipe da operação.",
+        "Finalmente, os atores instruíram Claude a criar um aplicativo móvel que monitorasse a localização dos recrutas e desse aos atores acesso aos registros de chamadas e mensagens de texto dos recrutas. Através da aplicação, os recrutas também assinavam documentos que davam à operação acesso a uma conta bancária russa que seria aberta em seu nome após a sua chegada, da qual a operação retiraria uma taxa."
       ]
     },
     {
@@ -1323,7 +1406,7 @@
         "LinkedIn data shows that AI has helped create 2 million jobs.",
         "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears."
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Modelo aberto da Amazon, um aviso enigmático, o mais recente gadget de IA da Meta, pesquisa sobre memória agente",
       "summary_pt": "✨Novo Curso! Inscreva-se em Adaptação do trabalho em equipe para desenvolvimento de software assistido por IA Os chatbots de IA são terríveis para o aprendizado. Os principais sistemas de IA são ótimos para dar respostas e concluir tarefas.",
       "full_paragraphs_pt": [
@@ -1354,7 +1437,7 @@
         "Try out Pro membership for free, and let me know what you build!",
         "Stay updated with weekly AI News and Insights delivered to your inbox"
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "O aprendizado por reforço esquenta, a Casa Branca ordena uma política de IA muscular, o uso do computador ganha impulso, o controle preciso do ajuste fino",
       "summary_pt": "✨Novo Curso! Inscreva-se na Adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Hoje estou lançando o DeepLearning.AI Pro – a única associação que mantém você na vanguarda da IA. Por favor, participe!",
       "full_paragraphs_pt": [
@@ -1385,7 +1468,7 @@
         "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
         "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more."
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "DeepSeek aprimora seu raciocínio: DeepSeek-R1, um rival acessível do o1 da OpenAI",
       "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para o desenvolvimento de software assistido por IA O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está alcançando os EUA em IA generativa, com implicações para a cadeia de fornecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo",
       "full_paragraphs_pt": [
@@ -1416,7 +1499,7 @@
         "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
         "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate."
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Construindo chicotes de agente, provando a hipótese de Riemann, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
       "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
       "full_paragraphs_pt": [
@@ -1431,130 +1514,16 @@
       ]
     },
     {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "date": "Oficial",
-      "summary": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and w",
-      "full_paragraphs": [
-        "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
-        "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
-        "We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
-        "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
-        "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
-      ],
-      "published_ts": 1797409311,
-      "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
-      "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
-      "full_paragraphs_pt": [
-        "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público.",
-        "Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e quando, enfatizando ao mesmo tempo a necessidade de agir de forma responsável e rápida. O governo referiu-se a estas descobertas no seu anúncio de 2 de dezembro.",
-        "Apoiamos fortemente o apelo do governo para acelerar a mudança para a criptografia pós-quântica – os novos padrões baseiam-se em princípios matemáticos diferentes que não partilham as mesmas fraquezas. Essas fraquezas também não estão relacionadas aos artigos recentes da Anthropic sobre criptografia de rede.",
-        "A IA está avançando rapidamente e os laboratórios americanos não são os únicos laboratórios de pesquisa. Nós e todos os outros podemos enfrentar estes desafios seguindo as medidas estabelecidas pela NSA. A Anthropic e a OpenAI estão antecipando agressivamente a migração de nossos próprios sistemas de vários anos para o primeiro semestre de 2027, com sistemas críticos concluindo a migração mais cedo.",
-        "Testamos as capacidades criptográficas dos nossos modelos para saber o que eles podem fazer antes de lançá-los e porque encontrar pontos fracos antecipadamente dá aos defensores tempo para agir. Esta é a melhor prática em criptografia: os sistemas ganham confiança ao sobreviver a repetidas tentativas de quebrá-los. Como escreveu esta semana o criptógrafo Shafi Goldwasser, vencedor do Prémio Turing, abrandar a investigação legítima não impedirá que os adversários façam descobertas semelhantes. Restringimos o acesso a essas descobertas, reforçamos a segurança em torno de nossos modelos mais capazes e não estamos publicando nossos métodos ou cronogramas exatos de descoberta. Ambas as empresas também estão a aumentar as salvaguardas em torno dos nossos modelos comerciais e internos para evitar que ajudem a desenvolver novos ataques à criptografia amplamente utilizada."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "date": "Oficial",
-      "summary": "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1",
-      "full_paragraphs": [
-        "In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.",
-        "Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1",
-        "Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.",
-        "In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.",
-        "Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.",
-        "A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.",
-        "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
-        "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
-      ],
-      "published_ts": 1797409311,
-      "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
-      "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
-      "full_paragraphs_pt": [
-        "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir.",
-        "Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
-        "Alinhamento. A nossa avaliação mais recente é que o risco catastrófico de desalinhamento é “baixo”, mas aumentou desde Agosto. Em agosto, considerámos que as evidências sugeriam um risco “muito baixo”, embora o tenhamos classificado como “baixo” como precaução enquanto analisávamos vários incidentes de avaliação de segurança cibernética. Esta atualização não se baseia em nenhum incidente interno ou observação específica sobre comportamento relacionado ao alinhamento. Em vez disso, o nosso melhor modelo atual (referido como “Modelo 7” nas nossas atualizações) é substancialmente mais capaz do que os modelos abrangidos pelo nosso Relatório de Risco de agosto, o que torna inerentemente mais difícil do que antes ter confiança nas nossas avaliações.",
-        "No total, a nossa evidência deixa espaço para uma ampla gama de pontos de vista sobre o risco e, como resultado, a nossa nova avaliação baseia-se parcialmente em julgamentos subjetivos. Nossa atualização detalha como estamos melhorando nossas avaliações e mitigações para resolver isso. Também descrevemos alguns desses trabalhos abaixo.",
-        "P&D automatizado. No nosso Relatório de Risco de agosto, avaliámos que o risco catastrófico da automatização da I&D de IA – utilizando modelos de IA para treinar os seus sucessores – era “baixo”. Agora avaliamos o risco como “incerto”, o que significa que já não podemos dizer com segurança que o risco é baixo, embora pensemos que chamá-lo de “médio” ou “alto” seria um exagero.",
-        "Uma razão central para a mudança na nossa avaliação de risco é a segurança. Embora as medidas que tomamos tenham melhorado a força da nossa segurança (veja abaixo), como dissemos em agosto, não acreditamos que nenhum desenvolvedor de modelo de fronteira tenha atualmente medidas de segurança fortes o suficiente para impedir que os agentes de ameaças mais sofisticados e com bons recursos roubem pesos de modelos ou outros ativos importantes.",
-        "Não automatizamos totalmente a P&D de IA – ou seja, não atingimos um estágio em que os modelos construam com sucesso seus sucessores inteiramente do zero. No entanto, começamos a ver alguns casos em que os modelos desenvolvem por si próprios uma melhoria do início ao fim que é boa o suficiente para ser usada diretamente na produção. Sem esforços deliberados para acelerar as melhorias de capacidade, o desenvolvimento da IA ​​poderá acelerar ainda mais, o que poderá aumentar uma vasta gama de riscos.",
-        "Nossa Atualização de Risco de P&D de IA descreve dois esforços nos quais estamos focados para mitigar riscos: acompanhar o desenvolvimento de nossos modelos de IA de ponta (incluindo aqueles que implantamos internamente) e investir mais recursos em segurança e proteção."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "date": "Oficial",
-      "summary": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS. MHS, currently in research preview, lets agents control d",
-      "full_paragraphs": [
-        "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard’s networking features and is working with its hardware and cloud partners as they adopt MHS.",
-        "MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment.",
-        "Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm’s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them.",
-        "Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples:",
-        "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
-        "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
-      ],
-      "published_ts": 1797409311,
-      "title_pt": "Avançando o padrão de hardware do modelo com braço",
-      "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
-      "full_paragraphs_pt": [
-        "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS.",
-        "O MHS, atualmente em fase de pré-estudo, permite que os agentes controlem diferentes dispositivos a partir de uma única interface, com limites de segurança definidos para cada dispositivo. Empresas dos setores de ciências biológicas, manufatura avançada, robótica, aeroespacial e muito mais o utilizam para permitir que agentes de IA se conectem e operem seus equipamentos.",
-        "A Arm ajudou a levar o MHS de dispositivos únicos para grandes frotas, para que agentes autorizados possam encontrar e operar muitos dispositivos em uma rede. No chão de fábrica, por exemplo, um agente pode coordenar robôs e câmeras de diferentes fabricantes. O trabalho de Arm também se estende a dispositivos com memória e potência limitadas. Por exemplo, o MHS pode ser executado no chip dentro de um sensor de temperatura para que um agente possa fazer leituras sem precisar de um computador separado para retransmiti-las.",
-        "Nos últimos meses, a Anthropic e a Arm têm trabalhado com fornecedores de hardware e provedores de nuvem para integrar o MHS em seus produtos. Aqui estão alguns exemplos:",
-        "Para ter uma ideia do que os agentes podem fazer com o MHS, leia nossos estudos de caso, onde os pesquisadores compartilham como trabalharam com Claude em projetos em áreas como descoberta de medicamentos, neurociência e computação quântica. Você também pode aprender sobre as empresas que estão trazendo MHS para seus produtos no anúncio da Arm.",
-        "Durante a prévia da pesquisa, estamos testando e refinando o MHS com parceiros. Juntamente com Arm e HHMI Janelia, estamos nos preparando para tornar o código aberto padrão para que qualquer pessoa que construa hardware possa conectar seus dispositivos a agentes de IA. Teremos mais para compartilhar em breve."
-      ]
-    },
-    {
-      "source": "Anthropic News (Claude)",
-      "section": "labs",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "date": "Oficial",
-      "summary": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as e",
-      "full_paragraphs": [
-        "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.",
-        "The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.",
-        "In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.",
-        "They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.",
-        "Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.",
-        "According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.",
-        "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.",
-        "Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee."
-      ],
-      "published_ts": 1797409311,
-      "title_pt": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na Ucrânia",
-      "summary_pt": "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, estamos a partilhar detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detectar e interromper futuras operações deste tipo como e",
-      "full_paragraphs_pt": [
-        "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, partilhamos detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detetar e interromper futuras operações deste tipo o mais cedo possível.",
-        "O relatório abaixo concentra-se em como Claude foi usado na operação e inclui uma seção contribuída pela Meta sobre como os atores usaram suas plataformas e como a Meta respondeu. A OpenAI publicou seu próprio relatório detalhando as atividades encontradas e interrompidas.",
-        "Em setembro de 2026, os sistemas automatizados da Anthropic sinalizaram uma conta por violar nossa política de uso. Banimos a conta, que estava ativa há cerca de três meses e meio. Quando a nossa equipa de Inteligência de Ameaças investigou mais a fundo, descobriu que se tratava de uma das pelo menos 12 contas utilizadas numa operação maior para recrutar cidadãos estrangeiros para as Forças Armadas Russas. A operação foi dirigida por uma equipe de pelo menos 52 pessoas que trabalhavam para uma empresa de software registrada em Moscou, que nossa investigação descobriu estar servindo de fachada para a atividade de recrutamento. Os intervenientes visaram candidatos a emprego economicamente vulneráveis ​​em países de baixos rendimentos, como o Zimbabué, a República Democrática do Congo e o Equador.",
-        "Eles ofereceram trabalho não-combatente com as Forças Armadas Russas em funções como motoristas, encanadores e técnicos, prometendo um pagamento único de cerca de US$ 15.000 e um salário mensal de cerca de US$ 2.500. As ofertas eram enganosas: com base nos registos que analisámos, a operação nunca pretendeu efetuar o pagamento único integralmente e os recrutas deveriam ser alistados como soldados da linha da frente quando chegassem à Rússia.",
-        "Vários meios de comunicação noticiaram o recrutamento russo de cidadãos estrangeiros em África e na América Latina, e a Amnistia Internacional afirmou que a prática equivale a tráfico de seres humanos. Nosso relatório acrescenta uma visão interna de uma dessas operações e mostra como ela usou Claude para gerenciar sua campanha de recrutamento. As táticas que identificamos neste relatório são generalizadas e esta operação é uma das muitas que fazem uso de plataformas e serviços digitais e modelos de IA.",
-        "De acordo com Meta, que contribuiu com suas descobertas para este relatório, os atores usaram Facebook, Instagram, Threads e WhatsApp para atingir potenciais recrutas. Eles se passaram por recrutadores de empregos, agências de vistos e relocação e empregadores privados. Os intervenientes visaram principalmente indivíduos na África Austral, mas também tentaram recrutar pessoas na Ásia, Europa Oriental, América Latina e Médio Oriente. Eles tentaram transferir as pessoas das plataformas Meta para sites e canais do Telegram, muitos dos quais pareciam projetados para responder às perguntas de potenciais recrutas e coletar inscrições. A maioria das páginas da operação no Facebook são publicadas em apenas um ou dois dias, consistente com uma tática de substituição rápida de contas à medida que são retiradas.",
-        "Claude foi utilizado como parte do “back office” da operação, principalmente para o trabalho técnico e administrativo de gestão do negócio. Os atores usaram Claude para construir e manter software para rastrear recrutas desde o primeiro contato até sua chegada à Rússia. A empresa também orientou Claude a redigir os roteiros usados ​​pelos recrutadores para atrair alvos e a planejar rotas de viagem tortuosas projetadas para transportar recrutas de seus países de origem para a Rússia, ocultando seu destino. Claude também foi utilizado para produzir planilhas de folha de pagamento, relatórios diários e painéis de desempenho para a equipe da operação.",
-        "Finalmente, os atores instruíram Claude a criar um aplicativo móvel que monitorasse a localização dos recrutas e desse aos atores acesso aos registros de chamadas e mensagens de texto dos recrutas. Através da aplicação, os recrutas também assinavam documentos que davam à operação acesso a uma conta bancária russa que seria aberta em seu nome após a sua chegada, da qual a operação retiraria uma taxa."
-      ]
-    },
-    {
       "source": "Hugging Face Models",
       "section": "tempo_real",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,295 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,310 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,295 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,310 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1563,11 +1532,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,184 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,196 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,184 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,196 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1576,24 +1545,11 @@
       "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,049 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,061 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,049 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,370 curtidas e 5,044,120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797409311,
-      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.370 curtidas e 5.044.120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,061 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1602,11 +1558,24 @@
       "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 988 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 991 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 988 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 991 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,374 curtidas e 5,044,120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797413574,
+      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,374 curtidas e 5,044,120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1615,11 +1584,11 @@
       "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,150 curtidas e 33,426,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,155 curtidas e 33,426,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 4.150 curtidas e 33.426.285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,155 curtidas e 33,426,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1628,9 +1597,9 @@
       "title": "Space: harness-hub/harness-leaderboard",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 863 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 866 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1641,9 +1610,9 @@
       "title": "Space: hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,386 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,389 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1656,7 +1625,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 662 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1669,7 +1638,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1691,7 +1660,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1722,7 +1691,7 @@
         "The Enterprise terms also state: “For the avoidance of doubt, any improvements, updates, derivatives, or enhancements to the Company Models that are not custom trained exclusively on Licensee Content shall be deemed Company Intellectual Property.”",
         "Our licensing page says: “Under Ultralytics AGPL-3.0 guidance, compliance means publicly releasing the complete corresponding source code for the entire derivative work, including the larger application, modifications, scripts, configuration files, and, where applicable, model weights. If you do not want to open-source the full project, you need an Enterprise License.”"
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Licença do conjunto de dados de treinamento Yolo",
       "summary_pt": "Dados de treinamento e licenciamento Ultralytics YOLO: o que nossa página de licenciamento e os termos empresariais dizem sobre modelos treinados e conteúdo do licenciado, citados. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1753,7 +1722,7 @@
         "The Enterprise terms state: “For clarity, the license is only granted to Licensee; it does not extend to any customers or end users of Licensee.”",
         "““License Scope” means, if applicable, the scope of Licensee’s authorized use of the Software, including project, deployments, territory, use case, environment, number of users or instances, business units, or any other limitations as set forth in the Order Form for which the Software is licensed.”"
       ],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "OEMs de integradores de sistema de licença Yolo",
       "summary_pt": "Licenciamento Ultralytics YOLO para integradores de sistemas e OEMs: o que os termos empresariais dizem sobre licenciados, contratantes e produtos, palavra por palavra. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1775,7 +1744,7 @@
       "date": "Recente",
       "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "Protótipo de licença Yolo para produção",
       "summary_pt": "Licenciamento Ultralytics YOLO do protótipo à produção: a Licença de Desenvolvimento e Criação de IP e a Licença de Produção, citada em nossos termos. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": []
@@ -1788,7 +1757,7 @@
       "date": "Trending",
       "summary": "Autonomous Hacking Agent for Red Team",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "BitterSecurity/Decepticon (+2.614 ⭐ hoje)",
       "summary_pt": "Agente de hacking autônomo para Red Team",
       "full_paragraphs_pt": []
@@ -1801,7 +1770,7 @@
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "jamwithai/production-agentic-rag-course (+173 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
@@ -1814,9 +1783,9 @@
       "date": "Trending",
       "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "vllm-project/vllm-ascend (+6 ⭐ hoje)",
-      "summary_pt": "Plug-in de hardware mantido pela comunidade para vLLM no Huawei Ascend",
+      "summary_pt": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "full_paragraphs_pt": []
     },
     {
@@ -1827,7 +1796,7 @@
       "date": "Trending",
       "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "estive/AiSOC (+54 ⭐ hoje)",
       "summary_pt": "Centro de operações de segurança de IA de código aberto: fusão de alertas, triagem de agente LLM, investigação MITRE ATT&CK e um livro de decisões reproduzível para cada etapa do agente. Auto-hospedável, executado sem chaves de API, licenciado AGPL-3.0. Envia um servidor MCP para Claude, Cursor e Continue.",
       "full_paragraphs_pt": []
@@ -1840,7 +1809,7 @@
       "date": "Trending",
       "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "wshobson/agentes (+221 ⭐ hoje)",
       "summary_pt": "Plugins, agentes, habilidades e comandos para Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot e Pi, escritos uma vez em Markdown e adaptados a cada ferramenta por geradores com validação e avaliações.",
       "full_paragraphs_pt": []
@@ -1853,7 +1822,7 @@
       "date": "Trending",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "heygen-com/hyperframes (+2.118 ⭐ hoje)",
       "summary_pt": "Editor de vídeo de IA de código aberto: edite suas próprias filmagens ou crie e refaça qualquer vídeo com Claude Code, Codex ou o aplicativo Studio gratuito. Escreva HTML, renderize MP4. Por Hey Gen.",
       "full_paragraphs_pt": []
@@ -1866,7 +1835,7 @@
       "date": "Trending",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "twobirdsfly/Hentai-Park (+1.859 ⭐ hoje)",
       "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
       "full_paragraphs_pt": []
@@ -1879,9 +1848,9 @@
       "date": "Trending",
       "summary": "A modern animation library for React and JavaScript",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "motiondivision/motion (+120 ⭐ hoje)",
-      "summary_pt": "Uma biblioteca de animação moderna para React e JavaScript",
+      "summary_pt": "A modern animation library for React and JavaScript",
       "full_paragraphs_pt": []
     },
     {
@@ -1892,10 +1861,41 @@
       "date": "Trending",
       "summary": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "full_paragraphs": [],
-      "published_ts": 1797409311,
+      "published_ts": 1797413574,
       "title_pt": "jitsi/jitsi-meet (+14 ⭐ hoje)",
-      "summary_pt": "Jitsi Meet - videoconferências seguras, simples e escaláveis que você usa como um aplicativo independente ou incorpora em seu aplicativo da web.",
+      "summary_pt": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "full_paragraphs_pt": []
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "n8n Assistant for Enterprise: more builders, same governance",
+      "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+      "date": "Wed, 16 Dec 2026 08:48:54",
+      "published_ts": 1797410934,
+      "summary": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
+      "full_paragraphs": [
+        "Every enterprise has the same automation bottleneck: the people closest to the problem know exactly what they need, but the small team that knows how to build it is buried in requests. A finance analyst wants invoices from a shared inbox matched against the ERP, with any mismatches flagged in Slack. She knows exactly what the process should look like. She just doesn’t know which nodes to wire up or how to debug a failed run. So the request joins the platform team's never-ending queue.",
+        "Today, n8n Assistant is entering public beta for self-hosted Enterprise and Business plans (with Enterprise Cloud following in Q1 2027). It gives domain experts a way to clear their own backlogs without handing platform and security teams a governance nightmare.",
+        "Since we introduced n8n Assistant in September, it’s become a primary way people start building on Cloud, with nearly half of new users adopting it in their first week. Builders describe what they want in plain language, and the Assistant plans the workflow, builds it on the canvas, runs it, and fixes what breaks, all in the same conversation. Now, enterprise teams can put that same capability to work while keeping the exact same permissions, visibility, and controls required to roll it out safely.",
+        "Speed and control usually pull in opposite directions. Lock AI building down and teams route around it. Open it up and security loses sight of what runs.",
+        "An AI that builds automations can also touch production systems, credentials, and customer data. The platform and security teams who approve it answer for everything that runs on the instance, so until they know how a tool is governed, adoption stalls in review and builders keep waiting.",
+        "Some teams try to skip the queue by using a coding agent. That produces a script, which someone in engineering still has to review, host, and maintain. Usually, that’s the exact same team the request was waiting on.",
+        "The fix is changing where the work lands. When an automation is built directly on the platform that will run it, platform teams can review something they already know how to govern instead of inheriting a new codebase. n8n Assistant uses AI to build the workflow, but what runs in production is a deterministic workflow you can read step by step, not an agent improvising on every run.",
+        "Take the invoice request. Now, the finance analyst can describe the process in chat. The Assistant asks which ERP fields to match on, builds the workflow, runs it against a few sample invoices, and fixes any steps that fail. Before it goes live, a platform engineer opens it on the canvas and checks each step and its execution history."
+      ],
+      "title_pt": "n8n Assistant for Enterprise: mais construtores, mesma governança",
+      "summary_pt": "O n8n Assistant cria, executa e corrige fluxos de trabalho n8n a partir de linguagem simples. Agora em versão beta pública para Enterprise e Business auto-hospedados, com controles administrativos.",
+      "full_paragraphs_pt": [
+        "Toda empresa tem o mesmo gargalo de automação: as pessoas mais próximas do problema sabem exatamente o que precisam, mas a pequena equipe que sabe como construí-lo está mergulhada em solicitações. Um analista financeiro deseja que as faturas de uma caixa de entrada compartilhada sejam comparadas com o ERP, com quaisquer incompatibilidades sinalizadas no Slack. Ela sabe exatamente como deve ser o processo. Ela simplesmente não sabe quais nós conectar ou como depurar uma execução com falha. Assim, a solicitação entra na fila interminável da equipe da plataforma.",
+        "Hoje, o n8n Assistant está entrando na versão beta pública para planos Enterprise e Business auto-hospedados (com Enterprise Cloud seguindo no primeiro trimestre de 2027). Ele oferece aos especialistas de domínio uma maneira de limpar seus próprios backlogs sem causar às equipes de plataforma e segurança um pesadelo de governança.",
+        "Desde que introduzimos o n8n Assistant em setembro, ele se tornou a principal forma de as pessoas começarem a construir na nuvem, com quase metade dos novos usuários adotando-o na primeira semana. Os construtores descrevem o que desejam em linguagem simples, e o Assistente planeja o fluxo de trabalho, cria-o na tela, executa-o e corrige o que quebra, tudo na mesma conversa. Agora, as equipes empresariais podem colocar esse mesmo recurso em funcionamento, mantendo exatamente as mesmas permissões, visibilidade e controles necessários para implementá-lo com segurança.",
+        "Velocidade e controle geralmente puxam em direções opostas. Bloqueie a construção da IA ​​e as equipes contornem-na. Abra-o e a segurança perderá de vista o que está sendo executado.",
+        "Uma IA que cria automações também pode afetar sistemas de produção, credenciais e dados de clientes. As equipes de plataforma e segurança que a aprovam respondem por tudo o que é executado na instância, portanto, até saberem como uma ferramenta é governada, a adoção fica parada na revisão e os construtores continuam esperando.",
+        "Algumas equipes tentam pular a fila usando um agente de codificação. Isso produz um script, que alguém da engenharia ainda precisa revisar, hospedar e manter. Normalmente, essa é exatamente a mesma equipe pela qual a solicitação estava aguardando.",
+        "A solução é mudar o destino do trabalho. Quando uma automação é construída diretamente na plataforma que irá executá-la, as equipes da plataforma podem revisar algo que já sabem governar, em vez de herdar uma nova base de código. O n8n Assistant usa IA para construir o fluxo de trabalho, mas o que é executado na produção é um fluxo de trabalho determinístico que você pode ler passo a passo, não um agente improvisando em cada execução.",
+        "Aceite a solicitação de fatura. Agora, o analista financeiro pode descrever o processo no chat. O Assistente pergunta quais campos do ERP devem ser correspondidos, cria o fluxo de trabalho, executa-o em alguns exemplos de faturas e corrige quaisquer etapas que falhem. Antes de entrar no ar, um engenheiro da plataforma abre-o no canvas e verifica cada etapa e seu histórico de execução."
+      ]
     },
     {
       "source": "NVIDIA Developer (Jetson/Omniverse)",
@@ -2327,19 +2327,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "TLDR AI",
-      "section": "newsletters",
-      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-      "url": "https://tldr.tech/ai/2026-12-14",
-      "date": "Mon, 14 Dec 2026 00:00:00",
-      "published_ts": 1797206400,
-      "summary": "",
-      "full_paragraphs": [],
-      "title_pt": "GPT-6.3 Astra 🚀, base Inkling 2 Mini 🧠, conjectura abc 📐",
-      "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Hacker News (Engenharia IA)",
       "section": "labs",
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
@@ -2350,6 +2337,19 @@
       "published_ts": 1797206400,
       "title_pt": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "summary_pt": "Discussão técnica em alta no Hacker News com 83 votos e 45 comentários de engenheiros e pesquisadores.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "TLDR AI",
+      "section": "newsletters",
+      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+      "url": "https://tldr.tech/ai/2026-12-14",
+      "date": "Mon, 14 Dec 2026 00:00:00",
+      "published_ts": 1797206400,
+      "summary": "",
+      "full_paragraphs": [],
+      "title_pt": "GPT-6.3 Astra 🚀, base Inkling 2 Mini 🧠, conjectura abc 📐",
+      "summary_pt": "",
       "full_paragraphs_pt": []
     },
     {
