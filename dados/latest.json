@@ -1,28 +1,28 @@
 {
-  "generated_at": "16/12/2026 às 16:29 (BRT)",
+  "generated_at": "16/12/2026 às 23:21 (BRT)",
   "date": "2026-12-16",
-  "total_items": 94,
+  "total_items": 98,
   "sources_status": {
-    "MIT Technology Review AI": "OK (4 itens)",
-    "Ars Technica AI": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "OpenAI News": "OK (4 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
+    "OpenAI News": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "TLDR AI": "OK (5 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
+    "The Batch (Andrew Ng)": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "Google AI Blog": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
+    "Google AI Blog": "OK (4 itens)",
     "Hacker News AI": "OK (5 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "NVIDIA Blog": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
-    "Ultralytics Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
@@ -476,7 +476,7 @@
       },
       {
         "name": "GLM-5.4 (max)",
-        "creator": "Z AI",
+        "creator": "Z.ai",
         "intelligence_index": 41.68,
         "is_open_weights": false,
         "is_reasoning": true,
@@ -698,7 +698,7 @@
       },
       {
         "name": "GLM-5.3-Flash (max)",
-        "creator": "Z AI",
+        "creator": "Z.ai",
         "intelligence_index": 27.74,
         "is_open_weights": true,
         "is_reasoning": true,
@@ -810,12 +810,180 @@
   },
   "items": [
     {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "Thu, 17 Dec 2026 01:09:22",
+      "published_ts": 1797469762,
+      "summary": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse. Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs.",
+      "full_paragraphs": [
+        "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.",
+        "Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs.",
+        "As you might expect, Meta’s models allow users to create videos and pictures via prompt from inside their Muse app. A promotional video shows a person telling the agent to “create a video of me and my Muse, DJing a packed ’90s warehouse rave.” The app dutifully generates the scene.",
+        "The app also allows users to edit and iterate videos once they’ve been created. In an additional promotional video, a Muse user is seen prompting the app to edit a video of a man getting sprayed in the face with steam. “Party hat on guy with glasses” and then “swap steam for confetti,” the user writes. The app then transmogrifies the scene with the requested changes.",
+        "Meta is marketing these new capabilities as a “creative studio” that small businesses can use to create ads, and that “creators” can use to generate anything from “a meme to a longer-form narrative video.”",
+        "While the video model can only generate videos up to 30 seconds long, Meta says that it can string together a broader set of micro-videos into a longer narrative if given the right prompt. Muse can also generate consistent characters and settings across these videos, the company claims. “When you ask Muse for a new scene, you can give it an image or video as a reference to help keep the same characters and style,” it says.",
+        "The videos and images are built to be easily shared across Meta’s platforms and messaging channels, so a small torrent of new AI slop should probably be expected during the holidays.",
+        "Meta launched Muse this summer and, since then, has been working overtime to make the user experience as engaging, useful, and integrated with its ecosystem of apps and consumer hardware as possible. The company launched cute, cuddly avatars for the agent in November, giving them a more approachable persona. It also recently launched Muse Charm, a small wearable that users can use to interact with their agent. Meta has also now announced Muse’s integration with its line of smart glasses."
+      ],
+      "title_pt": "Meta’s Muse agora pode criar imagens e vídeos, então prepare-se para o desperdício de IA nas férias",
+      "summary_pt": "Meta anunciou novos recursos de geração de imagens e vídeos para seu popular agente de consumo Muse. O fundador e CEO Mark Zuckerberg revelou a atualização em uma postagem de mídia social na quarta-feira, revelando dois novos modelos de IA que tornam possíveis os novos recursos de geração de mídia: Muse Video 2 e Muse Image 2, ambos desenvolvidos pelo Superintelligence Labs da Meta.",
+      "full_paragraphs_pt": [
+        "Meta anunciou novos recursos de geração de imagens e vídeos para seu popular agente de consumo Muse.",
+        "O fundador e CEO Mark Zuckerberg revelou a atualização em uma postagem de mídia social na quarta-feira, revelando dois novos modelos de IA que tornam possíveis os novos recursos de geração de mídia: Muse Video 2 e Muse Image 2, ambos desenvolvidos pelo Superintelligence Labs da Meta.",
+        "Como seria de esperar, os modelos do Meta permitem que os usuários criem vídeos e imagens por meio de prompt de dentro do aplicativo Muse. Um vídeo promocional mostra uma pessoa dizendo ao agente para “criar um vídeo meu e de minha musa, discotecando em uma rave lotada em um armazém dos anos 90”. O aplicativo gera a cena obedientemente.",
+        "O aplicativo também permite que os usuários editem e iterem vídeos depois de criados. Em um vídeo promocional adicional, um usuário do Muse é visto solicitando que o aplicativo edite um vídeo de um homem sendo pulverizado com vapor no rosto. “Chapéu de festa para cara de óculos” e depois “trocar vapor por confete”, escreve o usuário. O aplicativo então transmogrifica a cena com as alterações solicitadas.",
+        "A Meta está comercializando esses novos recursos como um “estúdio criativo” que as pequenas empresas podem usar para criar anúncios e que os “criadores” podem usar para gerar qualquer coisa, desde “um meme até um vídeo narrativo de formato mais longo”.",
+        "Embora o modelo de vídeo só possa gerar vídeos de até 30 segundos de duração, Meta diz que ele pode reunir um conjunto mais amplo de microvídeos em uma narrativa mais longa, se receber a solicitação certa. O Muse também pode gerar personagens e cenários consistentes nesses vídeos, afirma a empresa. “Quando você pede uma nova cena ao Muse, você pode fornecer uma imagem ou vídeo como referência para ajudar a manter os mesmos personagens e estilo”, diz.",
+        "Os vídeos e imagens são criados para serem facilmente compartilhados nas plataformas e canais de mensagens do Meta, portanto, uma pequena torrente de novos resíduos de IA provavelmente deve ser esperada durante as férias.",
+        "A Meta lançou o Muse neste verão e, desde então, tem trabalhado horas extras para tornar a experiência do usuário o mais envolvente, útil e integrada possível com seu ecossistema de aplicativos e hardware de consumidor. A empresa lançou avatares fofos e fofinhos para os agentes em novembro, dando-lhes uma personalidade mais acessível. Também lançou recentemente o Muse Charm, um pequeno wearable que os usuários podem usar para interagir com seu agente. A Meta também anunciou agora a integração do Muse com sua linha de óculos inteligentes."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "Thu, 17 Dec 2026 00:21:58",
+      "published_ts": 1797466918,
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "full_paragraphs": [
+        "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases.",
+        "These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors. They also suggest that commercial pressures, financial incentives, and the desire to win the AI race could have allegedly influenced those decisions.",
+        "The statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts. OpenAI did not respond to a request for comment prior to publication. Anthropic directed TechCrunch to its previous statement, in which it agrees with states that AI needs strong government oversight, but disagrees with this lawsuit. Anthropic didn’t address the sworn statements provided by the former workers.",
+        "Both Anthropic and OpenAI have made considerable investments in safety over the last year, but the researchers’ accounts raise a crucial question: Can AI companies be trusted to determine what constitutes acceptable risk?",
+        "According to Mrinank Sharma, a former Anthropic researcher who left earlier this year, Anthropic revised its safety policy a little more than a week before the launch of Opus 4, removing sophisticated insiders, including those compromised by nation-states, from the list of threats it needed to defend against. The requirements were intended to protect the model weights from being stolen by those who might use them to develop biological weapons, per Sharma.",
+        "Sharma said he worried, though he wasn’t certain, that the the company had changed its policy because it wanted to launch but couldn’t meet its own security requirements. In his statement, he cited an internal message from Anthropic CEO Dario Amodei saying that security was being held together with “bobby pins and duct tape.”",
+        "“If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,” Sharma alleged in his sworn statement.",
+        "Anthropic allegedly decided to launch despite unresolved questions about the model’s safeguards."
+      ],
+      "title_pt": "Ex-pesquisadores de IA alegam que os padrões de segurança OpenAI e Antrópicos se mantiveram competitivos",
+      "summary_pt": "Declarações juramentadas de ex-pesquisadores da OpenAI e da Anthropic levantam questões sobre se as pressões comerciais, os incentivos financeiros aos funcionários e a concorrência acirrada prejudicam a capacidade das empresas de policiar suas próprias práticas de segurança de IA.",
+      "full_paragraphs_pt": [
+        "Oito dias antes de a Anthropic lançar Claude Opus 4 em maio de 2025, a empresa de IA supostamente afrouxou seus próprios requisitos de segurança. Na rival OpenAI, os pesquisadores de segurança dizem que foram orientados a dar uma interpretação positiva às evidências de mau comportamento da IA, enquanto as equipes responsáveis ​​pelo lançamento dos modelos aprovavam seus próprios casos de segurança.",
+        "Estas alegações, detalhadas em declarações públicas juramentadas de antigos investigadores da Anthropic e OpenAI, fornecem uma rara visão de como as empresas que constroem os sistemas de IA mais poderosos do mundo tomam decisões de segurança a portas fechadas. Eles também sugerem que as pressões comerciais, os incentivos financeiros e o desejo de vencer a corrida da IA ​​poderiam ter alegadamente influenciado essas decisões.",
+        "As declarações foram apresentadas na quarta-feira como parte de uma ação judicial movida por quatro procuradores-gerais estaduais que estão processando empresas de IA para interromper o desenvolvimento de IA de fronteira até que a segurança de seus modelos possa ser verificada de forma independente por especialistas em segurança. A OpenAI não respondeu a um pedido de comentário antes da publicação. A Anthropic direcionou o TechCrunch à sua declaração anterior, na qual concorda com os estados de que a IA precisa de forte supervisão governamental, mas discorda deste processo. A Antrópico não abordou as declarações juramentadas dos ex-trabalhadores.",
+        "Tanto a Anthropic como a OpenAI fizeram investimentos consideráveis ​​em segurança ao longo do último ano, mas os relatos dos investigadores levantam uma questão crucial: podemos confiar nas empresas de IA para determinar o que constitui um risco aceitável?",
+        "De acordo com Mrinank Sharma, um antigo investigador da Antrópico que saiu no início deste ano, a Anthropic revisou a sua política de segurança pouco mais de uma semana antes do lançamento do Opus 4, removendo os infiltrados sofisticados, incluindo aqueles comprometidos pelos Estados-nação, da lista de ameaças contra as quais precisava de se defender. Os requisitos tinham como objetivo proteger os pesos do modelo de serem roubados por aqueles que pudessem usá-los para desenvolver armas biológicas, segundo Sharma.",
+        "Sharma disse que temia, embora não tivesse certeza, que a empresa tivesse mudado sua política porque queria lançar, mas não conseguia atender aos seus próprios requisitos de segurança. Em sua declaração, ele citou uma mensagem interna do CEO da Anthropic, Dario Amodei, dizendo que a segurança estava sendo mantida com “grampos e fita adesiva”.",
+        "“Se um compromisso de segurança pode ser reescrito dias antes de entrar em vigor, sem motivos e responsabilidade, não funciona como um compromisso”, alegou Sharma em sua declaração juramentada.",
+        "A Antrópico supostamente decidiu lançar apesar de questões não resolvidas sobre as salvaguardas do modelo."
+      ]
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "LangChain introduces LangSmith Managed Agents for zero-code agent building - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNjZRVENrdmpOU1VwUm45OWNqZU9NUmpsM3I0bDZmcEc2bC1zNFhocUNscEZaUUdzcWxGZFAtb1JQcV9fUUI1NUJUWTV0bk9tbE8tTVdGRk9kOWs1aVh4LTFJdUpRcGJIUkx1ZU9fbzRFc0d2Und2OThKRFlOdEZpaTZQa3FlSUU0RXhYQklEei1BZjhKUE80OWlLVjVkTV9VdmJXa2k3ZUNVR3BhcmNRZFZwaWdPSVN1NXdUUnNmUUxjWVhWLVN1ZEIwSmVGM1otV01ac2s4TDRiaVVJWVZoeE9FSlVxQ1dJRGxzMVhB0gG3AUFVX3lxTFBkQTlEY3E4dVJhNGc5eVZUR2dXbmlqUGx5RzBWYzQwclBobUZtSXh5cmF2M1lWTm1ZUGI2Q2kwWVVTZmx1dFhxa3VIMWRDbm0wTUVTb2N3U2tOTmVlcU9BQ09vbmR1RlRjQ3dTSktpa0VNckc3WExfZ2Zob1JJMl9UdWZFeldQcGlXTndtV2sxQWY2bF9ySFVCNWcweTZ3dnBBemJ6U1JYYkRNZ29Ia3pmc2NlQy12bw?oc=5",
+      "date": "Thu, 17 Dec 2026 00:11:23",
+      "published_ts": 1797466283,
+      "summary": "LangChain introduces LangSmith Managed Agents for zero-code agent building TechGig",
+      "full_paragraphs": [],
+      "title_pt": "LangChain apresenta LangSmith Managed Agents para construção de agentes com código zero - TechGig",
+      "summary_pt": "LangChain apresenta LangSmith Managed Agents para construção de agente de código zero TechGig",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "date": "Wed, 16 Dec 2026 22:01:11",
+      "published_ts": 1797458471,
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "full_paragraphs": [
+        "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday. The search giant calls the model “state-of-the-art,” and boasts that it bests the cyber models of rival companies on certain benchmarks.",
+        "Titanium has been designed to handle seven specific areas of security work: vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and AI red teaming.",
+        "The company claims that, after it shared the model with five cybersecurity researchers and research groups, those parties were able to use it to uncover more than 100 zero-day vulnerabilities in “critical systems across the internet” in just 48 hours.",
+        "Google also says Titanium outperforms its rivals — including OpenAI’s GPT Astra and Anthropic’s Claude Fable — on several prominent benchmarks designed to measure how well cyber tools work, including WebExploitBench, SRE Bench, and SEC-bench Pro.",
+        "“As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” Google said in a blog post Wednesday. “Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.”",
+        "Titanium follows Gemini 4 Carbon, Google’s most recent frontier model, which was released in late October. That model — while not a dedicated cyber model — was engineered with enhanced cyber capabilities, and demonstrated significant powers in areas like finding and patching vulnerabilities.",
+        "Google says that as part of Titanium’s limited release, it has expanded its Fairwind program — the selective group of trusted partners that are allowed to use its AI security software. An additional tier has been added to the program, dubbed Fairwind Beacon, that’s based around critical infrastructure defense and specialized security testing. Participation in Beacon is limited to select government, red team parties, and infrastructure operators.",
+        "Titanium joins a growing market of other cyber models that have emerged over the past year — including OpenAI’s GPT Astra and Anthropic’s Claude Fable."
+      ],
+      "title_pt": "Google lança Titanium, seu primeiro modelo cibernético de fronteira dedicado",
+      "summary_pt": "O primeiro modelo cibernético de fronteira dedicado do Google possui poderes significativos e foi usado para ajudar os pesquisadores a descobrir vulnerabilidades de dia zero em sistemas críticos, afirma a empresa.",
+      "full_paragraphs_pt": [
+        "O Google lançou o Titanium, seu primeiro modelo de fronteira de segurança cibernética dedicado, para um pequeno círculo de organizações parceiras, anunciou a empresa na quarta-feira. O gigante das buscas chama o modelo de “estado da arte” e se gaba de que supera os modelos cibernéticos de empresas rivais em determinados benchmarks.",
+        "O Titanium foi projetado para lidar com sete áreas específicas de trabalho de segurança: descoberta de vulnerabilidades, exploração, testes de penetração, correção de bugs, engenharia reversa de malware, assistência a operações de segurança e equipe vermelha de IA.",
+        "A empresa afirma que, depois de partilhar o modelo com cinco investigadores e grupos de investigação em segurança cibernética, essas partes conseguiram utilizá-lo para descobrir mais de 100 vulnerabilidades de dia zero em “sistemas críticos na Internet” em apenas 48 horas.",
+        "O Google também afirma que o Titanium supera seus rivais – incluindo GPT Astra da OpenAI e Claude Fable da Anthropic – em vários benchmarks proeminentes projetados para medir o desempenho das ferramentas cibernéticas, incluindo WebExploitBench, SRE Bench e SEC-bench Pro.",
+        "“À medida que os invasores começam a usar agentes para automatizar ataques cibernéticos, a defesa padrão não é mais suficiente”, disse o Google em um blog na quarta-feira. “O Titanium foi desenvolvido para ir além do que os modelos de uso geral podem oferecer com segurança, oferecendo desempenho de ponta a ponta nos fluxos de trabalho de testes de segurança mais desafiadores.”",
+        "O Titanium segue o Gemini 4 Carbon, o modelo de fronteira mais recente do Google, lançado no final de outubro. Esse modelo – embora não seja um modelo cibernético dedicado – foi projetado com capacidades cibernéticas aprimoradas e demonstrou poderes significativos em áreas como localização e correção de vulnerabilidades.",
+        "O Google afirma que, como parte do lançamento limitado do Titanium, expandiu seu programa Fairwind – o grupo seletivo de parceiros confiáveis ​​que têm permissão para usar seu software de segurança de IA. Um nível adicional foi adicionado ao programa, denominado Fairwind Beacon, que se baseia na defesa de infraestrutura crítica e em testes de segurança especializados. A participação no Beacon é limitada a governos selecionados, partidos da equipe vermelha e operadores de infraestrutura.",
+        "O Titanium se junta a um mercado crescente de outros modelos cibernéticos que surgiram no ano passado – incluindo o GPT Astra da OpenAI e Claude Fable da Anthropic."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "Wed, 16 Dec 2026 20:48:54",
+      "published_ts": 1797454134,
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "full_paragraphs": [
+        "Last year, when I was interviewing groups lobbying Congress to prevent states from regulating AI, I kept hearing a version of the same argument: We already have laws on the books to address AI harms. We don’t need new ones.",
+        "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX, as well as against Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist.",
+        "In the complaint, four state AGs — including Rhode Island, Kentucky, New Mexico, and New Hampshire — asked a federal judge to halt the development and release of new high-risk AI systems until their safety can be independently verified.",
+        "Rather than waiting for new AI safety legislation to pass, the attorneys general are leaning on decades-old legal doctrines governing public nuisance, negligence, inherently dangerous activities, and the federal Children’s Online Privacy Protection Act.",
+        "“We are using established legal principles to address a harm that’s presented by new technology, but we are not creating new law,” New Mexico Attorney General Raúl Torrez told reporters in a press briefing Wednesday afternoon.",
+        "He said state AGs have the ability to enforce a number of actions against tech companies, including privacy protections for children and protecting the public from a “public nuisance or from a negligent company.”",
+        "“The most novel argument that’s being made is that [AI companies] are engaged in an abnormally dangerous activity, an ultra-hazardous activity,” Torrez said. “It effectively empowers us to go to a court and outline the potential harm, the catastrophic harm that a particular product or activity could lead to with respect to our own citizens or the public at large, and tell the court that we are not required to wait for the manifestation of that harm because the consequences are so severe.”",
+        "The legal doctrine of abnormally dangerous activities dates back centuries. The AGs are calling it forth, arguing that frontier AI development presents such an extraordinary degree of risk that its dangers outweigh the potential benefits under current practices."
+      ],
+      "title_pt": "AGs estaduais dizem que não precisam de novas leis para controlar a IA de fronteira",
+      "summary_pt": "Quatro procuradores-gerais estaduais estão invocando negligência de longa data, incômodo público e outras leis para impedir o desenvolvimento potencialmente perigoso da IA fronteiriça, em vez de esperar que os legisladores aprovem uma nova legislação de segurança.",
+      "full_paragraphs_pt": [
+        "No ano passado, quando entrevistei grupos que faziam lobby no Congresso para impedir que os estados regulamentassem a IA, continuei a ouvir uma versão do mesmo argumento: já temos leis em vigor para lidar com os danos da IA. Não precisamos de novos.",
+        "Um grupo bipartidário de procuradores-gerais estaduais entrou com uma ação na quarta-feira contra Alphabet, Anthropic, Google, OpenAI, Meta e SpaceX, bem como contra as empresas chinesas Alibaba, DeepSeek, Moonshot AI e Z.ai., argumentando que as leis necessárias para controlar a IA de fronteira já existem.",
+        "Na queixa, quatro AGs estaduais – incluindo Rhode Island, Kentucky, Novo México e New Hampshire – pediram a um juiz federal que suspendesse o desenvolvimento e lançamento de novos sistemas de IA de alto risco até que a sua segurança pudesse ser verificada de forma independente.",
+        "Em vez de esperar pela aprovação de uma nova legislação de segurança da IA, os procuradores-gerais apoiam-se em doutrinas jurídicas de décadas que regem o incômodo público, a negligência, as atividades inerentemente perigosas e a Lei federal de Proteção à Privacidade Online das Crianças.",
+        "“Estamos usando princípios legais estabelecidos para lidar com os danos apresentados pelas novas tecnologias, mas não estamos criando uma nova lei”, disse o procurador-geral do Novo México, Raúl Torrez, a repórteres em uma coletiva de imprensa na tarde de quarta-feira.",
+        "Ele disse que os AGs estaduais têm a capacidade de aplicar uma série de ações contra empresas de tecnologia, incluindo proteções de privacidade para crianças e proteger o público de um “incômodo público ou de uma empresa negligente”.",
+        "“O argumento mais inovador que está sendo apresentado é que [as empresas de IA] estão envolvidas em uma atividade anormalmente perigosa, uma atividade ultra-perigosa”, disse Torrez. “Isso permite-nos efectivamente ir a um tribunal e descrever o dano potencial, o dano catastrófico que um determinado produto ou actividade pode causar no que diz respeito aos nossos próprios cidadãos ou ao público em geral, e dizer ao tribunal que não somos obrigados a esperar pela manifestação desse dano porque as consequências são muito graves.”",
+        "A doutrina jurídica das atividades anormalmente perigosas remonta a séculos. Os AGs defendem-no, argumentando que o desenvolvimento de IA de fronteira apresenta um grau de risco tão extraordinário que os seus perigos superam os benefícios potenciais nas práticas actuais."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "Wed, 16 Dec 2026 20:40:00",
+      "published_ts": 1797453600,
+      "summary": "Nvidia co-founder and CEO Jensen Huang had never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk until recently. But the 63-year-old industry kingpin in 2026 admitted that he cheated on his wife of 40 years in affairs that could have ramifications for U.S. national security. U.S. officials believe that one of Huang’s affair partners, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of n",
+      "full_paragraphs": [
+        "Nvidia co-founder and CEO Jensen Huang had never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk until recently. But the 63-year-old industry kingpin in 2026 admitted that he cheated on his wife of 40 years in affairs that could have ramifications for U.S. national security.",
+        "U.S. officials believe that one of Huang’s affair partners, Megaspeed executive Alice Huang, is a Chinese spy who has been feeding information back to Beijing. (Alice Huang, a Chinese citizen, is of no relation to Jensen Huang.)",
+        "Megaspeed is a Singapore-based AI infrastructure company that reportedly purchased $4.8 billion worth of Nvidia chips over the last two years. The U.S. and Singapore have both previously investigated Megaspeed over suspicions that the firm was illegally sharing chips with China. The Justice Department has since taken over the federal investigation into the company, The New York Times has reported.",
+        "The story took a sudden turn when the Times reported — citing five people who worked at Nvidia — that Huang also had an extramarital relationship with Kimberly Powell, the company’s vice president of healthcare, who reports directly to him. Nvidia, Huang and Powell have not confirmed the report. Reached by a Times reporter, Huang reportedly said, “I don’t think you should be talking to me directly,” before hanging up.",
+        "By the next morning, Huang was no longer CEO of the company he co-founded 33 years ago. Later that afternoon, Reuters dropped another bombshell, publishing a report alleging that Huang had yet another extramarital affair with another unnamed Nvidia employee.",
+        "Less than two weeks later, Huang was reinstated as Nvidia’s CEO after President Donald Trump personally intervened to advocate for him.",
+        "The U.S. and China are embroiled in a fierce technological arms race to build the most advanced AI infrastructure, which could shape each country’s economic future, military prowess, and capacity for innovation. Nvidia is valuable in this competition as one of the world’s largest makers of AI chips, which are essential for accelerating AI development. But as an American company, Nvidia faces government restrictions on the sale of its most powerful chips to Chinese entities.",
+        "As the controversy unfolds, we are organizing the most relevant events into a reverse-chronological timeline to keep you up to date."
+      ],
+      "title_pt": "O desdobramento do escândalo Jensen Huang: uma linha do tempo",
+      "summary_pt": "O cofundador e CEO da Nvidia, Jensen Huang, nunca esteve tão sujeito a controvérsias quanto líderes de IA como Sam Altman da OpenAI ou Elon Musk da SpaceXAI até recentemente. Mas o chefão da indústria, de 63 anos, admitiu em 2026 que traiu sua esposa há 40 anos em assuntos que poderiam ter ramificações para a segurança nacional dos EUA. As autoridades americanas acreditam que uma das parceiras de Huang, a executiva da Megaspeed, Alice Huang, é uma espiã chinesa que tem fornecido informações a Pequim. (Alice Huang, uma cidadã chinesa, é de n.",
+      "full_paragraphs_pt": [
+        "O cofundador e CEO da Nvidia, Jensen Huang, nunca esteve tão sujeito a controvérsias quanto líderes de IA como Sam Altman da OpenAI ou Elon Musk da SpaceXAI até recentemente. Mas o chefão da indústria, de 63 anos, admitiu em 2026 que traiu sua esposa há 40 anos em assuntos que poderiam ter ramificações para a segurança nacional dos EUA.",
+        "As autoridades americanas acreditam que uma das parceiras de Huang, a executiva da Megaspeed, Alice Huang, é uma espiã chinesa que tem fornecido informações a Pequim. (Alice Huang, uma cidadã chinesa, não tem qualquer relação com Jensen Huang.)",
+        "Megaspeed é uma empresa de infraestrutura de IA com sede em Cingapura que supostamente comprou US$ 4,8 bilhões em chips Nvidia nos últimos dois anos. Os EUA e Cingapura já investigaram a Megaspeed por suspeitas de que a empresa estava compartilhando chips ilegalmente com a China. Desde então, o Departamento de Justiça assumiu a investigação federal sobre a empresa, informou o The New York Times.",
+        "A história mudou repentinamente quando o Times noticiou – citando cinco pessoas que trabalharam na Nvidia – que Huang também tinha um relacionamento extraconjugal com Kimberly Powell, vice-presidente de saúde da empresa, que se reporta diretamente a ele. Nvidia, Huang e Powell não confirmaram o relatório. Contatado por um repórter do Times, Huang teria dito: “Não acho que você deveria falar diretamente comigo”, antes de desligar.",
+        "Na manhã seguinte, Huang não era mais CEO da empresa que cofundou há 33 anos. Mais tarde naquela tarde, a Reuters lançou outra bomba, publicando um relatório alegando que Huang teve mais um caso extraconjugal com outro funcionário não identificado da Nvidia.",
+        "Menos de duas semanas depois, Huang foi reintegrado como CEO da Nvidia depois que o presidente Donald Trump interveio pessoalmente para defendê-lo.",
+        "Os EUA e a China estão envolvidos numa feroz corrida armamentista tecnológica para construir a infra-estrutura de IA mais avançada, que poderá moldar o futuro económico, a capacidade militar e a capacidade de inovação de cada país. A Nvidia é valiosa nesta competição como um dos maiores fabricantes mundiais de chips de IA, que são essenciais para acelerar o desenvolvimento da IA. Mas, sendo uma empresa americana, a Nvidia enfrenta restrições governamentais na venda dos seus chips mais poderosos a entidades chinesas.",
+        "À medida que a controvérsia se desenrola, estamos organizando os eventos mais relevantes em uma linha do tempo cronológica reversa para mantê-lo atualizado."
+      ]
+    },
+    {
       "source": "The Verge AI",
       "section": "newsletters",
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "date": "2026-12-16T14:16:26-05:00",
-      "published_ts": 1797448586,
+      "date": "2026-12-16T15:13:54-05:00",
+      "published_ts": 1797452034,
       "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
       "full_paragraphs": [
         "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
@@ -828,37 +996,6 @@
         "O Google reverteu sua política que exigia visões gerais de IA e outros recursos em produtos voltados para escolas em um acordo com a Federal Trade Commission (FTC).",
         "Na quarta-feira, o vice-presidente e gerente geral de educação do Google, Chris Phillips, escreveu em uma postagem no blog que o Google em breve permitiria que os administradores escolares “escolhessem uma versão da Pesquisa que não tenha visões gerais de IA, modo de IA ou lente, mas que inclua as guias Web, Imagens, Vídeos, Notícias e Livros”. Os pais também terão acesso a opções semelhantes para as contas dos filhos.",
         "Em breve, o Google permitirá que os administradores escolares “escolham uma versão da Pesquisa que não tenha visões gerais de IA, modo de IA ou lente”"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "date": "Wed, 16 Dec 2026 19:13:34",
-      "published_ts": 1797448414,
-      "summary": "As agents take over the internet, concerns have arisen over whether the new AI automatons can be adequately controlled. Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. This week, it announced it had raised a $1 billion. Cyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion. That’s a significant increase from its last publicized valuation of $1",
-      "full_paragraphs": [
-        "As agents take over the internet, concerns have arisen over whether the new AI automatons can be adequately controlled. Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior. This week, it announced it had raised a $1 billion.",
-        "Cyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion. That’s a significant increase from its last publicized valuation of $12 billion in June of this year.",
-        "The latest funding round was led by Cyberstarts, an Israeli cyber-focused early-stage venture capital firm, but also included participation from Goldman Sachs, Accel, Sequoia, Blackstone, and others.",
-        "The company, which is headquartered in New York, sells an enterprise platform called Omni, which is designed monitor and approve agent actions in real time. Cyera says that its platform decides “whether an agent should be allowed to act on a given piece of data.” A recent addition to the platform, dubbed Agent Guardian, also allows companies visibility into agent activity as well as runtime control.",
-        "Cyera was founded by former members of Israel’s Unit 8200, the nation’s powerful signals intelligence agency (roughly equivalent to America’s NSA ). As of last summer, it maintained a development center in Israel. The company says that it will use the new funding to bolster its global go-to-market strategy and continue its international expansion.",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight.",
-        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
-      ],
-      "title_pt": "Cyera, uma startup de segurança cibernética focada na segurança de agentes, levanta US$ 1 bilhão",
-      "summary_pt": "À medida que os agentes assumem o controle da Internet, surgem preocupações sobre se os novos autômatos de IA podem ser controlados de forma adequada. A startup de segurança cibernética Cyera se dedica exatamente a essa missão, vendendo uma plataforma projetada para proteger o comportamento dos agentes. Esta semana, anunciou que arrecadou US$ 1 bilhão. A Cyera, fundada em 2021, revelou sua última rodada de financiamento na quarta-feira, observando que a infusão de dinheiro eleva sua avaliação total para US$ 20 bilhões. Isso representa um aumento significativo em relação à última avaliação divulgada de US$ 1",
-      "full_paragraphs_pt": [
-        "À medida que os agentes assumem o controle da Internet, surgem preocupações sobre se os novos autômatos de IA podem ser controlados de forma adequada. A startup de segurança cibernética Cyera se dedica exatamente a essa missão, vendendo uma plataforma projetada para proteger o comportamento dos agentes. Esta semana, anunciou que arrecadou US$ 1 bilhão.",
-        "A Cyera, fundada em 2021, revelou sua última rodada de financiamento na quarta-feira, observando que a infusão de dinheiro eleva sua avaliação total para US$ 20 bilhões. Isso representa um aumento significativo em relação à sua última avaliação divulgada de US$ 12 bilhões em junho deste ano.",
-        "A última rodada de financiamento foi liderada pela Cyberstarts, uma empresa israelense de capital de risco em estágio inicial com foco cibernético, mas também incluiu a participação de Goldman Sachs, Accel, Sequoia, Blackstone e outros.",
-        "A empresa, com sede em Nova York, vende uma plataforma empresarial chamada Omni, que tem como objetivo monitorar e aprovar as ações dos agentes em tempo real. Cyera diz que sua plataforma decide “se um agente deve ter permissão para agir com base em um determinado dado”. Uma adição recente à plataforma, chamada Agent Guardian, também permite às empresas visibilidade da atividade do agente, bem como controle do tempo de execução.",
-        "A Cyera foi fundada por ex-membros da Unidade 8200 de Israel, a poderosa agência de inteligência de sinais do país (aproximadamente equivalente à NSA dos EUA). Desde o verão passado, mantinha um centro de desenvolvimento em Israel. A empresa afirma que utilizará o novo financiamento para reforçar a sua estratégia global de entrada no mercado e continuar a sua expansão internacional.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
-        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
       ]
     },
     {
@@ -924,68 +1061,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "date": "Wed, 16 Dec 2026 18:00:00",
-      "published_ts": 1797444000,
-      "summary": "Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday, the company announced the acquisition of Zellic, a security firm best known for its work in cryptocurrency. “For the next 6-12 months, the most urgent threat every company will face is cybersecurity,” said Cognition in its announcement. “We’re preparing our customers and ourselves for a world where swarms of malicious agents are constantly attacking every single endpoint and system",
-      "full_paragraphs": [
-        "Cognition, maker of the AI coding agent Devin, has acquired another startup as it builds out its cybersecurity offerings. On Wednesday, the company announced the acquisition of Zellic, a security firm best known for its work in cryptocurrency.",
-        "“For the next 6-12 months, the most urgent threat every company will face is cybersecurity,” said Cognition in its announcement. “We’re preparing our customers and ourselves for a world where swarms of malicious agents are constantly attacking every single endpoint and system.”",
-        "Zellic has worked as a contractor for some of the most high-profile projects in the cryptocurrency space, including ZCash, the Solana Foundation, and Polymarket. The acquisition also includes V12, an autonomous application-security agent previously spun off from Zellic. Cognition declined to give details on the terms of the acquisition.",
-        "The new acquisition comes less than two months after Cognition acquired Corridor Security, a startup aimed at securing code written by AI agents. Cognition brought on Alex Stamos as its chief security officer earlier this year.",
-        "“We just want to get all the most thoughtful builders and security experts together to build the AI security product that will actually defend against these new attacks,” Cognition co-founder Steve Hao told TechCrunch.",
-        "The new focus comes at an exceptionally chaotic time for cybersecurity professionals. AI models have enabled a new wave of easy-to-exploit cyberattacks, often coordinated autonomously at relentless speed using tools like Artex. In December alone, AI-powered attackers have been responsible for a breach at DoorDash, a breach at the insurance giant Athene, and a string of attacks on U.S. government infrastructure.",
-        "Cognition’s answer to these new threats is a product called Devin Red Team, released earlier this month. Similar to human-led red-teaming, the product launches a swarm of agents to seek out vulnerabilities in a company’s infrastructure, testing attacks from a range of different privilege levels. Once the weak points have been revealed, a separate Security Bot offering can triage the vulnerabilities and get to work fixing them.",
-        "Some might see it as using AI to solve a problem created by AI — but for Hao, it’s the only way forward."
-      ],
-      "title_pt": "Cognition adquire Zellic, sua segunda aquisição cibernética em poucos meses",
-      "summary_pt": "A Cognition, fabricante do agente de codificação de IA Devin, adquiriu outra startup à medida que desenvolve suas ofertas de segurança cibernética. Na quarta-feira, a empresa anunciou a aquisição da Zellic, empresa de segurança mais conhecida por seu trabalho em criptomoedas. “Nos próximos 6 a 12 meses, a ameaça mais urgente que todas as empresas enfrentarão será a segurança cibernética”, afirmou a Cognition no seu anúncio. “Estamos preparando nossos clientes e a nós mesmos para um mundo onde enxames de agentes maliciosos atacam constantemente cada endpoint e sistema",
-      "full_paragraphs_pt": [
-        "A Cognition, fabricante do agente de codificação de IA Devin, adquiriu outra startup à medida que desenvolve suas ofertas de segurança cibernética. Na quarta-feira, a empresa anunciou a aquisição da Zellic, empresa de segurança mais conhecida por seu trabalho em criptomoedas.",
-        "“Nos próximos 6 a 12 meses, a ameaça mais urgente que todas as empresas enfrentarão será a segurança cibernética”, afirmou a Cognition no seu anúncio. “Estamos preparando nossos clientes e a nós mesmos para um mundo onde enxames de agentes maliciosos atacam constantemente cada endpoint e sistema.”",
-        "Zellic trabalhou como empreiteiro para alguns dos projetos de maior destaque no setor de criptomoedas, incluindo ZCash, Fundação Solana e Polymarket. A aquisição também inclui o V12, um agente autônomo de segurança de aplicativos anteriormente desmembrado da Zellic. A Cognition se recusou a fornecer detalhes sobre os termos da aquisição.",
-        "A nova aquisição ocorre menos de dois meses depois que a Cognition adquiriu a Corridor Security, uma startup que visa proteger códigos escritos por agentes de IA. A cognição trouxe Alex Stamos como seu diretor de segurança no início deste ano.",
-        "“Queremos apenas reunir todos os construtores e especialistas em segurança mais atenciosos para construir o produto de segurança de IA que realmente se defenderá contra esses novos ataques”, disse Steve Hao, cofundador da Cognition, ao TechCrunch.",
-        "O novo foco surge em um momento excepcionalmente caótico para os profissionais de segurança cibernética. Os modelos de IA permitiram uma nova onda de ataques cibernéticos fáceis de explorar, muitas vezes coordenados de forma autônoma e em velocidade implacável usando ferramentas como o Artex. Somente em dezembro, invasores alimentados por IA foram responsáveis ​​por uma violação no DoorDash, uma violação na gigante de seguros Athene e uma série de ataques à infraestrutura do governo dos EUA.",
-        "A resposta da Cognition a essas novas ameaças é um produto chamado Devin Red Team, lançado no início deste mês. Semelhante à equipe vermelha liderada por humanos, o produto lança um enxame de agentes para procurar vulnerabilidades na infraestrutura de uma empresa, testando ataques de vários níveis de privilégio diferentes. Depois que os pontos fracos forem revelados, uma oferta separada do Security Bot pode fazer a triagem das vulnerabilidades e começar a trabalhar para corrigi-las.",
-        "Alguns podem ver isso como o uso de IA para resolver um problema criado pela IA – mas para Hao, é o único caminho a seguir."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "date": "Wed, 16 Dec 2026 17:39:53",
-      "published_ts": 1797442793,
-      "summary": "Google is conceding the fight over AI, at least when it comes to its use by schools and children. On Wednesday, the company announced that it will allow K-12 school administrators to choose a version of Google Search that does not have AI features, such as AI Overviews, AI Mode, or Google Lens. Instead, Search will only include tabs for the web, images, videos, news, and books. The tech giant said it would also bring a similar set of features to parents, so they could control whether their children have access to A",
-      "full_paragraphs": [
-        "Google is conceding the fight over AI, at least when it comes to its use by schools and children. On Wednesday, the company announced that it will allow K-12 school administrators to choose a version of Google Search that does not have AI features, such as AI Overviews, AI Mode, or Google Lens. Instead, Search will only include tabs for the web, images, videos, news, and books.",
-        "The tech giant said it would also bring a similar set of features to parents, so they could control whether their children have access to AI.",
-        "The changes, which will roll out in the months ahead, were made following an agreement with the U.S. Federal Trade Commission (FTC). The company agreed to pay $1 billion to settle claims by the agency, marking the largest settlement to date under the Children’s Online Privacy Protection Act (COPPA), Reuters says. Previously, TikTok’s $400 million settlement with the FTC had been the largest.",
-        "The agency had accused Google of deceptively rolling out its Gemini AI to users under 13 without parental consent and violating COPPA, which restricts how companies can collect data on children.",
-        "The decision comes after Google faced significant backlash for its plan, announced in November, that would essentially disable schools’ access to Google Search if they restricted AI features. At the time, the company claimed that AI and Search were “deeply integrated,” so disabling AI while leaving Search accessible would not be possible. After pushback from schools, parents, and politicians, Google has now changed its tune.",
-        "“We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,” wrote Chris Phillips, Google VP & General Manager for Education. “Today, based on their feedback, and following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control,” he added.",
-        "The settlement is expected to be filed with the court on Wednesday.",
-        "When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence."
-      ],
-      "title_pt": "O Google permitirá que as escolas desliguem a IA na Pesquisa após acordo de US$ 1 bilhão da FTC",
-      "summary_pt": "O Google está admitindo a luta pela IA, pelo menos no que diz respeito ao seu uso por escolas e crianças. Na quarta-feira, a empresa anunciou que permitirá que administradores de escolas de ensino fundamental e médio escolham uma versão da Pesquisa Google que não possui recursos de IA, como visões gerais de IA, modo AI ou Google Lens. Em vez disso, a Pesquisa incluirá apenas guias da web, imagens, vídeos, notícias e livros. A gigante da tecnologia disse que também traria um conjunto semelhante de recursos para os pais, para que pudessem controlar se seus filhos têm acesso a A.",
-      "full_paragraphs_pt": [
-        "O Google está admitindo a luta pela IA, pelo menos no que diz respeito ao seu uso por escolas e crianças. Na quarta-feira, a empresa anunciou que permitirá que administradores de escolas de ensino fundamental e médio escolham uma versão da Pesquisa Google que não possui recursos de IA, como visões gerais de IA, modo AI ou Google Lens. Em vez disso, a Pesquisa incluirá apenas guias da web, imagens, vídeos, notícias e livros.",
-        "A gigante da tecnologia disse que também traria um conjunto semelhante de recursos para os pais, para que pudessem controlar se seus filhos têm acesso à IA.",
-        "As mudanças, que serão implementadas nos próximos meses, foram feitas após um acordo com a Comissão Federal de Comércio dos EUA (FTC). A empresa concordou em pagar US$ 1 bilhão para resolver as reivindicações da agência, marcando o maior acordo até o momento sob a Lei de Proteção à Privacidade Online das Crianças (COPPA), diz a Reuters. Anteriormente, o acordo de US$ 400 milhões da TikTok com a FTC havia sido o maior.",
-        "A agência acusou o Google de lançar enganosamente sua IA Gemini para usuários menores de 13 anos sem o consentimento dos pais e de violar a COPPA, que restringe a forma como as empresas podem coletar dados sobre crianças.",
-        "A decisão ocorre depois que o Google enfrentou uma reação negativa significativa ao seu plano, anunciado em novembro, que essencialmente desativaria o acesso das escolas à Pesquisa Google se restringissem os recursos de IA. Na época, a empresa alegou que a IA e a Pesquisa estavam “profundamente integradas”, portanto, não seria possível desativar a IA e deixar a Pesquisa acessível. Após a resistência de escolas, pais e políticos, o Google mudou de tom.",
-        "“Ouvimos claramente de educadores, pais e legisladores que as escolas e as famílias querem mais controle sobre os produtos de IA para os alunos”, escreveu Chris Phillips, vice-presidente e gerente geral de educação do Google. “Hoje, com base no feedback deles e na sequência de um acordo com a Comissão Federal de Comércio (FTC), estamos a dar mais controlo às escolas e às famílias”, acrescentou.",
-        "O acordo deverá ser apresentado ao tribunal na quarta-feira.",
-        "Quando você compra por meio de links em nossos artigos, podemos ganhar uma pequena comissão. Isso não afeta nossa independência editorial."
-      ]
-    },
-    {
       "source": "Google AI / DeepMind",
       "section": "labs",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -1017,37 +1092,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "date": "Wed, 16 Dec 2026 15:54:58",
-      "published_ts": 1797436498,
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "full_paragraphs": [
-        "Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go toward improving its own financial platform and bevy of side AI products.",
-        "The financing involves the issuance of new shares to investors, rather than the sale of existing shares, bringing fresh capital to the company. In some instances, this type of financing could dilute the stakes of existing shareholders, but Ramp says most large investors bought more shares to keep their stakes intact. Ramp is also preparing to launch an employee tender this month, allowing employees to sell shares to investors, a source familiar with the matter told TechCrunch.",
-        "This is Ramp’s third fundraise this year. The fintech last raised $1.85 billion at a $60 billion valuation two months ago, following a raise of $750 million at a $44 billion valuation in June.",
-        "Coatue Management led Ramp’s most recent round, alongside Thrive Capital, Founders Fund, and TPG.",
-        "The funding comes as the New York-based startup’s revenue continues to ramp up, with the company expecting to reach $2.5 billion in annualized revenue by the end of 2026, with positive cash flow. According to Ramp, the company handles more than $350 billion in annualized total payment volume, which is up 170% year-over-year, for 100,000 businesses, including Visa, Uber, Shopify, Robinhood, and Notion.",
-        "Ramp began as a corporate credit card provider in 2019 and has evolved into a financial operations platform that helps businesses manage and automate corporate spending. As such, it has a unique view into how enterprises and smaller businesses are spending on AI tokens. It regularly publishes data that challenges the assumptions of the AI boom. Earlier this month, Ramp data showed that while AI spending is trending upward, overall token spending is flatlining, due in part to price discounts.",
-        "Over the years, Ramp has evolved from moving money for businesses to providing AI tools that “put the money to work, from paying a vendor to closing the books to shipping a product,” according to Eric Glyman, co-founder and co-CEO of Ramp.",
-        "Ramp will focus its funds on growing those AI tools, including Router, which matches each task to the right AI model based on performance and cost; Glass, a collaborative AI workspace for prototype-building; and Inspect, a coding agent that Ramp says internally wrote 74% of the company’s internal pull requests last month."
-      ],
-      "title_pt": "A avaliação da Ramp quase dobra em 6 meses com aumento de US$ 3 bilhões",
-      "summary_pt": "A Ramp está levantando US$ 3 bilhões com uma avaliação de US$ 78 bilhões, sua terceira arrecadação de fundos este ano, para expandir sua plataforma de operações financeiras e crescente conjunto de ferramentas de IA.",
-      "full_paragraphs_pt": [
-        "A empresa de gerenciamento de despesas Ramp está levantando uma rodada de financiamento primário de US$ 3 bilhões com uma avaliação de US$ 78 bilhões, dinheiro que a empresa diz que irá para melhorar sua própria plataforma financeira e um conjunto de produtos secundários de IA.",
-        "O financiamento envolve a emissão de novas ações aos investidores, em vez da venda de ações existentes, trazendo novo capital para a empresa. Em alguns casos, este tipo de financiamento poderia diluir as participações dos acionistas existentes, mas Ramp diz que a maioria dos grandes investidores comprou mais ações para manter as suas participações intactas. A Ramp também está se preparando para lançar uma licitação para funcionários este mês, permitindo que os funcionários vendam ações a investidores, disse uma fonte familiarizada com o assunto ao TechCrunch.",
-        "Esta é a terceira arrecadação de fundos da Ramp este ano. A fintech levantou US$ 1,85 bilhão pela última vez, com uma avaliação de US$ 60 bilhões, há dois meses, após um aumento de US$ 750 milhões, com uma avaliação de US$ 44 bilhões, em junho.",
-        "A Coatue Management liderou a rodada mais recente da Ramp, ao lado da Thrive Capital, Founders Fund e TPG.",
-        "O financiamento surge num momento em que a receita da startup sediada em Nova Iorque continua a aumentar, com a empresa esperando atingir 2,5 mil milhões de dólares em receitas anualizadas até ao final de 2026, com fluxo de caixa positivo. De acordo com Ramp, a empresa lida com mais de US$ 350 bilhões em volume total anualizado de pagamentos, um aumento de 170% ano a ano, para 100.000 empresas, incluindo Visa, Uber, Shopify, Robinhood e Notion.",
-        "A Ramp começou como fornecedora de cartão de crédito corporativo em 2019 e evoluiu para uma plataforma de operações financeiras que ajuda as empresas a gerenciar e automatizar os gastos corporativos. Como tal, tem uma visão única de como as empresas e pequenas empresas estão gastando em tokens de IA. Publica regularmente dados que desafiam os pressupostos do boom da IA. No início deste mês, os dados da Ramp mostraram que, embora os gastos com IA apresentem tendência de aumento, os gastos gerais com tokens estão estagnados, em parte devido a descontos nos preços.",
-        "Ao longo dos anos, a Ramp evoluiu da movimentação de dinheiro para empresas para o fornecimento de ferramentas de IA que “colocam o dinheiro para trabalhar, desde o pagamento de um fornecedor até o fechamento dos livros e o envio de um produto”, de acordo com Eric Glyman, cofundador e co-CEO da Ramp.",
-        "A Ramp concentrará seus fundos no crescimento dessas ferramentas de IA, incluindo o Router, que combina cada tarefa com o modelo de IA certo com base no desempenho e no custo; Glass, um espaço de trabalho colaborativo de IA para construção de protótipos; e Inspect, um agente de codificação que, segundo Ramp, escreveu internamente 74% das solicitações pull internas da empresa no mês passado."
-      ]
-    },
-    {
       "source": "The Verge AI",
       "section": "newsletters",
       "title": "Photoshop and Lightroom will let you disable generative AI",
@@ -1076,37 +1120,6 @@
         "Esta atualização segue questões crescentes de transparência em torno de como imagens e vídeos são feitos ou editados usando ferramentas generativas de IA, como as do pacote criativo da Adobe, com pessoas e plataformas online achando cada vez mais difícil distinguir entre conteúdo autêntico e falsificação de IA. O Facebook e o Instagram tiveram problemas ao aplicar erroneamente rótulos de IA a conteúdo levemente editado, enquanto deepfakes gerados por IA escapavam dos sistemas de detecção do Meta. O New York Times também alertou seus fotógrafos em novembro para evitarem o uso de versões mais recentes do Photoshop devido à preocupação de que os metadados sinalizariam as fotografias editoriais como geradas por IA porque “pode não ser aparente” que os recursos de edição estejam usando IA generativa.",
         "Desativar a configuração desativará recursos como Preenchimento generativo e Expansão generativa no Photoshop e Remoção generativa no Lightroom, mas não afetará ferramentas alimentadas por IA, como Selecionar assunto ou Mascaramento, que não usam tecnologia generativa. Os recursos não desaparecerão no Photoshop, no entanto, pois a Adobe observa que eles aparecerão em um estado esmaecido para ajudar os usuários a identificar quais ferramentas usam IA generativa, enquanto alguns recursos generativos no Lightroom ficarão esmaecidos ou ocultos dependendo de onde estão localizados no software.",
         "“Sabemos que isso atende apenas parte do que você pediu e vamos desenvolver isso com controles adicionais e maior clareza no produto em toda a Creative Cloud nos próximos meses”, disse Deepa Subramaniam, chefe de marketing de produto da Adobe, no anúncio do blog da Adobe. “Em nossas conversas contínuas com a comunidade criativa, organizações de notícias, empresas de mídia e agências criativas e de marketing, ouvimos o quanto é importante saber quais ferramentas usam IA generativa e como seu uso pode se refletir no conteúdo que você cria e compartilha, especialmente quando você trabalha para atender aos padrões editoriais, requisitos do cliente e outras obrigações.”"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "date": "Wed, 16 Dec 2026 15:34:04",
-      "published_ts": 1797435244,
-      "summary": "Meta is rolling out new safety features for teens after agreeing in August to pay up to $18 billion to settle a lawsuit brought by 29 U.S. state attorneys general. New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February. To encourage teens to take a break, the company will show them reminders after 15 minutes of continuous usage on Facebook or Instagram. They will also get additional prompts to stop using the apps when they reach 60 minutes and 90 mi",
-      "full_paragraphs": [
-        "Meta is rolling out new safety features for teens after agreeing in August to pay up to $18 billion to settle a lawsuit brought by 29 U.S. state attorneys general. New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February.",
-        "To encourage teens to take a break, the company will show them reminders after 15 minutes of continuous usage on Facebook or Instagram. They will also get additional prompts to stop using the apps when they reach 60 minutes and 90 minutes of total daily usage. If teens continue to use them, Meta will nudge them toward features like Projects on Instagram, which is the company’s experience for exploring age-appropriate interests.",
-        "As part of Wednesday’s rollout, parents will be able to set their teens’ feeds to display posts from people they follow and their friends in chronological order by default. For teens who don’t have the chronological feed enabled, Meta will prompt them to choose that option. The company said these changes are rolling out to participating U.S. states by the end of the month.",
-        "Many of the company’s changes will take effect next year, when it will allow parents to set a default two-hour daily usage time across Instagram and Facebook. Meta said that the usage time on either of the apps will count toward the limit, and it has put safeguards in place to detect teens using multiple accounts. The company will also notify parents if a teen is trying to create additional accounts. Last month, Meta globally expanded its age-detection technology designed to prevent teens from passing themselves off as adults.",
-        "Meta will also block teens’ access to its social apps by default between midnight and 6 a.m. while muting notifications between 10 p.m. and 7 a.m. Meta will also mute notifications during school hours from 8 a.m. to 3 p.m., apart from security alerts and direct messages.",
-        "Parents will be able to adjust these time limits and also choose to restrict direct messaging on Facebook and Instagram.",
-        "The company is also adding measures like hiding reaction counts by default and restricting filters mimicking cosmetic surgery or extreme makeup effects.",
-        "Meta is also urging TikTok and YouTube to adopt some of these measures, as $5.3 billion of the settlement money is contingent on these platforms agreeing to new rules."
-      ],
-      "title_pt": "Meta adiciona recursos de segurança para adolescentes, incluindo lembretes de intervalo de 15 minutos, após acordo de US$ 18 bilhões",
-      "summary_pt": "A Meta está lançando novos recursos de segurança para adolescentes depois de concordar em agosto em pagar até US$ 18 bilhões para resolver uma ação movida por 29 procuradores-gerais estaduais dos EUA. Novos recursos para adolescentes de 13 a 17 anos, incluindo lembretes de intervalos, chegam hoje, com mais mudanças chegando em fevereiro. Para incentivar os adolescentes a fazerem uma pausa, a empresa mostrará lembretes após 15 minutos de uso contínuo no Facebook ou Instagram. Eles também receberão avisos adicionais para parar de usar os aplicativos quando atingirem 60 minutos e 90 milhas",
-      "full_paragraphs_pt": [
-        "A Meta está lançando novos recursos de segurança para adolescentes depois de concordar em agosto em pagar até US$ 18 bilhões para resolver uma ação movida por 29 procuradores-gerais estaduais dos EUA. Novos recursos para adolescentes de 13 a 17 anos, incluindo lembretes de intervalos, chegam hoje, com mais mudanças chegando em fevereiro.",
-        "Para incentivar os adolescentes a fazerem uma pausa, a empresa mostrará lembretes após 15 minutos de uso contínuo no Facebook ou Instagram. Eles também receberão avisos adicionais para parar de usar os aplicativos quando atingirem 60 minutos e 90 minutos de uso diário total. Se os adolescentes continuarem a usá-los, o Meta os incentivará a usar recursos como Projetos no Instagram, que é a experiência da empresa para explorar interesses adequados à idade.",
-        "Como parte do lançamento de quarta-feira, os pais poderão configurar os feeds de seus filhos adolescentes para exibir postagens de pessoas que eles seguem e de seus amigos em ordem cronológica por padrão. Para adolescentes que não têm o feed cronológico habilitado, o Meta solicitará que escolham essa opção. A empresa disse que essas mudanças serão implementadas nos estados participantes dos EUA até o final do mês.",
-        "Muitas das mudanças da empresa entrarão em vigor no próximo ano, quando permitirá que os pais definam um tempo padrão de uso diário de duas horas no Instagram e no Facebook. Meta disse que o tempo de uso de qualquer um dos aplicativos contará para o limite e implementou proteções para detectar adolescentes usando várias contas. A empresa também notificará os pais se um adolescente tentar criar contas adicionais. No mês passado, a Meta expandiu globalmente a sua tecnologia de detecção de idade concebida para evitar que os adolescentes se passassem por adultos.",
-        "A Meta também bloqueará o acesso dos adolescentes aos seus aplicativos sociais por padrão entre meia-noite e 6h, enquanto silencia as notificações entre 22h. e 7h O Meta também silenciará as notificações durante o horário escolar, das 8h às 15h, além de alertas de segurança e mensagens diretas.",
-        "Os pais poderão ajustar esses limites de tempo e também optar por restringir mensagens diretas no Facebook e Instagram.",
-        "A empresa também está adicionando medidas como ocultar contagens de reações por padrão e restringir filtros que imitam cirurgias estéticas ou efeitos extremos de maquiagem.",
-        "A Meta também está instando o TikTok e o YouTube a adotarem algumas dessas medidas, já que US$ 5,3 bilhões do dinheiro do acordo dependem da concordância dessas plataformas com as novas regras."
       ]
     },
     {
@@ -1294,151 +1307,128 @@
       ]
     },
     {
-      "source": "NVIDIA Developer (Jetson/Omniverse)",
-      "section": "industria",
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "date": "2026-12-16T02:12:10Z",
-      "published_ts": 1797387130,
-      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+      "url": "https://www.deeplearning.ai/the-batch/tag/letters",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks.",
       "full_paragraphs": [
-        "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind these applications. And NVIDIA Jetson brings together accelerated computing, AI software, and interfaces for cameras and robots to help you…"
+        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
+        "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks.",
+        "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour.",
+        "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+        "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
+        "Building an agent harness has been a rapidly growing method to build an AI agent.",
+        "LinkedIn data shows that AI has helped create 2 million jobs.",
+        "Following our annual tradition, this special Halloween edition of The Batch treats leading AI fears."
       ],
-      "title_pt": "Crie seu próximo projeto de IA usando modelos abertos no NVIDIA Jetson",
-      "summary_pt": "Transforme uma câmera em um assistente que entende seu espaço de trabalho, dê a um robô uma interface de conversação ou construa um monitor de vídeo que detecte eventos e...",
+      "published_ts": 1797409311,
+      "title_pt": "Modelo aberto da Amazon, um aviso enigmático, o mais recente gadget de IA da Meta, pesquisa sobre memória agente",
+      "summary_pt": "✨Novo Curso! Inscreva-se em Adaptação do trabalho em equipe para desenvolvimento de software assistido por IA Os chatbots de IA são terríveis para o aprendizado. Os principais sistemas de IA são ótimos para dar respostas e concluir tarefas.",
       "full_paragraphs_pt": [
-        "Transforme uma câmera em um assistente que entende seu espaço de trabalho, dê a um robô uma interface de conversação ou construa um monitor de vídeo que detecte eventos e explique o que aconteceu. Os modelos abertos fornecem capacidades de percepção, raciocínio e ação por trás dessas aplicações. E o NVIDIA Jetson reúne computação acelerada, software de IA e interfaces para câmeras e robôs para ajudar você…"
+        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
+        "Os chatbots de IA são terríveis para o aprendizado. Os principais sistemas de IA são ótimos para dar respostas e concluir tarefas.",
+        "Acabamos de lançar “Agent Harness Engineering” no DeepLearning.AI, um curso de curta duração que ensina os fundamentos da construção de um agente em cerca de uma hora.",
+        "Estou ansioso para ver muitos de vocês no AI Dev em Nova York na segunda-feira, 30 de novembro!",
+        "Fiquei triste ao saber que Jensen Huang se demitiu da Nvidia na semana passada",
+        "Construir um equipamento de agente tem sido um método de rápido crescimento para construir um agente de IA.",
+        "Os dados do LinkedIn mostram que a IA ajudou a criar 2 milhões de empregos.",
+        "Seguindo nossa tradição anual, esta edição especial de Halloween do The Batch trata dos principais medos da IA."
       ]
     },
     {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: harness-hub/harness-leaderboard",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 855 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Reinforcement Learning Heats Up, White House Orders Muscular AI Policy, Computer Use Gains Momentum, Fine Control of Fine-Tuning",
+      "url": "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
+        "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
+        "There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
+        "This membership gives you full access to 150+ programs, including my Agentic AI course launched earlier this month, our LLM Post-training course by Sharon Zhou and our PyTorch professional certificate by Laurence Moroney that were launched this week, and all of DeepLearning.AI's top courses and professional certificates. I'm personally working hard on this membership program to help you build applications that can launch or accelerate your career, and shape the future of AI.",
+        "All of DeepLearning.AI’s course videos remain free to view on our platform. Pro membership adds that critical hands-on learning: Labs to build working systems from scratch, practice questions to hone your understanding, and certificates to show others your skills.",
+        "Beyond courses, I am working on new tools to help you build AI applications and grow your career (and have fun doing so!). Many of these tools will be available first to DeepLearning.AI Pro members. So please join to be the first to hear about these new developments!",
+        "Try out Pro membership for free, and let me know what you build!",
+        "Stay updated with weekly AI News and Insights delivered to your inbox"
+      ],
+      "published_ts": 1797409311,
+      "title_pt": "O aprendizado por reforço esquenta, a Casa Branca ordena uma política de IA muscular, o uso do computador ganha impulso, o controle preciso do ajuste fino",
+      "summary_pt": "✨Novo Curso! Inscreva-se na Adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Hoje estou lançando o DeepLearning.AI Pro – a única associação que mantém você na vanguarda da IA. Por favor, participe!",
+      "full_paragraphs_pt": [
+        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
+        "Hoje estou lançando o DeepLearning.AI Pro – a assinatura que mantém você na vanguarda da IA. Por favor, participe!",
+        "Nunca houve um momento na história da humanidade em que a distância entre ter uma ideia e construí-la tenha sido menor. Coisas que exigiriam meses de trabalho para uma equipe de pesquisadores, desenvolvedores e engenheiros agora podem ser construídas por um pequeno grupo ou até mesmo por um indivíduo usando IA, em poucos dias. É por isso que estamos lançando o DeepLearning.AI Pro.",
+        "Esta associação dá a você acesso total a mais de 150 programas, incluindo meu curso Agentic AI lançado no início deste mês, nosso curso de pós-treinamento LLM de Sharon Zhou e nosso certificado profissional PyTorch de Laurence Moroney que foram lançados esta semana, e todos os principais cursos e certificados profissionais do DeepLearning.AI. Pessoalmente, estou trabalhando duro neste programa de associação para ajudá-lo a criar aplicativos que possam lançar ou acelerar sua carreira e moldar o futuro da IA.",
+        "Todos os vídeos dos cursos do DeepLearning.AI permanecem gratuitos para visualização em nossa plataforma. A associação Pro acrescenta aquele aprendizado prático crítico: laboratórios para construir sistemas funcionais do zero, questões práticas para aprimorar sua compreensão e certificados para mostrar suas habilidades aos outros.",
+        "Além dos cursos, estou trabalhando em novas ferramentas para ajudá-lo a criar aplicativos de IA e expandir sua carreira (e se divertir fazendo isso!). Muitas dessas ferramentas estarão disponíveis primeiro para membros do DeepLearning.AI Pro. Então, por favor, inscreva-se para ser o primeiro a saber sobre esses novos desenvolvimentos!",
+        "Experimente a assinatura Pro gratuitamente e conte-me o que você criou!",
+        "Fique atualizado com notícias e insights semanais sobre IA entregues em sua caixa de entrada"
+      ]
     },
     {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: hugging-apps/bfs-best-face-swap",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,373 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1",
+      "url": "https://www.deeplearning.ai/the-batch/issue-286",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype ",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
+        "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down training costs.",
+        "About a week ago, DeepSeek, a company based in China, released DeepSeek-R1, a remarkable model whose performance on benchmarks is comparable to OpenAI’s o1. Further, it was released as an open weight model with a permissive MIT license. At Davos last week, I got a lot of questions about it from non-technical business leaders. And on Monday, the stock market saw a “DeepSeek selloff”: The share prices of Nvidia and a number of other U.S. tech companies plunged. (As of the time of writing, they have recovered somewhat.)",
+        "Here’s what I think DeepSeek has caused many people to realize:",
+        "China is catching up to the U.S. in generative AI. When ChatGPT was launched in November 2022, the U.S. was significantly ahead of China in generative AI. Impressions change slowly, and so even recently I heard friends in both the U.S. and China say they thought China was behind. But in reality, this gap has rapidly eroded over the past two years. With models from China such as Qwen (which my teams have used for months), Kimi, InternVL, and DeepSeek, China had clearly been closing the gap, and in areas such as video generation there were already moments where China seemed to be in the lead.",
+        "I’m thrilled that DeepSeek-R1 was released as an open weight model, with a technical report that shares many details. In contrast, a number of U.S. companies have pushed for regulation to stifle open source by hyping up hypothetical AI dangers such as human extinction. It is now clear that open source/open weight models are a key part of the AI supply chain: Many companies will use them. If the U.S. continues to stymie open source, China will come to dominate this part of the supply chain and many businesses will end up using models that reflect China’s values much more than America’s.",
+        "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
+        "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more."
+      ],
+      "published_ts": 1797409311,
+      "title_pt": "DeepSeek aprimora seu raciocínio: DeepSeek-R1, um rival acessível do o1 da OpenAI",
+      "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para o desenvolvimento de software assistido por IA O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está alcançando os EUA em IA generativa, com implicações para a cadeia de fornecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo",
+      "full_paragraphs_pt": [
+        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
+        "O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está a alcançar os EUA em IA generativa, com implicações para a cadeia de fornecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo em torno do poder de processamento, as inovações algorítmicas estão rapidamente reduzindo os custos de treinamento.",
+        "Há cerca de uma semana, a DeepSeek, uma empresa com sede na China, lançou o DeepSeek-R1, um modelo notável cujo desempenho em benchmarks é comparável ao o1 da OpenAI. Além disso, foi lançado como um modelo de peso aberto com uma licença permissiva do MIT. Em Davos, na semana passada, recebi muitas perguntas sobre o assunto por parte de líderes empresariais não técnicos. E na segunda-feira, o mercado de ações viu uma “venda DeepSeek”: os preços das ações da Nvidia e de uma série de outras empresas de tecnologia dos EUA despencaram. (No momento em que este artigo foi escrito, eles se recuperaram um pouco.)",
+        "Aqui está o que acho que o DeepSeek fez com que muitas pessoas percebessem:",
+        "A China está alcançando os EUA em IA generativa. Quando o ChatGPT foi lançado em novembro de 2022, os EUA estavam significativamente à frente da China em IA generativa. As impressões mudam lentamente e, recentemente, ouvi amigos nos EUA e na China dizerem que pensavam que a China estava atrasada. Mas, na realidade, esta lacuna diminuiu rapidamente nos últimos dois anos. Com modelos da China como Qwen (que minhas equipes usam há meses), Kimi, InternVL e DeepSeek, a China vinha claramente diminuindo a lacuna e em áreas como geração de vídeo já houve momentos em que a China parecia estar na liderança.",
+        "Estou emocionado que o DeepSeek-R1 tenha sido lançado como um modelo aberto, com um relatório técnico que compartilha muitos detalhes. Em contraste, várias empresas dos EUA pressionaram por uma regulamentação que reprimisse o código aberto, exaltando perigos hipotéticos da IA, como a extinção humana. Agora está claro que os modelos de código aberto/peso aberto são uma parte fundamental da cadeia de fornecimento de IA: muitas empresas os utilizarão. Se os EUA continuarem a impedir o código aberto, a China dominará esta parte da cadeia de abastecimento e muitas empresas acabarão por utilizar modelos que reflectem muito mais os valores da China do que os da América.",
+        "Os modelos de peso aberto estão comoditizando a camada do modelo de base. Como escrevi anteriormente, os preços dos tokens LLM têm caído rapidamente e os pesos abertos contribuíram para essa tendência e deram aos desenvolvedores mais opções. O o1 da OpenAI custa US$ 60 por milhão de tokens de saída; DeepSeek R1 custa US$ 2,19. Essa diferença de quase 30x chamou a atenção de muita gente para a tendência de queda dos preços.",
+        "O negócio de treinar modelos básicos e vender acesso à API é difícil. Muitas empresas nesta área ainda procuram um caminho para recuperar o enorme custo do treinamento de modelos. O artigo “A pergunta de US$ 600 bilhões da IA” expõe bem o desafio (mas, para ser claro, acho que as empresas modelo de base estão fazendo um ótimo trabalho e espero que tenham sucesso). Por outro lado, construir aplicativos com base em modelos básicos apresenta muitas oportunidades de negócios excelentes. Agora que outros gastaram bilhões treinando esses modelos, você pode acessá-los por meros dólares para construir chatbots de atendimento ao cliente, resumidores de e-mail, médicos de IA, assistentes de documentos jurídicos e muito mais."
+      ]
     },
     {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: ideogram-ai/ideogram-4.6",
-      "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 100 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "Espaço: ideograma-ai/ideograma-4.6",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 81 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: MiniMaxAI/minimax-h3-image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 658 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,177 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,177 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,110 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,110 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,979 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,979 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,275 curtidas e 8,624 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "ideogram-ai/Ideogram-4.6-dev (image-to-image)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-image', com 1,275 curtidas e 8,624 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,330 curtidas e 5,044,120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.330 curtidas e 5.044.120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 942 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 942 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
+      "source": "The Batch (Andrew Ng)",
+      "section": "newsletters",
+      "title": "Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "url": "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
+      "date": "Semanal",
+      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+      "full_paragraphs": [
+        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
+        "A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
+        "What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer parameters and a different base model.)",
+        "Mixture of experts (MoE) basics: The MoE architecture uses different subsets of its parameters to process different inputs. Each MoE layer contains a group of neural networks, or experts, preceded by a gating module that learns to choose which one(s) to use based on the input. In this way, different experts learn to specialize in different types of examples. Because not all parameters are used to produce any given output, the network uses less energy and runs faster than models of similar size that use all parameters to process every input.",
+        "How it works: DeepSeek-R1 is a version of DeepSeek-V3-Base that was fine-tuned over four stages to enhance its ability to process a chain of thought (CoT). It’s a mixture-of-experts transformer with 671 billion total parameters, 37 billion of which are active at any given time, and it processes 128,000 tokens of input context. Access to the model via DeepSeek’s API costs $0.55 per million input tokens ($0.14 for cached inputs) and $2.19 per million output tokens. (In comparison, o1 costs $15 per million input tokens, $7.50 for cached inputs, and $60 per million output tokens.)",
+        "Other models: DeepSeek researchers also released seven related models.",
+        "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
+        "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate."
+      ],
+      "published_ts": 1797409311,
+      "title_pt": "Construindo chicotes de agente, provando a hipótese de Riemann, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
+      "full_paragraphs_pt": [
+        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
+        "Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
+        "O que há de novo: DeepSeek lançou DeepSeek-R1, um grande modelo de linguagem que executa longas linhas de raciocínio antes de produzir resultados. O código e os pesos são licenciados gratuitamente para uso comercial e pessoal, incluindo o treinamento de novos modelos nas saídas R1. O artigo fornece uma visão detalhada do treinamento de um modelo de alto desempenho que implementa uma cadeia de pensamento sem orientação explícita. (DeepSeek-R1-lite-preview foi lançado em novembro com menos parâmetros e um modelo base diferente.)",
+        "Noções básicas de mistura de especialistas (MoE): A arquitetura do MoE usa diferentes subconjuntos de seus parâmetros para processar diferentes entradas. Cada camada do MoE contém um grupo de redes neurais, ou especialistas, precedido por um módulo de controle que aprende a escolher qual(is) usar(em) com base na entrada. Dessa forma, diferentes especialistas aprendem a se especializar em diferentes tipos de exemplos. Como nem todos os parâmetros são usados ​​para produzir uma determinada saída, a rede utiliza menos energia e funciona mais rápido do que modelos de tamanho semelhante que usam todos os parâmetros para processar cada entrada.",
+        "Como funciona: DeepSeek-R1 é uma versão do DeepSeek-V3-Base que foi ajustada em quatro estágios para aprimorar sua capacidade de processar uma cadeia de pensamento (CoT). É um transformador misto de especialistas com 671 bilhões de parâmetros totais, 37 bilhões dos quais estão ativos a qualquer momento, e processa 128.000 tokens de contexto de entrada. O acesso ao modelo por meio da API do DeepSeek custa US$ 0,55 por milhão de tokens de entrada (US$ 0,14 para entradas em cache) e US$ 2,19 por milhão de tokens de saída. (Em comparação, o1 custa US$ 15 por milhão de tokens de entrada, US$ 7,50 para entradas em cache e US$ 60 por milhão de tokens de saída.)",
+        "Outros modelos: Os pesquisadores do DeepSeek também lançaram sete modelos relacionados.",
+        "Resultados: Nos testes do DeepSeek, o DeepSeek-R1 ficou cara a cara com o1, superando esse modelo em 5 dos 11 benchmarks testados. Alguns dos outros novos modelos também mostraram desempenho competitivo.",
+        "Por que é importante: No final do ano passado, o o1 da OpenAI deu início a uma tendência para os chamados modelos de raciocínio que implementam um CoT sem aviso explícito. Mas o1 e o3, seus sucessores ainda não amplamente disponíveis, escondem suas etapas de raciocínio. Em contraste, o DeepSeek-R1 descobre tudo, permitindo que os usuários vejam as etapas que o modelo seguiu para chegar a uma resposta específica. Os próprios experimentos do DeepSeek com destilação mostram o quão poderosos esses modelos podem ser para professores treinarem modelos de alunos menores. Além disso, parecem transmitir alguns dos benefícios das suas capacidades de raciocínio, tornando os seus alunos mais precisos."
+      ]
     },
     {
       "source": "Anthropic News (Claude)",
@@ -1454,7 +1444,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1482,7 +1472,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1511,7 +1501,7 @@
         "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
         "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Avançando o padrão de hardware do modelo com braço",
       "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
       "full_paragraphs_pt": [
@@ -1540,7 +1530,7 @@
         "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.",
         "Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee."
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na Ucrânia",
       "summary_pt": "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, estamos a partilhar detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detectar e interromper futuras operações deste tipo como e",
       "full_paragraphs_pt": [
@@ -1553,6 +1543,136 @@
         "Claude foi utilizado como parte do “back office” da operação, principalmente para o trabalho técnico e administrativo de gestão do negócio. Os atores usaram Claude para construir e manter software para rastrear recrutas desde o primeiro contato até sua chegada à Rússia. A empresa também orientou Claude a redigir os roteiros usados ​​pelos recrutadores para atrair alvos e a planejar rotas de viagem tortuosas projetadas para transportar recrutas de seus países de origem para a Rússia, ocultando seu destino. Claude também foi utilizado para produzir planilhas de folha de pagamento, relatórios diários e painéis de desempenho para a equipe da operação.",
         "Finalmente, os atores instruíram Claude a criar um aplicativo móvel que monitorasse a localização dos recrutas e desse aos atores acesso aos registros de chamadas e mensagens de texto dos recrutas. Através da aplicação, os recrutas também assinavam documentos que davam à operação acesso a uma conta bancária russa que seria aberta em seu nome após a sua chegada, da qual a operação retiraria uma taxa."
       ]
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,295 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,295 curtidas e 44,508 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,184 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,184 curtidas e 355,962 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,049 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,049 curtidas e 13,017,502 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,370 curtidas e 5,044,120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.370 curtidas e 5.044.120 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 988 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 988 curtidas e 7,849 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,150 curtidas e 33,426,285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "unsloth/Qwen4-35B-A3B-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 4.150 curtidas e 33.426.285 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 863 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: hugging-apps/bfs-best-face-swap",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,386 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: MiniMaxAI/minimax-h3-image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 662 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1571,7 +1691,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1602,7 +1722,7 @@
         "The Enterprise terms also state: “For the avoidance of doubt, any improvements, updates, derivatives, or enhancements to the Company Models that are not custom trained exclusively on Licensee Content shall be deemed Company Intellectual Property.”",
         "Our licensing page says: “Under Ultralytics AGPL-3.0 guidance, compliance means publicly releasing the complete corresponding source code for the entire derivative work, including the larger application, modifications, scripts, configuration files, and, where applicable, model weights. If you do not want to open-source the full project, you need an Enterprise License.”"
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "Licença do conjunto de dados de treinamento Yolo",
       "summary_pt": "Dados de treinamento e licenciamento Ultralytics YOLO: o que nossa página de licenciamento e os termos empresariais dizem sobre modelos treinados e conteúdo do licenciado, citados. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1633,7 +1753,7 @@
         "The Enterprise terms state: “For clarity, the license is only granted to Licensee; it does not extend to any customers or end users of Licensee.”",
         "““License Scope” means, if applicable, the scope of Licensee’s authorized use of the Software, including project, deployments, territory, use case, environment, number of users or instances, business units, or any other limitations as set forth in the Order Form for which the Software is licensed.”"
       ],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "OEMs de integradores de sistema de licença Yolo",
       "summary_pt": "Licenciamento Ultralytics YOLO para integradores de sistemas e OEMs: o que os termos empresariais dizem sobre licenciados, contratantes e produtos, palavra por palavra. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1653,54 +1773,36 @@
       "title": "Yolo License Prototype To Production",
       "url": "https://www.ultralytics.com/blog/yolo-license-prototype-to-production",
       "date": "Recente",
-      "summary": "Ultralytics YOLO licensing from prototype to production: the Development & IP Creation License and Production License, quoted from our terms. This article quotes our licensing page and the Ultralytics Enterprise Software License Terms word for word. For anything not covered here, those two pages are the reference.",
-      "full_paragraphs": [
-        "Ultralytics YOLO licensing from prototype to production: the Development & IP Creation License and Production License, quoted from our terms.",
-        "This article quotes our licensing page and the Ultralytics Enterprise Software License Terms word for word. For anything not covered here, those two pages are the reference.",
-        "To evaluate a prototype, test a pretrained model or train an Ultralytics YOLO model on your own images.",
-        "Our licensing page says: “This license is the right one for you if you are comfortable open-sourcing your entire project under AGPL-3.0.”",
-        "Our licensing page says: “An Enterprise License is required if you want to use Ultralytics YOLO without open-sourcing your entire project.”",
-        "“Subject to Licensee's compliance with the terms of this Agreement, including payment obligations, and the restrictions set forth herein and the Order Form, Company grants Licensee a non-exclusive, revocable (as permitted herein), non-sublicensable, non-transferable license for Licensee to download and use the Software, as well as the accompanying Documentation, solely during the Term (as defined below), solely for the specified License Scope (if applicable), subject to any restrictions set forth in the Order Form, and for no other purposes or uses. Licensee may use the Software for internal research, development, model training, evaluation, and proof of concept.",
-        "This license does not permit production deployment. The license may be exercised, and the Software may be downloaded and used, by Licensee's employees, contractors, subcontractors, consultants, and vendors solely in connection with their engagement with Licensee and solely for the development or deployment of Licensee's products or services in accordance with this Agreement.”",
-        "The Enterprise terms state: “Upon activation in accordance with Section 3, the Company grants Licensee an additional non-exclusive, non-transferable license to deploy the Software in a live production environment, subject to the scope, tier, and volume limitations set out in the Order Form and any Production Activation Notice. The Production License does not expand the License Scope beyond what is specified in the Order Form — any new use case, territory, or deployment type requires a separate written amendment. The Production License is in addition to, and does not replace, the license granted under Section 2.1”"
-      ],
-      "published_ts": 1797384548,
+      "summary": "Artigo técnico da Ultralytics sobre visão computacional, modelos YOLO e aplicações práticas em edge AI e indústria.",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
       "title_pt": "Protótipo de licença Yolo para produção",
       "summary_pt": "Licenciamento Ultralytics YOLO do protótipo à produção: a Licença de Desenvolvimento e Criação de IP e a Licença de Produção, citada em nossos termos. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
-      "full_paragraphs_pt": [
-        "Licenciamento Ultralytics YOLO do protótipo à produção: a Licença de Desenvolvimento e Criação de IP e a Licença de Produção, citada em nossos termos.",
-        "Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
-        "Para avaliar um protótipo, teste um modelo pré-treinado ou treine um modelo Ultralytics YOLO em suas próprias imagens.",
-        "Nossa página de licenciamento diz: “Esta licença é a certa para você se você se sentir confortável em abrir o código-fonte de todo o seu projeto sob AGPL-3.0.”",
-        "Nossa página de licenciamento diz: “É necessária uma licença empresarial se você quiser usar o Ultralytics YOLO sem abrir o código-fonte de todo o seu projeto”.",
-        "“Sujeito à conformidade do Licenciado com os termos deste Contrato, incluindo obrigações de pagamento e as restrições estabelecidas neste documento e no Formulário de Pedido, a Empresa concede ao Licenciado uma licença não exclusiva, revogável (conforme permitido aqui), não sublicenciável e intransferível para o Licenciado baixar e usar o Software, bem como a Documentação que o acompanha, somente durante o Prazo (conforme definido abaixo), somente para o Escopo de Licença especificado (se aplicável), sujeito a quaisquer restrições estabelecidas no Formulário de Pedido, e para nenhum outros fins ou usos o Licenciado poderá usar o Software para pesquisa interna, desenvolvimento, treinamento de modelo, avaliação e prova de conceito.",
-        "Esta licença não permite a implantação em produção. A licença poderá ser exercida e o Software poderá ser baixado e usado pelos funcionários, contratados, subcontratados, consultores e fornecedores do Licenciado somente em conexão com seu envolvimento com o Licenciado e exclusivamente para o desenvolvimento ou implantação de produtos ou serviços do Licenciado de acordo com este Contrato.”",
-        "Os termos da Empresa declaram: “Após a ativação de acordo com a Seção 3, a Empresa concede ao Licenciado uma licença adicional não exclusiva e intransferível para implantar o Software em um ambiente de produção ao vivo, sujeito às limitações de escopo, nível e volume estabelecidas no Formulário de Pedido e em qualquer Aviso de Ativação de Produção. A Licença de Produção não expande o Escopo da Licença além do especificado no Formulário de Pedido — qualquer novo caso de uso, território ou tipo de implantação requer uma alteração por escrito separada. A Licença de Produção é adicional e não substitui a licença concedida nos termos da Seção 2.1”"
-      ]
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "BitterSecurity/Decepticon (+2,615 ⭐ hoje)",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "date": "Trending",
-      "summary": "Autonomous Hacking Agent for Red Team",
-      "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "BitterSecurity/Decepticon (+2.615 ⭐ hoje)",
-      "summary_pt": "Agente de Hacking Autônomo para Red Team",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "jamwithai/production-agentic-rag-course (+170 ⭐ hoje)",
+      "title": "BitterSecurity/Decepticon (+2,614 ⭐ hoje)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "date": "Trending",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "full_paragraphs": [],
+      "published_ts": 1797409311,
+      "title_pt": "BitterSecurity/Decepticon (+2.614 ⭐ hoje)",
+      "summary_pt": "Agente de hacking autônomo para Red Team",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "jamwithai/production-agentic-rag-course (+173 ⭐ hoje)",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "jamwithai/production-agentic-rag-course (+170 ⭐ hoje)",
+      "published_ts": 1797409311,
+      "title_pt": "jamwithai/production-agentic-rag-course (+173 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
     },
@@ -1712,7 +1814,7 @@
       "date": "Trending",
       "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "vllm-project/vllm-ascend (+6 ⭐ hoje)",
       "summary_pt": "Plug-in de hardware mantido pela comunidade para vLLM no Huawei Ascend",
       "full_paragraphs_pt": []
@@ -1720,39 +1822,39 @@
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "beenuar/AiSOC (+51 ⭐ hoje)",
+      "title": "beenuar/AiSOC (+54 ⭐ hoje)",
       "url": "https://github.com/beenuar/AiSOC",
       "date": "Trending",
       "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "estive/AiSOC (+51 ⭐ hoje)",
-      "summary_pt": "Centro de operações de segurança de IA de código aberto: fusão de alertas, triagem de agente LLM, investigação MITRE ATT&CK e um livro de decisões reproduzível para cada etapa do agente. Auto-hospedável, funciona sem chaves de API, licenciado AGPL-3.0. Envia um servidor MCP para Claude, Cursor e Continue.",
+      "published_ts": 1797409311,
+      "title_pt": "estive/AiSOC (+54 ⭐ hoje)",
+      "summary_pt": "Centro de operações de segurança de IA de código aberto: fusão de alertas, triagem de agente LLM, investigação MITRE ATT&CK e um livro de decisões reproduzível para cada etapa do agente. Auto-hospedável, executado sem chaves de API, licenciado AGPL-3.0. Envia um servidor MCP para Claude, Cursor e Continue.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "wshobson/agents (+203 ⭐ hoje)",
+      "title": "wshobson/agents (+221 ⭐ hoje)",
       "url": "https://github.com/wshobson/agents",
       "date": "Trending",
       "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "wshobson/agentes (+203 ⭐ hoje)",
+      "published_ts": 1797409311,
+      "title_pt": "wshobson/agentes (+221 ⭐ hoje)",
       "summary_pt": "Plugins, agentes, habilidades e comandos para Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot e Pi, escritos uma vez em Markdown e adaptados a cada ferramenta por geradores com validação e avaliações.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "heygen-com/hyperframes (+2,126 ⭐ hoje)",
+      "title": "heygen-com/hyperframes (+2,118 ⭐ hoje)",
       "url": "https://github.com/heygen-com/hyperframes",
       "date": "Trending",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "heygen-com/hyperframes (+2.126 ⭐ hoje)",
+      "published_ts": 1797409311,
+      "title_pt": "heygen-com/hyperframes (+2.118 ⭐ hoje)",
       "summary_pt": "Editor de vídeo de IA de código aberto: edite suas próprias filmagens ou crie e refaça qualquer vídeo com Claude Code, Codex ou o aplicativo Studio gratuito. Escreva HTML, renderize MP4. Por Hey Gen.",
       "full_paragraphs_pt": []
     },
@@ -1764,7 +1866,7 @@
       "date": "Trending",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
+      "published_ts": 1797409311,
       "title_pt": "twobirdsfly/Hentai-Park (+1.859 ⭐ hoje)",
       "summary_pt": "Cliente de conteúdo adulto multiplataforma para imagens, vídeos, áudio, romances e recursos de jogos; pesquisa unificada, classificações, leitura, reprodução, assinaturas, downloads off-line e controles de privacidade",
       "full_paragraphs_pt": []
@@ -1772,28 +1874,45 @@
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "motiondivision/motion (+109 ⭐ hoje)",
+      "title": "motiondivision/motion (+120 ⭐ hoje)",
       "url": "https://github.com/motiondivision/motion",
       "date": "Trending",
       "summary": "A modern animation library for React and JavaScript",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "motiondivision/motion (+109 ⭐ hoje)",
+      "published_ts": 1797409311,
+      "title_pt": "motiondivision/motion (+120 ⭐ hoje)",
       "summary_pt": "Uma biblioteca de animação moderna para React e JavaScript",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "jitsi/jitsi-meet (+16 ⭐ hoje)",
+      "title": "jitsi/jitsi-meet (+14 ⭐ hoje)",
       "url": "https://github.com/jitsi/jitsi-meet",
       "date": "Trending",
       "summary": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "full_paragraphs": [],
-      "published_ts": 1797384548,
-      "title_pt": "jitsi/jitsi-meet (+16 ⭐ hoje)",
+      "published_ts": 1797409311,
+      "title_pt": "jitsi/jitsi-meet (+14 ⭐ hoje)",
       "summary_pt": "Jitsi Meet - videoconferências seguras, simples e escaláveis que você usa como um aplicativo independente ou incorpora em seu aplicativo da web.",
       "full_paragraphs_pt": []
+    },
+    {
+      "source": "NVIDIA Developer (Jetson/Omniverse)",
+      "section": "industria",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "date": "2026-12-16T02:12:10Z",
+      "published_ts": 1797387130,
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+      "full_paragraphs": [
+        "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind these applications. And NVIDIA Jetson brings together accelerated computing, AI software, and interfaces for cameras and robots to help you…"
+      ],
+      "title_pt": "Crie seu próximo projeto de IA usando modelos abertos no NVIDIA Jetson",
+      "summary_pt": "Transforme uma câmera em um assistente que entende seu espaço de trabalho, dê a um robô uma interface de conversação ou construa um monitor de vídeo que detecte eventos e...",
+      "full_paragraphs_pt": [
+        "Transforme uma câmera em um assistente que entende seu espaço de trabalho, dê a um robô uma interface de conversação ou construa um monitor de vídeo que detecte eventos e explique o que aconteceu. Os modelos abertos fornecem capacidades de percepção, raciocínio e ação por trás dessas aplicações. E o NVIDIA Jetson reúne computação acelerada, software de IA e interfaces para câmeras e robôs para ajudar você…"
+      ]
     },
     {
       "source": "OpenAI News",
@@ -1803,28 +1922,10 @@
       "date": "Wed, 16 Dec 2026 00:00:00",
       "published_ts": 1797379200,
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "full_paragraphs": [
-        "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more.",
-        "For decades, Deutsche Telekom ⁠ (opens in a new window) has helped people connect. As one of the world's leading integrated telecommunications companies, it has built the networks and services that allow millions of people to communicate across cities, countries and continents. But connection alone does not always mean people can understand one another.",
-        "The problem becomes most apparent when the conversation matters. People often reach for the phone when something is complex, personal or urgent. Yet those are precisely the moments when a language barrier can be hardest to navigate.",
-        "“Imagine you urgently need to call your doctor, but don’t feel comfortable talking to them in their language,” says Julia Blankenheim, a Product Director in Deutsche Telekom’s Consumer AI team. “How can we solve this directly in the phone call, and let customers use their natural choice of communication?”",
-        "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network. So no additional app or special phone is needed. Powered by OpenAI models through the API and developed in part with Codex, it is designed for example, to translate speech in real time. The service went live in December 2026.",
-        "Kartik Sheth, Chief AI Officer for Deutsche Telekom in Europe, was already familiar with specialist translation apps and devices. But a new idea began to take shape after he heard an OpenAI voice demo.",
-        "For Deutsche Telekom, OpenAI brought more than the underlying model. The pace at which the technology was advancing — and the opportunity for the two teams to develop the experience together — meant the product could evolve alongside the models rather than wait for the technology to mature.",
-        "Developing a telecommunications product has traditionally involved long planning and implementation cycles. Teams would select mature technology, establish requirements, secure funding and build against a relatively fixed specification. “It easily took a year or more to build a product,” says Mitic."
-      ],
+      "full_paragraphs": [],
       "title_pt": "Como a Deutsche Telekom transforma conversação em conexão",
       "summary_pt": "Descubra como a Deutsche Telekom usa modelos OpenAI e Codex para construir tradução de IA em tempo real em chamadas telefônicas, quebrando barreiras linguísticas e acelerando a inovação.",
-      "full_paragraphs_pt": [
-        "A Deutsche Telekom usa modelos OpenAI e Codex para construir o Magenta AI Assistant, ajudando as pessoas a serem compreendidas por meio de tradução ao vivo e muito mais.",
-        "Durante décadas, a Deutsche Telekom ⁠ (abre em uma nova janela) ajudou as pessoas a se conectarem. Como uma das principais empresas de telecomunicações integradas do mundo, construiu redes e serviços que permitem que milhões de pessoas comuniquem entre cidades, países e continentes. Mas a conexão por si só nem sempre significa que as pessoas possam se entender.",
-        "O problema se torna mais aparente quando a conversa é importante. Muitas vezes as pessoas pegam o telefone quando algo é complexo, pessoal ou urgente. No entanto, esses são precisamente os momentos em que a barreira linguística pode ser mais difícil de ultrapassar.",
-        "“Imagine que você precisa ligar urgentemente para o seu médico, mas não se sente confortável falando com ele no idioma dele”, diz Julia Blankenheim, Diretora de Produto da equipe de Consumer AI da Deutsche Telekom. “Como podemos resolver isso diretamente na ligação e permitir que os clientes usem sua escolha natural de comunicação?”",
-        "A resposta na qual a equipe está trabalhando é a tradução ao vivo diretamente integrada a uma chamada de celular. Isto funciona através da integração da IA ​​diretamente na rede. Portanto, nenhum aplicativo adicional ou telefone especial é necessário. Alimentado por modelos OpenAI por meio da API e desenvolvido em parte com Codex, ele foi projetado, por exemplo, para traduzir fala em tempo real. O serviço foi lançado em dezembro de 2026.",
-        "Kartik Sheth, diretor de IA da Deutsche Telekom na Europa, já estava familiarizado com aplicativos e dispositivos especializados em tradução. Mas uma nova ideia começou a tomar forma depois que ele ouviu uma demonstração de voz da OpenAI.",
-        "Para a Deutsche Telekom, a OpenAI trouxe mais do que o modelo subjacente. O ritmo a que a tecnologia avançava — e a oportunidade para as duas equipas desenvolverem a experiência em conjunto — significava que o produto poderia evoluir juntamente com os modelos, em vez de esperar que a tecnologia amadurecesse.",
-        "O desenvolvimento de um produto de telecomunicações envolve tradicionalmente longos ciclos de planeamento e implementação. As equipes selecionariam tecnologia madura, estabeleceriam requisitos, garantiriam financiamento e construiriam com base em especificações relativamente fixas. “Levava facilmente um ano ou mais para construir um produto”, diz Mitic."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "OpenAI News",
@@ -1833,25 +1934,11 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "date": "Wed, 16 Dec 2026 00:00:00",
       "published_ts": 1797379200,
-      "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations. Tens of thousands of companies ⁠ (opens in a new window) use Brex to move money and manage their spending. For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them.",
-      "full_paragraphs": [
-        "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations.",
-        "Tens of thousands of companies ⁠ (opens in a new window) use Brex to move money and manage their spending. For Eileen Filmus, Brex’s Head of Trust, protecting those transactions means reviewing changes to the software as fast as developers can ship them.",
-        "Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools. That’s where Filmus sees the widest gap between writing code and reviewing it. She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
-        "One proposed test would start with a known issue in a single code repository. A Brex engineer would use Daybreak’s findings to decide whether the code needed a fix, then check that the fix worked. As Filmus puts it, “The AI proposes, and a human decides.”",
-        "“Security teams have no shortage of tools, but they can only pay so much attention,” Filmus said. Filmus said she was surprised by the accuracy of the findings. With fewer false alarms to check, experienced engineers could spend more time on complex investigations. Brex’s goal with Daybreak is to catch and fix security flaws before they affect how customers pay bills or move money.",
-        "Product updates, practical guides, upcoming events, and more."
-      ],
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "full_paragraphs": [],
       "title_pt": "Como a Brex está testando o Daybreak para acelerar as análises de segurança",
       "summary_pt": "A chefe de confiança da Brex, Eileen Filmus, viu engenheiros experientes lidarem com menos alarmes falsos e gastarem mais tempo em investigações complexas. Dezenas de milhares de empresas ⁠ (abre em uma nova janela) usam o Brex para movimentar dinheiro e gerenciar seus gastos. Para Eileen Filmus, chefe de confiança da Brex, proteger essas transações significa revisar as alterações no software o mais rápido que os desenvolvedores podem enviá-las.",
-      "full_paragraphs_pt": [
-        "A chefe de confiança da Brex, Eileen Filmus, viu engenheiros experientes lidarem com menos alarmes falsos e gastarem mais tempo em investigações complexas.",
-        "Dezenas de milhares de empresas ⁠ (abre em uma nova janela) usam o Brex para movimentar dinheiro e gerenciar seus gastos. Para Eileen Filmus, chefe de confiança da Brex, proteger essas transações significa revisar as alterações no software o mais rápido que os desenvolvedores podem enviá-las.",
-        "A Brex escolheu a segurança de aplicativos para seus primeiros testes do Daybreak, o conjunto de ferramentas de segurança cibernética da OpenAI. É aí que Filmus vê a maior lacuna entre escrever código e revisá-lo. Ela disse que a capacidade da OpenAI de atender aos controles de dados corporativos do Brex em relação à retenção e nenhum treinamento imediato sobre os dados do Brex ajudou sua equipe a decidir experimentar o Daybreak.",
-        "Um teste proposto começaria com um problema conhecido em um único repositório de código. Um engenheiro do Brex usaria as descobertas do Daybreak para decidir se o código precisava de uma correção e, em seguida, verificaria se a correção funcionava. Como diz Filmus: “A IA propõe e um ser humano decide”.",
-        "“As equipes de segurança não têm falta de ferramentas, mas só podem prestar muita atenção”, disse Filmus. Filmus disse que ficou surpresa com a precisão das descobertas. Com menos alarmes falsos para verificar, engenheiros experientes poderiam dedicar mais tempo a investigações complexas. O objetivo da Brex com o Daybreak é detectar e corrigir falhas de segurança antes que elas afetem a forma como os clientes pagam contas ou movimentam dinheiro.",
-        "Atualizações de produtos, guias práticos, próximos eventos e muito mais."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "TLDR AI",
@@ -2562,32 +2649,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation - Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlNLbW92WmpoLXJQU1EtWWRfZ1RwTlpfNU5BNmtyUmpSNzZWYXgwdFphU2VaWGVXcnJaSFpoODVnZ3lZeTktNk5QZmNyMmlEOFhjc0pEM3RZaU1nS3ZER0Jsc2R3Sk96c1pmc3VGMzFlTVlZMVNxWmtWdlluWGpKQWN0OGlqTV9MWC1oRzJBYldSSER6RjRRT2lFZ3lQVkJRSDV6ZWJhY3QtYUZMZ2d3M0IxUFpURWFMWHV6c0ZOUU41T2lxVzg3azVWSVRHeGpXelNSTFlhakQyQQ?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00",
-      "published_ts": 1794297600,
-      "summary": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation Microsoft Source",
-      "full_paragraphs": [],
-      "title_pt": "IBM e Microsoft anunciam uma nova plataforma de agente de IA projetada para transformação específica do setor - Microsoft Source",
-      "summary_pt": "IBM e Microsoft anunciam uma nova plataforma de agente de IA projetada para transformação específica do setor Microsoft Source",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI - Oracle Blogs",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00",
-      "published_ts": 1794297600,
-      "summary": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI Oracle Blogs",
-      "full_paragraphs": [],
-      "title_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI - Oracle Blogs",
-      "summary_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI Oracle Blogs",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "Fable 5.2 and Jagged AGI",
@@ -2629,6 +2690,19 @@
       "full_paragraphs": [],
       "title_pt": "State Farm dimensiona IA governada para fornecer valor comercial empresarial com Microsoft Copilot Studio e Power Platform - Microsoft",
       "summary_pt": "State Farm dimensiona IA governada para fornecer valor comercial empresarial com Microsoft Copilot Studio e Power Platform Microsoft",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Microsoft Copilot & Azure AI",
+      "section": "labs",
+      "title": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5",
+      "date": "Mon, 02 Nov 2026 08:00:00",
+      "published_ts": 1793606400,
+      "summary": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks Microsoft Source",
+      "full_paragraphs": [],
+      "title_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA - Microsoft Source",
+      "summary_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA Microsoft Source",
       "full_paragraphs_pt": []
     },
     {
@@ -2702,19 +2776,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
-      "title": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5",
-      "date": "Sat, 26 Sep 2026 07:00:00",
-      "published_ts": 1790406000,
-      "summary": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
-      "full_paragraphs": [],
-      "title_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 - RCN 67",
-      "summary_pt": "Senai amplia formação em inteligência artificial para atender a Indústria 5.0 RCN 67",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Microsoft Copilot & Azure AI",
       "section": "labs",
       "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
@@ -2751,6 +2812,19 @@
       "full_paragraphs": [],
       "title_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio - Microsoft",
       "summary_pt": "Crie aplicativos no Copilot Cowork e no Copilot Studio Microsoft",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5",
+      "date": "Thu, 28 May 2026 07:00:00",
+      "published_ts": 1779951600,
+      "summary": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
+      "full_paragraphs": [],
+      "title_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul - FIESC",
+      "summary_pt": "Aplicações práticas da inteligência artificial na indústria são apresentadas em Rio do Sul FIESC",
       "full_paragraphs_pt": []
     }
   ]

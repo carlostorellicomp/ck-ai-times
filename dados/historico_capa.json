@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     ],
     "2026-12-16": [
-      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+      "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     ]
   },
   "seen_urls": {
@@ -489,6 +489,13 @@
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16",
     "https://tldr.tech/ai/2026-12-16": "2026-12-16",
     "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/": "2026-12-16",
-    "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/": "2026-12-16"
+    "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": "2026-12-16",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNjZRVENrdmpOU1VwUm45OWNqZU9NUmpsM3I0bDZmcEc2bC1zNFhocUNscEZaUUdzcWxGZFAtb1JQcV9fUUI1NUJUWTV0bk9tbE8tTVdGRk9kOWs1aVh4LTFJdUpRcGJIUkx1ZU9fbzRFc0d2Und2OThKRFlOdEZpaTZQa3FlSUU0RXhYQklEei1BZjhKUE80OWlLVjVkTV9VdmJXa2k3ZUNVR3BhcmNRZFZwaWdPSVN1NXdUUnNmUUxjWVhWLVN1ZEIwSmVGM1otV01ac2s4TDRiaVVJWVZoeE9FSlVxQ1dJRGxzMVhB0gG3AUFVX3lxTFBkQTlEY3E4dVJhNGc5eVZUR2dXbmlqUGx5RzBWYzQwclBobUZtSXh5cmF2M1lWTm1ZUGI2Q2kwWVVTZmx1dFhxa3VIMWRDbm0wTUVTb2N3U2tOTmVlcU9BQ09vbmR1RlRjQ3dTSktpa0VNckc3WExfZ2Zob1JJMl9UdWZFeldQcGlXTndtV2sxQWY2bF9ySFVCNWcweTZ3dnBBemJ6U1JYYkRNZ29Ia3pmc2NlQy12bw?oc=5": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": "2026-12-16",
+    "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": "2026-12-16",
+    "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash": "2026-12-16"
   }
 }
