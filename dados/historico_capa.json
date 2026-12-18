@@ -53,8 +53,8 @@
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     ],
     "2026-12-17": [
-      "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+      "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
     ]
   },
   "seen_urls": {
@@ -474,6 +474,24 @@
     "https://github.com/mermaid-js/mermaid": "2026-12-17",
     "https://github.com/yikart/AiToEarn": "2026-12-17",
     "https://github.com/morluto/rea": "2026-12-17",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5": "2026-12-17"
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "2026-12-17",
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "2026-12-17",
+    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "2026-12-17",
+    "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": "2026-12-17",
+    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": "2026-12-17",
+    "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/": "2026-12-17",
+    "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/": "2026-12-17",
+    "https://openai.com/index/global-post-election-report": "2026-12-17",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17",
+    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": "2026-12-17",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWExxM0dwUFZIM2psT1pwWmNra1h1eXZzMmNfTGRReWVkamJyenllWmRySnRXbllENFlSRzc0cUY0SXlaUEtPSDFiUl91WFNnNWgxT2ZROTNFd3M?oc=5": "2026-12-17",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMXdKMmF3M3ByZXlQRk1DUXJkNk5tM0I0OWJkenZqR1pjRTNZMHJZd1U1aXRUbFdOQVpqNUVjdTA2RXF3UWtxSnZ4ZmlPSXY5UFZDS0dXSUFvMWdfek16WGFENmgxYlZ0OVQw?oc=5": "2026-12-17",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17",
+    "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/": "2026-12-17"
   }
 }
