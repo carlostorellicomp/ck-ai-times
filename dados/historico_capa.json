@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     ],
     "2026-12-18": [
-      "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+      "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     ]
   },
   "seen_urls": {
@@ -471,6 +471,17 @@
     "https://github.com/cloudflare/cloudflare-os": "2026-12-18",
     "https://github.com/YishenTu/claudian": "2026-12-18",
     "https://github.com/NVIDIA/physicsnemo": "2026-12-18",
-    "https://github.com/anthropics/claude-plugins-official": "2026-12-18"
+    "https://github.com/anthropics/claude-plugins-official": "2026-12-18",
+    "https://blog.n8n.io/new-in-n8n-agents-guardrails/": "2026-12-18",
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "2026-12-18",
+    "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18",
+    "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": "2026-12-18",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF": "2026-12-18",
+    "https://huggingface.co/spaces/Lakonik/pi-H3": "2026-12-18",
+    "https://www.ultralytics.com/blog/self-checkout-product-recognition": "2026-12-18",
+    "https://openai.com/index/market-beyond-your-means": "2026-12-18",
+    "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/": "2026-12-18",
+    "https://drawsolve.com/blog/building-with-ai": "2026-12-18"
   }
 }
