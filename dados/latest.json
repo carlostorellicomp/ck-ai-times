@@ -1,26 +1,26 @@
 {
-  "generated_at": "17/12/2026 às 22:28 (BRT)",
+  "generated_at": "17/12/2026 às 23:44 (BRT)",
   "date": "2026-12-17",
   "total_items": 94,
   "sources_status": {
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "TLDR AI": "OK (5 itens)",
     "OpenAI News": "OK (4 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
     "Ars Technica AI": "OK (4 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Google AI Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
     "NVIDIA Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
@@ -810,6 +810,58 @@
   },
   "items": [
     {
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "date": "2026-12-17T21:01:55-05:00",
+      "published_ts": 1797559315,
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "full_paragraphs": [
+        "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
+        "The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills.",
+        "Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa …"
+      ],
+      "title_pt": "O enorme data center de IA da Meta está colocando à prova a nova lei de licenciamento do Congresso",
+      "summary_pt": "Para alimentar o data center planejado da Meta na zona rural da Louisiana, a concessionária local Entergy quer construir sete novas usinas de energia movidas a gás. É um exemplo flagrante de como a IA, que consome muita energia, pode sobrecarregar os residentes próximos com contas de electricidade mais elevadas quando as empresas de serviços públicos tentam recuperar os custos de construção de novas infra-estruturas. A Comissão de Serviço Público da Louisiana (LPSC) aprovou o […]",
+      "full_paragraphs_pt": [
+        "Para alimentar o data center planejado da Meta na zona rural da Louisiana, a concessionária local Entergy quer construir sete novas usinas de energia movidas a gás. É um exemplo flagrante de como a IA, que consome muita energia, pode sobrecarregar os residentes próximos com contas de electricidade mais elevadas quando as empresas de serviços públicos tentam recuperar os custos de construção de novas infra-estruturas.",
+        "A Comissão de Serviço Público da Louisiana (LPSC) aprovou a proposta da Entergy na quarta-feira, após acalorado debate sobre se as empresas estão cumprindo as regras que o Congresso acaba de aprovar para evitar que os data centers aumentem as contas de serviços públicos dos residentes.",
+        "Donald Trump assinou um amplo projeto de lei de licenciamento no início deste mês, chamado Bipa…"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "date": "Fri, 18 Dec 2026 01:32:25",
+      "published_ts": 1797557545,
+      "summary": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo. Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time. It stays on continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to",
+      "full_paragraphs": [
+        "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo.",
+        "Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time. It stays on continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company.",
+        "In video examples embedded in the company’s blog post, a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation so that he’ll get to the right answer himself. Separately, a spoken idea is turned into a chart, a 3D model, and a web page at once.",
+        "Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which she is played by Bay Area native Monica Barbaro.",
+        "It’s a portrayal she didn’t ask for, hasn’t seen, and generally finds “odd,” as she told Wired’s Steven Levy in an interview published this week. When Levy, who has seen the film, described her character to her as helping to build the case against Sam Altman, then switching sides as Altman’s return gathers force, she said she did not betray anyone during the episode. In fact, asked by Levy how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.”",
+        "It’s difficult to tell how things are going at TML. Wired reports that the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier, though still a hefty figure for a company that’s not quite two years old. Numerous co-founders have left the startup this year, departures Murati described to Wired as “very painful.” Meanwhile, the new model isn’t widely available yet. People in the U.S. can try it in the web demo, but developers who want to build products on it have to join a waitlist. The company says it plans to open that access to everyone in the coming months.",
+        "How well the model works is harder to judge. By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, though it’s slower to start speaking, at about 0.55 seconds versus 0.41.",
+        "The company acknowledges other limits, too. It says the model often waits until the user stops talking before it starts a task (like, say, looking something up), and in the web demo it can miss fast movement because it checks video only once per second. The free web demo lets each person try it for up to six minutes at a time, up to 15 times a day."
+      ],
+      "title_pt": "Thinking Machines lança seu modelo de IA em tempo real em visualização limitada, cerca de sete meses após sua primeira exibição",
+      "summary_pt": "Mira Murati quer ser conhecida por fazer o que diz que fará. Nesse aspecto, sua empresa, Thinking Machines Lab (TML), acaba de cumprir uma pequena promessa feita na primavera ao lançar uma prévia pública limitada de seu modelo de IA em tempo real. As pessoas nos EUA agora podem experimentar sua demonstração gratuita na web. Chamado de Inkling Interaction, o modelo de voz, vídeo e compartilhamento de tela ouve e fala ao mesmo tempo. Ele permanece ligado continuamente, decide com base no contexto se deve intervir ou ficar quieto e pode entregar tarefas mais difíceis para",
+      "full_paragraphs_pt": [
+        "Mira Murati quer ser conhecida por fazer o que diz que fará. Nesse aspecto, sua empresa, Thinking Machines Lab (TML), acaba de cumprir uma pequena promessa feita na primavera ao lançar uma prévia pública limitada de seu modelo de IA em tempo real. As pessoas nos EUA agora podem experimentar sua demonstração gratuita na web.",
+        "Chamado de Inkling Interaction, o modelo de voz, vídeo e compartilhamento de tela ouve e fala ao mesmo tempo. Ele permanece ligado continuamente, decide com base no contexto se deve intervir ou ficar quieto e pode entregar tarefas mais difíceis a agentes em segundo plano enquanto a conversa continua, de acordo com a empresa.",
+        "Em exemplos de vídeo incorporados na postagem do blog da empresa, um tutor criado pela plataforma de aprendizagem on-line Brilliant interrompe e redireciona educadamente um “aluno” (um funcionário da Brilliant) enquanto ele percorre uma equação matemática para que ele mesmo chegue à resposta certa. Separadamente, uma ideia falada é transformada em um gráfico, um modelo 3D e uma página da web ao mesmo tempo.",
+        "Murati está tentando levar sua empresa adiante, mas continua sendo puxada de volta para a turbulência da OpenAI no final de 2023, quando atuou brevemente como CEO interina. Na próxima semana, esse momento chega às telonas em “Artificial”, filme em que ela é interpretada pela nativa da Bay Area, Monica Barbaro.",
+        "É um retrato que ela não pediu, não viu e geralmente acha “estranho”, como disse a Steven Levy da Wired em uma entrevista publicada esta semana. Quando Levy, que assistiu ao filme, descreveu sua personagem como alguém que ajudou a construir o caso contra Sam Altman, mudando de lado à medida que o retorno de Altman ganhava força, ela disse que não traiu ninguém durante o episódio. Na verdade, quando questionada por Levy sobre como a Thinking Machines ganhará confiança, ela respondeu: “Ao fazer consistentemente o que eu digo que farei”.",
+        "É difícil dizer como estão as coisas no TML. A Wired relata que a empresa está levantando dinheiro com uma avaliação de cerca de US$ 40 bilhões, menos do que os US$ 50 bilhões que supostamente pretendia anteriormente, embora ainda seja um valor elevado para uma empresa que ainda não completou dois anos. Vários cofundadores deixaram a startup este ano, saídas que Murati descreveu à Wired como “muito dolorosas”. Enquanto isso, o novo modelo ainda não está amplamente disponível. As pessoas nos EUA podem experimentá-lo na demonstração da web, mas os desenvolvedores que desejam criar produtos nele precisam entrar em uma lista de espera. A empresa afirma que planeja abrir esse acesso a todos nos próximos meses.",
+        "O quão bem o modelo funciona é mais difícil de avaliar. Pelos próprios benchmarks da empresa, ele supera por pouco o Gemini 4 Live do Google em um índice de fala para fala, 86,9 a 86,6, embora seja mais lento para começar a falar, cerca de 0,55 segundos contra 0,41.",
+        "A empresa também reconhece outros limites. Ele diz que o modelo geralmente espera até que o usuário pare de falar antes de iniciar uma tarefa (como, por exemplo, procurar algo) e, na demonstração da web, ele pode perder movimentos rápidos porque verifica o vídeo apenas uma vez por segundo. A demonstração gratuita na web permite que cada pessoa experimente por até seis minutos por vez, até 15 vezes por dia."
+      ]
+    },
+    {
       "source": "TechCrunch AI",
       "section": "newsletters",
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -1010,68 +1062,6 @@
         "“Se a Nvidia não seguisse as regras do Know Your Customer e seus processos internos não funcionassem, eles seriam responsabilizados civil ou criminalmente”, disse Lutnick. “Isso é verdade.”",
         "“O povo americano está observando”, respondeu o senador Blunt Rochester. \"A realidade é que estes chips têm a capacidade de alimentar armas, as pessoas usam-nos para hackear, neste momento as pessoas estão assustadas com as suas contas bancárias e sistemas de água. Estas são ferramentas poderosas, e é importante que entendamos quem as está contrabandeando... Vou perguntar-lhe novamente: ele colocou-nos em risco?\"",
         "O senador Blunt Rochester pediu-lhe novamente uma resposta sim ou não, mas Lutnick não cedeu."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "date": "Thu, 17 Dec 2026 19:55:41",
-      "published_ts": 1797537341,
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "full_paragraphs": [
-        "During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick over how Nvidia’s most powerful export-restricted AI chips wound in China, Lutnick dropped an interesting bombshell.",
-        "He said his department would soon require all chip makers to track the physical locations of export-restricted chips. And, should those chips enter China, that system would cause the chips to stop functioning.",
-        "“We are working on a rule to require the chip companies to put in their software — like the equivalent of a GPS in their software — that says when it goes to China, it bricks and shuts down. That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified.",
-        "A couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech.",
-        "“Smuggling is happening,” Lutnick testified, adding that the Commerce department had limited resources to find and prevent all of it. “We need to put more power on the companies to protect it. We need better rules … and the rule needs to be, I think, is that Nvidia or companies like it have to put in their software a restriction that it [a restricted chip] can’t go to China or it just turns it off.”",
-        "This rule sounds like an extreme version of the system Nvidia has already started to deploy. Last month, Nvidia said it would require non-US neocloud providers to include its Fleet Intelligence software, released in 2025 as an optional tool for cloud providers. That same software could be used by cloud providers to track the location of all of their Nvidia hardware in the case of a government audit. But that would rely on a government body, probably the Commerce Department, taking on the work of actually running those audits.",
-        "What Lutnick proposes would be a good deal stronger, using automatic technology to substitute for government enforcement. Verifying a product’s make, model and location is a long way from bricking the chip should it wind up in China (or, presumably any other export-restricted nation). And given the cost of GPUs, any false positives from the automatic “bricking” process would be very expensive.",
-        "In addition, Lutnick said that this rule was for chip companies at large, not just Nvidia. Companies such as Intel and AMD also sell export restricted chips, but neither of them have publicly discussed location-tracking software like Fleet Intelligence."
-      ],
-      "title_pt": "Lutnick diz que exigirá tecnologia para ‘blocar’ chips e GPUs contrabandeados para a China",
-      "summary_pt": "Lutnick quer exigir que os fabricantes de chips adicionem software aos chips controlados por exportação que os tornariam inutilizáveis se acabassem em locais proibidos.",
-      "full_paragraphs_pt": [
-        "Durante uma polêmica audiência no Senado na quinta-feira, na qual membros do Comitê de Bancos, Habitação e Assuntos Urbanos interrogaram o secretário de Comércio, Howard Lutnick, sobre como os chips de IA com restrição de exportação mais poderosos da Nvidia foram atingidos na China, Lutnick lançou uma bomba interessante.",
-        "Ele disse que seu departamento em breve exigirá que todos os fabricantes de chips rastreiem a localização física dos chips com restrição de exportação. E, caso esses chips entrassem na China, esse sistema faria com que os chips parassem de funcionar.",
-        "\"Estamos trabalhando em uma regra para exigir que as empresas de chips coloquem em seu software - como o equivalente a um GPS em seu software - que diz que quando vai para a China, ele trava e desliga. Essa é uma regra na qual estamos trabalhando. Acho que você verá isso no próximo mês\", testemunhou Lutnick.",
-        "Algumas horas depois, Lutnick voltou à ideia, nomeando especificamente a Nvidia como uma das empresas de chips que ele acha que deveria fornecer a tecnologia de tijolos de GPU.",
-        "“O contrabando está acontecendo”, testemunhou Lutnick, acrescentando que o departamento de Comércio tinha recursos limitados para encontrar e prevenir tudo isso. \"Precisamos dar mais poder às empresas para protegê-lo. Precisamos de regras melhores... e a regra precisa ser, eu acho, que a Nvidia ou empresas como ela tenham que colocar em seu software uma restrição de que [um chip restrito] não pode ir para a China ou simplesmente o desliga.\"",
-        "Esta regra parece uma versão extrema do sistema que a Nvidia já começou a implantar. No mês passado, a Nvidia disse que exigiria que os provedores de neocloud fora dos EUA incluíssem seu software Fleet Intelligence, lançado em 2025 como uma ferramenta opcional para provedores de nuvem. Esse mesmo software poderia ser usado por provedores de nuvem para rastrear a localização de todo o seu hardware Nvidia no caso de uma auditoria governamental. Mas isso dependeria de um órgão governamental, provavelmente o Departamento de Comércio, assumir o trabalho de realmente conduzir essas auditorias.",
-        "O que Lutnick propõe seria muito mais forte, utilizando tecnologia automática para substituir a fiscalização governamental. Verificar a marca, o modelo e a localização de um produto está muito longe de bloquear o chip caso ele acabe na China (ou, presumivelmente, em qualquer outro país com restrições de exportação). E dado o custo das GPUs, quaisquer falsos positivos do processo de “bricking” automático seriam muito caros.",
-        "Além disso, Lutnick disse que esta regra se aplica às empresas de chips em geral, não apenas à Nvidia. Empresas como Intel e AMD também vendem chips com restrição de exportação, mas nenhuma delas discutiu publicamente software de rastreamento de localização como o Fleet Intelligence."
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "date": "2026-12-17T14:13:08-05:00",
-      "published_ts": 1797534788,
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-      "full_paragraphs": [
-        "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change.",
-        "Four years ago, when Meredith was on the show, the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages.",
-        "You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two.",
-        "Signal has already moved to block screenshots on iOS and Android to keep Siri, Gemini, and other agents out. But as Meredith puts it, Signal is just a small fish in an ocean — one that’s being actively polluted by much larger forces that now threaten the very idea of privacy and encryption itself.",
-        "Meredith is not shy, and this got spicy. You’ll hear her really dig into the AI industry, Big Tech leaders, and why she feels like the current wave of AI backlash is unlike anything she’s ever seen.",
-        "Real quick: If you’re going to be at CES next month, come hang out with us. On January 7th, Decoder is going live at the Brooklyn Bowl in Las Vegas with Billboard ’s Kristin Robinson, talking about what happens when the tech industry and the entertainment industry keep crashing into each other.",
-        "Google’s Rick Osterloh, who runs the company’s platforms and devices business, will join me onstage, too, and I have a long list of questions for him. The Vergecast is up right after us, so you get two shows for the price of zero. Just RSVP at theverge.com/decoderlive. Yes, there’s bowling. Yes, there’s an open bar. Yes, you should come.",
-        "This interview has been lightly edited for length and clarity."
-      ],
-      "title_pt": "Meredith Whittaker da Signal alerta que a IA pode acabar com as mensagens privadas dentro de dois anos",
-      "summary_pt": "Hoje estou conversando com Meredith Whittaker, presidente da Signal Foundation, a organização sem fins lucrativos que supervisiona o aplicativo de mensagens criptografadas Signal. Meredith também é cofundadora e conselheira-chefe do AI Now Institute, um grupo independente de pesquisa em IA. E até recentemente, seu extenso trabalho em IA e mensagens seguras era relativamente distinto. Isso é tudo […]",
-      "full_paragraphs_pt": [
-        "Hoje estou conversando com Meredith Whittaker, presidente da Signal Foundation, a organização sem fins lucrativos que supervisiona o aplicativo de mensagens criptografadas Signal. Meredith também é cofundadora e conselheira-chefe do AI Now Institute, um grupo independente de pesquisa em IA. E até recentemente, seu extenso trabalho em IA e mensagens seguras era relativamente distinto. Tudo começou a mudar.",
-        "Quatro anos atrás, quando Meredith estava no programa, a maior ameaça à criptografia eram governos e políticos com ideias terríveis sobre privacidade, que queriam construir portas traseiras em produtos e plataformas populares. Agora, são modelos de IA de ponta, acessíveis a qualquer pessoa com conexão à Internet e que estão capacitando novos agentes que desejam cada vez mais dados pessoais para realizar ações em nosso nome. Esses dados incluem informações do seu cartão de crédito, e-mails, calendário e, sim, suas mensagens do Signal.",
-        "Você ouvirá Meredith chamar isso de quebra da barreira hematoencefálica entre o sistema operacional e o aplicativo. Ela diz que se nada mudar, o Signal poderá não ser capaz de fornecer privacidade significativa aos seus usuários dentro de um ou dois anos.",
-        "O Signal já passou a bloquear capturas de tela no iOS e Android para manter Siri, Gemini e outros agentes afastados. Mas, como diz Meredith, o Signal é apenas um pequeno peixe no oceano – que está sendo ativamente poluído por forças muito maiores que agora ameaçam a própria ideia de privacidade e criptografia.",
-        "Meredith não é tímida e isso ficou picante. Você a ouvirá realmente se aprofundar na indústria de IA, nos líderes da Big Tech e por que ela sente que a atual onda de reação da IA ​​é diferente de tudo que ela já viu.",
-        "Muito rápido: se você estiver na CES no próximo mês, venha sair conosco. No dia 7 de janeiro, Decoder vai ao vivo no Brooklyn Bowl, em Las Vegas, com Kristin Robinson da Billboard, falando sobre o que acontece quando a indústria de tecnologia e a indústria do entretenimento continuam se chocando.",
-        "Rick Osterloh, do Google, que dirige os negócios de plataformas e dispositivos da empresa, também se juntará a mim no palco, e tenho uma longa lista de perguntas para ele. O Vergecast está logo atrás de nós, então você ganha dois programas pelo preço zero. Basta confirmar presença em theverge.com/decoderlive. Sim, há boliche. Sim, há um bar aberto. Sim, você deveria vir.",
-        "Esta entrevista foi levemente editada para maior extensão e clareza."
       ]
     },
     {
@@ -1415,35 +1405,134 @@
       ]
     },
     {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "How we built an AI SDR that aligns with our company values",
-      "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
-      "date": "Thu, 17 Dec 2026 08:18:00",
-      "published_ts": 1797495480,
-      "summary": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
-      "full_paragraphs": [
-        "Automating work done by Sales Development Representatives (SDRs) has been one of the breakout use cases for powerful new AI models in the last couple of years, but many of these solutions seem to have caused more harm than good. Founders have described how using agents for high-volume, outbound sales can result in brand damage and sub-one-percent reply rates, due to generic, AI-generated outreach messages putting off potential customers.",
-        "But at n8n we’re hardwired to think about how the technology we’re building can help us grow our own business and, through careful design choices, we’ve developed our own AI SDR that aligns with our company’s values while generating a real sales pipeline.",
-        "We started this process earlier this year, by looking at our sales team and identifying where automation actually made sense as the solution. Our SDRs were spending huge amounts of time — up to 20 hours per week — on email triage, ranging from genuine sales questions to queries about usage of licences.",
-        "We had no quick way of filtering the highest priority requests to ones that were less revenue-critical, resulting in actual sales emails getting slow responses.",
-        "In both cases, this felt like work that could be sped up by automation: many of the questions being asked were similar in nature, and many of the answers were written down in company documents.",
-        "Solving this in the past would have just involved hiring more people to do that laborious work. Instead we began building Freddie, an AI SDR that responds to inbound queries, asking the right questions to qualify those leads, speeding up response times from hours to minutes while improving the consistency and coverage of how we manage our funnel.",
-        "It either sends qualified leads to a human SDR who handles the last steps in booking a meeting with an account executive (AE), or takes care of that process fully autonomously. Today, Freddie has generated more than €2.7 million in sales pipeline through meetings booked with AEs without human involvement.",
-        "Doing this in a way that aligns with our company values has required thoughtful choices at every step of development. These range from deciding to focus on inbound rather than outbound sales, to ensuring Freddie always advises customers towards the best product tier rather than upselling, and being transparent with people about when they’re speaking to AI."
-      ],
-      "title_pt": "Como construímos um AI SDR que se alinha aos valores da nossa empresa",
-      "summary_pt": "Colocar agentes na frente dos clientes pode trazer riscos. O engenheiro de automação da n8n, Josef Hlava, e o líder do GTM, Walid Sharif, explicam como construíram um agente de vendas que cria resultados reais de receita e, ao mesmo tempo, constrói a confiança do usuário",
-      "full_paragraphs_pt": [
-        "A automação do trabalho realizado pelos Representantes de Desenvolvimento de Vendas (SDRs) tem sido um dos casos de uso inovadores para novos e poderosos modelos de IA nos últimos anos, mas muitas dessas soluções parecem ter causado mais danos do que benefícios. Os fundadores descreveram como o uso de agentes para vendas externas de alto volume pode resultar em danos à marca e taxas de resposta inferiores a um por cento, devido a mensagens de divulgação genéricas geradas por IA que afastam clientes em potencial.",
-        "Mas na n8n estamos programados para pensar em como a tecnologia que estamos construindo pode nos ajudar a expandir nosso próprio negócio e, por meio de escolhas cuidadosas de design, desenvolvemos nosso próprio SDR de IA que se alinha aos valores de nossa empresa enquanto gera um pipeline de vendas real.",
-        "Iniciamos esse processo no início deste ano, analisando nossa equipe de vendas e identificando onde a automação realmente fazia sentido como solução. Nossos SDRs gastavam muito tempo (até 20 horas por semana) na triagem de e-mails, desde perguntas genuínas sobre vendas até consultas sobre o uso de licenças.",
-        "Não tínhamos uma maneira rápida de filtrar as solicitações de maior prioridade para aquelas que eram menos críticas para a receita, resultando em e-mails de vendas reais recebendo respostas lentas.",
-        "Em ambos os casos, parecia um trabalho que poderia ser acelerado pela automação: muitas das perguntas feitas eram de natureza semelhante e muitas das respostas foram escritas em documentos da empresa.",
-        "Resolver isso no passado envolveria apenas a contratação de mais pessoas para fazer esse trabalho trabalhoso. Em vez disso, começamos a construir o Freddie, um SDR de IA que responde a consultas recebidas, fazendo as perguntas certas para qualificar esses leads, acelerando o tempo de resposta de horas para minutos e, ao mesmo tempo, melhorando a consistência e a cobertura de como gerenciamos nosso funil.",
-        "Ele envia leads qualificados para um SDR humano que cuida das últimas etapas do agendamento de uma reunião com um executivo de contas (AE) ou cuida desse processo de forma totalmente autônoma. Hoje, Freddie gerou mais de 2,7 milhões de euros em pipeline de vendas através de reuniões agendadas com AEs sem envolvimento humano.",
-        "Fazer isso de uma forma que se alinhe aos valores da nossa empresa exigiu escolhas ponderadas em cada etapa do desenvolvimento. Isso vai desde a decisão de focar nas vendas inbound em vez de outbound, até garantir que Freddie sempre aconselhe os clientes sobre o melhor nível de produto, em vez de fazer upsell, e ser transparente com as pessoas sobre quando elas estão falando com a IA."
-      ]
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,622 curtidas e 66,827 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,622 curtidas e 66,827 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,450 curtidas e 378,565 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,450 curtidas e 378,565 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 1,096 curtidas e 9,008 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 1,096 curtidas e 9,008 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (open-source)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 860 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (open-source)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 860 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,470 curtidas e 5,480,647 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.470 curtidas e 5.480.647 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,222 curtidas e 13,846,172 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,222 curtidas e 13,846,172 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 895 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: hugging-apps/bfs-best-face-swap",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,410 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 94 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: MiniMaxAI/minimax-h3-image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 676 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1797497072,
+      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Anthropic News (Claude)",
@@ -1462,7 +1551,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1490,7 +1579,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1516,7 +1605,7 @@
         "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
         "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Avançando o padrão de hardware do modelo com braço",
       "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
       "full_paragraphs_pt": [
@@ -1545,7 +1634,7 @@
         "Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.",
         "Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Interromper o uso de Claude numa operação de recrutamento enganosa para a guerra da Rússia na Ucrânia",
       "summary_pt": "Em 2026, a Anthropic, a OpenAI e a Meta detetaram e interromperam atividades nos nossos respetivos serviços que faziam parte de um esforço para recrutar fraudulentamente cidadãos estrangeiros para apoiar a guerra da Rússia contra a Ucrânia. Juntos, estamos a partilhar detalhes deste caso para ajudar outras plataformas a reconhecer atividades semelhantes nos seus próprios serviços, dar aos governos e à sociedade civil uma visão mais clara de como estas redes funcionam e apoiar a resposta coordenada necessária para detectar e interromper futuras operações deste tipo como e",
       "full_paragraphs_pt": [
@@ -1558,136 +1647,6 @@
         "Claude foi utilizado como parte do “back office” da operação, principalmente para o trabalho técnico e administrativo de gestão do negócio. Os atores usaram Claude para construir e manter software para rastrear recrutas desde o primeiro contato até sua chegada à Rússia. A empresa também orientou Claude a redigir os roteiros usados ​​pelos recrutadores para atrair alvos e a planejar rotas de viagem tortuosas projetadas para transportar recrutas de seus países de origem para a Rússia, ocultando seu destino. Claude também foi utilizado para produzir planilhas de folha de pagamento, relatórios diários e painéis de desempenho para a equipe da operação.",
         "Finalmente, os atores instruíram Claude a criar um aplicativo móvel que monitorasse a localização dos recrutas e desse aos atores acesso aos registros de chamadas e mensagens de texto dos recrutas. Através da aplicação, os recrutas também assinavam documentos que davam à operação acesso a uma conta bancária russa que seria aberta em seu nome após a sua chegada, da qual a operação retiraria uma taxa."
       ]
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,604 curtidas e 66,827 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 3,604 curtidas e 66,827 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,433 curtidas e 378,565 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,433 curtidas e 378,565 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 1,090 curtidas e 9,008 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 1,090 curtidas e 9,008 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (open-source)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 812 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (open-source)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'open-source', com 812 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,217 curtidas e 13,846,172 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,217 curtidas e 13,846,172 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,465 curtidas e 5,480,647 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (image-text-to-text)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria 'image-text-to-text', com 2.465 curtidas e 5.480.647 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: harness-hub/harness-leaderboard",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 890 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: hugging-apps/bfs-best-face-swap",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,410 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 92 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 74 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: MiniMaxAI/minimax-h3-image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 676 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797492522,
-      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 642 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1706,7 +1665,7 @@
         "This placement changes the least, and the model only processes flagged regions. An image classification model is often enough, because the AOI has already found the location.",
         "It isn't risk-free. The rules still decide what gets flagged, but once the model is allowed to clear flags, clearing a true defect creates a new escape. So run it in shadow mode first: log its prediction for every flag while operators keep making the decision, then compare the two."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Inspeção óptica automatizada Yolo",
       "summary_pt": "Adicione o Ultralytics YOLO26 a um sistema automatizado de inspeção óptica (AOI): verifique defeitos sinalizados, reduza chamadas falsas, ajuste seu tempo de ciclo e rastreie fugas. A inspeção óptica automatizada (AOI) utiliza câmeras, iluminação controlada e software para verificar peças em uma linha de produção. Para adicionar aprendizado profundo a um sistema AOI que você já executa, treine um classificador nas regiões sinalizadas pela máquina e deixe-o separar defeitos reais de chamadas falsas. Você mantém a máquina, sua ótica e suas regras, e começa apenas com o modelo logando",
       "full_paragraphs_pt": [
@@ -1737,7 +1696,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1768,7 +1727,7 @@
         "The Enterprise terms also state: “For the avoidance of doubt, any improvements, updates, derivatives, or enhancements to the Company Models that are not custom trained exclusively on Licensee Content shall be deemed Company Intellectual Property.”",
         "Our licensing page says: “Under Ultralytics AGPL-3.0 guidance, compliance means publicly releasing the complete corresponding source code for the entire derivative work, including the larger application, modifications, scripts, configuration files, and, where applicable, model weights. If you do not want to open-source the full project, you need an Enterprise License.”"
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Licença do conjunto de dados de treinamento Yolo",
       "summary_pt": "Dados de treinamento e licenciamento Ultralytics YOLO: o que nossa página de licenciamento e os termos empresariais dizem sobre modelos treinados e conteúdo do licenciado, citados. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1799,7 +1758,7 @@
         "The Enterprise terms state: “For clarity, the license is only granted to Licensee; it does not extend to any customers or end users of Licensee.”",
         "““License Scope” means, if applicable, the scope of Licensee’s authorized use of the Software, including project, deployments, territory, use case, environment, number of users or instances, business units, or any other limitations as set forth in the Order Form for which the Software is licensed.”"
       ],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "OEMs de integradores de sistema de licença Yolo",
       "summary_pt": "Licenciamento Ultralytics YOLO para integradores de sistemas e OEMs: o que os termos empresariais dizem sobre licenciados, contratantes e produtos, palavra por palavra. Este artigo cita nossa página de licenciamento e os Termos de Licença de Software Empresarial Ultralytics palavra por palavra. Para tudo o que não for abordado aqui, essas duas páginas são a referência.",
       "full_paragraphs_pt": [
@@ -1821,7 +1780,7 @@
       "date": "Trending",
       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "google-gemini/gemini-skills (+265 ⭐ hoje)",
       "summary_pt": "Habilidades para API Gemini, SDK e interações modelo/agente",
       "full_paragraphs_pt": []
@@ -1834,7 +1793,7 @@
       "date": "Trending",
       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "commaai/openpilot (+218 ⭐ hoje)",
       "summary_pt": "openpilot é um sistema operacional para robótica. Atualmente, ele atualiza o sistema de assistência ao motorista em mais de 300 carros suportados.",
       "full_paragraphs_pt": []
@@ -1847,7 +1806,7 @@
       "date": "Trending",
       "summary": "Autonomous Hacking Agent for Red Team",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "BitterSecurity/Decepticon (+1.419 ⭐ hoje)",
       "summary_pt": "Agente de Hacking Autônomo para Red Team",
       "full_paragraphs_pt": []
@@ -1860,7 +1819,7 @@
       "date": "Trending",
       "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "vllm-project/vllm-ascend (+136 ⭐ hoje)",
       "summary_pt": "Plug-in de hardware mantido pela comunidade para vLLM no Huawei Ascend",
       "full_paragraphs_pt": []
@@ -1873,7 +1832,7 @@
       "date": "Trending",
       "summary": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "antrópicos/plugins de trabalho de conhecimento (+78 ⭐ hoje)",
       "summary_pt": "Repositório de código aberto de plug-ins destinado principalmente a profissionais do conhecimento para uso em Claude Cowork",
       "full_paragraphs_pt": []
@@ -1886,7 +1845,7 @@
       "date": "Trending",
       "summary": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "Clash-verge-rev/clash-verge-rev (+322 ⭐ hoje)",
       "summary_pt": "Um cliente GUI moderno baseado em Tauri, projetado para rodar em Windows, macOS e Linux para uma experiência de proxy personalizada",
       "full_paragraphs_pt": []
@@ -1899,7 +1858,7 @@
       "date": "Trending",
       "summary": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "sereia-js/sereia (+43 ⭐ hoje)",
       "summary_pt": "Geração de diagramas como fluxogramas ou diagramas de sequência a partir de texto de maneira semelhante ao markdown",
       "full_paragraphs_pt": []
@@ -1912,7 +1871,7 @@
       "date": "Trending",
       "summary": "Let's use AI to Earn!",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "yikart/AiToEarn (+321 ⭐ hoje)",
       "summary_pt": "Vamos usar IA para ganhar!",
       "full_paragraphs_pt": []
@@ -1925,10 +1884,41 @@
       "date": "Trending",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "full_paragraphs": [],
-      "published_ts": 1797492522,
+      "published_ts": 1797497072,
       "title_pt": "morluto/rea (+1.215 ⭐ hoje)",
       "summary_pt": "Faça engenharia reversa de qualquer coisa, reimagine tudo. RE tudo, desde o comportamento do aplicativo até binários nativos. Discord: https://discord.gg/reatools",
       "full_paragraphs_pt": []
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "How we built an AI SDR that aligns with our company values",
+      "url": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+      "date": "Thu, 17 Dec 2026 08:18:00",
+      "published_ts": 1797495480,
+      "summary": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
+      "full_paragraphs": [
+        "Automating work done by Sales Development Representatives (SDRs) has been one of the breakout use cases for powerful new AI models in the last couple of years, but many of these solutions seem to have caused more harm than good. Founders have described how using agents for high-volume, outbound sales can result in brand damage and sub-one-percent reply rates, due to generic, AI-generated outreach messages putting off potential customers.",
+        "But at n8n we’re hardwired to think about how the technology we’re building can help us grow our own business and, through careful design choices, we’ve developed our own AI SDR that aligns with our company’s values while generating a real sales pipeline.",
+        "We started this process earlier this year, by looking at our sales team and identifying where automation actually made sense as the solution. Our SDRs were spending huge amounts of time — up to 20 hours per week — on email triage, ranging from genuine sales questions to queries about usage of licences.",
+        "We had no quick way of filtering the highest priority requests to ones that were less revenue-critical, resulting in actual sales emails getting slow responses.",
+        "In both cases, this felt like work that could be sped up by automation: many of the questions being asked were similar in nature, and many of the answers were written down in company documents.",
+        "Solving this in the past would have just involved hiring more people to do that laborious work. Instead we began building Freddie, an AI SDR that responds to inbound queries, asking the right questions to qualify those leads, speeding up response times from hours to minutes while improving the consistency and coverage of how we manage our funnel.",
+        "It either sends qualified leads to a human SDR who handles the last steps in booking a meeting with an account executive (AE), or takes care of that process fully autonomously. Today, Freddie has generated more than €2.7 million in sales pipeline through meetings booked with AEs without human involvement.",
+        "Doing this in a way that aligns with our company values has required thoughtful choices at every step of development. These range from deciding to focus on inbound rather than outbound sales, to ensuring Freddie always advises customers towards the best product tier rather than upselling, and being transparent with people about when they’re speaking to AI."
+      ],
+      "title_pt": "Como construímos um AI SDR que se alinha aos valores da nossa empresa",
+      "summary_pt": "Colocar agentes na frente dos clientes pode trazer riscos. O engenheiro de automação da n8n, Josef Hlava, e o líder do GTM, Walid Sharif, explicam como construíram um agente de vendas que cria resultados reais de receita e, ao mesmo tempo, constrói a confiança do usuário",
+      "full_paragraphs_pt": [
+        "A automação do trabalho realizado pelos Representantes de Desenvolvimento de Vendas (SDRs) tem sido um dos casos de uso inovadores para novos e poderosos modelos de IA nos últimos anos, mas muitas dessas soluções parecem ter causado mais danos do que benefícios. Os fundadores descreveram como o uso de agentes para vendas externas de alto volume pode resultar em danos à marca e taxas de resposta inferiores a um por cento, devido a mensagens de divulgação genéricas geradas por IA que afastam clientes em potencial.",
+        "Mas na n8n estamos programados para pensar em como a tecnologia que estamos construindo pode nos ajudar a expandir nosso próprio negócio e, por meio de escolhas cuidadosas de design, desenvolvemos nosso próprio SDR de IA que se alinha aos valores de nossa empresa enquanto gera um pipeline de vendas real.",
+        "Iniciamos esse processo no início deste ano, analisando nossa equipe de vendas e identificando onde a automação realmente fazia sentido como solução. Nossos SDRs gastavam muito tempo (até 20 horas por semana) na triagem de e-mails, desde perguntas genuínas sobre vendas até consultas sobre o uso de licenças.",
+        "Não tínhamos uma maneira rápida de filtrar as solicitações de maior prioridade para aquelas que eram menos críticas para a receita, resultando em e-mails de vendas reais recebendo respostas lentas.",
+        "Em ambos os casos, parecia um trabalho que poderia ser acelerado pela automação: muitas das perguntas feitas eram de natureza semelhante e muitas das respostas foram escritas em documentos da empresa.",
+        "Resolver isso no passado envolveria apenas a contratação de mais pessoas para fazer esse trabalho trabalhoso. Em vez disso, começamos a construir o Freddie, um SDR de IA que responde a consultas recebidas, fazendo as perguntas certas para qualificar esses leads, acelerando o tempo de resposta de horas para minutos e, ao mesmo tempo, melhorando a consistência e a cobertura de como gerenciamos nosso funil.",
+        "Ele envia leads qualificados para um SDR humano que cuida das últimas etapas do agendamento de uma reunião com um executivo de contas (AE) ou cuida desse processo de forma totalmente autônoma. Hoje, Freddie gerou mais de 2,7 milhões de euros em pipeline de vendas através de reuniões agendadas com AEs sem envolvimento humano.",
+        "Fazer isso de uma forma que se alinhe aos valores da nossa empresa exigiu escolhas ponderadas em cada etapa do desenvolvimento. Isso vai desde a decisão de focar nas vendas inbound em vez de outbound, até garantir que Freddie sempre aconselhe os clientes sobre o melhor nível de produto, em vez de fazer upsell, e ser transparente com as pessoas sobre quando elas estão falando com a IA."
+      ]
     },
     {
       "source": "TLDR AI",

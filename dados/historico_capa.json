@@ -53,8 +53,8 @@
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     ],
     "2026-12-17": [
-      "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+      "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     ]
   },
   "seen_urls": {
@@ -492,6 +492,8 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWExxM0dwUFZIM2psT1pwWmNra1h1eXZzMmNfTGRReWVkamJyenllWmRySnRXbllENFlSRzc0cUY0SXlaUEtPSDFiUl91WFNnNWgxT2ZROTNFd3M?oc=5": "2026-12-17",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMXdKMmF3M3ByZXlQRk1DUXJkNk5tM0I0OWJkenZqR1pjRTNZMHJZd1U1aXRUbFdOQVpqNUVjdTA2RXF3UWtxSnZ4ZmlPSXY5UFZDS0dXSUFvMWdfek16WGFENmgxYlZ0OVQw?oc=5": "2026-12-17",
     "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17",
-    "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/": "2026-12-17"
+    "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/": "2026-12-17",
+    "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "2026-12-17",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": "2026-12-17"
   }
 }
