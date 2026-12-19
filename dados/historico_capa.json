@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-05": [
-      "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-    ],
     "2026-12-06": [
       "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
@@ -55,40 +51,13 @@
     "2026-12-18": [
       "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    ],
+    "2026-12-19": [
+      "https://diariodecuritiba.com/2026/12/17/supercomputadores-das-universidades-estaduais-serao-montados-em-pato-branco/",
+      "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": "2026-12-05",
-    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": "2026-12-05",
-    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": "2026-12-05",
-    "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": "2026-12-05",
-    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": "2026-12-05",
-    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "2026-12-05",
-    "https://github.com/BitterSecurity/Decepticon": "2026-12-05",
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex": "2026-12-05",
-    "https://www.anthropic.com/news/s1-sec": "2026-12-05",
-    "https://www.anthropic.com/news/ipo-close": "2026-12-05",
-    "https://huggingface.co/thinkingmachines/Inkling-2-Mini": "2026-12-05",
-    "https://github.com/cursor/plugins": "2026-12-05",
-    "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/": "2026-12-05",
-    "https://news.ycombinator.com/item?id=50549188": "2026-12-05",
-    "https://github.com/RunanywhereAI/trnrt": "2026-12-05",
-    "https://news.ycombinator.com/item?id=50494696": "2026-12-05",
-    "https://news.ycombinator.com/item?id=50471281": "2026-12-05",
-    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi": "2026-12-05",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjBJQ1g1QkJhWmVoSWpOUkduYW9nOUJ5Y0FCTXM1RjM2T0NkUzF3TU93ZXhNZ2R4eWJUYzUtRkl3cUlCd2xmQnRxRzRKNXV5aUYwYnJ3eU1aZ2RZRUd5Si1Vc0M3dzM4YjY4TzdDNXd0MGhtbW1LZHl0R0hEQ3dqdF84amV2WXgtM0R4NnQtWQ?oc=5": "2026-12-05",
-    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts": "2026-12-05",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1EYk11NDhTckJ5WF9xZGhCYjQydTZMUWVhM3djSWk1V1UzM3c5ektrRmJhT0hfOW9DVkZGd3JNbHUxalJ0RHJ5V0V1cUVsdTJ2bzM1UHlNVGwtbFI5ZDF3aWpUS01lNGo2TlJ1Z1dtRkJYS1B1MVFvZjNtT3lFaWdOYmRzTmVlSG05SllfNUVLZS0xR2xXOG9nV2lhU214NmRnTXhsTXVQU0otcTJv?oc=5": "2026-12-05",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmdibjRlWjdFcXBaWmRZQTAzb0RlRjRYc0xjS3cxY3lFMzFfZGtzOGVSMk9HNm9pYndJclN4VXM5NnZMdFl2V2xEUFpWbXY0emItTzB3VnFRNHNYZ0JoUFlNSW9feEM0ZkJYMHU1NWpXQV9obTJueXRRUmJUcWNTR2t5b1l5OXFHMi1aajR1YzBMWkVlenNwZTl3bUExbzNHT2ZN?oc=5": "2026-12-05",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0lSSVEzNE94TmtzUkZXYnpfNUtpR285MW5FQUppbkJyclVPMVJONm5FamdRT3I5VjNaR096bmgtdUpJTjJOa1l0eUd4RkN4VzV4X2o1cFJoMjQ1a1RmY2FsbUNBVHFqczVkU1RrU3laTDNkdU1qM08zT3lHZ2UxSm5Mb2ZkajdOSFZVVEl5d2JCQm8wS1lEYlRqYno4R0Z6azl6U2s4V2h5bmdMeTNkUF9LLS0tVnB6RjVOZzJBSDZPUG41WXQwYWg3UVAxdw?oc=5": "2026-12-05",
-    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": "2026-12-05",
-    "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "2026-12-05",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-05",
-    "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05",
-    "https://github.com/jundot/omlx": "2026-12-05",
-    "https://github.com/unslothai/unsloth": "2026-12-05",
-    "https://github.com/Alishahryar1/free-claude-code": "2026-12-05",
-    "https://github.com/figma/mcp-server-guide": "2026-12-05",
     "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "2026-12-06",
     "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "2026-12-06",
     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "2026-12-06",
@@ -491,6 +460,14 @@
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-18",
     "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-18",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-18"
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-18",
+    "https://github.com/google/GNM": "2026-12-19",
+    "https://github.com/sickn33/agentic-awesome-skills": "2026-12-19",
+    "https://github.com/0x4m4/hexstrike-ai": "2026-12-19",
+    "https://github.com/immich-app/immich": "2026-12-19",
+    "https://github.com/pascalorg/editor": "2026-12-19",
+    "https://github.com/CodebuffAI/freebuff": "2026-12-19",
+    "https://diariodecuritiba.com/2026/12/17/supercomputadores-das-universidades-estaduais-serao-montados-em-pato-branco/": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFJUNkU4cHV6NWxnMzlUa3hyX2RpQTIxenRMM3p0WWpMQUVUZW9NSF83OGkwT0lRbVEwZV9hMy10SUNQY252bDJYakNUaXJnaGdmNmVGbjBYZE9jVnFody1tYmZyTFNaaEI5VjhEbUt0a1FkaU9EUnUwSEloWHlXV0RWeG83VERoaGQ2Wk45WDNWaWtPNzRLVUxkbUNpa3RzV1pwd2Z0ZXdlaTM4N2ZlRERnOWRMeEVJTmVlM2t5LXpscnJ0cUE?oc=5": "2026-12-19"
   }
 }
