@@ -515,6 +515,8 @@ def load_translation_cache():
 
 def translate_item(it, trans_cache=None):
     """Traduz literalmente título, resumo e parágrafos completos para PT-BR (com reuso de cache)."""
+    if it.get('skip_translate'):
+        return it
     url = it.get('url', '')
     paras_en = (it.get('full_paragraphs') or [])[:8]
     it['full_paragraphs'] = paras_en
@@ -600,6 +602,18 @@ def collect_all():
             except Exception as e:
                 status_report[name] = f"ERRO: {str(e)[:80]}"
 
+    # Inclui destaques editoriais curados manualmente enquanto estiverem na janela de exibicao
+    today_str = NOW_BRT.strftime('%Y-%m-%d')
+    manual_path = os.path.join(DATA_DIR, 'destaques_editoriais.json')
+    if os.path.exists(manual_path):
+        try:
+            with open(manual_path, 'r', encoding='utf-8') as f:
+                for m_item in (json.load(f) or []):
+                    if not m_item.get('pin_until') or today_str <= m_item['pin_until']:
+                        results.append(m_item)
+        except Exception:
+            pass
+
     # Normaliza published_ts para todos os itens (incluindo fontes não-RSS) e deduplica por URL
     deduped = []
     seen_urls = set()
@@ -641,7 +655,6 @@ def collect_all():
     except Exception as e:
         status_report['Ranking Top 50 LLMs (Artificial Analysis)'] = f"ERRO: {str(e)[:80]}"
 
-    today_str = NOW_BRT.strftime('%Y-%m-%d')
     payload = {
         'generated_at': NOW_BRT.strftime('%d/%m/%Y às %H:%M (BRT)'),
         'date': today_str,

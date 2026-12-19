@@ -98,7 +98,8 @@ def build_newspaper():
                 continue
             not_in_past = 1 if u not in past_cover_urls else 0
             is_new = 1 if it.get('_is_new') else 0
-            pool.append(((not_in_past, 1 if rich else 0, is_new, it.get('published_ts', 0)), it))
+            is_pinned = 1 if (not require_editorial and it.get('pin_until') and d_str <= it['pin_until']) else 0
+            pool.append(((is_pinned, not_in_past, 1 if rich else 0, is_new, it.get('published_ts', 0)), it))
         pool.sort(key=lambda x: x[0], reverse=True)
         if pool:
             chosen = pool[0][1]
