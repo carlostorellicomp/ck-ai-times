@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     ],
     "2026-12-18": [
-      "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
-      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     ]
   },
   "seen_urls": {
@@ -482,6 +482,14 @@
     "https://www.ultralytics.com/blog/self-checkout-product-recognition": "2026-12-18",
     "https://openai.com/index/market-beyond-your-means": "2026-12-18",
     "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/": "2026-12-18",
-    "https://drawsolve.com/blog/building-with-ai": "2026-12-18"
+    "https://drawsolve.com/blog/building-with-ai": "2026-12-18",
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": "2026-12-18",
+    "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "2026-12-18",
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "2026-12-18",
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": "2026-12-18",
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": "2026-12-18",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-18",
+    "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-18"
   }
 }
