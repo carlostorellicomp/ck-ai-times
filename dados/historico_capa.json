@@ -53,8 +53,8 @@
       "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     ],
     "2026-12-19": [
-      "https://diariodecuritiba.com/2026/12/17/supercomputadores-das-universidades-estaduais-serao-montados-em-pato-branco/",
-      "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "https://www.anthropic.com/news/joint-statement-cryptography"
     ]
   },
   "seen_urls": {
@@ -468,6 +468,18 @@
     "https://github.com/pascalorg/editor": "2026-12-19",
     "https://github.com/CodebuffAI/freebuff": "2026-12-19",
     "https://diariodecuritiba.com/2026/12/17/supercomputadores-das-universidades-estaduais-serao-montados-em-pato-branco/": "2026-12-19",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFJUNkU4cHV6NWxnMzlUa3hyX2RpQTIxenRMM3p0WWpMQUVUZW9NSF83OGkwT0lRbVEwZV9hMy10SUNQY252bDJYakNUaXJnaGdmNmVGbjBYZE9jVnFody1tYmZyTFNaaEI5VjhEbUt0a1FkaU9EUnUwSEloWHlXV0RWeG83VERoaGQ2Wk45WDNWaWtPNzRLVUxkbUNpa3RzV1pwd2Z0ZXdlaTM4N2ZlRERnOWRMeEVJTmVlM2t5LXpscnJ0cUE?oc=5": "2026-12-19"
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFJUNkU4cHV6NWxnMzlUa3hyX2RpQTIxenRMM3p0WWpMQUVUZW9NSF83OGkwT0lRbVEwZV9hMy10SUNQY252bDJYakNUaXJnaGdmNmVGbjBYZE9jVnFody1tYmZyTFNaaEI5VjhEbUt0a1FkaU9EUnUwSEloWHlXV0RWeG83VERoaGQ2Wk45WDNWaWtPNzRLVUxkbUNpa3RzV1pwd2Z0ZXdlaTM4N2ZlRERnOWRMeEVJTmVlM2t5LXpscnJ0cUE?oc=5": "2026-12-19",
+    "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "2026-12-19",
+    "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B": "2026-12-19",
+    "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-19",
+    "https://www.theverge.com/tech/1059462/best-things-installer-2026": "2026-12-19",
+    "https://news.ycombinator.com/item?id=50549188": "2026-12-19",
+    "https://github.com/RunanywhereAI/trnrt": "2026-12-19",
+    "https://news.ycombinator.com/item?id=50494696": "2026-12-19",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjBJQ1g1QkJhWmVoSWpOUkduYW9nOUJ5Y0FCTXM1RjM2T0NkUzF3TU93ZXhNZ2R4eWJUYzUtRkl3cUlCd2xmQnRxRzRKNXV5aUYwYnJ3eU1aZ2RZRUd5Si1Vc0M3dzM4YjY4TzdDNXd0MGhtbW1LZHl0R0hEQ3dqdF84amV2WXgtM0R4NnQtWQ?oc=5": "2026-12-19",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQk1EYk11NDhTckJ5WF9xZGhCYjQydTZMUWVhM3djSWk1V1UzM3c5ektrRmJhT0hfOW9DVkZGd3JNbHUxalJ0RHJ5V0V1cUVsdTJ2bzM1UHlNVGwtbFI5ZDF3aWpUS01lNGo2TlJ1Z1dtRkJYS1B1MVFvZjNtT3lFaWdOYmRzTmVlSG05SllfNUVLZS0xR2xXOG9nV2lhU214NmRnTXhsTXVQU0otcTJv?oc=5": "2026-12-19",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUmdibjRlWjdFcXBaWmRZQTAzb0RlRjRYc0xjS3cxY3lFMzFfZGtzOGVSMk9HNm9pYndJclN4VXM5NnZMdFl2V2xEUFpWbXY0emItTzB3VnFRNHNYZ0JoUFlNSW9feEM0ZkJYMHU1NWpXQV9obTJueXRRUmJUcWNTR2t5b1l5OXFHMi1aajR1YzBMWkVlenNwZTl3bUExbzNHT2ZN?oc=5": "2026-12-19"
   }
 }
