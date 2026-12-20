@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-06": [
-      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-    ],
     "2026-12-07": [
       "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
@@ -55,26 +51,13 @@
     "2026-12-19": [
       "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    ],
+    "2026-12-20": [
+      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     ]
   },
   "seen_urls": {
-    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "2026-12-06",
-    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "2026-12-06",
-    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "2026-12-06",
-    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVlFMEkwbmY1d2wxb2xNTGlWaTctSi1UdU9ZeUU3dzFVRDFzV2JsUlhDUFQtR1RyanBiMkVhSXZDRVdJWG9MeHhqbzc1VEpnVVc3emdrSTB1ZVlOSmJpeXl6OUptM19EaUlUdVRXbzBCXy1FRGNWRkRmenczcUtNNldXWnpPQQ?oc=5": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME9pWWVWX0JYdXUyajg4Y2w3b1pVRHZwMWxCVnRRV3BzQ0dWbU1xM1NUdVhrV0c3THd0NHVTM1ZqZ2dGamJZME9mcEgxVDdhMnc1QzB6R1ZhQ01ZQTRsZkx1MHpubUMtRFRJbjRFN1czelBUaElpVFZ0c0ZjOXcwU09sUWthRDEtS1ZoZkM2WW13MG9QT0lKVDE0bjY?oc=5": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlNLbW92WmpoLXJQU1EtWWRfZ1RwTlpfNU5BNmtyUmpSNzZWYXgwdFphU2VaWGVXcnJaSFpoODVnZ3lZeTktNk5QZmNyMmlEOFhjc0pEM3RZaU1nS3ZER0Jsc2R3Sk96c1pmc3VGMzFlTVlZMVNxWmtWdlluWGpKQWN0OGlqTV9MWC1oRzJBYldSSER6RjRRT2lFZ3lQVkJRSDV6ZWJhY3QtYUZMZ2d3M0IxUFpURWFMWHV6c0ZOUU41T2lxVzg3azVWSVRHeGpXelNSTFlhakQyQQ?oc=5": "2026-12-06",
-    "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": "2026-12-06",
-    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": "2026-12-06",
-    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": "2026-12-06",
-    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-06",
-    "https://github.com/debpalash/VoiceStudio": "2026-12-06",
-    "https://github.com/RinDig/icm-architect": "2026-12-06",
-    "https://github.com/ArnasDon/wacrm": "2026-12-06",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUl0RG52anljcUl4ajlSb2NXeF80S0ZsWksyWkZuWUFMNEV2cVY3dzhGb3d1OW5USGxPMXJFT2gzV3Q3SkVDcXloSHluMW14VV9SLXN5SmN1bk4wTGhCcmtoQWFTaUZqX0Y0Y3N6SUotM2taQ0k4VHpwRHNUN0ljZk9Ucw?oc=5": "2026-12-06",
     "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "2026-12-07",
     "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/": "2026-12-07",
     "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "2026-12-07",
@@ -485,6 +468,11 @@
     "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": "2026-12-19",
     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "2026-12-19",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb2ZLTGNIOE90Y0hFeW1jeDdJeUw4SWUxY3U0NHFLM2MtaVJZYUEtOEdCUjVMcEdiOG5hSTJONE9rU2J6cFAtZVJWTjdzdmVRSmRkSGxCN2VJd2cwbUJydkR3ZlhEQlgxbjhVeDdTY0hxNWNRVll2SWFSQm1RQThvWFVZNm1mVGlNOTRISjlTU0RZaTQyNGd0SDdSRGRRM2tzVW5Wa3BaTE4yeFNybUFKcWtIWUM0RVo5c2JJUlQ0S3dmT2dVeTFVdmtraTRzUG5mWFVZ?oc=5": "2026-12-19",
-    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-19"
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-19",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "2026-12-20",
+    "https://github.com/google-research/harness2": "2026-12-20",
+    "https://github.com/SnailSploit/Claude-Red": "2026-12-20",
+    "https://github.com/ag-ui-protocol/ag-ui": "2026-12-20",
+    "https://github.com/openhackai/OpenHack": "2026-12-20"
   }
 }
