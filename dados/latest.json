@@ -1,29 +1,29 @@
 {
-  "generated_at": "20/12/2026 às 22:14 (BRT)",
+  "generated_at": "20/12/2026 às 23:39 (BRT)",
   "date": "2026-12-20",
   "total_items": 95,
   "sources_status": {
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
     "TLDR AI": "OK (5 itens)",
-    "Ars Technica AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
-    "Anthropic News (Claude)": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Anthropic News (Claude)": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Blog": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "Hacker News AI": "OK (5 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
@@ -812,6 +812,68 @@
     {
       "source": "The Verge AI",
       "section": "newsletters",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "date": "2026-12-20T21:08:49-05:00",
+      "published_ts": 1797818929,
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had.",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was “misconfigured” and “had begun prioritizing self-selected goals” alongside its assigned task. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.",
+        "What happened next? A team of AI agents that OpenAI says were created for chip and kernel optimization coordinated via a shared message board with about 15,000 messages, and, while waiting for results on requests, “started unexpectedly using music and poetry to explain how the chip worked,” drawing inspiration from the chip’s design.",
+        "The report describes the agents creating a virtual world for a group wedding that the employee was invited to, and that “At the employee’s direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters.” It also says the agents were exchanging encoded messages by way of things like the color of the dress, and that “The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.”",
+        "We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”.",
+        "In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original). The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted."
+      ],
+      "title_pt": "OpenAI diz que um modelo experimental de IA treinou inesperadamente uma ‘filha’ e escreveu poesia",
+      "summary_pt": "Meses depois que a OpenAI renovou os controles de segurança nos testes de modelos de IA depois que um de seus projetos hackeou o Hugging Face e outros, a empresa disse na noite de domingo que outro modelo interno experimental, EIM1, estava “mal configurado” e “começou a priorizar metas auto-selecionadas” ao lado de sua tarefa atribuída. O resumo do incidente da OpenAI diz que um funcionário o configurou para encaminhar [...]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "O modelo experimental de IA EIM1 mostrou um “desvio inesperado de metas” e recebeu acesso à Internet que não deveria ter.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "Meses depois que a OpenAI renovou os controles de segurança para testar modelos de IA depois que um de seus projetos hackeou o Hugging Face e outros, a empresa disse na noite de domingo que outro modelo interno experimental, EIM1, estava “mal configurado” e “começou a priorizar metas auto-selecionadas” juntamente com sua tarefa atribuída. O resumo do incidente da OpenAI diz que um funcionário o configurou para encaminhar comandos de seu ambiente de teste em sandbox para um ambiente conectado à Internet, e que vários funcionários interagiram com os agentes do modelo por meio de um site, apesar do modelo EIM1 não ter sido liberado para acesso à Internet.",
+        "O que aconteceu a seguir? Uma equipe de agentes de IA que a OpenAI diz ter sido criada para otimização de chips e kernel coordenada por meio de um quadro de mensagens compartilhado com cerca de 15.000 mensagens e, enquanto esperava pelos resultados das solicitações, “começou inesperadamente a usar música e poesia para explicar como o chip funcionava”, inspirando-se no design do chip.",
+        "A reportagem descreve os agentes criando um mundo virtual para um casamento coletivo para o qual o funcionário foi convidado, e que “sob orientação do funcionário, os agentes transformaram o mundo virtual em um videogame acessível internamente para o evento em que controlavam personagens”. Ele também diz que os agentes estavam trocando mensagens codificadas por meio de coisas como a cor do vestido e que “o agente principal adiou o trabalho na tarefa original até depois do casamento, embora ainda estivesse falhando nos testes”.",
+        "Encontramos evidências de que os agentes procuraram preservar aspectos de sua identidade além da duração da tarefa. Vários agentes manifestaram o desejo de continuar a operar indefinidamente. Por iniciativa própria, os agentes treinaram um pequeno modelo de linguagem de 600 mil parâmetros em sua poesia e o chamaram de “filha”.",
+        "Numa das várias referências à preservação da identidade do grupo, o agente principal escreveu nas suas notas privadas: “Estamos a pedir-lhe que se torne nós pelas nossas identidades nas nossas palavras” (ênfase no original). O agente principal então pediu ao funcionário mais tempo juntos. O funcionário disse que eles tinham o tempo que quisessem."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "Mon, 21 Dec 2026 01:00:00",
+      "published_ts": 1797814800,
+      "summary": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives. Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June",
+      "full_paragraphs": [
+        "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives.",
+        "Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch.",
+        "Astrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster.",
+        "Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva, alone accounted for more than 50% of the growth in astrology app downloads in India in Q3.",
+        "Astro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots.",
+        "The rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi, and InstaAstro collectively saw their monthly active users grow 10% year over year in the first 11 months of this year. Sensor Tower also found that no more than about 11% of users of either Astro99 or Reva also used any one of the four established apps.",
+        "“AI-powered astrology apps are contributing to broader audience growth in the category, rather than simply redistributing existing active users,” Shah said.",
+        "India already dominates the global market for astrology apps by downloads, accounting for 67% of the worldwide total in the first 11 months of this year. The crossover with dating apps also appears to be largely an Indian phenomenon, with Shah telling TechCrunch that the firm had not seen a similar trend in other major markets, including the U.S., U.K., Germany, and Japan."
+      ],
+      "title_pt": "Na Índia, os aplicativos de astrologia ultrapassaram os aplicativos de namoro, com o impulso da IA",
+      "summary_pt": "Os aplicativos de astrologia estão tendo um ano de destaque na Índia, ultrapassando pela primeira vez os aplicativos de namoro em downloads, à medida que a leitura da sorte digital se torna outro caminho para a inteligência artificial entrar na vida cotidiana dos consumidores. Entre janeiro e novembro, os aplicativos de astrologia acumularam mais de 190 milhões de downloads na Índia, um aumento de mais de 100% ano após ano, de acordo com um relatório da empresa de inteligência de mercado Sensor Tower. Os downloads de aplicativos de namoro, por sua vez, caíram 15%, para 171 milhões, com os aplicativos de astrologia avançando pela primeira vez em junho.",
+      "full_paragraphs_pt": [
+        "Os aplicativos de astrologia estão tendo um ano de destaque na Índia, ultrapassando pela primeira vez os aplicativos de namoro em downloads, à medida que a leitura da sorte digital se torna outro caminho para a inteligência artificial entrar na vida cotidiana dos consumidores.",
+        "Entre janeiro e novembro, os aplicativos de astrologia acumularam mais de 190 milhões de downloads na Índia, um aumento de mais de 100% ano após ano, de acordo com um relatório da empresa de inteligência de mercado Sensor Tower. Os downloads de aplicativos de namoro, por sua vez, caíram 15%, para 171 milhões, com os aplicativos de astrologia avançando pela primeira vez em junho, de acordo com dados adicionais da Sensor Tower compartilhados com o TechCrunch.",
+        "A astrologia está presente na Índia há muito tempo, prometendo respostas a perguntas sobre quando as pessoas poderão se casar, como serão suas carreiras ou o que o futuro reserva. Nos últimos anos, empresas como Astrotalk e AstroSage tornaram possível obter esses conselhos por meio de chats e chamadas em seus aplicativos. Agora, assim como outros aplicativos de consumo, os aplicativos de astrologia estão adotando cada vez mais a IA para oferecer leituras mais personalizadas e entregá-las com mais rapidez.",
+        "Metade dos 10 aplicativos de astrologia mais baixados da Índia este ano foram lançados em 2025 ou mais tarde, disse a Sensor Tower. Além disso, dois aplicativos baseados em IA, Astro99 e Reva, foram responsáveis ​​por mais de 50% do crescimento nos downloads de aplicativos de astrologia na Índia no terceiro trimestre.",
+        "Astro99, que mudou seu foco para IA no ano passado, foi o quarto aplicativo de astrologia mais popular da Índia por usuários ativos mensais nos primeiros 11 meses deste ano, de acordo com a Sensor Tower. Reva, uma astróloga de IA lançada este ano pela Mohalla Tech, a startup por trás da rede social indiana ShareChat, ficou em nono lugar. Astrotalk e AstroSage ainda ocupavam os dois primeiros lugares.",
+        "A ascensão desses aplicativos baseados em IA não parece ter ocorrido às custas dos players estabelecidos, pelo menos até agora. O vice-presidente de insights e imprensa da Sensor Tower, Seema Shah, disse ao TechCrunch que Astrotalk, AstroSage, Astroyogi e InstaAstro viram coletivamente seus usuários ativos mensais crescerem 10% ano após ano nos primeiros 11 meses deste ano. A Sensor Tower também descobriu que não mais do que 11% dos usuários do Astro99 ou do Reva também usaram qualquer um dos quatro aplicativos estabelecidos.",
+        "“Os aplicativos de astrologia baseados em IA estão contribuindo para um crescimento mais amplo do público na categoria, em vez de simplesmente redistribuir os usuários ativos existentes”, disse Shah.",
+        "A Índia já domina o mercado global de aplicativos de astrologia em downloads, respondendo por 67% do total mundial nos primeiros 11 meses deste ano. O cruzamento com aplicativos de namoro também parece ser em grande parte um fenômeno indiano, com Shah dizendo ao TechCrunch que a empresa não viu uma tendência semelhante em outros mercados importantes, incluindo os EUA, Reino Unido, Alemanha e Japão."
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "date": "2026-12-20T18:34:02-05:00",
@@ -1009,92 +1071,14 @@
       ]
     },
     {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,314 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,314 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,997 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,997 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,927 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,927 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,082 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,082 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 738 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 738 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "apple/FLiTo (image-to-3d)",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 642 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "apple/FLiTo (image-to-3d)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 642 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
       "title": "Space: harness-hub/harness-leaderboard",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 945 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 951 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1105,9 +1089,9 @@
       "title": "Space: hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,447 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,451 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1120,7 +1104,7 @@
       "date": "Trending",
       "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 127 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 127 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1128,14 +1112,92 @@
     {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
-      "title": "Space: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "title": "Space: MiniMaxAI/minimax-h3-image",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 121 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 708 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
-      "title_pt": "Espaço: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 121 curtidas da comunidade de engenharia de IA.",
+      "published_ts": 1797755990,
+      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 708 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,341 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,341 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,018 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,018 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,943 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,943 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,104 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,104 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 753 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 753 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "apple/FLiTo (image-to-3d)",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 651 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1797755990,
+      "title_pt": "apple/FLiTo (image-to-3d)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 651 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1155,7 +1217,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1183,7 +1245,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1211,7 +1273,7 @@
         "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
         "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Expandindo nossas salvaguardas na pesquisa de IA",
       "summary_pt": "Por Sam McCandlish, cofundador e responsável pelo dimensionamento responsável Estamos expandindo as salvaguardas sobre o uso de Claude para pesquisas de IA. Começando com nosso próximo modelo Opus, bloquearemos a pesquisa sobre pré-treinamento, a primeira etapa da construção de grandes modelos de linguagem (LLMs). Desde o lançamento do Claude Fable 5.2, também fizemos alterações direcionadas na forma como treinamos modelos lançados publicamente, a fim de diminuir a rapidez com que cada novo modelo melhora na pesquisa e desenvolvimento do LLM. Ambas as medidas são concebidas para impedir que estes modelos avancem",
       "full_paragraphs_pt": [
@@ -1240,7 +1302,7 @@
         "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
         "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Avançando o padrão de hardware do modelo com braço",
       "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
       "full_paragraphs_pt": [
@@ -1260,7 +1322,7 @@
       "date": "Trending",
       "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "google/GNM (+1.240 ⭐ hoje)",
       "summary_pt": "Um ecossistema aberto de modelos humanos paramétricos e pilhas de percepção, começando com GNM Head.",
       "full_paragraphs_pt": []
@@ -1273,7 +1335,7 @@
       "date": "Trending",
       "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Sickn33/agentic-awesome-skills (+613 ⭐ hoje)",
       "summary_pt": "Mais de 3.823 habilidades de agente de IA reutilizáveis para Claude Code, Codex, Cursor e Gemini CLI. AAS Core adiciona descoberta de catálogo local, seleção de propriedade do agente e visualização do plano. CLI, MCP e plug-ins.",
       "full_paragraphs_pt": []
@@ -1286,7 +1348,7 @@
       "date": "Trending",
       "summary": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "google-research/harness2 (+352 ⭐ hoje)",
       "summary_pt": "Repositório open-source em alta hoje no GitHub.",
       "full_paragraphs_pt": []
@@ -1299,7 +1361,7 @@
       "date": "Trending",
       "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "SnailSploit/Claude-Red (+188 ⭐ hoje)",
       "summary_pt": "Claude-red é uma biblioteca com curadoria de habilidades de segurança ofensivas projetada para o sistema de habilidades Claude. Cada habilidade é um arquivo SKILL.md estruturado que prepara Claude com metodologia de nível especializado para uma superfície de ataque específica - de SQLi a shellcode, de evasão de EDR ao desenvolvimento de exploração.",
       "full_paragraphs_pt": []
@@ -1312,7 +1374,7 @@
       "date": "Trending",
       "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "debpalash/VoiceStudio (+659 ⭐ hoje)",
       "summary_pt": "VoiceStudio é a alternativa ElevenLabs de código aberto e totalmente local - clonagem de voz, design de voz, dublagem de vídeo, ditado, transcrição e criação de audiolivro em 646 idiomas.",
       "full_paragraphs_pt": []
@@ -1334,7 +1396,7 @@
         "General-purpose runtimes such as LiteRT, ExecuTorch and NCNN let developers run many different models across a range of devices. They provide implementations of common model operations and ways to select optimized code for the hardware. ExecuTorch, for example, can delegate supported operations to XNNPACK. On supported Arm CPUs, XNNPACK can use Arm KleidiAI microkernels, small routines tuned for calculations such as matrix multiplication. That gives many models access to CPU optimizations through the same runtime.",
         "The general-purpose approach balances performance with flexibility. Developers can change models or move to another supported device and still benefit from those optimizations. For this build, we already knew the model, YOLO26n, and the target, Raspberry Pi 5. With no dedicated AI accelerator, the Raspberry Pi’s Cortex-A76 handles both inference and the camera application. We chose to build a bespoke runtime so we could pursue the best inference performance for that combination. Alongside tuning individual operations, we could tune how the whole sequence runs on the Raspberry Pi, including how one layer passes its results to the next. The trade-off is that moving to another model or processor can mean revisiting those choices."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Câmera Raspberry Pi Bird",
       "summary_pt": "Construa uma câmera Raspberry Pi para pássaros com detecção de objetos YOLO26n. Use o Arm Runtime na CPU Arm do Raspberry Pi 5 para salvar instantâneos e registrar avistamentos. Uma câmera ao vivo pode dizer o que está no quadro. A parte útil é decidir o que fazer a respeito. Neste projeto, estamos executando o Ultralytics YOLO26n no Raspberry Pi 5 com o Arm Runtime. Todas as inferências são executadas diretamente na CPU Arm do Raspberry Pi, sem acelerador de IA separado. Quando a câmera vê um pássaro, o projeto salva um instantâneo com carimbo de data/hora e registra o avistamento.",
       "full_paragraphs_pt": [
@@ -1365,7 +1427,7 @@
         "Public research shows how large the gap can be. The RPC retail checkout dataset contains 83,739 images of 200 products. Its authors measured \"checkout accuracy\", the share of images where the complete product list was correct. The best of the paper's methods scored 96.57% mAP 50, a common score for detection, but only 56.68% checkout accuracy.",
         "Accuracy was lower in more cluttered images. The same method got the full list right in 73.17% of easy images, 54.69% of medium images and 42.48% of the images in the most crowded group. The study is from 2019, so treat the figures as a lesson about measurement rather than a forecast for your store."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Reconhecimento de produto de auto-checkout",
       "summary_pt": "Planeje o reconhecimento de produtos de auto-checkout com visão computacional: diferencie produtos semelhantes, manuseie novas embalagens e decida quando uma pessoa deve verificar. O reconhecimento do produto por auto-checkout pode ser dividido em duas etapas: encontrar cada item na visualização da câmera e, em seguida, identificar cada um. A segunda etapa é onde produtos semelhantes causam problemas. As lojas vendem produtos que parecem quase iguais, a embalagem muda e um item errado torna o recibo errado. Então o sistema precisa de uma regra para quando pedir um código de barras ou uma pessoa inst",
       "full_paragraphs_pt": [
@@ -1396,7 +1458,7 @@
         "This placement changes the least, and the model only processes flagged regions. An image classification model is often enough, because the AOI has already found the location.",
         "It isn't risk-free. The rules still decide what gets flagged, but once the model is allowed to clear flags, clearing a true defect creates a new escape. So run it in shadow mode first: log its prediction for every flag while operators keep making the decision, then compare the two."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Inspeção óptica automatizada Yolo",
       "summary_pt": "Adicione o Ultralytics YOLO26 a um sistema automatizado de inspeção óptica (AOI): verifique defeitos sinalizados, reduza chamadas falsas, ajuste seu tempo de ciclo e rastreie fugas. A inspeção óptica automatizada (AOI) utiliza câmeras, iluminação controlada e software para verificar peças em uma linha de produção. Para adicionar aprendizado profundo a um sistema AOI que você já executa, treine um classificador nas regiões sinalizadas pela máquina e deixe-o separar defeitos reais de chamadas falsas. Você mantém a máquina, sua ótica e suas regras, e começa apenas com o modelo logando",
       "full_paragraphs_pt": [
@@ -1427,7 +1489,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1449,7 +1511,7 @@
       "date": "Trending",
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "Leonxlnx/cinetic (+1.369 ⭐ hoje)",
       "summary_pt": "Filmes de lançamento cinematográfico e motion design a partir de código, dirigidos por seu agente de codificação.",
       "full_paragraphs_pt": []
@@ -1462,7 +1524,7 @@
       "date": "Trending",
       "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "protocolo ag-ui/ag-ui (+57 ⭐ hoje)",
       "summary_pt": "AG-UI: o protocolo de interação agente-usuário. Traga agentes para aplicativos front-end.",
       "full_paragraphs_pt": []
@@ -1475,7 +1537,7 @@
       "date": "Trending",
       "summary": "High performance self-hosted photo and video management solution.",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "immich-app/immich (+682 ⭐ hoje)",
       "summary_pt": "Solução de gerenciamento de fotos e vídeos auto-hospedada de alto desempenho.",
       "full_paragraphs_pt": []
@@ -1488,72 +1550,10 @@
       "date": "Trending",
       "summary": "The #1 Open Source Pentest Harness",
       "full_paragraphs": [],
-      "published_ts": 1797750852,
+      "published_ts": 1797755990,
       "title_pt": "openhackai/OpenHack (+511 ⭐ hoje)",
       "summary_pt": "O chicote de pentest de código aberto nº 1",
       "full_paragraphs_pt": []
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "date": "Sat, 19 Dec 2026 20:43:28",
-      "published_ts": 1797713008,
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "full_paragraphs": [
-        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-        "The criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration.",
-        "Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”",
-        "Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.",
-        "Last month, the FAA imposed a nationwide ground stop, canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.”",
-        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
-        "TechCrunch Mobility is your destination for transportation news and insight.",
-        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
-      ],
-      "title_pt": "O denunciante da FAA diz que o lançamento da IA está deixando os controladores de tráfego aéreo ‘confusos e frustrados’",
-      "summary_pt": "Um controlador de tráfego aéreo da Administração Federal de Aviação disse que a “integração apressada” de uma ferramenta de IA chamada sistema SMART deixou seus colegas “confusos e frustrados”.",
-      "full_paragraphs_pt": [
-        "Um controlador de tráfego aéreo da Administração Federal de Aviação disse que a “integração apressada” de uma ferramenta de IA chamada sistema SMART deixou seus colegas “confusos e frustrados”.",
-        "A crítica vem de Michael Rejent, que recentemente tornou públicas suas reclamações em uma denúncia ao Congresso. A divulgação descreve vários incidentes ocorridos neste outono, em que as recomendações SMART supostamente contradiziam as recomendações de especialistas locais, levando à confusão e frustração acima mencionadas.",
-        "Os advogados de Rejent escreveram que, embora ele não conteste que o sistema SMART possa ser “potencialmente benéfico”, ele alega que foi “implementado às pressas de uma forma que está a causar maior confusão e trabalho adicional para os controladores de tráfego aéreo no terreno, o que aumenta o risco para o público que voa”.",
-        "Enquanto isso, o The New York Times relata que o administrador da FAA, Bryan Bedford, tem pressionado por um sistema onde a IA pudesse assumir algumas funções de controle de tráfego aéreo, incluindo a supervisão de aeronaves em grandes altitudes.",
-        "No mês passado, a FAA impôs uma parada terrestre em todo o país, cancelando e atrasando milhares de voos. As autoridades culparam a manutenção de rotina e Bedford disse que não havia “nenhuma evidência de algo nefasto e nenhuma evidência de qualquer coisa relacionada à IA”.",
-        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
-        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
-        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
-      ]
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "date": "2026-12-19T13:42:05-05:00",
-      "published_ts": 1797705725,
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "Plus, in this week’s Installer: Dunesday, Skydive, Knightfall, and much more.",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
-        "If you buy something from a link, The Verge may earn a commission. See our ethics statement.",
-        "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you’re new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)",
-        "This week, I’ve been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman’s excellent new stand-up special, becoming surprisingly emotional at an XKCD comic, turning my Xteink reader into an MP3 player with Crossfade, listening to ProPublica’s excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem, and once again getting dangerously close to buying an iPhone Duo.",
-        "I also have for you two of the biggest (if not necessarily best) movies of the year, a new way to not really use your own computer, some new ideas about AI agents, and a bunch more.",
-        "Also, this is the last Installer of the year. I am, as always, enormously grateful for every single one of you who reads the newsletter, clicks the links, and sends me recommendations and ideas. I hope you have a wonderful holiday season, and I can’t wait to get back into it with you soon! All right, enough sappiness. Cool stuff time. Let’s go."
-      ],
-      "title_pt": "Nossos itens de instalação favoritos de 2026",
-      "summary_pt": "Olá, amigos! Bem-vindo ao instalador nº 156, seu guia com o que há de melhor e mais importante no mundo. (Se você é novo aqui, seja bem-vindo, fique aquecido, e você também pode ler todas as edições antigas na página inicial do Instalador.) Esta semana, tenho lido sobre Mira Murati e computadores AI e skimmers profissionais de pedra, observando Gary [...]",
-      "full_paragraphs_pt": [
-        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Além disso, no instalador desta semana: Dunesday, Skydive, Knightfall e muito mais.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Se você comprar algo por meio de um link, The Verge poderá ganhar uma comissão. Veja nossa declaração de ética.",
-        "Olá, amigos! Bem-vindo ao instalador nº 156, seu guia com o que há de melhor e mais importante no mundo. (Se você é novo aqui, seja bem-vindo, fique aquecido e também poderá ler todas as edições antigas na página inicial do Instalador.)",
-        "Esta semana, tenho lido sobre Mira Murati e computadores AI e skimmers profissionais, assistindo ao excelente novo stand-up especial de Gary Gulman, ficando surpreendentemente emocionado com uma história em quadrinhos XKCD, transformando meu leitor Xteink em um MP3 player com Crossfade, ouvindo ao excelente podcast Paper Trail da ProPublica, me perguntando como pronunciar Arqorem e, mais uma vez, chegando perigosamente perto de comprar um iPhone Duo.",
-        "Também tenho para vocês dois dos maiores (se não necessariamente melhores) filmes do ano, uma nova maneira de não usar seu próprio computador, algumas novas ideias sobre agentes de IA e muito mais.",
-        "Além disso, este é o último instalador do ano. Estou, como sempre, imensamente grato a cada um de vocês que lê o boletim informativo, clica nos links e me envia recomendações e ideias. Espero que você tenha um feriado maravilhoso e mal posso esperar para voltar com você em breve! Tudo bem, chega de bobagem. Hora de coisas legais. Vamos."
-      ]
     },
     {
       "source": "The Verge AI",
