@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     ],
     "2026-12-20": [
-      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     ]
   },
   "seen_urls": {
@@ -473,6 +473,14 @@
     "https://github.com/google-research/harness2": "2026-12-20",
     "https://github.com/SnailSploit/Claude-Red": "2026-12-20",
     "https://github.com/ag-ui-protocol/ag-ui": "2026-12-20",
-    "https://github.com/openhackai/OpenHack": "2026-12-20"
+    "https://github.com/openhackai/OpenHack": "2026-12-20",
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": "2026-12-20",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": "2026-12-20",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": "2026-12-20",
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": "2026-12-20",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRXBJZ0tFRHpzdlBEMmlzU0w1RGFoZWl3M2QzdlFycWRkQjJzWUlsazVEdkV2eXNzMGJlLUJHeXRoaHZaV2E1T3dpU1J3Z2pVSDJ4Ni1xXzBnRVZFYmhnVzVkTVZhM1hNQlp5Vko4MGh2MlnSAXNBVV95cUxQcEVwSWdLRUR6c3ZQRDJpc1NMNURhaGVpdzNkM3ZRcnFkZEIyc1lJbGs1RHZFdnlzczBiZS1CR3l0aGh2WldhNU93aVNSd2dqVUgyeDYtcV8wZ0VWRWJoZ1c1ZE1WYTNYTUJaeVZKODBodjJZ?oc=5": "2026-12-20",
+    "https://huggingface.co/apple/FLiTo": "2026-12-20",
+    "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": "2026-12-20",
+    "https://github.com/debpalash/VoiceStudio": "2026-12-20"
   }
 }

@@ -1,32 +1,32 @@
 {
-  "generated_at": "20/12/2026 às 12:17 (BRT)",
+  "generated_at": "20/12/2026 às 22:14 (BRT)",
   "date": "2026-12-20",
-  "total_items": 99,
+  "total_items": 95,
   "sources_status": {
-    "Ars Technica AI": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "MIT Technology Review AI": "OK (4 itens)",
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "TLDR AI": "OK (5 itens)",
+    "Ars Technica AI": "OK (4 itens)",
     "OpenAI News": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
-    "The Rundown AI": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "n8n Blog": "OK (4 itens)",
-    "Ultralytics Blog": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Mercado IA Brasil": "OK (5 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "LangChain / LangGraph": "OK (4 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
+    "n8n Blog": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "Hacker News AI": "OK (5 itens)",
+    "Ultralytics Blog": "OK (4 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
+    "LangChain / LangGraph": "OK (4 itens)",
     "LocalLLaMA & Open Source": "OK (0 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
@@ -812,6 +812,174 @@
     {
       "source": "The Verge AI",
       "section": "newsletters",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "date": "2026-12-20T18:34:02-05:00",
+      "published_ts": 1797809642,
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "full_paragraphs": [
+        "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+        "This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.",
+        "Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
+        "So Hayden and I looked back at all of it and made some predictions about what comes next.",
+        "A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment.",
+        "I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him.",
+        "Then stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive. There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks.",
+        "Okay: The Verge ’s Senior AI Reporter Hayden Field. Here we go."
+      ],
+      "title_pt": "O ano em que a IA melhorou e a reação piorou",
+      "summary_pt": "Hoje, o repórter sênior de IA da Verge, Hayden Field, está de volta para nossa revisão de final de ano sobre IA, onde investigamos suas perguntas sobre IA e como a cobrimos. E tínhamos muito o que cobrir. Este foi o ano em que a IA passou de chatbots para agentes, quando os modelos se tornaram surpreendentemente mais capazes e o público […]",
+      "full_paragraphs_pt": [
+        "Hoje, o repórter sênior de IA da Verge, Hayden Field, está de volta para nossa revisão de final de ano sobre IA, onde investigamos suas perguntas sobre IA e como a cobrimos. E tínhamos muito o que cobrir.",
+        "Este foi o ano em que a IA passou dos chatbots para os agentes, quando os modelos se tornaram surpreendentemente mais capazes e o público ficou ainda mais irritado com tudo isso: os data centers, o dinheiro e os CEOs de tecnologia alinhados na Casa Branca.",
+        "A Anthropic passou de uma empresa sonolenta a uma empresa pública, Jensen Huang da Nvidia passou de rosto da indústria a estrela de uma audiência no Congresso, e agora um novo Congresso Democrata está se comprometendo a responsabilizar a indústria de tecnologia.",
+        "Então Hayden e eu analisamos tudo isso e fizemos algumas previsões sobre o que vem a seguir.",
+        "Um rápido aviso: em 7 de janeiro, assumiremos o Brooklyn Bowl em Las Vegas para um Decoder ao vivo na CES com Kristin Robinson da Billboard, investigando o futuro da tecnologia e do entretenimento.",
+        "Também estarei acompanhado de Rick Osterloh, vice-presidente sênior de plataformas e dispositivos do Google. Há muito terreno a percorrer, especialmente na CES, e estou animado para conversar com ele.",
+        "Então fique por aqui, porque o The Vergecast sobe ao palco logo em seguida. É grátis, mas você precisará confirmar presença em theverge.com/decoderlive. Haverá boliche, comida e bebidas grátis – e, francamente, depois de um dia no CES, você vai precisar das bebidas.",
+        "Ok: Hayden Field, repórter sênior de IA do The Verge. Aqui vamos nós."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "Sun, 20 Dec 2026 21:48:42",
+      "published_ts": 1797803322,
+      "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said.",
+      "full_paragraphs": [
+        "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”",
+        "“There’s a lot of computer-generated images, but no AI,” Villeneuve said.",
+        "At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.”",
+        "“But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.”",
+        "“Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free.",
+        "Meanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails.",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight."
+      ],
+      "title_pt": "O diretor de ‘Duna’ diz que ‘não há IA no filme’",
+      "summary_pt": "O cineasta Denis Villeneuve, cujo “Duna Parte Três” estreou neste fim de semana, disse recentemente ao Los Angeles Times que “não há IA no filme”. “Há muitas imagens geradas por computador, mas nenhuma IA”, disse Villeneuve.",
+      "full_paragraphs_pt": [
+        "O cineasta Denis Villeneuve, cujo “Duna Parte Três” estreou neste fim de semana, disse recentemente ao Los Angeles Times que “não há IA no filme”.",
+        "“Há muitas imagens geradas por computador, mas nenhuma IA”, disse Villeneuve.",
+        "Ao mesmo tempo, o diretor (que deve fazer um novo filme de James Bond para a Amazon) insistiu que “não julga os cineastas que usam IA”, acrescentando que “não há nada de bom ou ruim ou qualquer coisa”, desde que a tecnologia seja usada como “uma ferramenta, uma extensão da criatividade humana”.",
+        "“Mas se substituir a criatividade humana, então há um problema”, continuou Villeneuve. \"É a ideia de processo... Se estou na frente de um computador com um prompt e escrevo algo, não há nada ali. Não há aprendizagem, não há conhecimento, não há experiência de vida. É apenas uma regurgitação de coisas que foram feitas antes.\"",
+        "“Duna Parte Três” agora faz parte do maior fim de semana de bilheteria de todos os tempos – embora a maior parte desse dinheiro tenha ido para “Vingadores: Dia do Juízo Final”, que também deveria ser livre de IA.",
+        "Enquanto isso, a estrela de Villeneuve, Timothée Chalamet, estava no “Saturday Night Live” fazendo um apelo por proteções de IA.",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "Sun, 20 Dec 2026 21:05:06",
+      "published_ts": 1797800706,
+      "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC. The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass.",
+      "full_paragraphs": [
+        "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.",
+        "The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass.",
+        "Among other things, the bill is supposed to block the most powerful AI chips from being exported to US adversaries like China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips.",
+        "In a statement, Senator Elizabeth Warren (Democrat from Massachusetts and incoming chair of the Senate Banking Committee) described this as “ a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern.”",
+        "Now that the bill has passed the Senate, it will move to the House, which could take it up on Monday.",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage.",
+        "TechCrunch Mobility is your destination for transportation news and insight.",
+        "Startups are the core of TechCrunch, so get our best coverage delivered weekly."
+      ],
+      "title_pt": "Senado dos EUA aprova novos controles de exportação de chips",
+      "summary_pt": "À medida que o acesso da China a chips avançados de IA está sob novo escrutínio graças ao escândalo Jensen Huang da Nvidia, o Senado dos EUA aprovou por unanimidade controles de exportação adicionais, de acordo com a CNBC. O projeto do Senado inclui texto do AI Overwatch Act, do Chip Security Act e do Match Act, que já haviam sido incluídos em um projeto de lei de gastos de defesa que não foi aprovado.",
+      "full_paragraphs_pt": [
+        "À medida que o acesso da China a chips avançados de IA está sob novo escrutínio graças ao escândalo Jensen Huang da Nvidia, o Senado dos EUA aprovou por unanimidade controles de exportação adicionais, de acordo com a CNBC.",
+        "O projeto do Senado inclui texto do AI Overwatch Act, do Chip Security Act e do Match Act, que já haviam sido incluídos em um projeto de lei de gastos de defesa que não foi aprovado.",
+        "Entre outras coisas, o projeto de lei deverá impedir que os chips de IA mais poderosos sejam exportados para adversários dos EUA como a China e o Irão, bloquear as vendas de equipamento de fabrico de chips a empresas nesses países e exigir que as empresas rastreiem a localização dos seus chips avançados.",
+        "Numa declaração, a senadora Elizabeth Warren (democrata de Massachusetts e futura presidente do Comité Bancário do Senado) descreveu isto como “um passo crítico para garantir que a tecnologia americana avançada não acabe nas mãos da China ou de outros países preocupantes”.",
+        "Agora que o projeto foi aprovado no Senado, ele seguirá para a Câmara, que poderá apreciá-lo na segunda-feira.",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
+        "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
+        "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "Sun, 20 Dec 2026 17:26:34",
+      "published_ts": 1797787594,
+      "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry. This season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest and most biting was Jane Wickline’s impression of Anthropic CEO Dario Amodei and his predictions of AI doom.",
+      "full_paragraphs": [
+        "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+        "This season, sketches caricaturing tech executives like Nvidia CEO Jensen Huang have become a regular feature on SNL — arguably funniest and most biting was Jane Wickline’s impression of Anthropic CEO Dario Amodei and his predictions of AI doom.",
+        "But there were no jokes to undercut Chalamet’s apparently unscripted warning, which wasn’t part of a sketch and came at the very end of the show, as he said goodnight to the cast and audience.",
+        "“I’m not trying to dampen the mood but this is a big platform,” he said. “I’m no expert on this subject. I got no moral high ground. But the people that are experts on this artificial intelligence stuff, they’re saying we need guardrails.”",
+        "After a couple more self-deprecating disclaimers about how he “basically” has “no clue” what he’s talking about, Chalamet added, “Those that are actually empowered with this thing, please put some guardrails on […] Because we don’t all want to fucking die.”",
+        "Timothée Chalamet goes off-script at SNL goodnights, warns of AI threat: \"Because we don't all want to fucking die\" Watch:",
+        "Aside from a few scattered cheers, the audience sounded uncertain about how to respond to Chalamet’s call-to-action. But if nothing else, his comments are a sign of how strongly the actor seems to feel about the subject, and of how the debate over AI safety — with its terminology like “guardrails” — has escaped the confines of Silicon Valley.",
+        "Democratic politicians seemed to embrace Chalamet’s message, with incoming Senate Majority Leader Chuck Schumer writing, “Chalamet is 100% correct. Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.”"
+      ],
+      "title_pt": "Timothée Chalamet fecha SNL com um apelo por proteções de IA",
+      "summary_pt": "O ator Timothée Chalamet encerrou sua quarta temporada como apresentador do “Saturday NIght Live” com uma bomba F e um apelo à indústria de IA. Nesta temporada, esboços caricaturando executivos de tecnologia como o CEO da Nvidia, Jensen Huang, se tornaram um recurso regular no SNL – sem dúvida o mais engraçado e mais mordaz foi a impressão de Jane Wickline sobre o CEO da Anthropic, Dario Amodei, e suas previsões sobre a destruição da IA.",
+      "full_paragraphs_pt": [
+        "O ator Timothée Chalamet encerrou sua quarta temporada como apresentador do “Saturday NIght Live” com uma bomba F e um apelo à indústria de IA.",
+        "Nesta temporada, esboços caricaturando executivos de tecnologia como o CEO da Nvidia, Jensen Huang, se tornaram um recurso regular no SNL – sem dúvida o mais engraçado e mais mordaz foi a impressão de Jane Wickline sobre o CEO da Anthropic, Dario Amodei, e suas previsões sobre a destruição da IA.",
+        "Mas não houve piadas para minar o aviso aparentemente improvisado de Chalamet, que não fazia parte de um esboço e veio bem no final do show, quando ele disse boa noite ao elenco e ao público.",
+        "“Não estou tentando diminuir o clima, mas esta é uma grande plataforma”, disse ele. \"Não sou especialista nesse assunto. Não tenho nenhuma base moral elevada. Mas as pessoas que são especialistas nesse assunto de inteligência artificial estão dizendo que precisamos de grades de proteção.\"",
+        "Depois de mais algumas isenções de responsabilidade autodepreciativas sobre como ele “basicamente” “não tem ideia” do que está falando, Chalamet acrescentou: “Aqueles que estão realmente capacitados com essa coisa, por favor, coloquem algumas grades de proteção […] Porque não queremos todos morrer, porra.”",
+        "Timothée Chalamet sai do roteiro nas boas noites do SNL e alerta sobre a ameaça da IA: “Porque nem todos queremos morrer” Assista:",
+        "Além de alguns aplausos dispersos, o público parecia incerto sobre como responder ao apelo à ação de Chalamet. Mas, no mínimo, os seus comentários são um sinal de quão fortemente o actor parece sentir-se sobre o assunto, e de como o debate sobre a segurança da IA ​​– com a sua terminologia como “guarda-corpos” – escapou dos confins de Silicon Valley.",
+        "Os políticos democratas pareceram abraçar a mensagem de Chalamet, com o novo líder da maioria no Senado, Chuck Schumer, a escrever: \"Chalamet está 100% correto. A nossa maioria democrata no Senado tornará uma prioridade máxima no novo Congresso a implementação urgente de barreiras de proteção de IA fortes e duráveis\"."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "date": "Sun, 20 Dec 2026 16:10:00",
+      "published_ts": 1797783000,
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "full_paragraphs": [
+        "2026 has been quite the year for star Andreessen Horowitz VC Martin Casado.",
+        "His portfolio company Cursor sold to SpaceX for $60 billion, one of the largest venture-backed exits ever. (Casado was a board member overseeing his firm’s 10% stake.) His portfolio company OpenRouter sold to Stripe for around $7.5 billion, with a16z reportedly holding a 17% stake. World Labs, where he was also on the board, sold to AMD for $8.2 billion, with a16z at about a 14% stake. These three exists alone were worth nearly $10 billion to his firm.",
+        "So, naturally, Casado is an AI believer. But he also thinks that AI agents today are basically “shitty” beyond coding tasks.",
+        "“It’s funny because everybody’s so afraid of AI and they talk about how powerful AI is. But like, have you actually noticed software getting better?” he tells TechCrunch. “Can you name a new product AI has enabled that we haven’t had access to before? I just feel like AI is very powerful at doing what we’ve done in the past. But, oh, wouldn’t it be cool if you could use it to do totally new things?”",
+        "To that end, he’s working on two personal projects and publicly documenting them on X. First, he’s building a persistent virtual world where the AI characters are supposed to carry on with their simulated lives whether the human is there and involved and playing or not.",
+        "“I want it to be full-on Westworld,” he says, referring to the sci-fi TV show and classic 1970s Michael Crichton movie about a theme park where synthetic hosts allow humans to act out their fantasies.",
+        "Casado’s Westworld, however, is not quite as deadly, or realistic. It’s currently a 90’s Super Nintendo-style pixel-art RPG computer game. His immediate goal for it, other than entertainment, is a benchmark for persistent AI.",
+        "“It’s kind-of, sort-of working, but it’s far, far, far from what I would love it to be. And it just shows that these tools, while they’re powerful, they still need a tremendous amount of work from humans to get there,” he said."
+      ],
+      "title_pt": "Martin Casado, do a16z, teve tanto sucesso em IA que está construindo seu próprio Westworld",
+      "summary_pt": "Martin Casado apostou tanto na IA que está construindo um mundo persistente inspirado no Westworld, e entregou sua casa ao Grokbot e deixou-o construir uma casa de “Ciência Estranha”.",
+      "full_paragraphs_pt": [
+        "2026 foi um ano e tanto para a estrela Andreessen Horowitz VC Martin Casado.",
+        "A empresa de seu portfólio, Cursor, foi vendida para a SpaceX por US$ 60 bilhões, uma das maiores saídas apoiadas por capital de risco de todos os tempos. (Casado era membro do conselho que supervisionava a participação de 10% de sua empresa.) A empresa de seu portfólio, OpenRouter, foi vendida para a Stripe por cerca de US$ 7,5 bilhões, com a16z supostamente detendo uma participação de 17%. O World Labs, onde também fazia parte do conselho, foi vendido para a AMD por US$ 8,2 bilhões, com a a16z com uma participação de cerca de 14%. Somente essas três existências valeram quase US$ 10 bilhões para sua empresa.",
+        "Então, naturalmente, Casado acredita na IA. Mas ele também acha que os agentes de IA hoje são basicamente “uma merda” além das tarefas de codificação.",
+        "\"É engraçado porque todo mundo tem muito medo da IA ​​e fala sobre o quão poderosa a IA é. Mas você realmente notou que o software está melhorando?\" ele diz ao TechCrunch. \"Você pode citar um novo produto que a IA permitiu e ao qual não tivemos acesso antes? Sinto que a IA é muito poderosa para fazer o que fizemos no passado. Mas, ah, não seria legal se você pudesse usá-la para fazer coisas totalmente novas?\"",
+        "Para esse fim, ele está trabalhando em dois projetos pessoais e documentando-os publicamente no X. Primeiro, ele está construindo um mundo virtual persistente onde os personagens de IA devem continuar com suas vidas simuladas, quer o humano esteja lá, envolvido e jogando ou não.",
+        "“Quero que seja totalmente Westworld”, diz ele, referindo-se ao programa de TV de ficção científica e ao clássico filme de Michael Crichton dos anos 1970 sobre um parque temático onde anfitriões sintéticos permitem que os humanos realizem suas fantasias.",
+        "O Westworld de Casado, no entanto, não é tão mortal ou realista. Atualmente é um jogo de computador RPG pixel art no estilo Super Nintendo dos anos 90. Seu objetivo imediato, além do entretenimento, é uma referência para IA persistente.",
+        "\"Está meio que funcionando, mas está muito, muito, muito longe do que eu adoraria que fosse. E isso apenas mostra que essas ferramentas, embora sejam poderosas, ainda precisam de uma quantidade enorme de trabalho humano para chegar lá\", disse ele."
+      ]
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRXBJZ0tFRHpzdlBEMmlzU0w1RGFoZWl3M2QzdlFycWRkQjJzWUlsazVEdkV2eXNzMGJlLUJHeXRoaHZaV2E1T3dpU1J3Z2pVSDJ4Ni1xXzBnRVZFYmhnVzVkTVZhM1hNQlp5Vko4MGh2MlnSAXNBVV95cUxQcEVwSWdLRUR6c3ZQRDJpc1NMNURhaGVpdzNkM3ZRcnFkZEIyc1lJbGs1RHZFdnlzczBiZS1CR3l0aGh2WldhNU93aVNSd2dqVUgyeDYtcV8wZ0VWRWJoZ1c1ZE1WYTNYTUJaeVZKODBodjJZ?oc=5",
+      "date": "Sun, 20 Dec 2026 15:20:41",
+      "published_ts": 1797780041,
+      "summary": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra MarkTechPost",
+      "full_paragraphs": [],
+      "title_pt": "Melhores estruturas de agente de IA em 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+      "summary_pt": "Melhores estruturas de agente de IA em 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra MarkTechPost",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "The Verge AI",
+      "section": "newsletters",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "date": "2026-12-20T06:59:15-05:00",
@@ -841,47 +1009,16 @@
       ]
     },
     {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "date": "2026-12-19T19:06:08-05:00",
-      "published_ts": 1797725168,
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "full_paragraphs": [
-        "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-        "This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House.",
-        "Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
-        "So Hayden and I looked back at all of it and made some predictions about what comes next.",
-        "A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment.",
-        "I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him.",
-        "Then stick around, because The Vergecast is taking the stage right after. It’s free, but you’ll need to RSVP at theverge.com/decoderlive. There’ll be bowling, food, and free drinks — and frankly, after a day on the CES floor, you’re going to need the drinks.",
-        "Okay: The Verge ’s Senior AI Reporter Hayden Field. Here we go."
-      ],
-      "title_pt": "O ano em que a IA melhorou e a reação piorou",
-      "summary_pt": "Hoje, o repórter sênior de IA da Verge, Hayden Field, está de volta para nossa revisão de final de ano sobre IA, onde investigamos suas perguntas sobre IA e como a cobrimos. E tínhamos muito o que cobrir. Este foi o ano em que a IA passou de chatbots para agentes, quando os modelos se tornaram surpreendentemente mais capazes e o público […]",
-      "full_paragraphs_pt": [
-        "Hoje, o repórter sênior de IA da Verge, Hayden Field, está de volta para nossa revisão de final de ano sobre IA, onde investigamos suas perguntas sobre IA e como a cobrimos. E tínhamos muito o que cobrir.",
-        "Este foi o ano em que a IA passou dos chatbots para os agentes, quando os modelos se tornaram surpreendentemente mais capazes e o público ficou ainda mais irritado com tudo isso: os data centers, o dinheiro e os CEOs de tecnologia alinhados na Casa Branca.",
-        "A Anthropic passou de uma empresa sonolenta a uma empresa pública, Jensen Huang da Nvidia passou de rosto da indústria a estrela de uma audiência no Congresso, e agora um novo Congresso Democrata está se comprometendo a responsabilizar a indústria de tecnologia.",
-        "Então Hayden e eu analisamos tudo isso e fizemos algumas previsões sobre o que vem a seguir.",
-        "Um rápido aviso: em 7 de janeiro, assumiremos o Brooklyn Bowl em Las Vegas para um Decoder ao vivo na CES com Kristin Robinson da Billboard, investigando o futuro da tecnologia e do entretenimento.",
-        "Também estarei acompanhado de Rick Osterloh, vice-presidente sênior de plataformas e dispositivos do Google. Há muito terreno a percorrer, especialmente na CES, e estou animado para conversar com ele.",
-        "Então fique por aqui, porque o The Vergecast sobe ao palco logo em seguida. É grátis, mas você precisará confirmar presença em theverge.com/decoderlive. Haverá boliche, comida e bebidas grátis – e, francamente, depois de um dia no CES, você vai precisar das bebidas.",
-        "Ok: Hayden Field, repórter sênior de IA do The Verge. Aqui vamos nós."
-      ]
-    },
-    {
       "source": "Hugging Face Models",
       "section": "tempo_real",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,222 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,314 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,222 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,314 curtidas e 121,760 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -890,11 +1027,11 @@
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,882 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,997 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,882 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,997 curtidas e 20,465 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -903,11 +1040,11 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,854 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,927 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,854 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 10,927 curtidas e 439,362 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -916,11 +1053,11 @@
       "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 952 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,082 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 952 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,082 curtidas e 14,907 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -929,24 +1066,24 @@
       "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 695 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 738 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 695 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 738 curtidas e 5,548 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
       "source": "Hugging Face Models",
       "section": "tempo_real",
-      "title": "ACE-Music/ACE-Music-V1-Flash (text-to-audio)",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "title": "apple/FLiTo (image-to-3d)",
+      "url": "https://huggingface.co/apple/FLiTo",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-audio', com 1,239 curtidas e 11,706 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 642 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "ACE-Music/ACE-Music-V1-Flash (texto para áudio)",
-      "summary_pt": "Modelo de código aberto em alta no Hugging Face para a categoria \"text-to-audio\", com 1.180 curtidas e 10.868 downloads no mês. Pode ser avaliado para uso local (no local).",
+      "published_ts": 1797750852,
+      "title_pt": "apple/FLiTo (image-to-3d)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-to-3d', com 642 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -955,9 +1092,9 @@
       "title": "Space: harness-hub/harness-leaderboard",
       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 936 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 945 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Espaço: Harness-hub/harness-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -968,9 +1105,9 @@
       "title": "Space: hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,437 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,447 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,346 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -978,27 +1115,27 @@
     {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
-      "title": "Space: Lakonik/pi-H3",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "title": "Space: ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 557 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 127 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "Espaço: Lakonik/pi-H3",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 562 curtidas da comunidade de engenharia de IA.",
+      "published_ts": 1797750852,
+      "title_pt": "Espaço: ACE-Music/ACE-Music-V1-Flash",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 127 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
     },
     {
       "source": "Hugging Face Spaces",
       "section": "tempo_real",
-      "title": "Space: MiniMaxAI/minimax-h3-image",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "title": "Space: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 700 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 121 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "Espaço: MiniMaxAI/minimax-h3-image",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 691 curtidas da comunidade de engenharia de IA.",
+      "published_ts": 1797750852,
+      "title_pt": "Espaço: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 121 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
     },
     {
@@ -1018,7 +1155,7 @@
         "We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.",
         "Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Atualizando o alinhamento e as avaliações de risco de P&D de IA do nosso Relatório de Risco de agosto",
       "summary_pt": "Em agosto de 2026, publicámos o nosso mais recente Relatório de Risco, uma avaliação regular do nível de risco catastrófico que os nossos sistemas de IA representam e o que estamos a fazer para o reduzir. Hoje, estamos publicando duas atualizações nesse relatório para refletir como nossos mais novos modelos internos mudaram nossa avaliação de risco catastrófico tanto de desalinhamento quanto de pesquisa e desenvolvimento automatizado de IA (P&D de IA). 1",
       "full_paragraphs_pt": [
@@ -1046,7 +1183,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1074,7 +1211,7 @@
         "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
         "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Expandindo nossas salvaguardas na pesquisa de IA",
       "summary_pt": "Por Sam McCandlish, cofundador e responsável pelo dimensionamento responsável Estamos expandindo as salvaguardas sobre o uso de Claude para pesquisas de IA. Começando com nosso próximo modelo Opus, bloquearemos a pesquisa sobre pré-treinamento, a primeira etapa da construção de grandes modelos de linguagem (LLMs). Desde o lançamento do Claude Fable 5.2, também fizemos alterações direcionadas na forma como treinamos modelos lançados publicamente, a fim de diminuir a rapidez com que cada novo modelo melhora na pesquisa e desenvolvimento do LLM. Ambas as medidas são concebidas para impedir que estes modelos avancem",
       "full_paragraphs_pt": [
@@ -1103,7 +1240,7 @@
         "To get a sense of what agents can do with MHS, read our case studies, where researchers share how they worked with Claude on projects in fields such as drug discovery, neuroscience, and quantum computing. You can also learn about the companies bringing MHS to their products in Arm’s announcement.",
         "During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Avançando o padrão de hardware do modelo com braço",
       "summary_pt": "No ano passado, a Anthropic e a HHMI Janelia Research Campus têm trabalhado com a empresa de plataforma de computação Arm para levar o Model Hardware Standard (MHS) a uma gama mais ampla de equipamentos, de sensores a robôs. MHS é uma especificação que permite que agentes de IA operem dispositivos físicos com segurança. Como co-desenvolvedor líder do MHS, Arm também ajudou a construir os recursos de rede do padrão e está trabalhando com seus parceiros de hardware e nuvem à medida que eles adotam o MHS. MHS, atualmente em pré-visualização de pesquisa, permite que os agentes controlem d",
       "full_paragraphs_pt": [
@@ -1116,128 +1253,69 @@
       ]
     },
     {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
-      "url": "https://www.deeplearning.ai/the-batch/tag/letters",
-      "date": "Semanal",
-      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety.",
-      "full_paragraphs": [
-        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
-        "The open weight model movement is at a precarious moment. AI safety continues to be weaponized to stifle open models in ways that have nothing to do with safety.",
-        "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks.",
-        "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building an agent harness in about an hour.",
-        "I look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-        "I was saddened to hear about Jensen Huang resigning from Nvidia last week",
-        "Building an agent harness has been a rapidly growing method to build an AI agent.",
-        "LinkedIn data shows that AI has helped create 2 million jobs."
-      ],
-      "published_ts": 1797715025,
-      "title_pt": "OpenAI se recupera, Qwen4 se torna local, modelo ao vivo do Gemini, RSI em ação",
-      "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA O movimento do modelo de peso aberto está em um momento precário. A segurança da IA ​​continua a ser transformada em arma para reprimir modelos abertos de maneiras que nada têm a ver com segurança.",
-      "full_paragraphs_pt": [
-        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
-        "O movimento do modelo de peso aberto está em um momento precário. A segurança da IA ​​continua a ser transformada em arma para reprimir modelos abertos de maneiras que nada têm a ver com segurança.",
-        "Os chatbots de IA são terríveis para o aprendizado. Os principais sistemas de IA são ótimos para dar respostas e concluir tarefas.",
-        "Acabamos de lançar “Agent Harness Engineering” no DeepLearning.AI, um curso de curta duração que ensina os fundamentos da construção de um agente em cerca de uma hora.",
-        "Estou ansioso para ver muitos de vocês no AI Dev em Nova York na segunda-feira, 30 de novembro!",
-        "Fiquei triste ao saber que Jensen Huang se demitiu da Nvidia na semana passada",
-        "Construir um equipamento de agente tem sido um método de rápido crescimento para construir um agente de IA.",
-        "Os dados do LinkedIn mostram que a IA ajudou a criar 2 milhões de empregos."
-      ]
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "google/GNM (+1,240 ⭐ hoje)",
+      "url": "https://github.com/google/GNM",
+      "date": "Trending",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "full_paragraphs": [],
+      "published_ts": 1797750852,
+      "title_pt": "google/GNM (+1.240 ⭐ hoje)",
+      "summary_pt": "Um ecossistema aberto de modelos humanos paramétricos e pilhas de percepção, começando com GNM Head.",
+      "full_paragraphs_pt": []
     },
     {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "Reinforcement Learning Heats Up, White House Orders Muscular AI Policy, Computer Use Gains Momentum, Fine Control of Fine-Tuning",
-      "url": "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro",
-      "date": "Semanal",
-      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
-      "full_paragraphs": [
-        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
-        "Today I'm launching DeepLearning.AI Pro – the one membership that keeps you at the forefront of AI. Please join!",
-        "There has never been a moment in human history when the distance between your having an idea and building it has been smaller. Things that would have required months of work for a team of researchers, developers and engineers can now often be built by a small group or even an individual using AI, in days. This is why we're launching DeepLearning.AI Pro.",
-        "This membership gives you full access to 150+ programs, including my Agentic AI course launched earlier this month, our LLM Post-training course by Sharon Zhou and our PyTorch professional certificate by Laurence Moroney that were launched this week, and all of DeepLearning.AI's top courses and professional certificates. I'm personally working hard on this membership program to help you build applications that can launch or accelerate your career, and shape the future of AI.",
-        "All of DeepLearning.AI’s course videos remain free to view on our platform. Pro membership adds that critical hands-on learning: Labs to build working systems from scratch, practice questions to hone your understanding, and certificates to show others your skills.",
-        "Beyond courses, I am working on new tools to help you build AI applications and grow your career (and have fun doing so!). Many of these tools will be available first to DeepLearning.AI Pro members. So please join to be the first to hear about these new developments!",
-        "Try out Pro membership for free, and let me know what you build!",
-        "Stay updated with weekly AI News and Insights delivered to your inbox"
-      ],
-      "published_ts": 1797715025,
-      "title_pt": "O aprendizado por reforço esquenta, a Casa Branca ordena uma política de IA muscular, o uso do computador ganha impulso, o controle preciso do ajuste fino",
-      "summary_pt": "✨Novo Curso! Inscreva-se na Adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Hoje estou lançando o DeepLearning.AI Pro – a única associação que mantém você na vanguarda da IA. Por favor, participe!",
-      "full_paragraphs_pt": [
-        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
-        "Hoje estou lançando o DeepLearning.AI Pro – a assinatura que mantém você na vanguarda da IA. Por favor, participe!",
-        "Nunca houve um momento na história da humanidade em que a distância entre ter uma ideia e construí-la tenha sido menor. Coisas que exigiriam meses de trabalho para uma equipe de pesquisadores, desenvolvedores e engenheiros agora podem ser construídas por um pequeno grupo ou até mesmo por um indivíduo usando IA, em poucos dias. É por isso que estamos lançando o DeepLearning.AI Pro.",
-        "Esta associação dá a você acesso total a mais de 150 programas, incluindo meu curso Agentic AI lançado no início deste mês, nosso curso de pós-treinamento LLM de Sharon Zhou e nosso certificado profissional PyTorch de Laurence Moroney que foram lançados esta semana, e todos os principais cursos e certificados profissionais do DeepLearning.AI. Pessoalmente, estou trabalhando duro neste programa de associação para ajudá-lo a criar aplicativos que possam lançar ou acelerar sua carreira e moldar o futuro da IA.",
-        "Todos os vídeos dos cursos do DeepLearning.AI permanecem gratuitos para visualização em nossa plataforma. A associação Pro acrescenta aquele aprendizado prático crítico: laboratórios para construir sistemas funcionais do zero, questões práticas para aprimorar sua compreensão e certificados para mostrar suas habilidades aos outros.",
-        "Além dos cursos, estou trabalhando em novas ferramentas para ajudá-lo a criar aplicativos de IA e expandir sua carreira (e se divertir fazendo isso!). Muitas dessas ferramentas estarão disponíveis primeiro para membros do DeepLearning.AI Pro. Então, por favor, inscreva-se para ser o primeiro a saber sobre esses novos desenvolvimentos!",
-        "Experimente a assinatura Pro gratuitamente e conte-me o que você criou!",
-        "Fique atualizado com notícias e insights semanais sobre IA entregues em sua caixa de entrada"
-      ]
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "sickn33/agentic-awesome-skills (+613 ⭐ hoje)",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "date": "Trending",
+      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "full_paragraphs": [],
+      "published_ts": 1797750852,
+      "title_pt": "Sickn33/agentic-awesome-skills (+613 ⭐ hoje)",
+      "summary_pt": "Mais de 3.823 habilidades de agente de IA reutilizáveis para Claude Code, Codex, Cursor e Gemini CLI. AAS Core adiciona descoberta de catálogo local, seleção de propriedade do agente e visualização do plano. CLI, MCP e plug-ins.",
+      "full_paragraphs_pt": []
     },
     {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "DeepSeek Sharpens Its Reasoning: DeepSeek-R1, an affordable rival to OpenAI’s o1",
-      "url": "https://www.deeplearning.ai/the-batch/issue-286",
-      "date": "Semanal",
-      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype ",
-      "full_paragraphs": [
-        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
-        "The buzz over DeepSeek this week crystallized, for many people, a few important trends that have been happening in plain sight: (i) China is catching up to the U.S. in generative AI, with implications for the AI supply chain. (ii) Open weight models are commoditizing the foundation-model layer, which creates opportunities for application builders. (iii) Scaling up isn’t the only path to AI progress. Despite the massive focus on and hype around processing power, algorithmic innovations are rapidly pushing down training costs.",
-        "About a week ago, DeepSeek, a company based in China, released DeepSeek-R1, a remarkable model whose performance on benchmarks is comparable to OpenAI’s o1. Further, it was released as an open weight model with a permissive MIT license. At Davos last week, I got a lot of questions about it from non-technical business leaders. And on Monday, the stock market saw a “DeepSeek selloff”: The share prices of Nvidia and a number of other U.S. tech companies plunged. (As of the time of writing, they have recovered somewhat.)",
-        "Here’s what I think DeepSeek has caused many people to realize:",
-        "China is catching up to the U.S. in generative AI. When ChatGPT was launched in November 2022, the U.S. was significantly ahead of China in generative AI. Impressions change slowly, and so even recently I heard friends in both the U.S. and China say they thought China was behind. But in reality, this gap has rapidly eroded over the past two years. With models from China such as Qwen (which my teams have used for months), Kimi, InternVL, and DeepSeek, China had clearly been closing the gap, and in areas such as video generation there were already moments where China seemed to be in the lead.",
-        "I’m thrilled that DeepSeek-R1 was released as an open weight model, with a technical report that shares many details. In contrast, a number of U.S. companies have pushed for regulation to stifle open source by hyping up hypothetical AI dangers such as human extinction. It is now clear that open source/open weight models are a key part of the AI supply chain: Many companies will use them. If the U.S. continues to stymie open source, China will come to dominate this part of the supply chain and many businesses will end up using models that reflect China’s values much more than America’s.",
-        "Open weight models are commoditizing the foundation-model layer. As I wrote previously, LLM token prices have been falling rapidly, and open weights have contributed to this trend and given developers more choice. OpenAI’s o1 costs $60 per million output tokens; DeepSeek R1 costs $2.19. This nearly 30x difference brought the trend of falling prices to the attention of many people.",
-        "The business of training foundation models and selling API access is tough. Many companies in this area are still looking for a path to recouping the massive cost of model training. The article “ AI’s $600B Question ” lays out the challenge well (but, to be clear, I think the foundation model companies are doing great work, and I hope they succeed). In contrast, building applications on top of foundation models presents many great business opportunities. Now that others have spent billions training such models, you can access these models for mere dollars to build customer service chatbots, email summarizers, AI doctors, legal document assistants, and much more."
-      ],
-      "published_ts": 1797715025,
-      "title_pt": "DeepSeek aprimora seu raciocínio: DeepSeek-R1, um rival acessível do o1 da OpenAI",
-      "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para o desenvolvimento de software assistido por IA O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está alcançando os EUA em IA generativa, com implicações para a cadeia de fornecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo",
-      "full_paragraphs_pt": [
-        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
-        "O burburinho sobre o DeepSeek esta semana cristalizou, para muitas pessoas, algumas tendências importantes que têm acontecido à vista de todos: (i) a China está a alcançar os EUA em IA generativa, com implicações para a cadeia de abastecimento de IA. (ii) Os modelos abertos estão a comoditizar a camada do modelo de base, o que cria oportunidades para os criadores de aplicações. (iii) A expansão não é o único caminho para o progresso da IA. Apesar do enorme foco e entusiasmo em torno do poder de processamento, as inovações algorítmicas estão rapidamente reduzindo os custos de treinamento.",
-        "Há cerca de uma semana, a DeepSeek, uma empresa com sede na China, lançou o DeepSeek-R1, um modelo notável cujo desempenho em benchmarks é comparável ao o1 da OpenAI. Além disso, foi lançado como um modelo de peso aberto com uma licença permissiva do MIT. Em Davos, na semana passada, recebi muitas perguntas sobre o assunto por parte de líderes empresariais não técnicos. E na segunda-feira, o mercado de ações viu uma “venda DeepSeek”: os preços das ações da Nvidia e de uma série de outras empresas de tecnologia dos EUA despencaram. (No momento em que este artigo foi escrito, eles se recuperaram um pouco.)",
-        "Aqui está o que acho que o DeepSeek fez com que muitas pessoas percebessem:",
-        "A China está alcançando os EUA em IA generativa. Quando o ChatGPT foi lançado em novembro de 2022, os EUA estavam significativamente à frente da China em IA generativa. As impressões mudam lentamente e, recentemente, ouvi amigos nos EUA e na China dizerem que pensavam que a China estava atrasada. Mas, na realidade, esta lacuna diminuiu rapidamente nos últimos dois anos. Com modelos da China como Qwen (que minhas equipes usam há meses), Kimi, InternVL e DeepSeek, a China vinha claramente diminuindo a diferença e em áreas como geração de vídeo já houve momentos em que a China parecia estar na liderança.",
-        "Estou emocionado que o DeepSeek-R1 tenha sido lançado como um modelo aberto, com um relatório técnico que compartilha muitos detalhes. Em contraste, várias empresas dos EUA pressionaram por uma regulamentação que reprimisse o código aberto, exaltando perigos hipotéticos da IA, como a extinção humana. Agora está claro que os modelos de código aberto/peso aberto são uma parte fundamental da cadeia de fornecimento de IA: muitas empresas os utilizarão. Se os EUA continuarem a impedir o código aberto, a China dominará esta parte da cadeia de abastecimento e muitas empresas acabarão por utilizar modelos que reflectem muito mais os valores da China do que os da América.",
-        "Os modelos de peso aberto estão tornando a camada do modelo de base comoditizadora. Como escrevi anteriormente, os preços dos tokens LLM têm caído rapidamente e os pesos abertos contribuíram para essa tendência e deram aos desenvolvedores mais opções. O o1 da OpenAI custa US$ 60 por milhão de tokens de saída; DeepSeek R1 custa US$ 2,19. Essa diferença de quase 30x chamou a atenção de muita gente para a tendência de queda dos preços.",
-        "O negócio de treinar modelos básicos e vender acesso à API é difícil. Muitas empresas nesta área ainda procuram um caminho para recuperar o enorme custo do treinamento de modelos. O artigo “A pergunta de US$ 600 bilhões da IA” expõe bem o desafio (mas, para ser claro, acho que as empresas modelo de base estão fazendo um ótimo trabalho e espero que tenham sucesso). Por outro lado, construir aplicativos com base em modelos básicos apresenta muitas oportunidades de negócios excelentes. Agora que outros gastaram bilhões treinando esses modelos, você pode acessá-los por meros dólares para construir chatbots de atendimento ao cliente, resumidores de e-mail, médicos de IA, assistentes de documentos jurídicos e muito mais."
-      ]
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "google-research/harness2 (+352 ⭐ hoje)",
+      "url": "https://github.com/google-research/harness2",
+      "date": "Trending",
+      "summary": "Repositório open-source em alta hoje no GitHub.",
+      "full_paragraphs": [],
+      "published_ts": 1797750852,
+      "title_pt": "google-research/harness2 (+352 ⭐ hoje)",
+      "summary_pt": "Repositório open-source em alta hoje no GitHub.",
+      "full_paragraphs_pt": []
     },
     {
-      "source": "The Batch (Andrew Ng)",
-      "section": "newsletters",
-      "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-      "url": "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1",
-      "date": "Semanal",
-      "summary": "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
-      "full_paragraphs": [
-        "✨ New Course! Enroll in Adapting Teamwork for AI-Assisted Software Development",
-        "A new open model rivals OpenAI’s o1, and it’s free to use or modify.",
-        "What’s new: DeepSeek released DeepSeek-R1, a large language model that executes long lines of reasoning before producing output. The code and weights are licensed freely for commercial and personal use, including training new models on R1 outputs. The paper provides an up-close look at the training of a high-performance model that implements a chain of thought without explicit prompting. ( DeepSeek-R1-lite-preview came out in November with fewer parameters and a different base model.)",
-        "Mixture of experts (MoE) basics: The MoE architecture uses different subsets of its parameters to process different inputs. Each MoE layer contains a group of neural networks, or experts, preceded by a gating module that learns to choose which one(s) to use based on the input. In this way, different experts learn to specialize in different types of examples. Because not all parameters are used to produce any given output, the network uses less energy and runs faster than models of similar size that use all parameters to process every input.",
-        "How it works: DeepSeek-R1 is a version of DeepSeek-V3-Base that was fine-tuned over four stages to enhance its ability to process a chain of thought (CoT). It’s a mixture-of-experts transformer with 671 billion total parameters, 37 billion of which are active at any given time, and it processes 128,000 tokens of input context. Access to the model via DeepSeek’s API costs $0.55 per million input tokens ($0.14 for cached inputs) and $2.19 per million output tokens. (In comparison, o1 costs $15 per million input tokens, $7.50 for cached inputs, and $60 per million output tokens.)",
-        "Other models: DeepSeek researchers also released seven related models.",
-        "Results: In DeepSeek’s tests, DeepSeek-R1 went toe-to-toe with o1, outperforming that model on 5 of 11 of the benchmarks tested. Some of the other new models showed competitive performance, too.",
-        "Why it matters: Late last year, OpenAI’s o1 kicked off a trend toward so-called reasoning models that implement a CoT without explicit prompting. But o1 and o3, its not-yet-widely-available successor, hide their reasoning steps. In contrast, DeepSeek-R1 bares all, allowing users to see the steps the model took to arrive at a particular answer. DeepSeek’s own experiments with distillation show how powerful such models can be as teachers to train smaller student models. Moreover, they appear to pass along some of the benefits of their reasoning skills, making their students more accurate."
-      ],
-      "published_ts": 1797715025,
-      "title_pt": "Modelo aberto da Amazon, um aviso enigmático, o mais recente gadget de IA da Meta, pesquisa sobre memória agente",
-      "summary_pt": "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA. Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
-      "full_paragraphs_pt": [
-        "✨Novo Curso! Inscreva-se na adaptação do trabalho em equipe para desenvolvimento de software assistido por IA",
-        "Um novo modelo aberto rivaliza com o o1 da OpenAI e é gratuito para usar ou modificar.",
-        "O que há de novo: DeepSeek lançou DeepSeek-R1, um grande modelo de linguagem que executa longas linhas de raciocínio antes de produzir resultados. O código e os pesos são licenciados gratuitamente para uso comercial e pessoal, incluindo o treinamento de novos modelos nas saídas R1. O artigo fornece uma visão detalhada do treinamento de um modelo de alto desempenho que implementa uma cadeia de pensamento sem orientação explícita. (DeepSeek-R1-lite-preview foi lançado em novembro com menos parâmetros e um modelo base diferente.)",
-        "Noções básicas de mistura de especialistas (MoE): A arquitetura do MoE usa diferentes subconjuntos de seus parâmetros para processar diferentes entradas. Cada camada do MoE contém um grupo de redes neurais, ou especialistas, precedidas por um módulo de controle que aprende a escolher qual(is) usar com base na entrada. Dessa forma, diferentes especialistas aprendem a se especializar em diferentes tipos de exemplos. Como nem todos os parâmetros são usados ​​para produzir uma determinada saída, a rede utiliza menos energia e funciona mais rápido do que modelos de tamanho semelhante que usam todos os parâmetros para processar cada entrada.",
-        "Como funciona: DeepSeek-R1 é uma versão do DeepSeek-V3-Base que foi ajustada em quatro estágios para aprimorar sua capacidade de processar uma cadeia de pensamento (CoT). É um transformador misto de especialistas com 671 bilhões de parâmetros totais, 37 bilhões dos quais estão ativos a qualquer momento, e processa 128.000 tokens de contexto de entrada. O acesso ao modelo por meio da API do DeepSeek custa US$ 0,55 por milhão de tokens de entrada (US$ 0,14 para entradas em cache) e US$ 2,19 por milhão de tokens de saída. (Em comparação, o1 custa US$ 15 por milhão de tokens de entrada, US$ 7,50 para entradas em cache e US$ 60 por milhão de tokens de saída.)",
-        "Outros modelos: Os pesquisadores do DeepSeek também lançaram sete modelos relacionados.",
-        "Resultados: Nos testes do DeepSeek, o DeepSeek-R1 ficou cara a cara com o1, superando esse modelo em 5 dos 11 benchmarks testados. Alguns dos outros novos modelos também mostraram desempenho competitivo.",
-        "Por que é importante: No final do ano passado, o o1 da OpenAI deu início a uma tendência para os chamados modelos de raciocínio que implementam um CoT sem aviso explícito. Mas o1 e o3, seus sucessores ainda não amplamente disponíveis, escondem suas etapas de raciocínio. Em contraste, o DeepSeek-R1 descobre tudo, permitindo que os usuários vejam as etapas que o modelo seguiu para chegar a uma resposta específica. Os próprios experimentos do DeepSeek com destilação mostram o quão poderosos esses modelos podem ser para professores treinarem modelos de alunos menores. Além disso, parecem transmitir alguns dos benefícios das suas capacidades de raciocínio, tornando os seus alunos mais precisos."
-      ]
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "SnailSploit/Claude-Red (+188 ⭐ hoje)",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "date": "Trending",
+      "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "full_paragraphs": [],
+      "published_ts": 1797750852,
+      "title_pt": "SnailSploit/Claude-Red (+188 ⭐ hoje)",
+      "summary_pt": "Claude-red é uma biblioteca com curadoria de habilidades de segurança ofensivas projetada para o sistema de habilidades Claude. Cada habilidade é um arquivo SKILL.md estruturado que prepara Claude com metodologia de nível especializado para uma superfície de ataque específica - de SQLi a shellcode, de evasão de EDR ao desenvolvimento de exploração.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "debpalash/VoiceStudio (+659 ⭐ hoje)",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "date": "Trending",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "full_paragraphs": [],
+      "published_ts": 1797750852,
+      "title_pt": "debpalash/VoiceStudio (+659 ⭐ hoje)",
+      "summary_pt": "VoiceStudio é a alternativa ElevenLabs de código aberto e totalmente local - clonagem de voz, design de voz, dublagem de vídeo, ditado, transcrição e criação de audiolivro em 646 idiomas.",
+      "full_paragraphs_pt": []
     },
     {
       "source": "Ultralytics (YOLO / Visão Industrial)",
@@ -1256,7 +1334,7 @@
         "General-purpose runtimes such as LiteRT, ExecuTorch and NCNN let developers run many different models across a range of devices. They provide implementations of common model operations and ways to select optimized code for the hardware. ExecuTorch, for example, can delegate supported operations to XNNPACK. On supported Arm CPUs, XNNPACK can use Arm KleidiAI microkernels, small routines tuned for calculations such as matrix multiplication. That gives many models access to CPU optimizations through the same runtime.",
         "The general-purpose approach balances performance with flexibility. Developers can change models or move to another supported device and still benefit from those optimizations. For this build, we already knew the model, YOLO26n, and the target, Raspberry Pi 5. With no dedicated AI accelerator, the Raspberry Pi’s Cortex-A76 handles both inference and the camera application. We chose to build a bespoke runtime so we could pursue the best inference performance for that combination. Alongside tuning individual operations, we could tune how the whole sequence runs on the Raspberry Pi, including how one layer passes its results to the next. The trade-off is that moving to another model or processor can mean revisiting those choices."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Câmera Raspberry Pi Bird",
       "summary_pt": "Construa uma câmera Raspberry Pi para pássaros com detecção de objetos YOLO26n. Use o Arm Runtime na CPU Arm do Raspberry Pi 5 para salvar instantâneos e registrar avistamentos. Uma câmera ao vivo pode dizer o que está no quadro. A parte útil é decidir o que fazer a respeito. Neste projeto, estamos executando o Ultralytics YOLO26n no Raspberry Pi 5 com o Arm Runtime. Todas as inferências são executadas diretamente na CPU Arm do Raspberry Pi, sem acelerador de IA separado. Quando a câmera vê um pássaro, o projeto salva um instantâneo com carimbo de data/hora e registra o avistamento.",
       "full_paragraphs_pt": [
@@ -1287,7 +1365,7 @@
         "Public research shows how large the gap can be. The RPC retail checkout dataset contains 83,739 images of 200 products. Its authors measured \"checkout accuracy\", the share of images where the complete product list was correct. The best of the paper's methods scored 96.57% mAP 50, a common score for detection, but only 56.68% checkout accuracy.",
         "Accuracy was lower in more cluttered images. The same method got the full list right in 73.17% of easy images, 54.69% of medium images and 42.48% of the images in the most crowded group. The study is from 2019, so treat the figures as a lesson about measurement rather than a forecast for your store."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Reconhecimento de produto de auto-checkout",
       "summary_pt": "Planeje o reconhecimento de produtos de auto-checkout com visão computacional: diferencie produtos semelhantes, manuseie novas embalagens e decida quando uma pessoa deve verificar. O reconhecimento do produto por auto-checkout pode ser dividido em duas etapas: encontrar cada item na visualização da câmera e, em seguida, identificar cada um. A segunda etapa é onde produtos semelhantes causam problemas. As lojas vendem produtos que parecem quase iguais, a embalagem muda e um item errado torna o recibo errado. Então o sistema precisa de uma regra para quando pedir um código de barras ou uma pessoa inst",
       "full_paragraphs_pt": [
@@ -1318,7 +1396,7 @@
         "This placement changes the least, and the model only processes flagged regions. An image classification model is often enough, because the AOI has already found the location.",
         "It isn't risk-free. The rules still decide what gets flagged, but once the model is allowed to clear flags, clearing a true defect creates a new escape. So run it in shadow mode first: log its prediction for every flag while operators keep making the decision, then compare the two."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Inspeção óptica automatizada Yolo",
       "summary_pt": "Adicione o Ultralytics YOLO26 a um sistema automatizado de inspeção óptica (AOI): verifique defeitos sinalizados, reduza chamadas falsas, ajuste seu tempo de ciclo e rastreie fugas. A inspeção óptica automatizada (AOI) utiliza câmeras, iluminação controlada e software para verificar peças em uma linha de produção. Para adicionar aprendizado profundo a um sistema AOI que você já executa, treine um classificador nas regiões sinalizadas pela máquina e deixe-o separar defeitos reais de chamadas falsas. Você mantém a máquina, sua ótica e suas regras, e começa apenas com o modelo logando",
       "full_paragraphs_pt": [
@@ -1349,7 +1427,7 @@
         "YOLO26 detects a truck and a worker at a loading dock watched by two IP cameras, the kind of site where a detector reads camera streams over the building network or a link between sites.",
         "RTSP and RTMP solve different problems, and that difference shapes how they're usually deployed."
       ],
-      "published_ts": 1797715025,
+      "published_ts": 1797750852,
       "title_pt": "Rtsp versus Rtmp",
       "summary_pt": "Ultralytics 8.4.239 aceita URLs RTSPS, RTMPS, UDP e RTP diretamente. Compare RTSP vs RTMP em latência, perda, criptografia e firewalls para Ultralytics YOLO. Seu detector deve ler câmeras por RTSP ou RTMP? Para a maioria das câmeras IP, a resposta é RTSP: a câmera oferece uma URL RTSP, sua máquina de inferência se conecta a ela e você pode escolher TCP ou UDP para o vídeo abaixo. Use RTSPS, com o vídeo transportado dentro da conexão TLS e o certificado da câmera verificado, quando a conexão atravessa uma rede você não",
       "full_paragraphs_pt": [
@@ -1364,119 +1442,54 @@
       ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "google/GNM (+1,241 ⭐ hoje)",
-      "url": "https://github.com/google/GNM",
-      "date": "Trending",
-      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "google/GNM (+1.241 ⭐ hoje)",
-      "summary_pt": "Um ecossistema aberto de modelos humanos paramétricos e pilhas de percepção, começando com GNM Head.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "sickn33/agentic-awesome-skills (+613 ⭐ hoje)",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "date": "Trending",
-      "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "Sickn33/agentic-awesome-skills (+613 ⭐ hoje)",
-      "summary_pt": "Mais de 3.823 habilidades de agente de IA reutilizáveis para Claude Code, Codex, Cursor e Gemini CLI. AAS Core adiciona descoberta de catálogo local, seleção de propriedade do agente e visualização do plano. CLI, MCP e plug-ins.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "google-research/harness2 (+357 ⭐ hoje)",
-      "url": "https://github.com/google-research/harness2",
-      "date": "Trending",
-      "summary": "Repositório open-source em alta hoje no GitHub.",
-      "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "google-research/harness2 (+357 ⭐ hoje)",
-      "summary_pt": "Repositório open-source em alta hoje no GitHub.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "SnailSploit/Claude-Red (+191 ⭐ hoje)",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "date": "Trending",
-      "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "SnailSploit/Claude-Red (+191 ⭐ hoje)",
-      "summary_pt": "Claude-red é uma biblioteca com curadoria de habilidades de segurança ofensivas projetada para o sistema de habilidades Claude. Cada habilidade é um arquivo SKILL.md estruturado que prepara Claude com metodologia de nível especializado para uma superfície de ataque específica - de SQLi a shellcode, de evasão de EDR ao desenvolvimento de exploração.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "debpalash/VoiceStudio (+656 ⭐ hoje)",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "date": "Trending",
-      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "debpalash/VoiceStudio (+656 ⭐ hoje)",
-      "summary_pt": "VoiceStudio é a alternativa ElevenLabs de código aberto e totalmente local - clonagem de voz, design de voz, dublagem de vídeo, ditado, transcrição e criação de audiolivro em 646 idiomas.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "Leonxlnx/cinetic (+1,368 ⭐ hoje)",
+      "title": "Leonxlnx/cinetic (+1,369 ⭐ hoje)",
       "url": "https://github.com/Leonxlnx/cinetic",
       "date": "Trending",
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "Leonxlnx/cinetic (+1.368 ⭐ hoje)",
+      "published_ts": 1797750852,
+      "title_pt": "Leonxlnx/cinetic (+1.369 ⭐ hoje)",
       "summary_pt": "Filmes de lançamento cinematográfico e motion design a partir de código, dirigidos por seu agente de codificação.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "ag-ui-protocol/ag-ui (+94 ⭐ hoje)",
+      "title": "ag-ui-protocol/ag-ui (+57 ⭐ hoje)",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "date": "Trending",
       "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "protocolo ag-ui/ag-ui (+94 ⭐ hoje)",
+      "published_ts": 1797750852,
+      "title_pt": "protocolo ag-ui/ag-ui (+57 ⭐ hoje)",
       "summary_pt": "AG-UI: o protocolo de interação agente-usuário. Traga agentes para aplicativos front-end.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "immich-app/immich (+684 ⭐ hoje)",
+      "title": "immich-app/immich (+682 ⭐ hoje)",
       "url": "https://github.com/immich-app/immich",
       "date": "Trending",
       "summary": "High performance self-hosted photo and video management solution.",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "immich-app/immich (+684 ⭐ hoje)",
+      "published_ts": 1797750852,
+      "title_pt": "immich-app/immich (+682 ⭐ hoje)",
       "summary_pt": "Solução de gerenciamento de fotos e vídeos auto-hospedada de alto desempenho.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "openhackai/OpenHack (+512 ⭐ hoje)",
+      "title": "openhackai/OpenHack (+511 ⭐ hoje)",
       "url": "https://github.com/openhackai/OpenHack",
       "date": "Trending",
       "summary": "The #1 Open Source Pentest Harness",
       "full_paragraphs": [],
-      "published_ts": 1797715025,
-      "title_pt": "openhackai/OpenHack (+512 ⭐ hoje)",
+      "published_ts": 1797750852,
+      "title_pt": "openhackai/OpenHack (+511 ⭐ hoje)",
       "summary_pt": "O chicote de pentest de código aberto nº 1",
       "full_paragraphs_pt": []
     },
@@ -1509,37 +1522,6 @@
         "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch.",
         "TechCrunch Mobility é o seu destino para notícias e informações sobre transporte.",
         "As startups são o núcleo do TechCrunch, então receba nossa melhor cobertura semanalmente."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "date": "Sat, 19 Dec 2026 20:05:57",
-      "published_ts": 1797710757,
-      "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.” His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight ",
-      "full_paragraphs": [
-        "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”",
-        "His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.)",
-        "In his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”",
-        "Users will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”",
-        "McCandlish said that with these blocks, along with previously announced restrictions on the training of Claude Fable, the company is hoping to “keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5” when it comes to AI research.",
-        "Why is that necessary? McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race.",
-        "“I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control,” McCandlish wrote. “I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.”",
-        "He said Anthropic is taking these steps voluntarily, but that the company would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”"
-      ],
-      "title_pt": "A Anthropic está restringindo a pesquisa de IA por segurança – ou para “dar uma cotovelada” em seus concorrentes?",
-      "summary_pt": "Quando o cofundador da Anthropic, Sam McCandlish, anunciou na sexta-feira novas restrições sobre como os modelos da empresa podem ser usados para pesquisas de IA, ele escreveu: “Esperamos que esta abordagem seja impopular”. Suas expectativas parecem ter sido atendidas – pelo menos a julgar pela resposta nas redes sociais, onde inúmeras postagens acusaram a empresa de comportamento anticompetitivo. (O engenheiro de IA Tejas Kumar na verdade registrou 374 respostas no X, Hacker News e Reddit; pelas suas contas, 291 postagens foram contra a decisão da Anthropic e apenas oito",
-      "full_paragraphs_pt": [
-        "Quando o cofundador da Anthropic, Sam McCandlish, anunciou na sexta-feira novas restrições sobre como os modelos da empresa podem ser usados ​​para pesquisas de IA, ele escreveu: “Esperamos que esta abordagem seja impopular”.",
-        "Suas expectativas parecem ter sido atendidas – pelo menos a julgar pela resposta nas redes sociais, onde inúmeras postagens acusaram a empresa de comportamento anticompetitivo. (O engenheiro de IA Tejas Kumar registrou 374 respostas no X, Hacker News e Reddit; pelas suas contas, 291 postagens foram contra a decisão da Anthropic e apenas oito foram a favor.)",
-        "Em seu anúncio, McCandlish disse que na próxima versão do Opus – um dos modelos mais avançados da Anthropic – a empresa “bloqueará a pesquisa sobre pré-treinamento, a primeira etapa da construção de grandes modelos de linguagem”.",
-        "Os usuários serão informados quando seu trabalho for bloqueado, disse McCandlish, e terão a opção de continuar esse trabalho usando um modelo mais antigo. Ele também afirmou que a empresa não está “bloqueando todas as pesquisas de IA” – então, se você estiver tentando construir modelos financeiros ou ferramentas de prevenção de fraudes, isso não deve ser bloqueado, embora ele tenha reconhecido, “os bloqueios não serão perfeitos e podem sinalizar alguns trabalhos que não pretendíamos bloquear, especialmente trabalhos relacionados ao treinamento LLM”.",
-        "McCandlish disse que com estes bloqueios, juntamente com as restrições anunciadas anteriormente ao treinamento de Claude Fable, a empresa espera “evitar que esses modelos avancem substancialmente além das capacidades de Claude Opus 5.5” quando se trata de pesquisa de IA.",
-        "Por que isso é necessário? McCandlish sugeriu que a pesquisa em IA poderia ajudar a encontrar “multiplicadores de computação”, o que poderia tornar um modelo de IA mais poderoso, “para que pudesse fazer o mesmo trabalho com menos chips”. No seu argumento, isso poderia levar à disseminação de “modelos perigosos”, acelerar o desenvolvimento da IA ​​para além do controlo humano ou permitir que a China alcançasse o atraso na corrida da IA.",
-        "“Não quero que Claude ajude a construir modelos perigosos sem salvaguardas, ou que alimente uma explosão de inteligência que os humanos não possam controlar”, escreveu McCandlish. “Também não quero que Claude ajude governos autoritários como o da China a diminuir o fosso em relação às democracias.”",
-        "Ele disse que a Anthropic está tomando essas medidas voluntariamente, mas que a empresa “preferia” que o governo aprovasse leis “que se aplicariam a todos os desenvolvedores de fronteira, incluindo nós, com períodos de espera de talvez 60 a 90 dias e poder do governo para bloquear execuções de treinamento ou lançamentos de modelos”."
       ]
     },
     {
@@ -1605,99 +1587,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "date": "Fri, 18 Dec 2026 23:43:27",
-      "published_ts": 1797637407,
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "full_paragraphs": [
-        "It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker.",
-        "We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come.",
-        "But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list ), cybersecurity doesn’t scare him.",
-        "“Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. “With AI, to your point, anybody can be the world’s best hacker, but anybody can also be the world’s best defender. And so I would say the following: cybersecurity is a very low risk. Cybersecurity is something we’re very well prepared to handle. We’re very well equipped as an industry.”",
-        "Casado is in a unique position to know. Not only was he an early investor in some of the most successful AI startups to date, like Cursor, OpenRouter and World Labs, but his background before becoming a VC was in distributed computing systems and cybersecurity for the DoD.",
-        "His work as a computer scientist includes inventing software-defined computer networking as a new category, and he has earned an ACM Grace Murray Hopper Award and a place in Lawrence Livermore National Laboratory’s Entrepreneurs’ Hall of Fame. (That’s one of his former employers and the national lab that works on cybersecurity.)",
-        "It’s that history that has given him this “it’s-all-going-to-be-OK” belief, at least as far as hackers are concerned.",
-        "“I remember the early internet,” he said. “By this time [of development] in the early internet, there had been tens of billions of dollars of economic damage caused — tens of billions — and unlike with AI, the internet basically made every sociopath your next door neighbor, but it didn’t like make every defender your next door neighbor, so it was almost asymmetric.”"
-      ],
-      "title_pt": "A estrela de a16z, Martin Casado, explica por que não devemos temer um apocalipse de segurança de IA",
-      "summary_pt": "O principal investidor de IA de Andreessen Horowitz, Martin Casado, diz que sobre todas as coisas que o incomodam na IA (e ele tem sua lista), a segurança cibernética não o assusta.",
-      "full_paragraphs_pt": [
-        "É um facto inegável que os laboratórios de IA gastaram milhares de milhões e milhares de milhões de dólares em dinheiro de desenvolvimento para construir, entre outras coisas, o hacker mais perigoso do mundo.",
-        "Atualmente, estamos no meio de um apocalipse de segurança cibernética de IA que deixa os diretores de segurança da informação corporativos nervosos com o aumento de ataques alimentados por IA e os deixa aterrorizados com o que ainda está por vir.",
-        "Mas o principal investidor em IA de Andreessen Horowitz, Martin Casado, disse que, de todas as coisas que o incomodam na IA (e ele tem sua lista), a segurança cibernética não o assusta.",
-        "“A segurança cibernética é geralmente uma preocupação muito real”, disse Casado ao TechCrunch em uma entrevista recente. “Com a IA, no seu ponto de vista, qualquer um pode ser o melhor hacker do mundo, mas qualquer um também pode ser o melhor defensor do mundo. E então eu diria o seguinte: a segurança cibernética é um risco muito baixo. A segurança cibernética é algo para o qual estamos muito bem preparados. Estamos muito bem equipados como indústria.”",
-        "Casado está em uma posição única para saber. Ele não foi apenas um dos primeiros investidores em algumas das startups de IA mais bem-sucedidas até o momento, como Cursor, OpenRouter e World Labs, mas sua experiência antes de se tornar um VC foi em sistemas de computação distribuídos e segurança cibernética para o DoD.",
-        "Seu trabalho como cientista da computação inclui a invenção de redes de computadores definidas por software como uma nova categoria, e ele ganhou o prêmio ACM Grace Murray Hopper e um lugar no Hall da Fama dos Empreendedores do Laboratório Nacional Lawrence Livermore. (Esse é um de seus ex-empregadores e o laboratório nacional que trabalha com segurança cibernética.)",
-        "Foi essa história que lhe deu a crença de que “tudo vai ficar bem”, pelo menos no que diz respeito aos hackers.",
-        "“Lembro-me do início da Internet”, disse ele. “Nesta altura [de desenvolvimento] no início da Internet, tinham sido causados ​​dezenas de milhares de milhões de dólares de danos económicos – dezenas de milhares de milhões – e, ao contrário da IA, a Internet basicamente fazia de cada sociopata o seu vizinho, mas não gostava de fazer de cada defensor o seu vizinho, por isso era quase assimétrico.”"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "date": "Fri, 18 Dec 2026 22:19:44",
-      "published_ts": 1797632384,
-      "summary": "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI overviews from Search. On Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-",
-      "full_paragraphs": [
-        "In a $1 billion settlement with the U.S. Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. Now, the Electronic Frontier Foundation (EFF), the digital rights nonprofit, is pushing the tech giant to let everyone else make that same decision for themselves. In the meantime, it’s offering a new extension that removes AI overviews from Search.",
-        "On Thursday, the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem.",
-        "With AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions directly on its own site.)",
-        "While there are alternatives to Google Search on the market — DuckDuckGo and Brave Search let users disable AI features — Google doesn’t offer a similar option. So the EFF built one.",
-        "The organization has introduced Just the Links, a browser extension that lets users turn off AI summaries on both Google and Bing. It works across browsers, including Chrome, Safari, Firefox, Edge, and other Chrome-based browsers like Brave and Vivaldi. On mobile devices, it works on both Firefox and Safari.",
-        "According to the EFF, the extension blocks the AI overviews entirely and does not collect or share user data. The group acknowledges, however, that this is only a stopgap. Only users frustrated enough with AI will seek out solutions, while built-in browser tools and settings would have much broader reach.",
-        "Google previously said that AI and Search were so “deeply integrated” that it couldn’t disable AI while leaving Search accessible. But the EFF points out that the tech giant’s agreement with the FTC undermines that argument, since Google will now offer schools a setting that does exactly that.",
-        "“As a trillion-dollar monopolist, Google must go further to ensure all users have control over AI tools,” the EFF’s blog post reads. The post suggests an implementation that offers granular control, requires no additional installs, and works without requiring users to be logged in. (Google recently updated Search to now require logins for accessing anything beyond page 3 of its search results, which is another matter.)"
-      ],
-      "title_pt": "EFF pede ao Google para permitir que todos desliguem a IA na Pesquisa e lança uma extensão de remoção de IA",
-      "summary_pt": "Em um acordo de US$ 1 bilhão com a Comissão Federal de Comércio dos EUA, o Google disse esta semana que permitirá que as escolas desativem os recursos de IA sem perder o acesso à Pesquisa Google. Agora, a Electronic Frontier Foundation (EFF), a organização sem fins lucrativos de direitos digitais, está a pressionar o gigante da tecnologia para que deixe todos os outros tomarem a mesma decisão por si próprios. Enquanto isso, está oferecendo uma nova extensão que remove as visões gerais de IA da Pesquisa. Na quinta-feira, a EFF classificou o esforço do Google para integrar IA na Pesquisa como um exemplo de “autogestão”.",
-      "full_paragraphs_pt": [
-        "Em um acordo de US$ 1 bilhão com a Comissão Federal de Comércio dos EUA, o Google disse esta semana que permitirá que as escolas desativem os recursos de IA sem perder o acesso à Pesquisa Google. Agora, a Electronic Frontier Foundation (EFF), a organização sem fins lucrativos de direitos digitais, está a pressionar o gigante da tecnologia para que deixe todos os outros tomarem a mesma decisão por si próprios. Enquanto isso, está oferecendo uma nova extensão que remove as visões gerais de IA da Pesquisa.",
-        "Na quinta-feira, a EFF classificou o esforço do Google para integrar a IA na Pesquisa como um exemplo de “autopreferência de um monopolista”, o que significa que acredita que o Google está aproveitando seu enorme mecanismo de pesquisa para prender os clientes em seu próprio ecossistema.",
-        "Com a IA, as pessoas podem obter respostas diretamente do próprio Google, sem ter que visitar os sites aos quais seu mecanismo de busca está vinculado, observa a EFF. (O Google também fazia isso antes da IA, com Painéis de conhecimento que extraíam trechos de informações da web para responder às perguntas dos usuários diretamente em seu próprio site.)",
-        "Embora existam alternativas à Pesquisa Google no mercado – DuckDuckGo e Brave Search permitem que os usuários desativem recursos de IA – o Google não oferece uma opção semelhante. Então a EFF construiu um.",
-        "A organização introduziu Just the Links, uma extensão de navegador que permite aos usuários desligar os resumos de IA no Google e no Bing. Funciona em vários navegadores, incluindo Chrome, Safari, Firefox, Edge e outros navegadores baseados em Chrome, como Brave e Vivaldi. Em dispositivos móveis, funciona tanto no Firefox quanto no Safari.",
-        "De acordo com a EFF, a extensão bloqueia totalmente as visões gerais da IA ​​e não coleta ou compartilha dados do usuário. O grupo reconhece, no entanto, que isto é apenas um paliativo. Somente usuários suficientemente frustrados com a IA buscarão soluções, enquanto as ferramentas e configurações integradas do navegador teriam um alcance muito mais amplo.",
-        "O Google disse anteriormente que a IA e a Pesquisa estavam tão “profundamente integradas” que não era possível desativar a IA e deixar a Pesquisa acessível. Mas a EFF salienta que o acordo do gigante tecnológico com a FTC mina esse argumento, uma vez que o Google irá agora oferecer às escolas um ambiente que faz exactamente isso.",
-        "“Como monopolista de um trilhão de dólares, o Google deve ir mais longe para garantir que todos os usuários tenham controle sobre as ferramentas de IA”, diz a postagem do blog da EFF. A postagem sugere uma implementação que oferece controle granular, não requer instalações adicionais e funciona sem exigir que os usuários estejam logados. (O Google atualizou recentemente a Pesquisa para agora exigir logins para acessar qualquer coisa além da página 3 de seus resultados de pesquisa, o que é outro assunto.)"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "date": "Fri, 18 Dec 2026 20:48:26",
-      "published_ts": 1797626906,
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "full_paragraphs": [
-        "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.",
-        "Their growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself.",
-        "It’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.",
-        "The investment theses from JPMorgan and Wells Fargo, both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead.",
-        "It would be an attractive business proposition were the technology in question not something that its own creators warn might kill us all in a few years.",
-        "Due to that inconvenient truth, Anthropic CEO Dario Amodei has called for regulation to pace AI development and recently announced steps to do so himself. The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.",
-        "But Anthropic might soon find itself subject to constraints beyond the ones it voluntarily imposes. California’s recently introduced bill SB 27 would let regulators cap the computing resources devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety.",
-        "On Wednesday, a bipartisan group of four state attorneys general sued Anthropic and several of its competitors, seeking to halt the training and release of new AI systems until their safety can be independently established."
-      ],
-      "title_pt": "A Antrópica quer acelerar o desenvolvimento da IA. Wall Street aposta na aceleração.",
-      "summary_pt": "Wall Street projecta receitas de biliões de dólares para a Anthropic, mesmo enquanto a empresa de IA, os investigadores de segurança e os legisladores pressionam por restrições ao ritmo de desenvolvimento de modelos de IA cada vez mais poderosos.",
-      "full_paragraphs_pt": [
-        "Dois relatórios de analistas publicados esta semana iniciaram a cobertura da Anthropic com classificações de sobreponderação, projetando que a fabricante de Claude poderia gerar mais de US$ 1 trilhão em receita anual até 2031.",
-        "Os seus pressupostos de crescimento dependem em grande medida de o fabricante Claude sustentar a sua liderança pioneira na IA, investindo centenas de milhares de milhões de dólares em capacidade computacional para formação, investigação e desenvolvimento e confiando cada vez mais na IA para construir versões mais poderosas de si mesmo.",
-        "É uma estratégia que está em desacordo com os avisos – e promessas – da própria Anthropic sobre o ritmo da fronteira. E enquanto Wall Street está ocupada a projectar receitas de biliões de dólares, investigadores, legisladores e procuradores-gerais estaduais pressionam por limites aplicáveis ​​à rapidez com que essas capacidades podem avançar.",
-        "As teses de investimento do JPMorgan e do Wells Fargo, que trabalharam no IPO da Anthropic, baseiam-se num ciclo de auto-reforço em que a Anthropic rentabiliza os seus modelos, reinveste os lucros na formação de modelos mais capazes, utiliza esses modelos para acelerar a sua própria investigação em IA, alargando assim a sua liderança competitiva.",
-        "Seria uma proposta de negócio atraente se a tecnologia em questão não fosse algo que os seus próprios criadores alertassem que poderia matar-nos a todos dentro de alguns anos.",
-        "Devido a essa verdade inconveniente, o CEO da Anthropic, Dario Amodei, apelou a uma regulamentação para acelerar o desenvolvimento da IA ​​e anunciou recentemente medidas para o fazer ele próprio. A empresa atrasou recentemente o pré-treinamento do seu próximo modelo de fronteira em pelo menos seis semanas e está experimentando um período de espera de 14 dias antes de usar modelos de fronteira recém-treinados para avançar na pesquisa de capacidades de IA.",
-        "Mas a Antrópica poderá em breve encontrar-se sujeita a restrições além daquelas que impõe voluntariamente. O projecto de lei SB 27 recentemente apresentado pela Califórnia permitiria aos reguladores limitar os recursos computacionais dedicados ao desenvolvimento de IA de fronteira, restringir a utilização interna de modelos para acelerar a IA e exigir que as empresas dedicassem uma parte da sua computação à segurança.",
-        "Na quarta-feira, um grupo bipartidário de quatro procuradores-gerais estaduais processou a Anthropic e vários de seus concorrentes, buscando interromper o treinamento e o lançamento de novos sistemas de IA até que sua segurança possa ser estabelecida de forma independente."
-      ]
-    },
-    {
       "source": "n8n (Automação & Orquestração)",
       "section": "industria",
       "title": "New in n8n Agents: Guardrails",
@@ -1735,11 +1624,29 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "date": "Fri, 18 Dec 2026 16:00:00",
       "published_ts": 1797609600,
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "full_paragraphs": [],
+      "summary": "This year, advances at the frontier transformed how people work, create, and solve problems. SVP, Research, Labs, Technology & Society, Google & Alphabet",
+      "full_paragraphs": [
+        "This year, advances at the frontier transformed how people work, create, and solve problems.",
+        "SVP, Research, Labs, Technology & Society, Google & Alphabet",
+        "Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet",
+        "In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates.",
+        "The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented.",
+        "To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is already improving lives and accelerating progress. It is our belief that the most advanced AI is the one that helps the most.",
+        "We pair our bold vision with an unshakable commitment to responsibility. To us, a big part of being responsible means not letting AI capabilities outpace our safety and risk mitigation. We put this approach into practice by developing new safety and security safeguards, tools and techniques, helping to convene much-needed conversations around frontier developments, and sharing what we learn as we go. We also work with and learn from developers, researchers, scientists, community leaders, and creatives who are experts in their fields to push the limits of the technology and expand what they can do in their respective domains. To all of them we extend our sincere gratitude.",
+        "We can’t think of a more effective illustration of our approach than some of this year’s most impressive research breakthroughs — all made possible by the many incredible teams across Google."
+      ],
       "title_pt": "Revisão do ano de 2026 do Google: avanços na pesquisa para a era agente",
       "summary_pt": "Este ano, os avanços na fronteira transformaram a forma como as pessoas trabalham, criam e resolvem problemas. Vice-presidente sênior, pesquisa, laboratórios, tecnologia e sociedade, Google e Alphabet",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Este ano, os avanços na fronteira transformaram a forma como as pessoas trabalham, criam e resolvem problemas.",
+        "Vice-presidente sênior, pesquisa, laboratórios, tecnologia e sociedade, Google e Alphabet",
+        "Cofundador e presidente do Google DeepMind e cientista-chefe da Alphabet",
+        "Em nossa análise do ano de 2026, destacamos nossos mais recentes marcos de pesquisa em modelos Gemini, hardware personalizado e ferramentas científicas. Esses avanços ajudam os pesquisadores a acelerar as descobertas médicas, melhorar os alertas de desastres para as comunidades e trazer ferramentas mais seguras para o seu fluxo de trabalho diário. Leia nossa análise anual completa para explorar todos os nossos modelos abertos, artigos de pesquisa e atualizações de segurança.",
+        "O ritmo do progresso na IA este ano foi surpreendente. Os avanços na fronteira inauguraram a era da agência e transformaram a forma como as pessoas trabalham, criam e resolvem problemas. A forma engenhosa como as pessoas utilizam estas ferramentas e os avanços que a IA está a ajudar a impulsionar na ciência e na medicina reforçam a nossa convicção de que, construída e implementada de forma segura e responsável, a IA pode ser uma das tecnologias mais benéficas alguma vez inventadas.",
+        "Para concretizar esse objetivo ambicioso, adotamos uma abordagem ousada para construir a IA e expandimos a fronteira das capacidades de formas que sejam úteis para a humanidade e ao serviço do progresso humano. A IA é muitas vezes enquadrada em termos de futuro, mas os avanços extraordinários que as nossas equipas fizeram em 2026, conforme detalhamos abaixo, mostram como esta tecnologia já está a melhorar vidas e a acelerar o progresso. Acreditamos que a IA mais avançada é aquela que mais ajuda.",
+        "Combinamos nossa visão ousada com um compromisso inabalável com a responsabilidade. Para nós, ser responsável significa não permitir que as capacidades de IA ultrapassem a nossa segurança e mitigação de riscos. Colocamos esta abordagem em prática através do desenvolvimento de novas salvaguardas, ferramentas e técnicas de segurança, ajudando a convocar conversas tão necessárias sobre desenvolvimentos fronteiriços e partilhando o que aprendemos à medida que avançamos. Também trabalhamos e aprendemos com desenvolvedores, pesquisadores, cientistas, líderes comunitários e criativos que são especialistas em suas áreas para ampliar os limites da tecnologia e expandir o que podem fazer em seus respectivos domínios. A todos eles estendemos a nossa sincera gratidão.",
+        "Não conseguimos pensar em uma ilustração mais eficaz da nossa abordagem do que algumas das descobertas de pesquisa mais impressionantes deste ano, todas possibilitadas pelas muitas equipes incríveis do Google."
+      ]
     },
     {
       "source": "OpenAI News",
@@ -1749,10 +1656,28 @@
       "date": "Fri, 18 Dec 2026 11:30:00",
       "published_ts": 1797593400,
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "full_paragraphs": [],
+      "full_paragraphs": [
+        "We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading ⁠ (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks ⁠.",
+        "We recently published reports on the rapid ⁠ adoption ⁠ of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding ⁠. Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use.",
+        "At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted.",
+        "Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+        "As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on.",
+        "We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time (a random baseline would yield 33 percent correct).",
+        "When quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future.",
+        "Agents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision."
+      ],
       "title_pt": "Mantendo-se atualizado: medindo a supervisão humana da pesquisa de IA mediada por agentes",
       "summary_pt": "OpenAI mede a supervisão humana na pesquisa de IA, rastreando as decisões que o Codex toma ao projetar experimentos e com que frequência os pesquisadores podem identificá-las.",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Acreditamos que as pessoas devem permanecer no controle do futuro – incluindo o futuro do desenvolvimento da IA. Se continuarmos a dimensionar as capacidades do modelo sem aumentar a nossa capacidade de compreensão, corremos o risco de transferir ⁠ (abre em uma nova janela) as principais decisões que moldam a IA para a própria IA. Tomar decisões baseadas em evidências, especialmente em relação à segurança e ao alinhamento, é importante para reduzir os riscos de perda de controle ⁠.",
+        "Publicamos recentemente relatórios sobre a rápida adoção ⁠ de agentes de IA para conduzir pesquisas na OpenAI e um artigo sobre a importância de preservar a compreensão humana ⁠. Hoje, desenvolvemos esse trabalho partilhando investigações sobre as decisões mais impactantes que os agentes tomam durante o processo de investigação, como os investigadores humanos as supervisionam e até que ponto os investigadores compreendem os sistemas que utilizam.",
+        "Na OpenAI, os agentes não realizam apenas experimentos para pesquisadores. Eles tomam cada vez mais decisões de design que afetam o que a pesquisa está testando e como os resultados devem ser interpretados.",
+        "Excluindo fluxos de trabalho em massa, o número de decisões de design de pesquisa tomadas pelo Codex aumentou 16 vezes de abril a novembro, em comparação com um aumento de 8 vezes no tráfego.",
+        "À medida que os investigadores utilizam agentes para realizar o seu trabalho, podem ter dificuldade em compreender as decisões que os seus agentes tomam e os detalhes dos sistemas em que dependem.",
+        "Pedimos aos pesquisadores da OpenAI que respondessem a perguntas de múltipla escolha sobre o que seus agentes fizeram em uma sessão recente do Codex. Para decisões pessoalmente consideradas mais importantes para serem acertadas, os pesquisadores selecionaram corretamente o que seu agente havia feito em 51% das vezes (uma linha de base aleatória resultaria em 33% de acerto).",
+        "Quando questionados sobre como funcionam os sistemas internos de pesquisa, os pesquisadores que ingressaram recentemente puderam responder menos perguntas do que aqueles com mandato mais longo. Estamos interessados ​​em ver como isso evolui no futuro.",
+        "Os agentes podem permitir uma melhor supervisão. Os funcionários encarregados de tomar decisões importantes expressaram que os agentes lhes permitiram reunir informações relevantes, mantendo ao mesmo tempo a responsabilidade pela decisão final."
+      ]
     },
     {
       "source": "The Rundown AI",
@@ -1792,11 +1717,29 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "date": "Fri, 18 Dec 2026 08:00:00",
       "published_ts": 1797580800,
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "full_paragraphs": [],
+      "summary": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take ",
+      "full_paragraphs": [
+        "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action.",
+        "To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch.",
+        "The beta opens Tuesday Thursday. Get approval from Design and Support before launch. Invite 50 teams.",
+        "The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams.",
+        "The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams.",
+        "For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance.",
+        "Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:",
+        "HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result."
+      ],
       "title_pt": "Como construímos UI inteligente no ChatGPT",
       "summary_pt": "Quase não há limite para os tipos de perguntas e tarefas que as pessoas trazem para o ChatGPT. Nos quatro anos desde o seu lançamento, os nossos modelos tornaram-se muito mais capazes de responder a perguntas e realizar tarefas, principalmente em texto. Eventualmente, o próprio formato da resposta tornou-se um limite para explorar a utilidade dos nossos modelos. Um modelo que entende uma ideia difícil, por exemplo, deve ser capaz de desenhar um diagrama para fazê-la clicar. Um modelo que entende o que você está tentando fazer deve ser capaz de construir uma ferramenta para ajudá-lo a realizar",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Quase não há limite para os tipos de perguntas e tarefas que as pessoas trazem para o ChatGPT. Nos quatro anos desde o seu lançamento, os nossos modelos tornaram-se muito mais capazes de responder a perguntas e realizar tarefas, principalmente em texto. Eventualmente, o próprio formato da resposta tornou-se um limite para explorar a utilidade dos nossos modelos. Um modelo que entende uma ideia difícil, por exemplo, deve ser capaz de desenhar um diagrama para fazê-la clicar. Um modelo que entende o que você está tentando fazer deve ser capaz de construir uma ferramenta para ajudá-lo a agir.",
+        "Para dar liberdade expressiva ao ChatGPT e ao mesmo tempo manter a velocidade e a sensação nativa do chat, construímos o Intelligent UI, um sistema que permite ao ChatGPT responder perguntas com uma interface de usuário projetada especificamente para essa resposta. Nesta postagem, explicaremos como construímos a UI Inteligente, introduzindo um formato de resposta novo e mais expressivo que determina o que o usuário vê e como ele pode interagir com isso. O suporte a esse formato exigiu que nossa equipe construísse um novo compilador do lado do servidor, um tempo de execução do cliente e renderizadores nativos da plataforma na pilha de respostas do ChatGPT. Essas mudanças constituem algumas das maiores atualizações no sistema de resposta do ChatGPT desde o seu lançamento original.",
+        "A versão beta abre terça-feira, quinta-feira. Obtenha aprovação do Design e Suporte antes do lançamento. Convide 50 equipes.",
+        "A versão beta abre terça-feira. Obtenha aprovação do Design antes do lançamento. Convide 50 equipes.",
+        "A versão beta abre quinta-feira. Obtenha aprovação do Design e Suporte antes do lançamento. Convide 50 equipes.",
+        "Nos primeiros anos do ChatGPT, Markdown funcionou bem como formato de resposta padrão. Ele deu ao modelo uma maneira compacta e eficiente de formatar texto, e sua simplicidade sintática nos permitiu renderizar uma resposta progressivamente à medida que ela era transmitida. O Markdown também estava bem representado em nossos dados de pré-treinamento, então nossos modelos já sabiam como escrevê-lo. No entanto, o Markdown é limitado a respostas somente em texto e formatação básica, como tabelas e títulos. Já há algum tempo sabíamos que queríamos tornar as respostas mais visuais e interativas porque, mesmo quando o modelo tinha uma boa resposta, o texto por si só às vezes dificultava a compreensão das informações ou sua utilização. Para ir além das respostas de texto, começamos com duas abordagens familiares para aumentar o Markdown: 1) deixar o modelo escrever HTML diretamente e 2) deixá-lo configurar e colocar um cartão de resposta que havíamos projetado com antecedência.",
+        "HTML embutido foi o primeiro passo óbvio. Nossos modelos já sabiam como escrevê-lo e era simples de exibir em um navegador ou WebView móvel – não precisávamos reescrever o código do produto em torno dele. Lançamos uma versão que permite ao modelo escrever HTML embutido diretamente dentro de uma resposta ChatGPT, dando-lhe considerável liberdade para criar uma visualização ou interação para uma solicitação específica. No entanto, o HTML tinha duas limitações importantes que nos impediram de usá-lo amplamente como formato padrão para respostas do ChatGPT:",
+        "HTML é lento para gerar. Mesmo uma pequena experiência inline pode exigir um número substancial de tokens apenas para descrever seu layout, estilo e comportamento. Reservamos o HTML para solicitações onde alguém poderia iniciar o trabalho, afastar-se e voltar ao resultado."
+      ]
     },
     {
       "source": "OpenAI News",
@@ -1805,11 +1748,29 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "date": "Fri, 18 Dec 2026 08:00:00",
       "published_ts": 1797580800,
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "full_paragraphs": [],
+      "summary": "A new voice model that can listen, speak, and see—all at the same time We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+      "full_paragraphs": [
+        "A new voice model that can listen, speak, and see—all at the same time",
+        "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+        "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+        "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.",
+        "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.",
+        "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.",
+        "GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.",
+        "During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time."
+      ],
       "title_pt": "Apresentando GPT-Live-1.2 com vídeo full-duplex",
       "summary_pt": "Um novo modelo de voz que pode ouvir, falar e ver — tudo ao mesmo tempo Estamos apresentando o GPT‑Live‑1.2, nosso modelo de voz mais inteligente e com som mais natural até agora, com suporte nativo para vídeo full-duplex.",
-      "full_paragraphs_pt": []
+      "full_paragraphs_pt": [
+        "Um novo modelo de voz que pode ouvir, falar e ver, tudo ao mesmo tempo",
+        "Apresentamos o GPT‑Live‑1.2, nosso modelo de voz mais inteligente e com som mais natural, com suporte nativo para vídeo full-duplex.",
+        "Com o GPT‑Live‑1.2, o ChatGPT pode ouvir, falar e ver tudo ao mesmo tempo, com o mesmo vaivém natural que você está acostumado com os modelos GPT‑Live anteriores. O vídeo ao vivo é particularmente útil para orientação passo a passo, feedback proativo e tradução de texto escrito. Por exemplo, você pode apontar sua câmera para os móveis que está montando e obter atualizações ao vivo durante cada etapa do processo ou traduzir a sinalização das ruas enquanto viaja para o exterior.",
+        "Você está sempre no controle do que o ChatGPT vê – a câmera só fica ativa quando você ativa o vídeo ao vivo para fazer perguntas sobre o mundo ao seu redor. Você também pode compartilhar a tela do seu telefone com o ChatGPT e conversar sobre o que está visível no momento, como um formulário de seguro de carro que você está preenchendo ou se orientar em um novo aplicativo.",
+        "GPT‑Live‑1.2 agora é o modelo de voz padrão para usuários Plus, Pro, Business e Enterprise no ChatGPT e inclui vídeo ao vivo e compartilhamento de tela em iOS e Android. Ele também fornece voz no Codex e faz chamadas com seu ponto. GPT‑Live‑1.2 Quip é o modelo de voz padrão para usuários Free and Go no ChatGPT. Ele traz melhor inteligência do que o GPT‑Live‑1.1, além de melhor percepção de áudio e instruções que seguem nossos planos mais acessíveis. Também estamos lançando 15 novas vozes em inglês (Reino Unido, Índia, Austrália, Irlanda), árabe egípcio, mandarim, espanhol (Espanha) e turco, trazendo um total de 41 vozes exclusivas em 11 idiomas para o ChatGPT.",
+        "Os desenvolvedores agora podem usar GPT‑Live‑1.2 na API OpenAI, incluindo recursos de vídeo full-duplex. Também estamos lançando 10 novas vozes na API em turco, mandarim, espanhol, coreano, árabe egípcio e inglês indiano, elevando para 40 o número total de vozes da API que você pode escolher.",
+        "GPT‑Live‑1 introduziu uma arquitetura de áudio full-duplex, permitindo ao modelo ouvir e falar ao mesmo tempo. O GPT‑Live‑1.2 estende essa arquitetura para vídeo ao vivo — permitindo que o modelo ouça, fale e veja tudo ao mesmo tempo.",
+        "Durante conversas de voz no ChatGPT, o modelo processa continuamente quadros de fala e vídeo da sua câmera ou tela compartilhada do telefone. Ao mesmo tempo, determina quando falar ou quando delegar tarefas de raciocínio mais complexas aos nossos modelos de fronteira. Isso permite que o modelo faça coisas como solucionar problemas de hardware, traduzir textos escritos ou fornecer feedback visual, tudo em tempo real."
+      ]
     },
     {
       "source": "TLDR AI",
@@ -2317,19 +2278,6 @@
     {
       "source": "LangChain / LangGraph",
       "section": "industria",
-      "title": "LangChain Raises $300M to Enable Every Company to Own Their Intelligence - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVDhSbVdEckFoYWl4dGZkbnZfaGdlQm9NWVBBc3lmbnJZSjVrVFo4UXF6ZWhLU1ZnSnVtalRwc1FwR3RGOXVyWE9BSVpsem5KZEg0dFFkXzBtUk5CUFd1Q2Ftbjg4LTVJR1ZjVGs4ZGJySm42VW1vVjVqVHR3VC1WTDAzNEZrdTFRY2l1ZmVpUGNFMjhqVi1MbXFPQ0g1UnBDa2NUSDI3c3A?oc=5",
-      "date": "Tue, 15 Dec 2026 21:33:37",
-      "published_ts": 1797370417,
-      "summary": "LangChain Raises $300M to Enable Every Company to Own Their Intelligence The National Law Review",
-      "full_paragraphs": [],
-      "title_pt": "LangChain levanta US$ 300 milhões para permitir que cada empresa possua sua inteligência – The National Law Review",
-      "summary_pt": "LangChain levanta US$ 300 milhões para permitir que cada empresa possua sua inteligência The National Law Review",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
       "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI - Google Cloud",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1RkSWNsSDZPeTlEQ1dOUmFhS1psRDJzbUtlT3lTRy1YdjJaN3VWUGdHa04wOUMtR1A2UXBvRS1FbUhfcFlOMWVXNjdXVDhlRjU5ckFDZDFWVEF6OWZ5VDROMWJFa05BWmRYYk1rOXMzNlFfSS1BV0lnYWoyN0xsYmo2clpoelYtS1REbmdZVjl5a281aHlSMUF1WVRzNWZSMHRZSkFNQ3l3YXhCOHJ4bkowLUxhUQ?oc=5",
       "date": "Tue, 15 Dec 2026 17:19:24",
@@ -2455,11 +2403,11 @@
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://news.ycombinator.com/item?id=50891739",
       "date": "2026-12-14",
-      "summary": "Discussão técnica em alta no Hacker News com 83 votos e 50 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 83 votos e 51 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1797206400,
       "title_pt": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 83 votos e 50 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 83 votos e 51 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -2715,19 +2663,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "Microsoft Copilot & Azure AI",
-      "section": "labs",
-      "title": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks - Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5",
-      "date": "Mon, 02 Nov 2026 08:00:00",
-      "published_ts": 1793606400,
-      "summary": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks Microsoft Source",
-      "full_paragraphs": [],
-      "title_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA - Microsoft Source",
-      "summary_pt": "Lumen e Microsoft expandem colaboração para co-venda de redes corporativas prontas para IA Microsoft Source",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Radar IA Brasil (Empresas & Indústria)",
       "section": "newsletters",
       "title": "'Em dois anos, toda a indústria será robôs': marcas de roupa querem substituir modelos por imagens de IA - G1",
@@ -2821,6 +2756,19 @@
       "full_paragraphs": [],
       "title_pt": "Muito barulho, pouca receita: o gargalo da IA na indústria de consumo - Exame",
       "summary_pt": "Muito barulho, pouca receita: o gargalo da IA na indústria de consumo Exame",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Microsoft Copilot & Azure AI",
+      "section": "labs",
+      "title": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5",
+      "date": "Fri, 25 Sep 2026 07:00:00",
+      "published_ts": 1790319600,
+      "summary": "Microsoft Copilot Managed Runtime: Enterprise code execution for Microsoft 365 | Microsoft Copilot Blog Microsoft",
+      "full_paragraphs": [],
+      "title_pt": "Tempo de execução gerenciado do Microsoft Copilot: execução de código empresarial para Microsoft 365 | Blog do Copiloto da Microsoft - Microsoft",
+      "summary_pt": "Tempo de execução gerenciado do Microsoft Copilot: execução de código empresarial para Microsoft 365 | Blog do Copiloto da Microsoft Microsoft",
       "full_paragraphs_pt": []
     },
     {
