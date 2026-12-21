@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-07": [
-      "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-    ],
     "2026-12-08": [
       "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
@@ -55,39 +51,13 @@
     "2026-12-20": [
       "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    ],
+    "2026-12-21": [
+      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "2026-12-07",
-    "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/": "2026-12-07",
-    "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "2026-12-07",
-    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "2026-12-07",
-    "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora": "2026-12-07",
-    "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZkxVNFFxeklPZzBoR2RaN2dPSEFKQ19GU1YzMlFzdFlmR1Y3djFUOTV6ZV9xU0p0WmVlUlN2LW9CcVpTVi1LRzNXbkxJX1J5eS1fUkg3X0EweWIyS1hOSExsY3YyRjI4SVJXZDROTm9pMFZMV01jSHJqQzZ2SEJmWlVkT1FUT21IQVJKTndJTG1NUkxUNlMtWHRuVlR0Vkd1RWRjVGFOdTlrdUQ3OHdxZVp1eEdWYnpmRkpFVlNPaWFhRkw3QTJDcnVMaXNMMmxEUm5HcTFsUHE4bDVUR1FpTHlRdVpfdV9QaXNqeWhTTTdqN0RaN2laVzMwMEFJVVHSAcgBQVVfeXFMTk9oazgtT05ud1k0eURLQVRhSGJyalk4MW41emFMSUxLdHlkRWhlQ2p2TkZsZmlST1laa2cybDlPWkpnRGNMTE5XMU9BekxWZVZsaWJfcTVWbFNKU0lrdVRpZDNma0hLOElXTTA0SnQ4REZCcWVhNGpMT0R3ZTdOY3RGTlRPLVZRMkdzcFBXSlBfei1yMGY1ckVMMmlfT3RsOW92YWJyNmxDWmkzSFdDTTFqU0dqRGFiS0R3UmNILWdsa2Eya0VHTmo?oc=5": "2026-12-07",
-    "https://blogs.nvidia.com/blog/neurips-open-models-research/": "2026-12-07",
-    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": "2026-12-07",
-    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": "2026-12-07",
-    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": "2026-12-07",
-    "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/": "2026-12-07",
-    "https://blog.n8n.io/skill-sync-in-n8n/": "2026-12-07",
-    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": "2026-12-07",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-07",
-    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": "2026-12-07",
-    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/": "2026-12-07",
-    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": "2026-12-07",
-    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": "2026-12-07",
-    "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai": "2026-12-07",
-    "https://huggingface.co/spaces/harness-hub/harness-leaderboard": "2026-12-07",
-    "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": "2026-12-07",
-    "https://www.ultralytics.com/blog/mcp-server-claude-ultralytics": "2026-12-07",
-    "https://www.ultralytics.com/blog/aerial-object-detection-obb": "2026-12-07",
-    "https://www.ultralytics.com/blog/export-labeled-datasets": "2026-12-07",
-    "https://www.ultralytics.com/blog/on-premise-annotation-tool": "2026-12-07",
-    "https://github.com/ayghri/i-have-adhd": "2026-12-07",
-    "https://github.com/yamadashy/repomix": "2026-12-07",
-    "https://tldr.tech/ai/2026-12-07": "2026-12-07",
-    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3ZVA0bVZEcmtKaWJ6Ykx6VzVtOTdBa2FOdzh4b2pQREdJOWRZbmUtWEFLajV6Ymg4MjJPa1pJZkVXZw?oc=5": "2026-12-07",
-    "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "2026-12-07",
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": "2026-12-08",
     "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": "2026-12-08",
     "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iNXBrRGJOYWZiOWJHTnJ3dng5WHE3eDZaWC0xcmZYbEVtODRodkV3Rnh1UW4zLVhnT0NCd1h2d1BDQQ?oc=5": "2026-12-08",
@@ -483,6 +453,26 @@
     "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora": "2026-12-20",
     "https://github.com/debpalash/VoiceStudio": "2026-12-20",
     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "2026-12-20",
-    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "2026-12-20"
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "2026-12-20",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": "2026-12-21",
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": "2026-12-21",
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": "2026-12-21",
+    "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": "2026-12-21",
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": "2026-12-21",
+    "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": "2026-12-21",
+    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": "2026-12-21",
+    "https://openai.com/index/voyager": "2026-12-21",
+    "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": "2026-12-21",
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": "2026-12-21",
+    "https://openai.com/index/gpt-ada-physics": "2026-12-21",
+    "https://openai.com/index/next-generation-game-development": "2026-12-21",
+    "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21",
+    "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B": "2026-12-21",
+    "https://github.com/bookorbit/bookorbit": "2026-12-21",
+    "https://github.com/HKUDS/Vibe-Trading": "2026-12-21",
+    "https://github.com/NVIDIA/garak": "2026-12-21",
+    "https://github.com/scenario-labs/skills": "2026-12-21",
+    "https://tldr.tech/ai/2026-12-21": "2026-12-21",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzBnUXg5VXBubS1Nd0xNQjlpQ0xlMll5RzJFakJ1UDJMY3R4dGFQT2pXN3V4cGhSeFlkb25YRVFENC1hbll0U0FJUFVKeFJoX2w4WUFmTTd4QUlhWnZ3RUcyNnFBbnNzUDc2R3dZbjJTZk1Oa25iMUh3SEdZSDBOOVh5R1F0RHRoRnp3WkFHRzJaU3F1UmQtRDZUaHpCcGJKS3AzUmFLa09aeS1mOHdScVpNdzdjSGMtZjFKb0h5Zno?oc=5": "2026-12-21"
   }
 }
