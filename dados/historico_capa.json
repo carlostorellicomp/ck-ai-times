@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     ],
     "2026-12-22": [
-      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "https://blog.n8n.io/intelligence-is-not-judgment/"
     ]
   },
   "seen_urls": {
@@ -455,6 +455,26 @@
     "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": "2026-12-22",
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": "2026-12-22",
     "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": "2026-12-22",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-12-22"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-12-22",
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": "2026-12-22",
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": "2026-12-22",
+    "https://blog.n8n.io/intelligence-is-not-judgment/": "2026-12-22",
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": "2026-12-22",
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": "2026-12-22",
+    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb1ZJOHVrVHc2dVJRbF9OcC12UzlNS3Z2ZThGcDdxM1gyNnV5X0FZU0NvOVhremNtclV5ajdIQTVGNHF2a1RXM2U4OS1sX1I2aWpwQmhGRlVUTWNPd3BOZXlMODZMZG5XcUhPa0dTbG5xX2N3OXJyRXEyUnpUTktTSDlFYkl4ajhvTkVYVFAwaFl5eU1aLUdGeXJxWVZIRlhRMWNYUVVEcXpXVGo4OGlBOHB3?oc=5": "2026-12-22",
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": "2026-12-22",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": "2026-12-22",
+    "https://openai.com/index/opening-an-openai-office-in-canada": "2026-12-22",
+    "https://tldr.tech/ai/2026-12-22": "2026-12-22",
+    "https://www.ultralytics.com/blog/npu-vs-gpu-vs-cpu-android-yolo26": "2026-12-22",
+    "https://www.ultralytics.com/blog/core-ai-vs-core-ml-yolo26": "2026-12-22",
+    "https://www.ultralytics.com/blog/weed-detection-spot-spraying": "2026-12-22",
+    "https://github.com/earendil-works/pi": "2026-12-22",
+    "https://github.com/vitejs/vite": "2026-12-22",
+    "https://github.com/NVIDIA/NOCA": "2026-12-22",
+    "https://github.com/kalil0321/reverse-api-engineer": "2026-12-22",
+    "https://github.com/google/skills": "2026-12-22",
+    "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/": "2026-12-22"
   }
 }
