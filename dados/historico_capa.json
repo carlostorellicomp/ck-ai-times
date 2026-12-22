@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-08": [
-      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-    ],
     "2026-12-09": [
       "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
@@ -55,45 +51,13 @@
     "2026-12-21": [
       "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    ],
+    "2026-12-22": [
+      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": "2026-12-08",
-    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1iNXBrRGJOYWZiOWJHTnJ3dng5WHE3eDZaWC0xcmZYbEVtODRodkV3Rnh1UW4zLVhnT0NCd1h2d1BDQQ?oc=5": "2026-12-08",
-    "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/": "2026-12-08",
-    "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRU01VDJjUVQwdmx1YmdQYnR2dFVsMV9CMlROYnZnQzJNYkEwUW9fa0E2MERzRWV2WnR1RGRxOFhhd0QxRUk1ekdhSFl3S2hRSXd0aUhxSVhUei1GaUMybWFrZS1fcVFZbjhkSjAtQTZsZndDRndYeVZyQ0Z1WDR2ZGs3d3gwZkllTkZ3OFd2SEpUSjFDQ1BLbS0tRk9Yc1FkbHpoenZ6SkNfMFRi?oc=5": "2026-12-08",
-    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": "2026-12-08",
-    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": "2026-12-08",
-    "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/": "2026-12-08",
-    "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/": "2026-12-08",
-    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": "2026-12-08",
-    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": "2026-12-08",
-    "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/": "2026-12-08",
-    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": "2026-12-08",
-    "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": "2026-12-08",
-    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": "2026-12-08",
-    "https://openai.com/index/vulnerability-response-with-ai": "2026-12-08",
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": "2026-12-08",
-    "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/": "2026-12-08",
-    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "2026-12-08",
-    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08",
-    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-08",
-    "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/": "2026-12-08",
-    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": "2026-12-08",
-    "https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment": "2026-12-08",
-    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "2026-12-08",
-    "https://openai.com/index/millennium-expands-openai-access": "2026-12-08",
-    "https://www.ultralytics.com/blog/crop-disease-detection-model-without-code": "2026-12-08",
-    "https://www.ultralytics.com/blog/stereo-vision-vs-monocular-depth": "2026-12-08",
-    "https://github.com/ruvnet/ruflo": "2026-12-08",
-    "https://github.com/nrwl/nx": "2026-12-08",
-    "https://github.com/rohitg00/ai-engineering-from-scratch": "2026-12-08",
-    "https://tldr.tech/ai/2026-12-08": "2026-12-08",
-    "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/": "2026-12-08",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": "2026-12-08",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWmMwN3JVd0dVemhSaWxsaVJsa2hHV0NLVnRaV2JzTzk1U3laTXd1RmN3azB0TkdmUXRROTNZa2N2VE1yYW85TFdtMjZhYU1TQ2FscURYSHR4eTlId2I5ZGFJejFRMHU3RUk0ejQwTzJPX1U?oc=5": "2026-12-08",
     "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/": "2026-12-09",
     "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": "2026-12-09",
     "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": "2026-12-09",
@@ -473,6 +437,19 @@
     "https://github.com/NVIDIA/garak": "2026-12-21",
     "https://github.com/scenario-labs/skills": "2026-12-21",
     "https://tldr.tech/ai/2026-12-21": "2026-12-21",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzBnUXg5VXBubS1Nd0xNQjlpQ0xlMll5RzJFakJ1UDJMY3R4dGFQT2pXN3V4cGhSeFlkb25YRVFENC1hbll0U0FJUFVKeFJoX2w4WUFmTTd4QUlhWnZ3RUcyNnFBbnNzUDc2R3dZbjJTZk1Oa25iMUh3SEdZSDBOOVh5R1F0RHRoRnp3WkFHRzJaU3F1UmQtRDZUaHpCcGJKS3AzUmFLa09aeS1mOHdScVpNdzdjSGMtZjFKb0h5Zno?oc=5": "2026-12-21"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSzBnUXg5VXBubS1Nd0xNQjlpQ0xlMll5RzJFakJ1UDJMY3R4dGFQT2pXN3V4cGhSeFlkb25YRVFENC1hbll0U0FJUFVKeFJoX2w4WUFmTTd4QUlhWnZ3RUcyNnFBbnNzUDc2R3dZbjJTZk1Oa25iMUh3SEdZSDBOOVh5R1F0RHRoRnp3WkFHRzJaU3F1UmQtRDZUaHpCcGJKS3AzUmFLa09aeS1mOHdScVpNdzdjSGMtZjFKb0h5Zno?oc=5": "2026-12-21",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": "2026-12-22",
+    "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep": "2026-12-22",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": "2026-12-22",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": "2026-12-22",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "2026-12-22",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVHRm1RMUdEcmQ3NnQzak1hTlNzYmxpRTJqajZNWEJjanppRUg5UGdPclg4S1BCUjdtRHp5VU1kNTlPRWVyY1hJVUNicVVDbG1mMGlVU1B0NVRKLWVibnljXzVBa1lKVV9XWWwwbS1wT1h6eV9mS1NQNm1xMnNzam5udWhLZnpyZlBWNFZYakFVM2V0MFRQZk5wd2xLaWdLT25FVXpJMV84T0ZJRUJBd1RGb0l5aWpWdWfSAboBQVVfeXFMT1V1R0ZtUTFHRHJkNzZ0M2pNYU5Tc2JsaUUyamo2TVhCY2p6aUVIOVBnT3JYOEtQQlI3bUR6eVVNZDU5T0VlcmNYSVVDYnFVQ2xtZjBpVVNQdDVUSi1lYm55Y181QWtZSlVfV1lsMG0tcE9YenlfZktTUDZtcTJzc2pubnVoS2Z6cmZQVjRWWGpBVTNldDBUUGZOcHdsS2lnS09uRVV6STFfOE9GSUVCQXdURm9JeWlqVnVn?oc=5": "2026-12-22",
+    "https://www.anthropic.com/news/piloting-a-speed-limit": "2026-12-22",
+    "https://huggingface.co/spaces/harness-hub/harness-leaderboard": "2026-12-22",
+    "https://huggingface.co/spaces/facebook/ActionMeshV2": "2026-12-22",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "2026-12-22"
   }
 }
