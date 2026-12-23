@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     ],
     "2026-12-23": [
-      "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "https://blog.n8n.io/integration-testing/"
     ]
   },
   "seen_urls": {
@@ -441,6 +441,14 @@
     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": "2026-12-22",
     "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-22",
     "https://openai.com/index/openai-safety-cases-update": "2026-12-22",
-    "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": "2026-12-22"
+    "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": "2026-12-22",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "2026-12-23",
+    "https://blog.n8n.io/integration-testing/": "2026-12-23",
+    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "2026-12-23",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "2026-12-23",
+    "https://blog.n8n.io/api-pagination/": "2026-12-23",
+    "https://tldr.tech/ai/2026-12-23": "2026-12-23",
+    "https://www.ultralytics.com/blog/build-vision-ai-poc-with-ai-assistant": "2026-12-23",
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "2026-12-23"
   }
 }
