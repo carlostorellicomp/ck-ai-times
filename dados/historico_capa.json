@@ -53,8 +53,8 @@
       "https://blog.n8n.io/data-transformation-tools/"
     ],
     "2026-12-24": [
-      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "https://blog.n8n.io/mulesoft-alternatives/"
+      "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     ]
   },
   "seen_urls": {
@@ -434,6 +434,25 @@
     "https://github.com/n8n-io/n8n": "2026-12-23",
     "https://github.com/appwrite/appwrite": "2026-12-23",
     "https://openai.com/index/animating-worlds": "2026-12-23",
-    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-23"
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-23",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/": "2026-12-24",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "2026-12-24",
+    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": "2026-12-24",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDFDREw4TmhTZ2JUSEhoYTNnVngza3BXSkdKZjBBSXEtN3IyVldpeXlza3pmNHpiQUMtOTE2azRqYlBJSjhYMGlDQmY2QkJMT0Vwc0M3U2lVVTRYUWY3VlVXdTVTR00weUNaUjlRd190NVJDQ2dUQzNCMDRmc3hoVTU0ZzBTT3duQ3c?oc=5": "2026-12-24",
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "2026-12-24",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTUJkTHFyQ1NLZmFrcW5HSG9sX3lvc2ZMUWVTNUJ6SmNIZ01SazAwYnRZR3NxQmZ2NXFSTldBWTZsYlJhSTRLa01JU0FhV18yMDdWZEdudmV1VlFRcHN2ZTN2SUJ6bGI2TURhTmF5V0s5VjhqaGw5TExEZ3psNzA?oc=5": "2026-12-24",
+    "https://tldr.tech/ai/2026-12-24": "2026-12-24",
+    "https://www.ultralytics.com/blog/ultralytics-mcp-in-claude": "2026-12-24",
+    "https://www.ultralytics.com/blog/material-recovery-facility-cameras": "2026-12-24",
+    "https://www.ultralytics.com/blog/claude-opus-5-6-auto-annotation": "2026-12-24",
+    "https://github.com/hacksider/Deep-Live-Cam": "2026-12-24",
+    "https://github.com/stablyai/orca": "2026-12-24",
+    "https://github.com/pingdotgg/t3code": "2026-12-24",
+    "https://github.com/anthropics/sandbox-runtime": "2026-12-24",
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "2026-12-24",
+    "https://github.com/thom-heinrich/piratecontextprotocol": "2026-12-24",
+    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-24",
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "2026-12-24"
   }
 }
