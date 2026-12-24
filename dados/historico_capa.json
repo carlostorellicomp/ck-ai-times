@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-10": [
-      "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-    ],
     "2026-12-11": [
       "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
@@ -55,43 +51,13 @@
     "2026-12-23": [
       "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "https://blog.n8n.io/data-transformation-tools/"
+    ],
+    "2026-12-24": [
+      "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "https://blog.n8n.io/mulesoft-alternatives/"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": "2026-12-10",
-    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": "2026-12-10",
-    "https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate": "2026-12-10",
-    "https://github.com/koala73/worldmonitor": "2026-12-10",
-    "https://github.com/MiniMax-AI/minimax-code": "2026-12-10",
-    "https://github.com/genspark-ai/genoffice": "2026-12-10",
-    "https://github.com/forcedotcom/sf-skills": "2026-12-10",
-    "https://github.com/NousResearch/hermes-agent": "2026-12-10",
-    "https://github.com/jamiepine/voicebox": "2026-12-10",
-    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": "2026-12-10",
-    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kNU5xMXVmelFWemxma3ZVZlZ1d2lySkY5N0FEbDBIekhRYXh2Tk9ZUGJCb3NWR1pqclBYOVNfN0Fodw?oc=5": "2026-12-10",
-    "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": "2026-12-10",
-    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": "2026-12-10",
-    "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": "2026-12-10",
-    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": "2026-12-10",
-    "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/": "2026-12-10",
-    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": "2026-12-10",
-    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": "2026-12-10",
-    "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": "2026-12-10",
-    "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/": "2026-12-10",
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "2026-12-10",
-    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-10",
-    "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": "2026-12-10",
-    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": "2026-12-10",
-    "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/": "2026-12-10",
-    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": "2026-12-10",
-    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10",
-    "https://openai.com/index/investing-in-san-francisco-housing": "2026-12-10",
-    "https://openai.com/index/honoring-human-rights-defenders": "2026-12-10",
-    "https://openai.com/policies/au-privacy-information": "2026-12-10",
-    "https://www.anthropic.com/news/risk-report-updates": "2026-12-10",
-    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0": "2026-12-10",
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": "2026-12-10",
-    "https://tldr.tech/ai/2026-12-10": "2026-12-10",
     "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": "2026-12-11",
     "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": "2026-12-11",
     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev": "2026-12-11",
