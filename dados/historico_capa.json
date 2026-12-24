@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     ],
     "2026-12-23": [
-      "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "https://blog.n8n.io/integration-testing/"
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "https://blog.n8n.io/data-transformation-tools/"
     ]
   },
   "seen_urls": {
@@ -449,6 +449,25 @@
     "https://blog.n8n.io/api-pagination/": "2026-12-23",
     "https://tldr.tech/ai/2026-12-23": "2026-12-23",
     "https://www.ultralytics.com/blog/build-vision-ai-poc-with-ai-assistant": "2026-12-23",
-    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "2026-12-23"
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "2026-12-23",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": "2026-12-23",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSWUNBN2NxUTJZN3UxUGVzbU1GMEhvTjBWYVhSYVhISk53aGRrMUl1SFFwTlFOeUU1Rl84YkI1SVhfb2R2VlE?oc=5": "2026-12-23",
+    "https://blog.n8n.io/data-transformation-tools/": "2026-12-23",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": "2026-12-23",
+    "https://blog.n8n.io/mulesoft-alternatives/": "2026-12-23",
+    "https://blog.n8n.io/event-streaming-vs-webhooks/": "2026-12-23",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "2026-12-23",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": "2026-12-23",
+    "https://blog.n8n.io/event-driven-workflow-automation/": "2026-12-23",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": "2026-12-23",
+    "https://github.com/mlflow/mlflow": "2026-12-23",
+    "https://github.com/pydantic/pydantic": "2026-12-23",
+    "https://github.com/vllm-project/vllm": "2026-12-23",
+    "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": "2026-12-23",
+    "https://github.com/solidjs/solid": "2026-12-23",
+    "https://github.com/n8n-io/n8n": "2026-12-23",
+    "https://github.com/appwrite/appwrite": "2026-12-23",
+    "https://openai.com/index/animating-worlds": "2026-12-23",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-23"
   }
 }

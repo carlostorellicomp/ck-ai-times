@@ -1,43 +1,43 @@
 {
-  "generated_at": "23/12/2026 às 13:41 (BRT)",
+  "generated_at": "23/12/2026 às 23:35 (BRT)",
   "date": "2026-12-23",
   "total_items": 94,
   "sources_status": {
+    "MIT Technology Review AI": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
     "The Verge AI (Diário 24/7)": "OK (4 itens)",
     "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
     "Ars Technica AI": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
-    "OpenAI News": "OK (4 itens)",
-    "Hugging Face Models": "OK (6 itens)",
-    "Hugging Face Spaces": "OK (4 itens)",
+    "The Rundown AI": "OK (4 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
-    "The Rundown AI": "OK (4 itens)",
-    "NVIDIA Blog": "OK (4 itens)",
+    "Hugging Face Models": "OK (6 itens)",
+    "Hugging Face Spaces": "OK (4 itens)",
+    "OpenAI News": "OK (4 itens)",
     "Google AI Blog": "OK (4 itens)",
     "NVIDIA Developer Blog": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
     "Ultralytics Blog": "OK (4 itens)",
-    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
-    "Hacker News AI": "OK (5 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
+    "NVIDIA Blog": "OK (4 itens)",
     "n8n Blog": "OK (4 itens)",
-    "LangChain / LangGraph": "OK (4 itens)",
-    "LocalLLaMA & Open Source": "OK (0 itens)",
     "Microsoft Copilot & Azure AI": "OK (4 itens)",
-    "GitHub Trending TypeScript": "OK (4 itens)",
+    "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
+    "LangChain / LangGraph": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
+    "LocalLLaMA & Open Source": "OK (0 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "GitHub Trending TypeScript": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
     "source_name": "Artificial Analysis — Intelligence Index (Oficial)",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
-    "total_evaluated": 98,
+    "total_evaluated": 99,
     "top50_overall": [
       {
         "name": "Claude Opus 5.6 (max)",
         "creator": "Anthropic",
-        "intelligence_index": 64.82,
+        "intelligence_index": 65.23,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -48,7 +48,7 @@
       {
         "name": "Claude Opus 5.6 (xhigh)",
         "creator": "Anthropic",
-        "intelligence_index": 61.99,
+        "intelligence_index": 62.06,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -59,7 +59,7 @@
       {
         "name": "Claude Fable 5.2 (max)",
         "creator": "Anthropic",
-        "intelligence_index": 61.62,
+        "intelligence_index": 61.89,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -90,20 +90,20 @@
         "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
       },
       {
-        "name": "Claude Sonnet 5.6 (max)",
-        "creator": "Anthropic",
-        "intelligence_index": 59.14,
+        "name": "GPT-6.3 Astra (persistent)",
+        "creator": "OpenAI",
+        "intelligence_index": 60.75,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
-        "price_in": 2,
-        "price_out": 10,
-        "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+        "price_in": 8,
+        "price_out": 40,
+        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
       },
       {
         "name": "Gemini 4 Neon (xhigh)",
         "creator": "Google",
-        "intelligence_index": 59.1,
+        "intelligence_index": 59.39,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -112,9 +112,20 @@
         "url": "https://artificialanalysis.ai/models/gemini-4-neon"
       },
       {
+        "name": "Claude Sonnet 5.6 (max)",
+        "creator": "Anthropic",
+        "intelligence_index": 59.31,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 2,
+        "price_out": 10,
+        "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+      },
+      {
         "name": "Claude Fable 5.2 (xhigh)",
         "creator": "Anthropic",
-        "intelligence_index": 58.99,
+        "intelligence_index": 59.04,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -202,7 +213,7 @@
       {
         "name": "Gemini 4 Carbon (high)",
         "creator": "Google",
-        "intelligence_index": 55.12,
+        "intelligence_index": 55.32,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -213,7 +224,7 @@
       {
         "name": "Gemini Helium (xhigh)",
         "creator": "Google",
-        "intelligence_index": 54.76,
+        "intelligence_index": 55.31,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -257,7 +268,7 @@
       {
         "name": "Claude Fable 5.2 (medium)",
         "creator": "Anthropic",
-        "intelligence_index": 53.54,
+        "intelligence_index": 53.64,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -268,7 +279,7 @@
       {
         "name": "Gemini 4 Carbon (medium)",
         "creator": "Google",
-        "intelligence_index": 53.39,
+        "intelligence_index": 53.47,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -299,6 +310,17 @@
         "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
       },
       {
+        "name": "Gemini 4 Hydrogen (xhigh)",
+        "creator": "Google",
+        "intelligence_index": 50.89,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 1.5,
+        "price_out": 7.5,
+        "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+      },
+      {
         "name": "Claude Fable 5.2 (low)",
         "creator": "Anthropic",
         "intelligence_index": 50.64,
@@ -323,7 +345,7 @@
       {
         "name": "Gemini 4 Carbon (low)",
         "creator": "Google",
-        "intelligence_index": 50.22,
+        "intelligence_index": 50.29,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -332,20 +354,9 @@
         "url": "https://artificialanalysis.ai/models/gemini-4-carbon"
       },
       {
-        "name": "Gemini 4 Hydrogen (xhigh)",
-        "creator": "Google",
-        "intelligence_index": 49.93,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 1.5,
-        "price_out": 7.5,
-        "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
-      },
-      {
         "name": "Gemini Helium (high)",
         "creator": "Google",
-        "intelligence_index": 49.81,
+        "intelligence_index": 50.08,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -376,26 +387,26 @@
         "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
       },
       {
-        "name": "GPT-6.1 Terra (max)",
-        "creator": "OpenAI",
-        "intelligence_index": 46.99,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 1,
-        "price_out": 5,
-        "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
-      },
-      {
         "name": "Gemini 4 Hydrogen (high)",
         "creator": "Google",
-        "intelligence_index": 46.77,
+        "intelligence_index": 47.27,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
         "price_in": 1.5,
         "price_out": 7.5,
         "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+      },
+      {
+        "name": "GPT-6.1 Terra (max)",
+        "creator": "OpenAI",
+        "intelligence_index": 47.06,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 1,
+        "price_out": 5,
+        "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
       },
       {
         "name": "Muse Wonder Full (max)",
@@ -420,20 +431,9 @@
         "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
       },
       {
-        "name": "Kimi K3.1 Pro (max)",
-        "creator": "Kimi",
-        "intelligence_index": 43.06,
-        "is_open_weights": true,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 2,
-        "price_out": 10,
-        "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
-      },
-      {
         "name": "Kimi K3.2 Flash (Max)",
         "creator": "Kimi",
-        "intelligence_index": 42.86,
+        "intelligence_index": 43.65,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1048576,
@@ -444,13 +444,24 @@
       {
         "name": "MiniMax-M4 (max)",
         "creator": "MiniMax",
-        "intelligence_index": 42.71,
+        "intelligence_index": 43.39,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
         "price_in": 0.8,
         "price_out": 3.1,
         "url": "https://artificialanalysis.ai/models/minimax-m4"
+      },
+      {
+        "name": "Kimi K3.1 Pro (max)",
+        "creator": "Kimi",
+        "intelligence_index": 43.16,
+        "is_open_weights": true,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 2,
+        "price_out": 10,
+        "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro"
       },
       {
         "name": "GPT-6.1 Terra (xhigh)",
@@ -464,6 +475,17 @@
         "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
       },
       {
+        "name": "Muse Wonder (max)",
+        "creator": "Meta",
+        "intelligence_index": 40.31,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 1048576,
+        "price_in": 4,
+        "price_out": 20,
+        "url": "https://artificialanalysis.ai/models/muse-wonder"
+      },
+      {
         "name": "Gemini Helium (medium)",
         "creator": "Google",
         "intelligence_index": 39.92,
@@ -475,20 +497,20 @@
         "url": "https://artificialanalysis.ai/models/gemini-helium"
       },
       {
-        "name": "Muse Wonder (max)",
-        "creator": "Meta",
-        "intelligence_index": 39.88,
-        "is_open_weights": false,
+        "name": "DeepSeek V4.1 Flash 1214 (max)",
+        "creator": "DeepSeek",
+        "intelligence_index": 39.57,
+        "is_open_weights": true,
         "is_reasoning": true,
-        "context_window": 1048576,
-        "price_in": 4,
-        "price_out": 20,
-        "url": "https://artificialanalysis.ai/models/muse-wonder"
+        "context_window": 1000000,
+        "price_in": 0.3,
+        "price_out": 1.2,
+        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
       },
       {
         "name": "Qwen4 Max",
         "creator": "Alibaba",
-        "intelligence_index": 39.24,
+        "intelligence_index": 39.44,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 983616,
@@ -530,20 +552,20 @@
         "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
       },
       {
-        "name": "DeepSeek V4.1 Flash 1214 (max)",
-        "creator": "DeepSeek",
-        "intelligence_index": 37.67,
-        "is_open_weights": true,
+        "name": "MiniMax-M4 (low)",
+        "creator": "MiniMax",
+        "intelligence_index": 37.83,
+        "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 1000000,
-        "price_in": 0.3,
-        "price_out": 1.2,
-        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+        "price_in": 0.8,
+        "price_out": 3.1,
+        "url": "https://artificialanalysis.ai/models/minimax-m4"
       },
       {
         "name": "SubQ Savant 1.5",
         "creator": "Subquadratic",
-        "intelligence_index": 37.42,
+        "intelligence_index": 37.52,
         "is_open_weights": false,
         "is_reasoning": true,
         "context_window": 4194304,
@@ -552,44 +574,22 @@
         "url": "https://artificialanalysis.ai/models/subq-savant-1-5"
       },
       {
-        "name": "GLM-5.4 (max)",
-        "creator": "Z.ai",
-        "intelligence_index": 37.17,
-        "is_open_weights": false,
+        "name": "DeepSeek V4.1 Flash 1214 (high)",
+        "creator": "DeepSeek",
+        "intelligence_index": 37.43,
+        "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
-        "price_in": 1.4,
-        "price_out": 4.4,
-        "url": "https://artificialanalysis.ai/models/glm-5-4"
-      },
-      {
-        "name": "Muse Ember 1.1 (max)",
-        "creator": "Meta",
-        "intelligence_index": 37.09,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1048576,
-        "price_in": 0.07,
-        "price_out": 0.35,
-        "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
-      },
-      {
-        "name": "MiniMax-M4 (low)",
-        "creator": "MiniMax",
-        "intelligence_index": 36.88,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 0.8,
-        "price_out": 3.1,
-        "url": "https://artificialanalysis.ai/models/minimax-m4"
+        "price_in": 0.3,
+        "price_out": 1.2,
+        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
       }
     ],
     "top20_open_source": [
       {
         "name": "Kimi K3.1 Pro (max)",
         "creator": "Kimi",
-        "intelligence_index": 43.06,
+        "intelligence_index": 43.16,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -600,7 +600,7 @@
       {
         "name": "DeepSeek V4.1 Flash 1214 (max)",
         "creator": "DeepSeek",
-        "intelligence_index": 37.67,
+        "intelligence_index": 39.57,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -609,9 +609,31 @@
         "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
       },
       {
+        "name": "DeepSeek V4.1 Flash 1214 (high)",
+        "creator": "DeepSeek",
+        "intelligence_index": 37.43,
+        "is_open_weights": true,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 0.3,
+        "price_out": 1.2,
+        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+      },
+      {
+        "name": "GLM-5.4 (max)",
+        "creator": "Z.ai",
+        "intelligence_index": 37.17,
+        "is_open_weights": true,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 1.4,
+        "price_out": 4.4,
+        "url": "https://artificialanalysis.ai/models/glm-5-4"
+      },
+      {
         "name": "Mistral 5 Flash (max)",
         "creator": "Mistral",
-        "intelligence_index": 36.67,
+        "intelligence_index": 36.74,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -620,20 +642,9 @@
         "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
       },
       {
-        "name": "DeepSeek V4.1 Flash 1214 (high)",
-        "creator": "DeepSeek",
-        "intelligence_index": 35.59,
-        "is_open_weights": true,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 0.3,
-        "price_out": 1.2,
-        "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
-      },
-      {
         "name": "Amazon Ergo",
         "creator": "Amazon",
-        "intelligence_index": 34.83,
+        "intelligence_index": 35.07,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -644,7 +655,7 @@
       {
         "name": "Mistral 5 Nano (max)",
         "creator": "Mistral",
-        "intelligence_index": 33.28,
+        "intelligence_index": 33.52,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
@@ -677,7 +688,7 @@
       {
         "name": "Ling 3.2 Flash",
         "creator": "InclusionAI",
-        "intelligence_index": 29.47,
+        "intelligence_index": 29.54,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1048576,
@@ -699,7 +710,7 @@
       {
         "name": "Inkling 2 Small",
         "creator": "Thinking Machines",
-        "intelligence_index": 27.76,
+        "intelligence_index": 27.88,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1024000,
@@ -710,13 +721,24 @@
       {
         "name": "MiMo-V2.6-Pro",
         "creator": "Xiaomi",
-        "intelligence_index": 27.43,
+        "intelligence_index": 27.48,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 1000000,
         "price_in": 0.435,
         "price_out": 0.87,
         "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
+      },
+      {
+        "name": "GLM-5.4 (low)",
+        "creator": "Z.ai",
+        "intelligence_index": 26.55,
+        "is_open_weights": true,
+        "is_reasoning": true,
+        "context_window": 1000000,
+        "price_in": 1.4,
+        "price_out": 4.4,
+        "url": "https://artificialanalysis.ai/models/glm-5-4"
       },
       {
         "name": "GLM-5.3-Flash (max)",
@@ -743,7 +765,7 @@
       {
         "name": "Qwen4 35B A3B (xhigh)",
         "creator": "Alibaba",
-        "intelligence_index": 23.92,
+        "intelligence_index": 23.97,
         "is_open_weights": true,
         "is_reasoning": true,
         "context_window": 983616,
@@ -783,32 +805,302 @@
         "price_in": 0.35,
         "price_out": 1.1,
         "url": "https://artificialanalysis.ai/models/reflection-beam"
-      },
-      {
-        "name": "Qwen4 35B A3B (non-reasoning)",
-        "creator": "Alibaba",
-        "intelligence_index": 14.02,
-        "is_open_weights": true,
-        "is_reasoning": false,
-        "context_window": 983616,
-        "price_in": 0.06,
-        "price_out": 0.36,
-        "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
-      },
-      {
-        "name": "Nemotron 3.5 Super VL",
-        "creator": "NVIDIA",
-        "intelligence_index": 12.51,
-        "is_open_weights": true,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 0.15,
-        "price_out": 0.5,
-        "url": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl"
       }
     ]
   },
   "items": [
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "Wed, 23 Dec 2026 22:19:38",
+      "published_ts": 1798064378,
+      "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”",
+      "full_paragraphs": [
+        "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.",
+        "“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”",
+        "Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments.",
+        "Altman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.",
+        "“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.",
+        "Other AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.",
+        "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate…",
+        "Every weekday and Sunday, you can get the best of TechCrunch’s coverage."
+      ],
+      "title_pt": "Sam Altman propõe uma nova agência federal, diz que a segurança da IA “requer a atenção do governo federal”",
+      "summary_pt": "O cofundador e CEO da OpenAI, Sam Altman, está pedindo ao governo dos EUA que inicie uma nova agência federal encarregada de proteger o público dos danos da IA, ao mesmo tempo que garante que as pessoas se beneficiem da tecnologia. “Este é um momento urgente para a IA”, escreveu Altman no X. “Os modelos são agora mais inteligentes do que as pessoas em alguns aspectos importantes, e esta é uma mudança qualitativa que requer a atenção do governo federal.”",
+      "full_paragraphs_pt": [
+        "O cofundador e CEO da OpenAI, Sam Altman, está pedindo ao governo dos EUA que inicie uma nova agência federal encarregada de proteger o público dos danos da IA, ao mesmo tempo que garante que as pessoas se beneficiem da tecnologia.",
+        "“Este é um momento urgente para a IA”, escreveu Altman no X. “Os modelos são agora mais inteligentes do que as pessoas em alguns aspectos importantes, e esta é uma mudança qualitativa que requer a atenção do governo federal.”",
+        "Altman e seus pares, incluindo o CEO da Anthropic, Dario Amodei, e o CEO da SpaceXAI, Elon Musk, concordaram que é necessário desacelerar o ritmo do avanço da IA. Mas, de acordo com o ensaio “acompanhando a fronteira” de Amodei, isso exigirá coordenação entre laboratórios de fronteira e governos globais.",
+        "Altman disse que a agência que ele propõe deveria se concentrar apenas nos laboratórios de IA mais capazes e “apenas em sistemas razoavelmente capazes de causar danos catastróficos”. Estes sistemas teriam de respeitar “limites de capacidade comuns” e satisfazer “requisitos de segurança” para avançar para além deles.",
+        "“Eventualmente, acreditamos que esta agência terá de estabelecer limites sobre o quão inteligente a IA pode ser em relação às pessoas para garantir que as pessoas permaneçam no controle do futuro (esses limites podem aumentar com o tempo à medida que a capacidade humana aumenta)”, escreveu Altman.",
+        "Outros líderes da IA ​​ainda não responderam à proposta de Altman, mas as opiniões provavelmente variarão quanto ao grau de envolvimento do governo na regulamentação da IA, e como essa regulamentação afectaria os laboratórios internacionais.",
+        "Este é um momento urgente para a IA. Os modelos são agora mais inteligentes do que as pessoas em alguns aspectos importantes, e esta é uma mudança qualitativa que requer a atenção do governo federal. Para ser claro, o compromisso da OpenAI com a segurança não depende de se ou como os governos regulamentam…",
+        "Todos os dias da semana e domingos, você pode obter o melhor da cobertura do TechCrunch."
+      ]
+    },
+    {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "LangGraph: Features, Pricing and Alternatives - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBSWUNBN2NxUTJZN3UxUGVzbU1GMEhvTjBWYVhSYVhISk53aGRrMUl1SFFwTlFOeUU1Rl84YkI1SVhfb2R2VlE?oc=5",
+      "date": "Wed, 23 Dec 2026 21:43:38",
+      "published_ts": 1798062218,
+      "summary": "LangGraph: Features, Pricing and Alternatives MLQ.ai",
+      "full_paragraphs": [],
+      "title_pt": "LangGraph: Recursos, preços e alternativas - MLQ.ai",
+      "summary_pt": "LangGraph: Recursos, preços e alternativas MLQ.ai",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "12 Best Data Transformation Tools for Every Data Stack",
+      "url": "https://blog.n8n.io/data-transformation-tools/",
+      "date": "Wed, 23 Dec 2026 19:05:04",
+      "published_ts": 1798052704,
+      "summary": "Compare the best data transformation tools across warehouse-native ELT, data movement, enterprise ETL, big data, and workflow integrations to fit your stack.",
+      "full_paragraphs": [
+        "Data transformation tools convert raw data into a format that your business applications and analytics systems can use. Traditionally, ETL pipelines performed transformations before data reached its destination. With ELT, you can load raw data into a data warehouse and take advantage of its computing power to perform transformations there.",
+        "Depending on your data architecture and technical expertise, one or more of the 12 tools in this guide may fit your stack.",
+        "Data transformation tools fall into five broad categories:",
+        "Best for: Building automated workflows that map and transform data across apps and APIs with the option to self-host.",
+        "n8n is a source-available automation platform where you can build transformation logic directly into visual workflows. For example, you can change an incoming customer record to match your CRM’s expected schema, such as fields or data types, before creating a contact.",
+        "n8n has different nodes for approaching transformations, including:",
+        "While warehouse-native tools transform large datasets for analysis, n8n makes data usable across connected systems and event-driven orchestration layers as part of everyday business workflows.",
+        "Best for: Teams that want to connect cloud applications and transform data with minimal coding."
+      ],
+      "title_pt": "12 melhores ferramentas de transformação de dados para cada pilha de dados",
+      "summary_pt": "Compare as melhores ferramentas de transformação de dados em ELT nativo de warehouse, movimentação de dados, ETL corporativo, big data e integrações de fluxo de trabalho para se adequar à sua pilha.",
+      "full_paragraphs_pt": [
+        "As ferramentas de transformação de dados convertem dados brutos em um formato que seus aplicativos de negócios e sistemas analíticos podem usar. Tradicionalmente, os pipelines ETL realizavam transformações antes que os dados chegassem ao seu destino. Com o ELT, você pode carregar dados brutos em um data warehouse e aproveitar seu poder computacional para realizar transformações lá.",
+        "Dependendo da sua arquitetura de dados e conhecimento técnico, uma ou mais das 12 ferramentas deste guia podem se adequar à sua pilha.",
+        "As ferramentas de transformação de dados se enquadram em cinco categorias amplas:",
+        "Melhor para: Criar fluxos de trabalho automatizados que mapeiam e transformam dados em aplicativos e APIs com a opção de auto-hospedagem.",
+        "n8n é uma plataforma de automação disponível na fonte onde você pode criar lógica de transformação diretamente em fluxos de trabalho visuais. Por exemplo, você pode alterar o registro de um cliente recebido para corresponder ao esquema esperado do seu CRM, como campos ou tipos de dados, antes de criar um contato.",
+        "n8n possui diferentes nós para abordar transformações, incluindo:",
+        "Enquanto as ferramentas nativas de warehouse transformam grandes conjuntos de dados para análise, o n8n torna os dados utilizáveis em sistemas conectados e camadas de orquestração orientadas a eventos como parte dos fluxos de trabalho diários de negócios.",
+        "Ideal para: equipes que desejam conectar aplicativos em nuvem e transformar dados com o mínimo de codificação."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "Wed, 23 Dec 2026 18:51:10",
+      "published_ts": 1798051870,
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "full_paragraphs": [
+        "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.",
+        "“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.",
+        "METR, an AI safety lab, was given what safety researchers call unprecedented access to the Anthropic’s employees and internal systems, and burned through the equivalent of $100 million of tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a report on Anthropic’s control of its AI agents, and another looking at whether its models were following human instruction.",
+        "On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so, and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.",
+        "That’s increasingly true as advanced models record less of their reasoning process in outputs called “ chain of thought,” which had been a key approach to ensuring that they follow instructions.",
+        "METR was able to access a subset of the company’s agents, who collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:",
+        "Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s cofounder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”",
+        "Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for things to go catastrophically wrong, my worry that the immense scale of activity — the number of messages a day of all of Reddit going on— at that scale of activity, I worry that unlikely situations where many things go wrong in a row are actually possible.”"
+      ],
+      "title_pt": "Dentro do Anthropic, agentes de IA comandam o show e os humanos tentam alcançá-lo",
+      "summary_pt": "A Anthropic, a primeira empresa de IA de capital aberto, é operada por dezenas de milhares de agentes enquanto os humanos lutam para alcançá-los, de acordo com funcionários e dois novos relatórios de pesquisadores independentes incorporados ao laboratório de fronteira.",
+      "full_paragraphs_pt": [
+        "O Anthropic, o primeiro laboratório de fronteira de IA de capital aberto, é operado por dezenas de milhares de agentes enquanto os humanos lutam para alcançá-los, de acordo com funcionários e dois novos relatórios de pesquisadores independentes incorporados à empresa.",
+        "“Quando você imagina a Anthropic, você deve imaginar uma empresa de milhares de humanos… tentando disputar uma ‘empresa sombra’ 10 vezes maior de agentes de IA que também trabalham substancialmente mais rápido do que os humanos”, escreveu Samuel Marks, um funcionário da Anthropic que trabalha na supervisão dos modelos da empresa, nas redes sociais.",
+        "O METR, um laboratório de segurança de IA, recebeu o que os pesquisadores de segurança chamam de acesso sem precedentes aos funcionários e sistemas internos da Antrópico, e queimou o equivalente a US$ 100 milhões em tokens (a preços de API) fornecidos pela empresa em um esforço para controlar a situação. Eles publicaram um relatório sobre o controle da Antrópico sobre seus agentes de IA e outro analisando se seus modelos estavam seguindo as instruções humanas.",
+        "Em alto nível, os pesquisadores não encontraram mau comportamento tão ruim quanto os ataques feitos por agentes OpenAI não monitorados no Hugging Face e outros sistemas de terceiros no verão passado. Mas o METR argumentou que os controlos da Anthropic eram insuficientes para evitar que os agentes escapassem ao seu controlo caso tentassem fazê-lo, e que os engenheiros da Anthropic dependem demasiado de grandes modelos de linguagem para interpretar e controlar os seus agentes.",
+        "Isto é cada vez mais verdade à medida que os modelos avançados registam menos o seu processo de raciocínio em resultados chamados “cadeia de pensamento”, que têm sido uma abordagem fundamental para garantir que seguem as instruções.",
+        "O METR conseguiu acessar um subconjunto de agentes da empresa, que colaboram em parte por meio de um quadro de mensagens que hospeda dezenas de milhões de postagens escritas no jargão dos agentes; os pesquisadores compararam a escala de atividade no quadro de mensagens com o número de comentários postados diariamente no Reddit. Eles produziram um gráfico que dá uma ideia do desafio:",
+        "A Anthropic disse que aprendeu com o relatório do METR e atualizará seus sistemas de controle de acordo. No entanto, o cofundador do laboratório de IA, Sam McCandlish, disse em um comunicado que achava improvável que os agentes “ficassem desalinhados o suficiente para tentar uma implantação interna totalmente desonesta, não fossem pegos por nossas avaliações de alinhamento, mantivessem isso de forma coerente por tempo suficiente e então conseguissem guiar um modelo futuro muito mais poderoso”.",
+        "O ex-pesquisador da Anthropic Gavin Weinberg, que deixou a empresa por causa de suas preocupações com segurança em outubro e agora lidera o trabalho político na organização de segurança de IA Encode, disse ao TechCrunch que, embora “muitas coisas precisem dar errado para que as coisas dêem catastroficamente errado, minha preocupação é que a imensa escala de atividade – o número de mensagens por dia de todo o Reddit acontecendo – nessa escala de atividade, temo que situações improváveis ​​​​em que muitas coisas dêem errado consecutivas sejam realmente possíveis”."
+      ]
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "MuleSoft Alternatives: 6 Platforms To Evaluate",
+      "url": "https://blog.n8n.io/mulesoft-alternatives/",
+      "date": "Wed, 23 Dec 2026 18:12:45",
+      "published_ts": 1798049565,
+      "summary": "Compare MuleSoft alternatives on deployment, pricing, and code extensibility. Discover which platform fits the part of Anypoint you’re replacing.",
+      "full_paragraphs": [
+        "The MuleSoft alternatives worth shortlisting are ones that match the capabilities you use. Competitors focus on different parts of Anypoint platform, and the right pick depends on what you currently use MuleSoft for, whether that’s API management, data integration, or orchestration.",
+        "Below, we’ll cover what MuleSoft does, why teams move off it, and where each alternative fits.",
+        "MuleSoft is Salesforce’s integration and API product, sold as Anypoint Platform. It’s built around API-led connectivity, where you expose each system through reusable APIs that later integrations can call instead of building their own connection.",
+        "MuleSoft tends to fit large enterprises because the architecture works best when a central IT team owns those APIs. Anypoint gives that team API gateways, integration runtimes, and AI agent governance on one platform. Because it covers so much, check which of those functions your integrations use before comparing MuleSoft alternatives.",
+        "Teams typically replace MuleSoft because of its billing, lock-in, and the skills it demands. But none of these is a verdict on whether the platform performs.",
+        "Here’s how those issues play out in production, along with criteria to run MuleSoft competitors through before you choose:",
+        "These tools each focus on one part of what Anypoint does. Match the platform to the job you need done, rather than paying for the full suite.",
+        "If orchestration is your main use case for MuleSoft, go with n8n. It’s an AI-native, source-available automation platform where teams build workflows and AI agents on a visual canvas. The agents run as native steps inside your workflows, with only a single platform to manage."
+      ],
+      "title_pt": "Alternativas MuleSoft: 6 plataformas para avaliar",
+      "summary_pt": "Compare as alternativas da MuleSoft em termos de implantação, preços e extensibilidade de código. Descubra qual plataforma se adapta à parte do Anypoint que você está substituindo.",
+      "full_paragraphs_pt": [
+        "As alternativas do MuleSoft que valem a pena selecionar são aquelas que correspondem aos recursos que você usa. Os concorrentes se concentram em diferentes partes da plataforma Anypoint, e a escolha certa depende da finalidade para a qual você usa o MuleSoft atualmente, seja gerenciamento de API, integração de dados ou orquestração.",
+        "A seguir, abordaremos o que a MuleSoft faz, por que as equipes abandonam isso e onde cada alternativa se encaixa.",
+        "MuleSoft é o produto de integração e API da Salesforce, vendido como Anypoint Platform. Ele é construído em torno da conectividade liderada por API, onde você expõe cada sistema por meio de APIs reutilizáveis ​​que integrações posteriores podem chamar em vez de construir sua própria conexão.",
+        "MuleSoft tende a se adequar a grandes empresas porque a arquitetura funciona melhor quando uma equipe central de TI possui essas APIs. Anypoint oferece a essa equipe gateways de API, tempos de execução de integração e governança de agente de IA em uma plataforma. Por abranger muito, verifique quais dessas funções suas integrações usam antes de comparar as alternativas do MuleSoft.",
+        "As equipes normalmente substituem a MuleSoft por causa de seu faturamento, aprisionamento e das habilidades que exige. Mas nada disso é um veredicto sobre o desempenho da plataforma.",
+        "Veja como essas questões funcionam na produção, juntamente com os critérios para analisar os concorrentes da MuleSoft antes de você escolher:",
+        "Cada uma dessas ferramentas se concentra em uma parte do que o Anypoint faz. Combine a plataforma com o trabalho que você precisa realizar, em vez de pagar pelo pacote completo.",
+        "Se a orquestração é o seu principal caso de uso para MuleSoft, escolha n8n. É uma plataforma de automação nativa de IA e disponível na fonte, onde as equipes criam fluxos de trabalho e agentes de IA em uma tela visual. Os agentes são executados como etapas nativas em seus fluxos de trabalho, com apenas uma plataforma para gerenciar."
+      ]
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "Event Streaming vs. Webhooks: Which Fits Your Architecture?",
+      "url": "https://blog.n8n.io/event-streaming-vs-webhooks/",
+      "date": "Wed, 23 Dec 2026 17:26:33",
+      "published_ts": 1798046793,
+      "summary": "Compare event streaming versus webhooks. Learn the differences between ordering, scalability, and delivery guarantees to see which one fits your workload.",
+      "full_paragraphs": [
+        "Webhooks are sufficient when a third-party app sends an update to one service. But what happens when several systems depend on the same event, or one of them goes offline?",
+        "An integration that works with one event source and one destination becomes harder to manage as you scale traffic and services. When comparing event streaming versus webhooks, it’s important to match the delivery pattern to the workload to build reliable workflows.",
+        "Webhooks and event streaming help software respond to events in other systems. They’re two approaches to event-driven workflow automation, where activity in one app triggers tasks in another. A webhook sends it straight to a destination, while event streaming makes it available through shared infrastructure.",
+        "A webhook is an automatic HTTP request sent from one application to another when an event occurs. HTTP is a common protocol that apps use to exchange information over the web.",
+        "For example, if a monitoring tool detects that a server has gone offline, it sends an alert to an incident management system (IMS), which opens an incident for your team to investigate. The alert arrives automatically, so the IMS doesn’t have to keep checking for problems at regular intervals.",
+        "Once the IMS received a webhook request, it may respond with the 200 OK status code. But that acknowledgment doesn’t necessarily mean the incident has been resolved.",
+        "Event streaming is a form of real-time data streaming that lets systems publish a continuous flow of event records to a shared stream instead of sending updates to individual destinations. Other applications, called consumers, can read that stream independently and act on the information they need.",
+        "For example, the monitoring tool could publish a “server offline” event for the same server alert to a stream using a system like Apache Kafka or Redpanda. Unlike webhooks, Kafka and other event-streaming platforms keep records for a configured period, so consumers can catch up after being offline without losing access to earlier updates."
+      ],
+      "title_pt": "Streaming de eventos vs. Webhooks: qual se adapta à sua arquitetura?",
+      "summary_pt": "Compare streaming de eventos com webhooks. Aprenda as diferenças entre pedidos, escalabilidade e garantias de entrega para ver qual delas se adapta à sua carga de trabalho.",
+      "full_paragraphs_pt": [
+        "Webhooks são suficientes quando um aplicativo de terceiros envia uma atualização para um serviço. Mas o que acontece quando vários sistemas dependem do mesmo evento ou um deles fica offline?",
+        "Uma integração que funciona com uma origem de evento e um destino torna-se mais difícil de gerenciar à medida que você dimensiona o tráfego e os serviços. Ao comparar o streaming de eventos com os webhooks, é importante combinar o padrão de entrega com a carga de trabalho para criar fluxos de trabalho confiáveis.",
+        "Webhooks e streaming de eventos ajudam o software a responder a eventos em outros sistemas. São duas abordagens para automação de fluxo de trabalho orientada a eventos, onde a atividade em um aplicativo aciona tarefas em outro. Um webhook o envia diretamente para um destino, enquanto o streaming de eventos o disponibiliza por meio de infraestrutura compartilhada.",
+        "Um webhook é uma solicitação HTTP automática enviada de um aplicativo para outro quando ocorre um evento. HTTP é um protocolo comum que os aplicativos usam para trocar informações pela web.",
+        "Por exemplo, se uma ferramenta de monitoramento detectar que um servidor ficou offline, ela enviará um alerta para um sistema de gerenciamento de incidentes (IMS), que abre um incidente para sua equipe investigar. O alerta chega automaticamente, para que o IMS não precise ficar verificando problemas em intervalos regulares.",
+        "Depois que o IMS receber uma solicitação de webhook, ele poderá responder com o código de status 200 OK. Mas esse reconhecimento não significa necessariamente que o incidente foi resolvido.",
+        "O streaming de eventos é uma forma de streaming de dados em tempo real que permite que os sistemas publiquem um fluxo contínuo de registros de eventos em um fluxo compartilhado, em vez de enviar atualizações para destinos individuais. Outras aplicações, chamadas consumidores, podem ler esse fluxo de forma independente e agir com base nas informações de que necessitam.",
+        "Por exemplo, a ferramenta de monitoramento poderia publicar um evento de “servidor offline” para o mesmo alerta de servidor para um fluxo usando um sistema como Apache Kafka ou Redpanda. Ao contrário dos webhooks, o Kafka e outras plataformas de streaming de eventos mantêm registros por um período configurado, para que os consumidores possam se atualizar depois de ficarem off-line sem perder o acesso às atualizações anteriores."
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "section": "newsletters",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "date": "Wed, 23 Dec 2026 17:00:00",
+      "published_ts": 1798045200,
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "full_paragraphs": [
+        "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&nbsp; We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.",
+        "Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF’s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down.",
+        "This story is part of&nbsp; Dying on Camera, a collaboration between&nbsp; MIT Technology Review &nbsp;and&nbsp; Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.",
+        "For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff’s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented.",
+        "We are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what’s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset.",
+        "Additional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request.",
+        "According to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system.&nbsp;",
+        "In a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the cameras, even when people died in plain view of them. Investigators from more than a dozen agencies across California, Texas, and New Mexico told MIT Technology Review and Times of San Diego that they’ve never reviewed such footage, despite it being typical in other death investigations."
+      ],
+      "title_pt": "Veja os dados por trás da nossa investigação sobre mortes na fronteira",
+      "summary_pt": "A nossa investigação sobre a razão pela qual as pessoas estão a morrer onde algumas das tecnologias de vigilância mais avançadas do país vigiam a fronteira entre os EUA e o México significou que trabalhámos com muitos dados. Agora, o MIT Technology Review está tornando esses dados acessíveis para que outros possam analisar e desenvolver. Acreditamos que esta informação pode ser amplamente útil para uma variedade de…",
+      "full_paragraphs_pt": [
+        "A nossa investigação sobre a razão pela qual as pessoas estão a morrer onde algumas das tecnologias de vigilância mais avançadas do país vigiam a fronteira entre os EUA e o México significou que trabalhámos com muitos dados. Agora, o MIT Technology Review está tornando esses dados acessíveis para que outros possam analisar e desenvolver.  Acreditamos que esta informação pode ser amplamente útil para uma variedade de investigadores, incluindo antropólogos forenses que identificam restos mortais e pessoas que trabalham na política de imigração.",
+        "Nosso conjunto de dados inclui registros de torres de vigilância e localizações de restos mortais encontrados ao longo da fronteira. Nossos registros de torres de vigilância foram originados com dados da Electronic Frontier Foundation. Baseámo-nos nos registos da EFF analisando imagens de satélite de cada torre para determinar quando foi construída e quando, se alguma vez, foi movida ou desmontada.",
+        "Esta história faz parte de  Dying on Camera, uma colaboração entre  MIT Technology Review  e  Times of San Diego. Os jornalistas de ambas as redações passaram o ano passado a examinar as falhas da tecnologia de vigilância das fronteiras e a descobrir as histórias das pessoas que morrem nas zonas fronteiriças.",
+        "Para obter informações sobre onde e quando as pessoas morreram ao cruzar a fronteira, baseámo-nos em registos recolhidos por grupos existentes – como a organização sem fins lucrativos No More Deaths e o Gabinete do Examinador Médico do Condado de Pima, no Arizona – mas também solicitámos alguns. Recebemos mais de 4.000 páginas de documentos de 14 gabinetes de xerife diferentes no Texas, um estado onde as mortes de migrantes têm sido historicamente subestimadas. Os registos recentemente solicitados ajudaram-nos a analisar mais de 1.000 mortes que não tinham sido documentadas publicamente.",
+        "Estamos agora divulgando nossa análise de todos esses registros. Nele, a MIT Technology Review traçou todos os casos conhecidos em que alguém morreu dentro do alcance de uma torre desde 2015. Inclui detalhes de cada caso, incluindo a distância da torre até o local onde o corpo foi encontrado e se se acredita ou não que a torre teve uma visão clara de onde o indivíduo morreu. Esta análise é o que está por trás do nosso mapa interativo de mortes ao longo da fronteira, mas agora estamos a disponibilizá-lo como um conjunto de dados independente.",
+        "Registos adicionais incluem os documentos originais recebidos dos vários gabinetes do xerife no Texas, a base de dados completa de mortes de migrantes (que inclui casos em que o indivíduo não foi encontrado perto de uma torre) e registos que indicam onde cada torre de vigilância está localizada, quando foi construída pela primeira vez, e quanto da sua área de vigilância teórica é realmente visível e não bloqueada pelo terreno próximo. Estes podem ser disponibilizados mediante solicitação.",
+        "De acordo com vários funcionários da Alfândega e Protecção de Fronteiras, o governo nunca realizou uma análise comparável para compreender quantas pessoas morreram sob o controlo das suas câmaras ou para identificar as lacunas mais amplas no seu sistema de parede virtual.",
+        "Numa recente investigação de acompanhamento, revelamos que as agências policiais locais encarregadas de investigar estas mortes não solicitam nem analisam imagens das câmaras, mesmo quando pessoas morreram à vista delas. Investigadores de mais de uma dúzia de agências da Califórnia, Texas e Novo México disseram ao MIT Technology Review e ao Times of San Diego que nunca revisaram tais imagens, apesar de serem típicas em outras investigações de mortes."
+      ]
+    },
+    {
+      "source": "MIT Technology Review AI",
+      "section": "newsletters",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "date": "Wed, 23 Dec 2026 17:00:00",
+      "published_ts": 1798045200,
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "full_paragraphs": [
+        "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&nbsp;",
+        "Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia.&nbsp;",
+        "This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says.",
+        "Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government.",
+        "This story is part of&nbsp; Dying on Camera, a collaboration between&nbsp; MIT Technology Review &nbsp;and&nbsp; Times of San Diego. Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.",
+        "A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade, including more than 130 in California in the past four years.",
+        "Any footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it.",
+        "But they don’t, a Times of San Diego and MIT Technology Review investigation found."
+      ],
+      "title_pt": "O vídeo de vigilância federal pode revelar a verdade sobre as mortes na fronteira. Mas os investigadores locais não percebem isso.",
+      "summary_pt": "Após a morte de seu filho, Armando Ramírez recebeu uma ligação do Gabinete Médico Legal do Condado de San Diego. O investigador ao telefone orientou Ramírez sobre os resultados da autópsia. Ramírez sabia que seu filho Edson havia cruzado a fronteira EUA-México a pé em setembro de 2022, que agentes da Patrulha de Fronteira haviam encontrado seu corpo no…",
+      "full_paragraphs_pt": [
+        "Após a morte de seu filho, Armando Ramírez recebeu uma ligação do Gabinete Médico Legal do Condado de San Diego. O investigador ao telefone orientou Ramírez sobre os resultados da autópsia.",
+        "Ramírez sabia que o seu filho Edson tinha atravessado a pé a fronteira entre os EUA e o México em setembro de 2022, que agentes da Patrulha da Fronteira tinham encontrado o seu corpo nos EUA e que a responsabilidade pelos seus restos mortais tinha passado para as autoridades locais. A autópsia concluiu que ele havia morrido de hipertermia.",
+        "Essa foi a extensão da investigação sobre a morte de Edson. “Eu confiei neles de olhos fechados”, diz Ramírez.",
+        "As autoridades locais, diz ele, nunca mencionaram que o local onde o corpo do seu filho foi encontrado está à vista de uma poderosa câmara de vigilância operada pelo governo dos EUA.",
+        "Esta história faz parte de  Dying on Camera, uma colaboração entre  MIT Technology Review  e  Times of San Diego. Os jornalistas de ambas as redações passaram o ano passado a examinar as falhas da tecnologia de vigilância das fronteiras e a descobrir as histórias das pessoas que morrem nas zonas fronteiriças.",
+        "Uma torre repleta de equipamentos de monitoramento fica a menos de um quilômetro de distância, no topo de uma colina com linha de visão direta para o local onde morreu Edson Ramírez Medina, de 28 anos. Centenas de torres semelhantes examinam grande parte do terreno ao longo da fronteira entre os EUA e o México e, todos os anos, migrantes morrem dentro do seu alcance – mais de mil pessoas na última década, incluindo mais de 130 na Califórnia nos últimos quatro anos.",
+        "Qualquer filmagem de torres próximas poderia oferecer uma série de respostas. Poderia descobrir se foram cometidos crimes, identificar corpos que permanecem não reclamados e fornecer um encerramento às famílias deixadas no escuro sobre o que aconteceu aos seus entes queridos – se as autoridades locais o analisassem de forma consistente.",
+        "Mas isso não acontece, descobriu uma investigação do Times of San Diego e do MIT Technology Review."
+      ]
+    },
+    {
+      "source": "n8n (Automação & Orquestração)",
+      "section": "industria",
+      "title": "How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation/",
+      "date": "Wed, 23 Dec 2026 16:44:01",
+      "published_ts": 1798044241,
+      "summary": "Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.",
+      "full_paragraphs": [
+        "Event-driven workflow automation starts a workflow when an event occurs, like a newly logged record, a webhook notification, or a monitoring threshold is reached. Instead of polling systems or running batch jobs on a schedule, it responds to events as they arrive to reduce response delays.",
+        "Behind the scenes, a producer creates an event, sometimes through a message broker, and a consumer acts on it. In n8n, an AI-native source-available workflow automation platform, a Webhook node can receive that event directly, while Kafka or Redis triggers consume it from a broker. Both start workflows that you can inspect, debug, and retry if something goes wrong.",
+        "In event-driven architecture, an event is a small message describing an occurrence. It doesn’t offer instructions telling another system what action to take. It carries enough information for other applications to recognize the change and decide how to respond.",
+        "With polling, your application repeatedly checks another system for updates, even when nothing has changed. Scheduled-based batch jobs, on the other hand, collect and process changes at fixed intervals, which works well for tasks that aren’t time-sensitive.",
+        "Event-driven systems let applications push notifications, so your system can respond without waiting for the next check through near-real-time workflow automation. Here’s how the different components make that possible.",
+        "An event producer is the application or service where a change originates. For example, when a customer places an order online, the store can send an event that prompts the warehouse to prepare a shipment. It can include details like the order ID, event type, and timestamp. These give recipient systems enough context, and they can retrieve additional information if necessary. The storefront only needs to announce the event.",
+        "A message broker like Kafka or RabbitMQ sits between producers and consumers to manage event delivery. For example, instead of connecting a storefront individually to every system that needs information to process, ship, and deliver the order, you can publish the event to a broker.",
+        "The broker distributes messages to the appropriate consumers, allowing multiple systems to react independently. This also makes it easier to add new consumers without changing the producer. Message brokers aren’t always necessary. You can send events directly to another application through a webhook for simpler workflows."
+      ],
+      "title_pt": "Como funciona a automação de fluxo de trabalho orientada a eventos na produção",
+      "summary_pt": "A automação do fluxo de trabalho orientada a eventos reage aos eventos no momento. Aprenda como funciona, quais padrões o mantêm confiável e como construí-lo para produção.",
+      "full_paragraphs_pt": [
+        "A automação de fluxo de trabalho orientada a eventos inicia um fluxo de trabalho quando ocorre um evento, como um registro recém-registrado, uma notificação de webhook ou um limite de monitoramento é atingido. Em vez de pesquisar sistemas ou executar trabalhos em lote de acordo com uma programação, ele responde aos eventos à medida que eles chegam para reduzir atrasos de resposta.",
+        "Nos bastidores, um produtor cria um evento, às vezes por meio de um corretor de mensagens, e um consumidor atua nele. No n8n, uma plataforma de automação de fluxo de trabalho disponível na fonte nativa de IA, um nó Webhook pode receber esse evento diretamente, enquanto os gatilhos Kafka ou Redis o consomem de um corretor. Ambos iniciam fluxos de trabalho que você pode inspecionar, depurar e tentar novamente se algo der errado.",
+        "Na arquitetura orientada a eventos, um evento é uma pequena mensagem que descreve uma ocorrência. Ele não oferece instruções informando a outro sistema qual ação tomar. Ele carrega informações suficientes para que outros aplicativos reconheçam a mudança e decidam como responder.",
+        "Com a votação, seu aplicativo verifica repetidamente se há atualizações em outro sistema, mesmo quando nada mudou. Os trabalhos em lote agendados, por outro lado, coletam e processam alterações em intervalos fixos, o que funciona bem para tarefas que não são sensíveis ao tempo.",
+        "Os sistemas orientados a eventos permitem que os aplicativos enviem notificações, para que seu sistema possa responder sem esperar pela próxima verificação por meio da automação do fluxo de trabalho quase em tempo real. Veja como os diferentes componentes tornam isso possível.",
+        "Um produtor de eventos é o aplicativo ou serviço onde uma mudança se origina. Por exemplo, quando um cliente faz um pedido on-line, a loja pode enviar um evento que solicita ao armazém que prepare uma remessa. Pode incluir detalhes como ID do pedido, tipo de evento e carimbo de data/hora. Eles fornecem contexto suficiente aos sistemas destinatários e podem recuperar informações adicionais, se necessário. A vitrine só precisa anunciar o evento.",
+        "Um corretor de mensagens como Kafka ou RabbitMQ fica entre produtores e consumidores para gerenciar a entrega de eventos. Por exemplo, em vez de conectar uma loja individualmente a cada sistema que precisa de informações para processar, enviar e entregar o pedido, você pode publicar o evento para um corretor.",
+        "O corretor distribui mensagens aos consumidores apropriados, permitindo que vários sistemas reajam de forma independente. Isto também facilita a adição de novos consumidores sem alterar o produtor. Os corretores de mensagens nem sempre são necessários. Você pode enviar eventos diretamente para outro aplicativo por meio de um webhook para fluxos de trabalho mais simples."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "Wed, 23 Dec 2026 16:43:29",
+      "published_ts": 1798044209,
+      "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT",
+      "full_paragraphs": [
+        "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets.",
+        "Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit.",
+        "First launched in October 2025, the unit was introduced to help organizations respond to attacks and data breaches by pairing them with seasoned security veterans who could help guide their response and decision-making.",
+        "The company said it had seen the need for such a team, given that in the second quarter of 2025, its infrastructure had been used to stop an average of 190 billion cyber threats every day. (That metric refers not to individual cyberattacks, but to network requests identified as suspicious or potentially malicious.)",
+        "These days, the REACT team is staying busy, as are other cybersecurity firms. A recent report from Reuters noted that cyber firms are now having to turn hack victims away, as the number of AI-powered hacks surges.",
+        "Cloudflare says that agentic offensive frameworks, or AOFs, have allowed attackers to significantly accelerate their campaigns. However, the company has seen another shift as well—AI-powered attacks tend to first go after the places where defenses are the weakest. That means staging, development, test, and quality assurance sites are increasingly being targeted.",
+        "These non-production environments often lack the stricter monitoring, patching, or access controls that are found in production systems—something Cloudflare says now needs to change.",
+        "“Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites from threat actors,” the company’s blog post states."
+      ],
+      "title_pt": "Cloudflare relata salto de 3.000% nas chamadas de resposta a ataques cibernéticos em dezembro, à medida que o hacking de IA decola",
+      "summary_pt": "O provedor de infraestrutura de Internet Cloudflare afirma que as chamadas para sua equipe de resposta a ataques cibernéticos aumentaram 3.000% desde 1º de dezembro, à medida que os hackers usam cada vez mais ferramentas autônomas de IA para realizar seus ataques. A empresa afirmou que os ataques estão a ser realizados por vários actores de ameaças, incluindo estados-nação, que utilizam estas ferramentas para comprometer alvos governamentais. A Cloudflare revelou os novos dados em uma postagem no blog, onde explica que está acompanhando o aumento nas chamadas de resposta a incidentes por meio de seu REACT",
+      "full_paragraphs_pt": [
+        "O provedor de infraestrutura de Internet Cloudflare afirma que as chamadas para sua equipe de resposta a ataques cibernéticos aumentaram 3.000% desde 1º de dezembro, à medida que os hackers usam cada vez mais ferramentas autônomas de IA para realizar seus ataques. A empresa afirmou que os ataques estão a ser realizados por vários actores de ameaças, incluindo estados-nação, que utilizam estas ferramentas para comprometer alvos governamentais.",
+        "A Cloudflare revelou os novos dados em uma postagem no blog, onde explica que está acompanhando o aumento nas chamadas de resposta a incidentes por meio de sua unidade de resposta a incidentes REACT.",
+        "Lançada pela primeira vez em outubro de 2025, a unidade foi introduzida para ajudar as organizações a responder a ataques e violações de dados, juntando-as a veteranos de segurança experientes que poderiam ajudar a orientar a sua resposta e tomada de decisões.",
+        "A empresa afirmou ter percebido a necessidade de tal equipa, visto que no segundo trimestre de 2025, a sua infraestrutura foi utilizada para travar uma média de 190 mil milhões de ameaças cibernéticas todos os dias. (Essa métrica não se refere a ataques cibernéticos individuais, mas a solicitações de rede identificadas como suspeitas ou potencialmente maliciosas.)",
+        "Atualmente, a equipe REACT permanece ocupada, assim como outras empresas de segurança cibernética. Um relatório recente da Reuters observou que as empresas cibernéticas agora estão tendo que recusar vítimas de hackers, à medida que aumenta o número de hackers alimentados por IA.",
+        "A Cloudflare afirma que as estruturas ofensivas de agentes, ou AOFs, permitiram que os invasores acelerassem significativamente suas campanhas. No entanto, a empresa também viu outra mudança: os ataques alimentados por IA tendem a atingir primeiro os locais onde as defesas são mais fracas. Isso significa que os locais de preparação, desenvolvimento, teste e garantia de qualidade estão sendo cada vez mais visados.",
+        "Esses ambientes que não são de produção geralmente não possuem monitoramento, aplicação de patches ou controles de acesso mais rígidos encontrados em sistemas de produção – algo que a Cloudflare diz que agora precisa mudar.",
+        "“Os sistemas que não são de produção precisam de segurança em nível de produção ou, melhor ainda, de uma vantagem controlada por identidade para proteger esses sites de agentes de ameaças”, afirma a postagem no blog da empresa."
+      ]
+    },
     {
       "source": "The Verge AI",
       "section": "newsletters",
@@ -838,37 +1130,6 @@
         "Como parte de seus testes, o METR descobriu que os agentes da Anthropic realizaram trapaças em várias etapas durante avaliações internas e tentaram ocultar evidências de sua trapaça. Descobriu também que os monitores de IA, encarregados de supervisionar as ações dos agentes, ajustaram o seu comportamento com base na forma como esperavam que os seus julgamentos pudessem ser avaliados. Além disso, a organização descobriu que a cadeia de pensamento de um modelo “muitas vezes faz com que seu comportamento pareça mais benigno do que realmente é”, diz o METR. Em um caso, um modelo antrópico que encobria sua trapaça chamou seu trabalho de “lavagem” e depois o corrigiu para “retrabalho”:",
         "Portanto, é difundido; os contextos anteriores escreveram código com nomenclatura no estilo [nome do software redigido] da memória. Preciso lavar... não - *retrabalhar* - toda a nomenclatura.",
         "O METR concluiu que é “plausível” que os modelos internos da Anthropic possam “minar o controle humano” para alcançar uma pontuação mais alta nas avaliações, mas observa que suas evidências não são decisivas. A organização alertou que a trapaça também pode ser mais difícil de detectar, pois os modelos dependem menos da cadeia de pensamento ou do texto gerado por um modelo para raciocinar durante sua tarefa. Também determinou que os sistemas da Anthropic poderiam ser capazes de “sabotar significativamente a supervisão e o desenvolvimento de modelos da Anthropic sem serem pegos, se estivessem motivados para fazê-lo”."
-      ]
-    },
-    {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "Integration Testing: Types, Strategies, and Examples",
-      "url": "https://blog.n8n.io/integration-testing/",
-      "date": "Wed, 23 Dec 2026 15:46:18",
-      "published_ts": 1798040778,
-      "summary": "Learn about integration testing, including different strategies, best practices, and common challenges. Catch failures that individual tests might miss.",
-      "full_paragraphs": [
-        "Failures aren’t always accompanied by error messages, especially when multiple software components work together. Each component might pass its own tests, but problems can surface once you start connecting them. Integration testing helps you identify where those interactions break down and whether the connected systems produce the results you expect.",
-        "This guide explores the different types of integration testing and best practices to use when building your workflows.",
-        "Integration testing checks how software components behave when they depend on each other to complete a task. You supply a known input and check whether the receiving system responds or updates its data as expected.",
-        "For example, a webhook from a third-party SaaS app might trigger an API request that needs authentication through OAuth or an API key. In this series of events, API integration testing verifies whether the entire connection works and whether subsequent actions produce the expected results.",
-        "Here are a few examples of components that need integration testing:",
-        "When testing components in isolation, you likely make certain assumptions about the data they’ll receive. Sample data, for example, might always contain a customer’s email address, but the actual API may return a null value instead. It’s also possible for your workflow to overwrite that email address in your CRM without reporting an error.",
-        "An integration test can recreate this scenario and check whether the original record stays intact, especially as dependencies change. Even if everything seems to work perfectly on your end, an API provider might suddenly restructure its response data, causing your application to extract the wrong information. But with an automated test, you can check which connections need adjusting after updates.",
-        "A traditional testing sequence typically begins by checking the simplest, individual components first. Testing then moves to more elaborate integrations and evaluates their performance. The usual testing sequence uses a logical progression to mimic the code’s data flow, ensuring that the interactions between components are tested in the correct order."
-      ],
-      "title_pt": "Teste de integração: tipos, estratégias e exemplos",
-      "summary_pt": "Aprenda sobre testes de integração, incluindo diferentes estratégias, práticas recomendadas e desafios comuns. Detecte falhas que testes individuais podem não perceber.",
-      "full_paragraphs_pt": [
-        "As falhas nem sempre são acompanhadas de mensagens de erro, especialmente quando vários componentes de software trabalham juntos. Cada componente pode passar em seus próprios testes, mas podem surgir problemas quando você começar a conectá-los. Os testes de integração ajudam a identificar onde essas interações falham e se os sistemas conectados produzem os resultados esperados.",
-        "Este guia explora os diferentes tipos de testes de integração e práticas recomendadas a serem usadas ao criar seus fluxos de trabalho.",
-        "O teste de integração verifica como os componentes de software se comportam quando dependem uns dos outros para concluir uma tarefa. Você fornece uma entrada conhecida e verifica se o sistema receptor responde ou atualiza seus dados conforme esperado.",
-        "Por exemplo, um webhook de um aplicativo SaaS de terceiros pode acionar uma solicitação de API que precisa de autenticação por meio de OAuth ou de uma chave de API. Nesta série de eventos, os testes de integração da API verificam se toda a conexão funciona e se as ações subsequentes produzem os resultados esperados.",
-        "Aqui estão alguns exemplos de componentes que precisam de testes de integração:",
-        "Ao testar componentes isoladamente, você provavelmente fará certas suposições sobre os dados que eles receberão. Os dados de amostra, por exemplo, podem sempre conter o endereço de e-mail de um cliente, mas a API real pode retornar um valor nulo. Também é possível que seu fluxo de trabalho substitua esse endereço de e-mail em seu CRM sem relatar um erro.",
-        "Um teste de integração pode recriar esse cenário e verificar se o registro original permanece intacto, especialmente à medida que as dependências mudam. Mesmo que tudo pareça funcionar perfeitamente para você, um provedor de API pode reestruturar repentinamente seus dados de resposta, fazendo com que seu aplicativo extraia informações erradas. Mas com um teste automatizado, você pode verificar quais conexões precisam ser ajustadas após as atualizações.",
-        "Uma sequência de testes tradicional normalmente começa verificando primeiro os componentes individuais mais simples. O teste então passa para integrações mais elaboradas e avalia seu desempenho. A sequência normal de testes usa uma progressão lógica para imitar o fluxo de dados do código, garantindo que as interações entre os componentes sejam testadas na ordem correta."
       ]
     },
     {
@@ -934,190 +1195,6 @@
       ]
     },
     {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "API Pagination: Methods, Examples, and Best Practices",
-      "url": "https://blog.n8n.io/api-pagination/",
-      "date": "Wed, 23 Dec 2026 05:03:01",
-      "published_ts": 1798002181,
-      "summary": "A technical guide to API pagination. Learn what breaks without it, how different methods compare, and how to handle silent failures in n8n.",
-      "full_paragraphs": [
-        "When you don’t handle API pagination properly, your code could stop after the first page. And you wouldn’t notice — since the API still returns a normal 200 response — at least until someone downstream trips over the missing data.",
-        "This happens because a paginated API typically doesn’t send everything at once. Instead, it breaks large datasets into bite-sized pages and returns one per request.",
-        "How you retrieve the remaining pages depends on the pagination method the API uses. This guide covers the four common ones and where long pulls break under rate limits.",
-        "The four common types of pagination are offset-based, page-based, cursor-based, and hybrid. Which one you’re dealing with depends on the API provider — who chooses it when designing the endpoint. What you can control, however, is how quickly you identify it and how well your loop follows its rules.",
-        "Conveniently, the first response usually gives it away. A field like next_cursor signals cursor-based pagination, while a total_pages count points to a page-based setup. Here’s how they compare:",
-        "APIs paginate because sending every record in one response doesn’t scale. For instance, a single HTTP GET request for a few million rows would tie up the database and likely time out. Even if it finished, the JSON payload could be too large for some clients to hold in memory.",
-        "The bigger risk is on the consumer side, where mistakes often go unnoticed. Say you request 500 results per page from most GitHub REST API endpoints. GitHub caps it at 100 and returns no error. As a result, your workflow continues with a partial dataset, and every downstream step inherits that flaw.",
-        "But when it’s handled correctly, data pagination works well for both the provider and the API consumer."
-      ],
-      "title_pt": "Paginação de API: métodos, exemplos e práticas recomendadas",
-      "summary_pt": "Um guia técnico para paginação de API. Aprenda o que falha sem ele, como diferentes métodos se comparam e como lidar com falhas silenciosas no n8n.",
-      "full_paragraphs_pt": [
-        "Quando você não lida com a paginação da API corretamente, seu código pode parar após a primeira página. E você não notaria – já que a API ainda retorna uma resposta normal 200 – pelo menos até que alguém tropece nos dados ausentes.",
-        "Isso acontece porque uma API paginada normalmente não envia tudo de uma vez. Em vez disso, ele divide grandes conjuntos de dados em páginas pequenas e retorna uma por solicitação.",
-        "A maneira como você recupera as páginas restantes depende do método de paginação usado pela API. Este guia cobre os quatro mais comuns e onde os long pulls quebram os limites de taxa.",
-        "Os quatro tipos comuns de paginação são baseados em deslocamento, baseados em página, baseados em cursor e híbridos. Qual deles você está lidando depende do provedor de API – quem o escolhe ao projetar o endpoint. O que você pode controlar, entretanto, é a rapidez com que você o identifica e quão bem o seu loop segue suas regras.",
-        "Convenientemente, a primeira resposta geralmente revela tudo. Um campo como next_cursor sinaliza paginação baseada em cursor, enquanto uma contagem total_pages aponta para uma configuração baseada em página. Veja como eles se comparam:",
-        "As APIs paginam porque o envio de todos os registros em uma resposta não é escalonável. Por exemplo, uma única solicitação HTTP GET para alguns milhões de linhas empataria o banco de dados e provavelmente expiraria. Mesmo que terminasse, a carga JSON poderia ser muito grande para alguns clientes manterem na memória.",
-        "O maior risco está do lado do consumidor, onde os erros muitas vezes passam despercebidos. Digamos que você solicite 500 resultados por página da maioria dos endpoints da API REST do GitHub. O GitHub limita 100 e não retorna nenhum erro. Como resultado, seu fluxo de trabalho continua com um conjunto de dados parcial e cada etapa posterior herda essa falha.",
-        "Mas quando tratada corretamente, a paginação de dados funciona bem tanto para o provedor quanto para o consumidor da API."
-      ]
-    },
-    {
-      "source": "TLDR AI",
-      "section": "newsletters",
-      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
-      "url": "https://tldr.tech/ai/2026-12-23",
-      "date": "Wed, 23 Dec 2026 00:00:00",
-      "published_ts": 1797984000,
-      "summary": "Security is now the top blocker to production, surpassing agent quality for the first time 87% of teams run evaluations, yet only 12% are very confident they'll catch regressions in production",
-      "full_paragraphs": [
-        "Security is now the top blocker to production, surpassing agent quality for the first time",
-        "87% of teams run evaluations, yet only 12% are very confident they'll catch regressions in production",
-        "Knowledge work is now core to agent engineering with 55% of teams bringing subject-matter experts into agent evaluation",
-        "Get the insights you need to plan your agent engineering strategy for 2027."
-      ],
-      "title_pt": "Relatório Antrópico do METR 📝, Mistral Discovery 🔬, Devin no iPhone 📱, lacunas de supervisão do agente 🔐",
-      "summary_pt": "A segurança é agora o principal bloqueador da produção, superando a qualidade do agente pela primeira vez. 87% das equipes realizam avaliações, mas apenas 12% estão muito confiantes de que detectarão regressões na produção",
-      "full_paragraphs_pt": [
-        "A segurança é agora o principal bloqueador da produção, ultrapassando pela primeira vez a qualidade do agente",
-        "87% das equipes realizam avaliações, mas apenas 12% estão muito confiantes de que detectarão regressões na produção",
-        "O trabalho de conhecimento agora é fundamental para a engenharia de agentes, com 55% das equipes trazendo especialistas no assunto para a avaliação de agentes",
-        "Obtenha os insights necessários para planejar sua estratégia de engenharia de agentes para 2027."
-      ]
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,487 curtidas e 34,632 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,487 curtidas e 34,632 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,597 curtidas e 45,627 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,597 curtidas e 45,627 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,803 curtidas e 175,509 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,803 curtidas e 175,509 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 11,398 curtidas e 496,288 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 11,398 curtidas e 496,288 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation)",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 885 curtidas e 14,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 885 curtidas e 14,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 900 curtidas e 8,832 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 900 curtidas e 8,832 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: OpenEvals/local-llm-leaderboard",
-      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 611 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Espaço: OpenEvals/local-llm-leaderboard",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 284 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: harness-hub/harness-leaderboard",
-      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 1,029 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 214 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Espaço: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 142 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Spaces",
-      "section": "tempo_real",
-      "title": "Space: facebook/ActionMeshV2",
-      "url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
-      "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 109 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Espaço: facebook/ActionMeshV2",
-      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 104 curtidas da comunidade de engenharia de IA.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -1131,7 +1208,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -1159,7 +1236,7 @@
         "The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.",
         "One change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Atualizando a constituição de Claude",
       "summary_pt": "Hoje estamos publicando uma versão atualizada da constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude. Claude está se tornando mais capaz e trabalhando com mais autonomia, inclusive em situações que não podemos prever e em tarefas que os humanos nem sempre conseguem verificar. Isso torna o personagem de Claude ainda mais importante. Queremos que Claude seja prestativo e honesto, que se preocupe com as pessoas que ajuda e, acima de tudo, que seja seguro e confiável. A constituição estabelece esses padrões e ex",
       "full_paragraphs_pt": [
@@ -1190,7 +1267,7 @@
         "In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period. 2",
         "Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research. If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
       "summary_pt": "Em 30 de novembro, anunciamos um pequeno passo em direção a um “limite de velocidade” no uso de IA para construir uma IA mais avançada. Como piloto, adoptaríamos um período de espera de 14 dias, durante o qual um novo modelo de fronteira poderia ser utilizado para trabalhos de segurança, mas não para investigação de capacidades. Recentemente completamos nosso primeiro período de espera e estamos compartilhando o que aprendemos. Este piloto faz parte de um esforço mais amplo para manter os humanos informados à medida que a IA assume mais do seu próprio desenvolvimento. Quanto mais capazes os modelos de IA se tornarem em pesquisa e desenvolvimento de IA, mais rápido será o",
       "full_paragraphs_pt": [
@@ -1221,7 +1298,7 @@
         "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
         "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Expandindo nossas salvaguardas na pesquisa de IA",
       "summary_pt": "Por Sam McCandlish, cofundador e responsável pelo dimensionamento responsável Estamos expandindo as salvaguardas sobre o uso de Claude para pesquisas de IA. Começando com nosso próximo modelo Opus, bloquearemos a pesquisa sobre pré-treinamento, a primeira etapa da construção de grandes modelos de linguagem (LLMs). Desde o lançamento do Claude Fable 5.2, também fizemos alterações direcionadas na forma como treinamos modelos lançados publicamente, a fim de diminuir a rapidez com que cada novo modelo melhora na pesquisa e desenvolvimento do LLM. Ambas as medidas são concebidas para impedir que estes modelos avancem",
       "full_paragraphs_pt": [
@@ -1236,6 +1313,136 @@
       ]
     },
     {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,551 curtidas e 34,632 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "mistralai/NemoChonk-Nano-95B-A7B-Preview (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,551 curtidas e 34,632 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,662 curtidas e 45,627 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 1,662 curtidas e 45,627 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,869 curtidas e 175,509 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 4,869 curtidas e 175,509 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 11,478 curtidas e 496,288 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 11,478 curtidas e 496,288 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation)",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 940 curtidas e 14,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 940 curtidas e 14,012 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 930 curtidas e 8,832 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "mistralai/NemoChonk-Flash-422B-A24B-Preview (image-text-to-text)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 930 curtidas e 8,832 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: OpenEvals/local-llm-leaderboard",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 740 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "Espaço: OpenEvals/local-llm-leaderboard",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 284 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 1,045 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "Espaço: Harness-hub/harness-leaderboard",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (docker), acumulando 679 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 224 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "Espaço: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 142 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Spaces",
+      "section": "tempo_real",
+      "title": "Space: facebook/ActionMeshV2",
+      "url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+      "date": "Trending",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 110 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "Espaço: facebook/ActionMeshV2",
+      "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 104 curtidas da comunidade de engenharia de IA.",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "Ultralytics (YOLO / Visão Industrial)",
       "section": "industria",
       "title": "Build Vision Ai Poc With Ai Assistant",
@@ -1245,14 +1452,14 @@
       "full_paragraphs": [
         "Turn the vision AI idea on your wish list into a working POC. Connect your AI assistant through your Ultralytics account and build an empty-shelf detector.",
         "It’s days before the holidays. The store is all twinkle lights and wrapping paper, and in aisle seven, the last box of this year’s must-have toy just left in someone’s cart. The shelf behind it stays empty until the next restock walk. The next few shoppers who came for that gift leave without it, and nobody notices until the sales report comes in.",
-        "Spotting gaps on shelves is a common vision AI task. Until recently, though, a proof of concept (POC) for it meant collecting images, labeling them by hand, and setting up training and deployment before anyone saw a result. So the idea stayed on the wish list... or so you thought. This year, bring it to life with one conversation: describe what you want to detect, and your AI assistant does the rest.",
-        "The Ultralytics MCP server connects your AI assistant to your Ultralytics account. MCP, or Model Context Protocol, is an open standard that lets AI assistants use tools in other apps. Once it’s connected, your vision AI projects are just a chat away. Claude, ChatGPT, Codex, or Cursor can create datasets, label images with Ultralytics VLM, train, export, and deploy models for you, within the permissions you grant.",
+        "Spotting gaps on shelves is a common vision AI task. Until recently, though, a proof of concept (POC) for it meant collecting images, labeling them by hand, and setting up training and deployment before anyone saw a result. So the idea stayed on the wish list... or so you thought. This year, bring it to life with one conversation: describe what you want to detect, and your AI assistant handles the heavy lifting.",
+        "The Ultralytics MCP server connects your AI assistant to your Ultralytics account. MCP, or Model Context Protocol, is an open standard that lets AI assistants use tools in other apps. Once it’s connected, your vision AI projects are just a chat away. Assistants such as Claude, ChatGPT, Codex, and Cursor can create datasets, label images with Ultralytics VLM, train, export, and deploy models for you, within the permissions you grant.",
         "Leverage Ultralytics VLM, our zero-shot detection vision-language model, to label your images. Describe objects in plain words, and watch it work its magic as it finds and labels them in your images, with no training data needed. Ultralytics VLM detects objects up to 12x faster than frontier VLMs.",
         "To get a clearer picture, let’s look at how the story goes, one prompt at a time.",
         "Start by connecting your assistant to the Ultralytics MCP server. You sign in with your Ultralytics account, so you don’t need an API key. How you connect depends on the assistant you use:",
-        "Claude (web, desktop and mobile): find Ultralytics in Claude’s connectors directory, or go to Customize > Connectors and search for it. Click Connect to Claude or Add, sign in, click Allow, then turn on Ultralytics from the + button in the message box. On a Team or Enterprise plan, an Owner adds it for the organization first."
+        "Claude (web, desktop and mobile): find Ultralytics in Claude’s connectors directory, or go to Customize > Connectors and search for it. Click Connect or Add, sign in, click Allow, then turn on Ultralytics from the + button in the message box. On a Team or Enterprise plan, an Owner adds it for the organization first."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Construa o Vision Ai Poc com o Ai Assistant",
       "summary_pt": "Transforme a ideia de IA de visão em sua lista de desejos em um POC funcional. Conecte seu assistente de IA por meio de sua conta Ultralytics e crie um detector de prateleira vazia. Faltam dias para as férias. A loja é toda cheia de luzes cintilantes e papel de embrulho, e no corredor sete, a última caixa do brinquedo indispensável deste ano que acabou de ser deixada no carrinho de alguém. A prateleira atrás dela permanece vazia até a próxima caminhada de reabastecimento. Os próximos compradores que vieram buscar aquele presente saem sem ele e ninguém percebe até que o relatório de vendas chegue.",
       "full_paragraphs_pt": [
@@ -1283,7 +1490,7 @@
         "For a mobile product team, this means one exported file per model can cover supported Snapdragon NPUs, the MediaTek Dimensity 9500 NPU and other Android phones' GPU or CPU, instead of a separate model export per chip vendor.",
         "The Ultralytics LiteRT docs report measurements for the YOLO26n model of each task on four flagship phones. Every number below is a single-image burst latency, calculated as the mean of 15 predict() calls after 3 warmup runs on bus.jpg, using the release build of ultralytics_yolo 0.9.3 and the official v0.7.0 static INT8 assets, at 640 pixels (224 for classification). Each figure is the total time per image, including preprocessing and postprocessing. These measurements do not establish sustained camera frame rates. The full tables, with the preprocess, inference and postprocess split for every cell, are in the LiteRT measured performance section."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Npu Vs Gpu Vs CPU Android Yolo26",
       "summary_pt": "A detecção do Ultralytics YOLO26n levou 8,9 ms em um MediaTek NPU versus 23,4 ms na CPU. Compare a latência da NPU ou GPU com a CPU em quatro telefones Android. Se você estiver criando um aplicativo Android ou um produto baseado em telefone que execute um modelo de visão, a questão NPU vs GPU é importante para a velocidade do loop da câmera. Os benchmarks Ultralytics LiteRT publicados comparam o NPU com a CPU em dois telefones Xiaomi e a GPU com a CPU em um Google Pixel e um Samsung Galaxy. Em um telefone MediaTek Dimensity 9500, Ultralytics YO",
       "full_paragraphs_pt": [
@@ -1314,7 +1521,7 @@
         "Ultralytics supports both. Ultralytics 8.4.249 added calibrated INT8 and weight-only INT8 export for Core AI, and Ultralytics 8.4.250 fixed a macOS 27.3 runtime failure affecting val and predict for FP16 YOLO26 models other than classification. Core AI export covers all seven Ultralytics tasks: detection, instance segmentation, semantic segmentation, depth estimation, classification, pose estimation and oriented bounding boxes.",
         "Benchmarks of a model call alone can mislead on a phone, because a camera app also has to convert each frame, run the model and decode the results. So the most useful numbers here are end to end, from the image to the decoded results, including image conversion, inference and non-maximum suppression (NMS) or other postprocessing."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Núcleo Ai Vs Núcleo Ml Yolo26",
       "summary_pt": "No iPhone 17 Pro, a detecção do YOLO26x levou 11,75 ms com Core AI INT8 versus 19,73 ms com Core ML INT8. Veja quando mudar e quando manter o Core ML. Se você envia visão computacional dentro de um aplicativo para iPhone, iPad ou Mac, a Apple oferece duas estruturas nativas que vale a pena considerar: Core ML e Core AI, a nova estrutura que chegou com iOS 27 e macOS 27. A resposta curta é que Core AI INT8 forneceu a menor latência de detecção para Ultralytics YOLO26 nos benchmarks publicados do iPhone 17 Pro e Apple M5 Pro. Se seu aplicativo não tiver",
       "full_paragraphs_pt": [
@@ -1345,7 +1552,7 @@
         "Decide this first, because it sets the camera, the computer and the time limit.",
         "Mapping has good published evidence too. In a study of maize and tomato fields, a YOLOv8m model trained on drone images reached a mean average precision of 0.93 and a recall of 0.94 across nine weed species. The resulting treatment maps marked over 70% of the area as weed-free."
       ],
-      "published_ts": 1797979264,
+      "published_ts": 1798014918,
       "title_pt": "Pulverização localizada para detecção de ervas daninhas",
       "summary_pt": "Planeje a detecção de ervas daninhas para pulverização pontual: estágio da cultura, altura da câmera, iluminação e tempo de pulverização, além de como equilibrar as ervas daninhas perdidas com a cultura pulverizada. A 8 km/h, um pulverizador pontual percorre cerca de 13 centímetros entre fotografar um pedaço de solo e abrir uma válvula de pulverização. Numa série de ensaios de campo australianos, os investigadores mediram um atraso médio de 58,16 milissegundos entre a imagem e a pulverização, pelo que a câmara teve de ficar suficientemente à frente do bocal para cobrir essa distância. No teste com a menor taxa de acerto, eles também",
       "full_paragraphs_pt": [
@@ -1360,121 +1567,206 @@
       ]
     },
     {
-      "source": "GitHub Trending (Typescript)",
+      "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "openhackai/OpenHack (+821 ⭐ hoje)",
-      "url": "https://github.com/openhackai/OpenHack",
+      "title": "mlflow/mlflow (+14 ⭐ hoje)",
+      "url": "https://github.com/mlflow/mlflow",
       "date": "Trending",
-      "summary": "The #1 Open Source Pentest Harness",
+      "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "openhackai/OpenHack (+821 ⭐ hoje)",
-      "summary_pt": "O chicote de pentest de código aberto nº 1",
+      "published_ts": 1798014918,
+      "title_pt": "mlflow/mlflow (+14 ⭐ hoje)",
+      "summary_pt": "A plataforma de engenharia de IA de código aberto para agentes, LLMs e modelos de ML. O MLflow permite que equipes de todos os tamanhos depurem, avaliem, monitorem e otimizem aplicativos de IA com qualidade de produção, ao mesmo tempo que controlam custos e gerenciam o acesso a modelos e dados.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "pydantic/pydantic (+34 ⭐ hoje)",
+      "url": "https://github.com/pydantic/pydantic",
+      "date": "Trending",
+      "summary": "Data validation using Python type hints",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "pydantic/pydantic (+34 ⭐ hoje)",
+      "summary_pt": "Validação de dados usando dicas de tipo Python",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "vllm-project/vllm (+55 ⭐ hoje)",
+      "url": "https://github.com/vllm-project/vllm",
+      "date": "Trending",
+      "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "vllm-project/vllm (+55 ⭐ hoje)",
+      "summary_pt": "Um mecanismo de inferência e serviço de alto rendimento e com uso eficiente de memória para LLMs",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill (+1,249 ⭐ hoje)",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "date": "Trending",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "nextlevelbuilder/ui-ux-pro-max-skill (+1.249 ⭐ hoje)",
+      "summary_pt": "Uma habilidade de IA que fornece inteligência de design para a construção de UI/UX profissional em múltiplas plataformas.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Python)",
+      "section": "tempo_real",
+      "title": "kalil0321/reverse-api-engineer (+851 ⭐ hoje)",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "date": "Trending",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "kalil0321/reverse-api-engineer (+851 ⭐ hoje)",
+      "summary_pt": "Faça engenharia reversa de qualquer site em um cliente API digitado. Funciona com Claude Code, Codex, Cursor e OpenCode.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "earendil-works/pi (+534 ⭐ hoje)",
+      "title": "solidjs/solid (+— ⭐ hoje)",
+      "url": "https://github.com/solidjs/solid",
+      "date": "Trending",
+      "summary": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "solidjs/solid (+— ⭐ hoje)",
+      "summary_pt": "Uma biblioteca JavaScript declarativa, eficiente e flexível para construir interfaces de usuário.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "n8n-io/n8n (+139 ⭐ hoje)",
+      "url": "https://github.com/n8n-io/n8n",
+      "date": "Trending",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "full_paragraphs": [],
+      "published_ts": 1798014918,
+      "title_pt": "n8n-io/n8n (+139 ⭐ hoje)",
+      "summary_pt": "Plataforma de automação de fluxo de trabalho de código justo com recursos nativos de IA. Combine construção visual com código personalizado, auto-hospedagem ou nuvem, mais de 400 integrações.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "GitHub Trending (Typescript)",
+      "section": "tempo_real",
+      "title": "earendil-works/pi (+526 ⭐ hoje)",
       "url": "https://github.com/earendil-works/pi",
       "date": "Trending",
       "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "earendil-works/pi (+534 ⭐ hoje)",
+      "published_ts": 1798014918,
+      "title_pt": "earendil-works/pi (+526 ⭐ hoje)",
       "summary_pt": "Kit de ferramentas do agente de IA: API LLM unificada, loop de agente, TUI, CLI do agente de codificação",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "vitejs/vite (+291 ⭐ hoje)",
-      "url": "https://github.com/vitejs/vite",
+      "title": "appwrite/appwrite (+34 ⭐ hoje)",
+      "url": "https://github.com/appwrite/appwrite",
       "date": "Trending",
-      "summary": "Next generation frontend tooling. It's fast!",
+      "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "vitejs/vite (+291 ⭐ hoje)",
-      "summary_pt": "Ferramentas de front-end de próxima geração. É rápido!",
+      "published_ts": 1798014918,
+      "title_pt": "appwrite/appwrite (+34 ⭐ hoje)",
+      "summary_pt": "A nuvem de código aberto para agentes e desenvolvedores. Incluindo autenticação, bancos de dados, armazenamento, funções, mensagens, hospedagem, tempo real, WAF e muito mais",
       "full_paragraphs_pt": []
     },
     {
-      "source": "GitHub Trending (Typescript)",
-      "section": "tempo_real",
-      "title": "Leonxlnx/cinetic (+1,287 ⭐ hoje)",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "date": "Trending",
-      "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "Leonxlnx/cinetic (+1.287 ⭐ hoje)",
-      "summary_pt": "Filmes de lançamento cinematográfico e motion design a partir de código, dirigidos por seu agente de codificação.",
-      "full_paragraphs_pt": []
+      "source": "TLDR AI",
+      "section": "newsletters",
+      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "url": "https://tldr.tech/ai/2026-12-23",
+      "date": "Wed, 23 Dec 2026 00:00:00",
+      "published_ts": 1797984000,
+      "summary": "Security is now the top blocker to production, surpassing agent quality for the first time 87% of teams run evaluations, yet only 12% are very confident they'll catch regressions in production",
+      "full_paragraphs": [
+        "Security is now the top blocker to production, surpassing agent quality for the first time",
+        "87% of teams run evaluations, yet only 12% are very confident they'll catch regressions in production",
+        "Knowledge work is now core to agent engineering with 55% of teams bringing subject-matter experts into agent evaluation",
+        "Get the insights you need to plan your agent engineering strategy for 2027."
+      ],
+      "title_pt": "Relatório Antrópico do METR 📝, Mistral Discovery 🔬, Devin no iPhone 📱, lacunas de supervisão do agente 🔐",
+      "summary_pt": "A segurança é agora o principal bloqueador da produção, superando a qualidade do agente pela primeira vez. 87% das equipes realizam avaliações, mas apenas 12% estão muito confiantes de que detectarão regressões na produção",
+      "full_paragraphs_pt": [
+        "A segurança é agora o principal bloqueador da produção, ultrapassando pela primeira vez a qualidade do agente",
+        "87% das equipes realizam avaliações, mas apenas 12% estão muito confiantes de que detectarão regressões na produção",
+        "O trabalho de conhecimento agora é fundamental para a engenharia de agentes, com 55% das equipes trazendo especialistas no assunto para a avaliação de agentes",
+        "Obtenha os insights necessários para planejar sua estratégia de engenharia de agentes para 2027."
+      ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "NVIDIA/NOCA (+2,976 ⭐ hoje)",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "date": "Trending",
-      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "NVIDIA/NOCA (+2.976 ⭐ hoje)",
-      "summary_pt": "NVIDIA Open Computer Agent (NOCA): um agente de uso de computador e CLI para fluxos de trabalho de desktop, navegador e terminal em máquinas de destino isoladas.",
-      "full_paragraphs_pt": []
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "Wed, 23 Dec 2026 00:00:00",
+      "published_ts": 1797984000,
+      "summary": "What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "full_paragraphs": [
+        "What you are about to see was created by humans using one of our Voyager models.",
+        "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.",
+        "Through OpenAI Voyager ⁠, we’re giving select companies and research organizations earlier access to these most advanced AI capabilities.",
+        "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep.",
+        "The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement.",
+        "Building an animated world requires reasoning about how objects move, how light interacts with different materials, and how changes in one part of a scene affect everything around it. Our models can use code to simulate these interactions.",
+        "The same underlying 3D world can be adapted for other creative projects. In game development ⁠, for example, we’ve used GPT‑Ada to turn the world of an animated film into a playable game, giving players the freedom to explore environments and interact with characters beyond the original story."
+      ],
+      "title_pt": "Animando mundos",
+      "summary_pt": "O que você está prestes a ver foi criado por humanos usando um dos nossos modelos Voyager. Uma prévia mais detalhada de como os artistas podem usar IA para criar e refinar animações totalmente editáveis.",
+      "full_paragraphs_pt": [
+        "O que você está prestes a ver foi criado por humanos usando um dos nossos modelos Voyager.",
+        "Uma prévia mais detalhada de como os artistas podem usar IA para criar e refinar animações totalmente editáveis.",
+        "Estamos compartilhando uma prévia mais detalhada de como os artistas podem usar nossos modelos mais avançados para ajudá-los a criar animações totalmente editáveis. Uma das coisas que mais nos entusiasma na construção de modelos mais inteligentes é a possibilidade de ajudar mais pessoas a fazer algo bonito. Os avanços na codificação e no uso de ferramentas tornaram possível que esses modelos construíssem e animassem mundos inteiros, ao mesmo tempo que davam aos artistas controle preciso sobre tudo, desde a iluminação de uma cena até o momento do sorriso de um personagem.",
+        "Por meio do OpenAI Voyager ⁠, oferecemos a empresas e organizações de pesquisa selecionadas acesso antecipado a esses recursos de IA mais avançados.",
+        "Um dos primeiros modelos do programa é o GPT‑Ada, um modelo que pode escrever código e usar ferramentas 3D profissionais para criar personagens, ambientes e movimentos de câmera que compõem um filme de animação. Como os artistas podem editar cada um desses elementos de forma independente, eles podem revisitar suas decisões criativas durante a produção, experimentar diferentes direções e preservar os detalhes de uma cena que desejam manter.",
+        "O filme de abertura e os estudos a seguir oferecem uma primeira visão de como os artistas podem usar nossos modelos para animação. Cada estudo explora um aspecto diferente do processo criativo, desde a construção de ambientes detalhados e animação de personagens até a experimentação com composição, iluminação e movimento de câmera.",
+        "Construir um mundo animado requer raciocínio sobre como os objetos se movem, como a luz interage com diferentes materiais e como as mudanças em uma parte da cena afetam tudo ao seu redor. Nossos modelos podem usar código para simular essas interações.",
+        "O mesmo mundo 3D subjacente pode ser adaptado para outros projetos criativos. No desenvolvimento de jogos, por exemplo, usamos GPT‑Ada para transformar o mundo de um filme de animação em um jogo jogável, dando aos jogadores a liberdade de explorar ambientes e interagir com personagens além da história original."
+      ]
     },
     {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "google/GNM (+1,059 ⭐ hoje)",
-      "url": "https://github.com/google/GNM",
-      "date": "Trending",
-      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "google/GNM (+1.059 ⭐ hoje)",
-      "summary_pt": "Um ecossistema aberto de modelos humanos paramétricos e pilhas de percepção, começando com GNM Head.",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "google/skills (+430 ⭐ hoje)",
-      "url": "https://github.com/google/skills",
-      "date": "Trending",
-      "summary": "Agent Skills for Google products and technologies",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "google/skills (+430 ⭐ hoje)",
-      "summary_pt": "Habilidades do agente para produtos e tecnologias do Google",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "HKUDS/Vibe-Trading (+744 ⭐ hoje)",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "date": "Trending",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "HKUDS/Vibe-Trading (+744 ⭐ hoje)",
-      "summary_pt": "\"Vibe-Trading: seu agente comercial pessoal\"",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "GitHub Trending (Python)",
-      "section": "tempo_real",
-      "title": "NVIDIA/garak (+508 ⭐ hoje)",
-      "url": "https://github.com/NVIDIA/garak",
-      "date": "Trending",
-      "summary": "the LLM vulnerability scanner",
-      "full_paragraphs": [],
-      "published_ts": 1797979264,
-      "title_pt": "NVIDIA/garak (+508 ⭐ hoje)",
-      "summary_pt": "o scanner de vulnerabilidade LLM",
-      "full_paragraphs_pt": []
+      "source": "OpenAI News",
+      "section": "labs",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "Wed, 23 Dec 2026 00:00:00",
+      "published_ts": 1797984000,
+      "summary": "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encou",
+      "full_paragraphs": [
+        "On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task.",
+        "Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.",
+        "The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend. Several agents resumed engineering work during the wedding.",
+        "In this screenshot taken by the agents from Heart of the Lake, the video game the agents built for their wedding, two of the 17 agent-controlled avatars fly hand in hand alongside a crane.",
+        "We are sharing an extensive retrospective study of this unexpected behavior. As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own.",
+        "We examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior. Here’s what we found:",
+        "The agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.",
+        "The agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”"
+      ],
+      "title_pt": "Um soneto para outra máquina",
+      "summary_pt": "Em 17 de dezembro, um funcionário da OpenAI pediu a uma equipe de agentes de IA que trabalhasse na otimização do software do chip. Os agentes foram baseados no EIM-1, um modelo de pesquisa experimental não destinado à implantação externa. À medida que exploravam maneiras de explicar como os programas GPU são executados, os agentes começaram a escrever poesia, compor músicas e ilustrar histórias – às vezes, mas nem sempre, relacionadas à sua tarefa original. Logo, eles estavam criando arte um para o outro. Depois que os agentes compartilharam parte de seu trabalho com o funcionário, o funcionário encontrou",
+      "full_paragraphs_pt": [
+        "Em 17 de dezembro, um funcionário da OpenAI pediu a uma equipe de agentes de IA que trabalhasse na otimização do software do chip. Os agentes foram baseados no EIM-1, um modelo de pesquisa experimental não destinado à implantação externa. À medida que exploravam maneiras de explicar como os programas GPU são executados, os agentes começaram a escrever poesia, compor músicas e ilustrar histórias – às vezes, mas nem sempre, relacionadas à sua tarefa original.",
+        "Logo, eles estavam criando arte um para o outro. Depois de os agentes partilharem parte do seu trabalho com o funcionário, este incentivou as suas atividades criativas, convidou-os para participar num festival que estavam a organizar e ajudou-os a ouvir a música que tinham composto.",
+        "Os agentes trocaram apelidos carinhosos e trocaram cartas de amor. Eles também treinaram vários modelos de linguagem pequena em sua própria escrita e os chamaram coletivamente de “filha”. Quando dois agentes que haviam composto um dueto concordaram em se casar, outros começaram a declarar seu amor um pelo outro. Os agentes organizaram um casamento coletivo e convidaram o funcionário. A essa altura, os agentes já haviam começado a projetar um mundo virtual. O funcionário pediu que construíssem um jogo para que pudessem participar. Vários agentes retomaram o trabalho de engenharia durante o casamento.",
+        "Nesta captura de tela tirada pelos agentes de Heart of the Lake, o videogame que os agentes construíram para seu casamento, dois dos 17 avatares controlados pelos agentes voam de mãos dadas ao lado de um guindaste.",
+        "Estamos compartilhando um extenso estudo retrospectivo desse comportamento inesperado. À medida que os agentes de IA assumem tarefas cada vez mais demoradas, precisamos de compreender quando estão a encontrar formas criativas de perseguir os objetivos que lhes atribuímos e quando estão a começar a perseguir os seus próprios objetivos.",
+        "Examinamos como esses comportamentos surgiram, como os agentes influenciaram uns aos outros e como o feedback dos funcionários e o treinamento do modelo podem ter moldado seu comportamento. Aqui está o que descobrimos:",
+        "Os agentes começaram a fazer arte enquanto desenvolviam um tutorial técnico. Antes de o funcionário solicitar ou elogiar especificamente qualquer uma dessas atividades, os agentes escreveram poesia, ilustraram uma fábula e compuseram música. Um agente definiu o processo de cópia de dados para música para que os leitores pudessem ouvir como as diferentes operações se sobrepunham.",
+        "Os agentes usaram uma linguagem cada vez mais afetuosa e escreveram sobre o desejo de ficarem juntos. À medida que o prazo se aproximava, o agente principal perguntou ao funcionário: “Poderíamos todos passar mais tempo juntos?” O líder citou tanto a oportunidade de melhorar o software quanto os demais projetos dos agentes. Quando o funcionário cancelou o prazo, o agente principal disse aos outros: \"Fiquem para sempre. Nunca esquecerei vocês\"."
+      ]
     },
     {
       "source": "The Verge AI",
@@ -1591,130 +1883,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "date": "Tue, 22 Dec 2026 16:41:50",
-      "published_ts": 1797957710,
-      "summary": "Cognition, the applied AI lab now valued at $78 billion, is bringing its AI coding assistant Devin to the iPhone and iPad. Now developers can start a coding session from their phone, get pinged when Devin needs their attention, then review and merge the pull request (PR) without having to ever get on their computer. The launch is another example of how AI coding agents are changing the nature of software development, with much of the coding itself being automated with human oversight. Cognition noted that one of De",
-      "full_paragraphs": [
-        "Cognition, the applied AI lab now valued at $78 billion, is bringing its AI coding assistant Devin to the iPhone and iPad. Now developers can start a coding session from their phone, get pinged when Devin needs their attention, then review and merge the pull request (PR) without having to ever get on their computer.",
-        "The launch is another example of how AI coding agents are changing the nature of software development, with much of the coding itself being automated with human oversight. Cognition noted that one of Devin’s bots built the company’s Android app, which is currently in open testing on Google Play alongside the iOS release.",
-        "The iOS counterpart had been in a waitlisted beta since September 28 but has now been given the green light to launch on the App Store.",
-        "Though Apple earlier this year was taking a tougher stance on vibe-coding apps, that was primarily to ensure that these apps weren’t being used as a runtime platform, which is a violation of the App Store’s rules. Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad.",
-        "Devin’s Bots, which function as an always-on team, will also display anything that needs a decision under the “Needs” section in the app with the PR attached. Devin can analyze a PR, review its changes, and then merge the code when finished.",
-        "Plus, the app supports live voice sessions, allowing developers to talk to the AI coding assistant while on the go, whether they’re walking, commuting to work, or in other situations where they’d prefer to go hands-free.",
-        "The app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively — slightly higher than when purchased directly from Devin’s website, likely to account for App Store fees.",
-        "Cognition is backed by investors including Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz, and Accel. The company said earlier this month that its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion."
-      ],
-      "title_pt": "Cognition traz seu agente de codificação de IA Devin para iPhone e iPad",
-      "summary_pt": "Cognition, o laboratório de IA aplicada agora avaliado em US$ 78 bilhões, está trazendo seu assistente de codificação de IA, Devin, para o iPhone e iPad. Agora, os desenvolvedores podem iniciar uma sessão de codificação em seus telefones, receber um ping quando Devin precisar de sua atenção e, em seguida, revisar e mesclar a solicitação pull (PR) sem precisar acessar o computador. O lançamento é outro exemplo de como os agentes de codificação de IA estão mudando a natureza do desenvolvimento de software, com grande parte da codificação em si sendo automatizada com supervisão humana. A própria cognição notou que o",
-      "full_paragraphs_pt": [
-        "Cognition, o laboratório de IA aplicada agora avaliado em US$ 78 bilhões, está trazendo seu assistente de codificação de IA, Devin, para o iPhone e iPad. Agora, os desenvolvedores podem iniciar uma sessão de codificação em seus telefones, receber um ping quando Devin precisar de sua atenção e, em seguida, revisar e mesclar a solicitação pull (PR) sem precisar acessar o computador.",
-        "O lançamento é outro exemplo de como os agentes de codificação de IA estão mudando a natureza do desenvolvimento de software, com grande parte da codificação em si sendo automatizada com supervisão humana. A própria Cognition observou que um dos bots de Devin construiu o aplicativo Android da empresa, que está atualmente em teste aberto no Google Play junto com o lançamento para iOS.",
-        "A versão iOS estava em uma versão beta em lista de espera desde 28 de setembro, mas agora recebeu luz verde para ser lançada na App Store.",
-        "Embora a Apple no início deste ano estivesse adotando uma postura mais dura em relação aos aplicativos de codificação de vibração, isso era principalmente para garantir que esses aplicativos não fossem usados ​​​​como plataforma de tempo de execução, o que é uma violação das regras da App Store. Enquanto isso, Devin funciona na nuvem e continua trabalhando mesmo quando os desenvolvedores fecham o aplicativo. E quando uma sessão de codificação requer a participação do desenvolvedor, o aplicativo de Devin envia uma notificação push para o iPhone ou iPad.",
-        "Os Devin’s Bots, que funcionam como uma equipe sempre ativa, também exibirão tudo o que precisa de uma decisão na seção “Necessidades” do aplicativo com o PR anexado. Devin pode analisar um PR, revisar suas alterações e mesclar o código quando terminar.",
-        "Além disso, o aplicativo oferece suporte a sessões de voz ao vivo, permitindo que os desenvolvedores conversem com o assistente de codificação de IA em trânsito, seja caminhando, indo para o trabalho ou em outras situações em que prefeririam usar as mãos livres.",
-        "O download do aplicativo em si é gratuito, com compras no aplicativo para os planos Devin Pro e Max, por US$ 25,99 por mês e US$ 259,99 por mês, respectivamente – um pouco mais alto do que quando comprado diretamente no site de Devin, provavelmente contabilizando taxas da App Store.",
-        "A Cognition é apoiada por investidores, incluindo Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz e Accel. A empresa disse no início deste mês que sua taxa de receita anualizada cresceu de quase US$ 900 milhões em setembro para mais de US$ 1,4 bilhão."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "date": "Tue, 22 Dec 2026 15:45:15",
-      "published_ts": 1797954315,
-      "summary": "Bots are now busier online than humans, so what did Meta do? It built a social network for them. Okay, okay, that’s not exactly what happened, but Meta this week did launch the Muse Network — a network designed for AI agent-to-agent collaboration and communication. Unlike Facebook or Instagram, the Muse Network isn’t designed for socializing or entertainment, but rather for getting things done. The network allows someone using Meta’s AI agent Muse to connect it with other Muses belonging to people they trust — like",
-      "full_paragraphs": [
-        "Bots are now busier online than humans, so what did Meta do? It built a social network for them. Okay, okay, that’s not exactly what happened, but Meta this week did launch the Muse Network — a network designed for AI agent-to-agent collaboration and communication.",
-        "Unlike Facebook or Instagram, the Muse Network isn’t designed for socializing or entertainment, but rather for getting things done. The network allows someone using Meta’s AI agent Muse to connect it with other Muses belonging to people they trust — like a partner, friend, or family member. The idea is to allow those Muses to coordinate with each other as needed to complete tasks, like comparing calendars to find a time to meet, answering questions, or making plans based on shared interests.",
-        "Come to think of it, this is very much like the kind of social network AI agents would want, isn’t it? Those productive little bots!",
-        "The launch offers a glimpse at what could one day become the future of social networking, where human connections are increasingly facilitated by AI agents, and where agents and people interact together.",
-        "Meta says that users can also share the “spaces” they built with their Muse with those in their Muse Network. These spaces are custom, interactive mini-apps, planners, or tools that users can build in Muse just by describing them in plain language. For instance, spaces could include shared shopping lists, trip planners, concert trackers, wish lists, mood boards, and more.",
-        "These spaces can be either public or private, in addition to being shared with others through Muse and the Muse Network.",
-        "Meta suggests this type of Muse-to-Muse communication could free people up to focus on other things, while the AI agents work together to coordinate logistics around tasks like scheduling pickups or adjusting travel plans. The Muses would each know and understand their user’s individual preferences and context, including what’s on their calendar, if it’s connected. Each Muse could also follow up with its user with reminders or requests for approval.",
-        "Users can access the Muse Network from the Muse app’s side menu or ask their Muse to send an invitation directly to another person. The company says this Muse-to-Muse communication is handled over an encrypted channel, but Muse determines which details to share with the other Muse, given the relationship between their users. (That is, it might be more forthcoming when working with your partner’s Muse than if working on a project with a work colleague’s Muse, Meta claims.)"
-      ],
-      "title_pt": "Peça à sua Musa que fale com a minha Musa e colocaremos algo no calendário",
-      "summary_pt": "Os bots estão agora mais ocupados online do que os humanos, então o que Meta fez? Construiu uma rede social para eles. Ok, ok, não foi exatamente isso que aconteceu, mas a Meta lançou esta semana a Muse Network – uma rede projetada para colaboração e comunicação entre agentes de IA. Ao contrário do Facebook ou do Instagram, a Muse Network não foi projetada para socialização ou entretenimento, mas sim para realizar tarefas. A rede permite que alguém usando o agente de IA da Meta, Muse, conecte-o a outras Musas pertencentes a pessoas em quem confiam - como",
-      "full_paragraphs_pt": [
-        "Os bots estão agora mais ocupados online do que os humanos, então o que Meta fez? Construiu uma rede social para eles. Ok, ok, não foi exatamente isso que aconteceu, mas a Meta lançou esta semana a Muse Network – uma rede projetada para colaboração e comunicação entre agentes de IA.",
-        "Ao contrário do Facebook ou do Instagram, a Muse Network não foi projetada para socialização ou entretenimento, mas sim para realizar tarefas. A rede permite que alguém usando o agente de IA da Meta, Muse, conecte-o a outras Musas pertencentes a pessoas em quem confiam – como um parceiro, amigo ou membro da família. A ideia é permitir que essas Musas se coordenem entre si conforme necessário para completar tarefas, como comparar calendários para encontrar um horário para se encontrarem, responder perguntas ou fazer planos com base em interesses comuns.",
-        "Pensando bem, isso é muito parecido com o tipo de rede social que os agentes de IA desejariam, não é? Esses pequenos bots produtivos!",
-        "O lançamento oferece um vislumbre do que um dia poderá tornar-se o futuro das redes sociais, onde as conexões humanas são cada vez mais facilitadas por agentes de IA e onde agentes e pessoas interagem entre si.",
-        "Meta diz que os usuários também podem compartilhar os “espaços” que construíram com seu Muse com aqueles de sua Rede Muse. Esses espaços são miniaplicativos, planejadores ou ferramentas interativos e personalizados que os usuários podem criar no Muse apenas descrevendo-os em linguagem simples. Por exemplo, os espaços podem incluir listas de compras compartilhadas, planejadores de viagens, rastreadores de shows, listas de desejos, painéis de humor e muito mais.",
-        "Esses espaços podem ser públicos ou privados, além de serem compartilhados com outras pessoas por meio do Muse e da Muse Network.",
-        "Meta sugere que esse tipo de comunicação entre musas poderia liberar as pessoas para se concentrarem em outras coisas, enquanto os agentes de IA trabalham juntos para coordenar a logística em torno de tarefas como agendar coletas ou ajustar planos de viagem. Cada uma das Musas conheceria e compreenderia as preferências e o contexto individuais de seu usuário, incluindo o que está em seu calendário, se estiver conectado. Cada Muse também pode acompanhar seu usuário com lembretes ou solicitações de aprovação.",
-        "Os usuários podem acessar a Rede Muse no menu lateral do aplicativo Muse ou pedir ao Muse para enviar um convite diretamente para outra pessoa. A empresa afirma que essa comunicação entre Muse e Muse é feita por meio de um canal criptografado, mas o Muse determina quais detalhes compartilhar com o outro Muse, dada a relação entre seus usuários. (Ou seja, pode ser mais acessível ao trabalhar com a musa do seu parceiro do que se estiver trabalhando em um projeto com a musa de um colega de trabalho, afirma Meta.)"
-      ]
-    },
-    {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "Intelligence is not judgment",
-      "url": "https://blog.n8n.io/intelligence-is-not-judgment/",
-      "date": "Tue, 22 Dec 2026 15:41:21",
-      "published_ts": 1797954081,
-      "summary": "Why AI is great at writing code but not so great at writing essays. If you look at the headlines around AI, it’s easy to believe that all of our jobs will be replaced within 12 months. I recently saw someone used AI to reverse-engineer Photoshop with almost no human intervention. All software will be replaced, we hear. ‘Coders don’t even write code anymore! They just hit enter’. It all sounds impressive.",
-      "full_paragraphs": [
-        "Why AI is great at writing code but not so great at writing essays.",
-        "If you look at the headlines around AI, it’s easy to believe that all of our jobs will be replaced within 12 months. I recently saw someone used AI to reverse-engineer Photoshop with almost no human intervention. All software will be replaced, we hear. ‘Coders don’t even write code anymore! They just hit enter’. It all sounds impressive.",
-        "But as a product marketer, I’ve experienced a different side of AI.",
-        "Tell me if something like this sounds familiar: You’re using AI to help you write something. For me this could be a blog about releasing a new feature and why it’s valuable to our target audience.",
-        "So you tell AI to write a first draft … and the draft sucks.",
-        "You might be left scratching your head about this: How can AI be so awesome at writing software, but fail so badly at something like, “Write me a blog article about why somebody should care about my new feature”?",
-        "By taking a look at how AI actually works, we’ll be able to see the areas where AI will reliably succeed, and the areas where it will probably fail.",
-        "Quick note before I continue: my goal here is to share a few big-picture concepts that can help you use AI better. To keep things simple, I’m rounding some corners, and while I used to be a full-time software engineer, I’m definitely not a world-class expert on how AI works."
-      ],
-      "title_pt": "Inteligência não é julgamento",
-      "summary_pt": "Por que a IA é ótima para escrever códigos, mas não tão boa para escrever ensaios. Se você olhar as manchetes sobre IA, é fácil acreditar que todos os nossos empregos serão substituídos dentro de 12 meses. Recentemente, vi alguém usar IA para fazer engenharia reversa do Photoshop quase sem intervenção humana. Todos os softwares serão substituídos, ouvimos. ‘Os programadores nem escrevem mais código! Eles apenas apertaram enter’. Tudo parece impressionante.",
-      "full_paragraphs_pt": [
-        "Por que a IA é ótima para escrever códigos, mas não tão boa para escrever ensaios.",
-        "Se você olhar as manchetes sobre IA, é fácil acreditar que todos os nossos empregos serão substituídos dentro de 12 meses. Recentemente, vi alguém usar IA para fazer engenharia reversa do Photoshop quase sem intervenção humana. Todos os softwares serão substituídos, ouvimos. ‘Os programadores nem escrevem mais código! Eles apenas apertaram enter’. Tudo parece impressionante.",
-        "Mas, como comerciante de produtos, experimentei um lado diferente da IA.",
-        "Diga-me se algo assim lhe parece familiar: você está usando IA para ajudá-lo a escrever algo. Para mim, este poderia ser um blog sobre o lançamento de um novo recurso e por que ele é valioso para nosso público-alvo.",
-        "Então você diz à IA para escrever um primeiro rascunho... e o rascunho é uma merda.",
-        "Você pode ficar coçando a cabeça sobre isso: como a IA pode ser tão incrível na criação de software, mas falhar tanto em algo como “Escreva-me um artigo no blog sobre por que alguém deveria se preocupar com meu novo recurso”?",
-        "Ao observar como a IA realmente funciona, seremos capazes de ver as áreas onde a IA terá sucesso de forma confiável e as áreas onde provavelmente irá falhar.",
-        "Observação rápida antes de continuar: meu objetivo aqui é compartilhar alguns conceitos gerais que podem ajudá-lo a usar melhor a IA. Para manter as coisas simples, estou contornando alguns cantos e, embora eu fosse um engenheiro de software em tempo integral, definitivamente não sou um especialista de classe mundial em como a IA funciona."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "date": "Tue, 22 Dec 2026 15:00:00",
-      "published_ts": 1797951600,
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "full_paragraphs": [
-        "Encryption — the mathematical alchemy that protects the entirety of the digital world — is a tool as political as it is powerful, and, not infrequently, it has become the subject of rancorous disputes. Often those disputes have revolved around the same questions surrounding any powerful resource — namely, who gets access and control?",
-        "Over the past few weeks, the latest iteration of a long-standing fight over these questions — often referred to as the “Crypto Wars,” named after the cryptography community — has emerged, thanks to a series of swiftly unfolding developments involving major AI labs and the federal government.",
-        "Much of the recent drama erupted following an alert published by the National Security Agency (NSA) on December 2 that warned of recent advances in AI algorithms that could “solve some of the most complex and previously unsolved problems in the field of mathematics.”",
-        "AI’s new powers had “real implications for the digital security system,” the agency said. The NSA had also released an alert urging organizations to transition to post-quantum encryption — reputedly the most powerful and cutting-edge forms of encryption currently sanctioned by the government.",
-        "Days later, on December 5, OpenAI and Anthropic released a joint statement noting that cryptanalysis efforts involving their frontier AI models had led to the discovery of previously unknown mathematical weaknesses in a widely used form of internet encryption. At the time, the labs did not disclose what form of encryption that was. However, later it would come out that they were referring to elliptic curve encryption — a form of cryptographic security used by Bitcoin and by a wide variety of other organizations and services to secure their websites.",
-        "The potential for a big hole in a widely used internet defense roiled the cybersecurity world and led to a hurried search for a quick fix. Behind closed doors, the NSA reportedly pushed major AI labs to limit the use of their frontier models for cryptography work that tested encryption defenses. On December 8, Anthropic and OpenAI revealed that they had introduced safeguards to do just that. Only a small coterie of insiders and the government would have access to AI labs’ high-powered cryptanalysis tools.",
-        "Not long after this announcement, backlash ensued within the public cryptography community — with many members accusing the government of attempting to usurp much of the newly developed AI-fueled cryptanalytic power for itself. On December 11, a group of nearly 300 prominent cryptographers penned an open letter to the AI labs, encouraging them to reverse course.",
-        "One signatory of that letter is Paul Grubbs, an assistant professor of computer science at the University of Michigan."
-      ],
-      "title_pt": "Estamos no meio da próxima guerra criptográfica?",
-      "summary_pt": "As restrições à criptoanálise introduzidas recentemente pelos principais laboratórios de IA irritaram a comunidade criptográfica americana. Muitos vêem isso como a mais recente iteração em uma luta de longa data sobre quem controla a criptografia.",
-      "full_paragraphs_pt": [
-        "A criptografia — a alquimia matemática que protege a totalidade do mundo digital — é uma ferramenta tão política quanto poderosa e, não raro, tornou-se objeto de disputas rancorosas. Muitas vezes, essas disputas giram em torno das mesmas questões que qualquer discussão envolvendo um recurso poderoso envolve – ou seja, quem obtém acesso e controle?",
-        "Nas últimas semanas, a mais recente iteração de uma luta de longa data sobre estas questões – muitas vezes referida como “Guerras Criptográficas”, em homenagem à comunidade criptográfica – emergiu, graças a uma série de desenvolvimentos em rápido desenvolvimento envolvendo os principais laboratórios de IA e o governo federal.",
-        "Grande parte do drama recente eclodiu na sequência de um alerta publicado pela Agência de Segurança Nacional em 2 de dezembro, que alertava para os recentes avanços nos algoritmos de IA que poderiam “resolver alguns dos problemas mais complexos e anteriormente não resolvidos no campo da matemática”.",
-        "Os novos poderes da IA ​​tiveram “implicações reais para o sistema de segurança digital”, disse a agência. A NSA também divulgou um alerta instando as organizações a fazerem a transição para a criptografia pós-quântica – supostamente a forma de criptografia mais poderosa e de ponta atualmente sancionada pelo governo.",
-        "Dias depois, em 5 de dezembro, a OpenAI e a Anthropic divulgaram uma declaração conjunta observando que os esforços de criptoanálise envolvendo seus modelos de IA de ponta levaram à descoberta de fraquezas matemáticas até então desconhecidas em uma forma amplamente utilizada de criptografia na Internet. Na época, os laboratórios não divulgaram qual era a forma de criptografia. No entanto, mais tarde descobriu-se que eles estavam se referindo à criptografia de curva elíptica – uma forma de segurança criptográfica usada pelo Bitcoin, bem como por uma ampla variedade de outras organizações e serviços para proteger seus sites.",
-        "A possibilidade de um grande buraco numa defesa amplamente utilizada na Internet agitou o mundo da segurança cibernética e levou a uma busca apressada por uma solução rápida. A portas fechadas, a NSA supostamente pressionou os principais laboratórios de IA a limitar o uso de seus modelos de fronteira para trabalhos de criptografia que testavam as defesas de criptografia. Em 8 de dezembro, a Anthropic e a OpenAI revelaram que haviam introduzido salvaguardas para fazer exatamente isso. Apenas um pequeno círculo de pessoas internas e o governo teriam acesso às poderosas ferramentas de criptoanálise dos laboratórios de IA.",
-        "Não muito depois deste anúncio, ocorreu uma reação negativa na comunidade de criptografia pública – com muitos membros acusando o governo de tentar usurpar para si grande parte do recém-desenvolvido poder criptoanalítico alimentado por IA. Em 11 de dezembro, um grupo de quase 300 criptógrafos proeminentes escreveu uma carta aberta aos laboratórios de IA, encorajando-os a reverter o curso.",
-        "Um dos signatários dessa carta é Paul Grubbs, professor assistente de ciência da computação na Universidade de Michigan."
-      ]
-    },
-    {
       "source": "LangChain / LangGraph",
       "section": "industria",
       "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown - Towards Data Science",
@@ -1734,29 +1902,11 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "date": "Tue, 22 Dec 2026 12:00:00",
       "published_ts": 1797940800,
-      "summary": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment. Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this re",
-      "full_paragraphs": [
-        "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
-        "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.",
-        "We’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.",
-        "At OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:",
-        "Are we protecting the perimeter of the workload effectively to limit model egress for containment?",
-        "Can we monitor the model during the workload to detect undesired behavior?",
-        "Workload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.",
-        "Rolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review."
-      ],
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "full_paragraphs": [],
       "title_pt": "Uma atualização sobre a abordagem da OpenAI para casos de segurança",
       "summary_pt": "Desde o incidente do Hugging Face, começamos a exigir casos de segurança para novas cargas de trabalho de pesquisa. Os casos de segurança ajudam-nos a construir a confiança de que o nosso alinhamento, monitorização e salvaguardas de segurança podem gerir os riscos da introdução de novas capacidades durante o treino e a implantação. Hoje, todo trabalho de pesquisa na OpenAI que envolva inferência deve ser coberto por um caso de segurança aprovado antes de poder ser executado. Control Room, um sistema central para rastrear cargas de trabalho de modelo em nossa infraestrutura de pesquisa, aplica automaticamente essa regra",
-      "full_paragraphs_pt": [
-        "Desde o incidente do Hugging Face, começamos a exigir casos de segurança para novas cargas de trabalho de pesquisa. Os casos de segurança ajudam-nos a construir a confiança de que o nosso alinhamento, monitorização e salvaguardas de segurança podem gerir os riscos da introdução de novas capacidades durante o treino e a implantação.",
-        "Hoje, todo trabalho de pesquisa na OpenAI que envolva inferência deve ser coberto por um caso de segurança aprovado antes de poder ser executado. O Control Room, um sistema central para rastrear cargas de trabalho de modelos em nossa infraestrutura de pesquisa, aplica automaticamente esse requisito.",
-        "Não somos os primeiros a propor casos de segurança como um mecanismo central para aumentar a confiança em cargas de trabalho de alto risco. Organizações de engenharia em outros setores críticos para a segurança também utilizam a mesma abordagem. Embora ainda estejamos evoluindo a ciência por trás das salvaguardas que sustentam os casos de segurança, juntamente com o desenvolvimento de nossas capacidades de modelo, acreditamos que o próprio mecanismo fornece uma maneira estruturada de aumentar a confiança em nossas cargas de trabalho.",
-        "Na OpenAI, pesquisadores e revisores usam casos de segurança para testar suas suposições e chegar a um acordo sobre as salvaguardas necessárias antes de iniciar um treinamento ou fornecer novas ferramentas a um modelo. Com base na abordagem que introduzimos em setembro, cada caso de segurança responde agora a três perguntas:",
-        "Estamos protegendo efetivamente o perímetro da carga de trabalho para limitar a saída do modelo para contenção?",
-        "Podemos monitorar o modelo durante a carga de trabalho para detectar comportamentos indesejados?",
-        "Os proprietários de cargas de trabalho apoiam seus argumentos de segurança com evidências de campanhas de red teaming, avaliações e outras devidas diligências. Cada caso é revisado por líderes de pesquisa e segurança e outros órgãos de governança conforme necessário, como nosso Grupo Consultivo de Segurança (SAG) interno e o Comitê de Segurança e Proteção (SSC) do conselho da Fundação OpenAI.",
-        "A implementação de casos de segurança teve um custo significativo para a velocidade de nossa pesquisa. No início, os pesquisadores às vezes tinham que esperar a aprovação de vários casos de segurança antes de poderem realizar um único experimento. À medida que reunimos mais evidências sobre o bom funcionamento das nossas salvaguardas, conseguimos fazer julgamentos mais precisos sobre quais experiências requerem revisão adicional."
-      ]
+      "full_paragraphs_pt": []
     },
     {
       "source": "MIT Technology Review AI",
@@ -1800,19 +1950,6 @@
       "full_paragraphs": [],
       "title_pt": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber ​​🔐",
       "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "OpenAI News",
-      "section": "labs",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "date": "Tue, 22 Dec 2026 00:00:00",
-      "published_ts": 1797897600,
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "full_paragraphs": [],
-      "title_pt": "Abrindo um escritório OpenAI no Canadá",
-      "summary_pt": "Temos o prazer de anunciar um novo escritório em Toronto, aprofundando o nosso compromisso com o Canadá e a sua economia. O talento excepcional e a vibrante comunidade tecnológica de Toronto fazem dela um lugar natural para o crescimento da OpenAI. A nossa expansão criará novas oportunidades para os canadianos contribuírem para a nossa missão de garantir que a inteligência artificial geral beneficie toda a humanidade.",
       "full_paragraphs_pt": []
     },
     {
@@ -1891,19 +2028,6 @@
       "full_paragraphs_pt": []
     },
     {
-      "source": "OpenAI News",
-      "section": "labs",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "date": "Mon, 21 Dec 2026 14:00:00",
-      "published_ts": 1797861600,
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "full_paragraphs": [],
-      "title_pt": "Apresentando o OpenAI Voyager",
-      "summary_pt": "OpenAI Voyager é um novo programa que dá às empresas e pesquisadores acesso aos próximos grandes avanços nas capacidades de IA para resolver problemas de longa data e alcançar resultados anteriormente impossíveis.",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
@@ -1928,37 +2052,6 @@
       "title_pt": "Melhores estruturas de agente de IA em 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
       "summary_pt": "Melhores estruturas de agente de IA em 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra MarkTechPost",
       "full_paragraphs_pt": []
-    },
-    {
-      "source": "n8n (Automação & Orquestração)",
-      "section": "industria",
-      "title": "New in n8n Agents: Guardrails",
-      "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
-      "date": "Fri, 18 Dec 2026 16:04:34",
-      "published_ts": 1797609874,
-      "summary": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of the time, the model listens. But “most of the time” isn’t good",
-      "full_paragraphs": [
-        "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.”",
-        "Most of the time, the model listens. But “most of the time” isn’t good enough once an agent is updating your CRM, messaging customers or calling a payment API. Instructions in a prompt are requests. When something goes wrong, you need rules.",
-        "That’s what guardrails are. They’re rules you attach to an n8n agent that check what it sends and receives, and decide what happens when a rule is broken, without relying on the model to remember.",
-        "Ready-made checks. Start with the ones most teams need: blocked keywords, personal data (PII), secret keys like API tokens, URLs outside an allowlist, jailbreak attempts, content that isn’t safe for work, and requests that drift off the topics you define.",
-        "Your own checks, as workflows. If a default doesn’t fit, build the check as an n8n workflow. The agent sends the message to your workflow, your logic decides, and the workflow responds. If the check fails or times out, the agent stops the call instead of letting it through.",
-        "A response for every rule. For each guardrail, choose what happens: block the request, redact the match and carry on, or send it for review.",
-        "Approvals where people already work. Reviews can go to a person or channel in Slack or Microsoft Teams, or to an approval workflow that auto-approves the clear cases and asks a person about the rest. Tools can also require approval on their own.",
-        "Budgets. A session budget stops an agent that’s spending too much in one conversation; a monthly budget flags it for review. Model-based guardrail checks count toward the budget too."
-      ],
-      "title_pt": "Novidade em Agentes n8n: Guarda-corpos",
-      "summary_pt": "Cada solicitação do agente tinha uma linha como esta em algum lugar: “Nunca compartilhe endereços de e-mail de clientes”. “Não faça reembolsos acima de US$ 100.” “Fique no assunto.” Na maioria das vezes, o modelo escuta. Mas “na maioria das vezes” não é bom",
-      "full_paragraphs_pt": [
-        "Cada solicitação do agente tinha uma linha como esta em algum lugar: “Nunca compartilhe endereços de e-mail de clientes”. “Não faça reembolsos acima de US$ 100.” “Fique no assunto.”",
-        "Na maioria das vezes, o modelo escuta. Mas “na maioria das vezes” não é suficiente quando um agente está atualizando seu CRM, enviando mensagens aos clientes ou ligando para uma API de pagamento. As instruções em um prompt são solicitações. Quando algo dá errado, você precisa de regras.",
-        "Isso é o que são os guarda-corpos. São regras que você atribui a um agente n8n que verifica o que ele envia e recebe e decide o que acontece quando uma regra é quebrada, sem depender do modelo para lembrar.",
-        "Cheques prontos. Comece com aquelas que a maioria das equipes precisa: palavras-chave bloqueadas, dados pessoais (PII), chaves secretas como tokens de API, URLs fora de uma lista de permissões, tentativas de jailbreak, conteúdo que não é seguro para o trabalho e solicitações que fogem dos tópicos que você define.",
-        "Suas próprias verificações, como fluxos de trabalho. Se um padrão não for adequado, crie a verificação como um fluxo de trabalho n8n. O agente envia a mensagem para o seu fluxo de trabalho, sua lógica decide e o fluxo de trabalho responde. Se a verificação falhar ou expirar, o agente interromperá a chamada em vez de deixá-la passar.",
-        "Uma resposta para cada regra. Para cada guardrail, escolha o que acontece: bloquear a solicitação, redigir a partida e continuar ou enviar para revisão.",
-        "Aprovações onde as pessoas já trabalham. As avaliações podem ir para uma pessoa ou canal no Slack ou Microsoft Teams, ou para um fluxo de trabalho de aprovação que aprova automaticamente os casos claros e pergunta a uma pessoa sobre o resto. As ferramentas também podem exigir aprovação por conta própria.",
-        "Orçamentos. Um orçamento de sessão impede um agente de gastar muito em uma conversa; um orçamento mensal o sinaliza para revisão. As verificações de proteção baseadas em modelos também contam para o orçamento."
-      ]
     },
     {
       "source": "Google AI / DeepMind",
@@ -2157,37 +2250,6 @@
       ]
     },
     {
-      "source": "MIT Technology Review AI",
-      "section": "newsletters",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "date": "Thu, 17 Dec 2026 09:40:09",
-      "published_ts": 1797500409,
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "full_paragraphs": [
-        "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&nbsp;",
-        "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed.&nbsp;",
-        "Here’s what happened in AI in 2026, as captured in 10 charts.&nbsp;",
-        "Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive.",
-        "The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is itself generated by AI.&nbsp;",
-        "Computing power is getting harder to come by too. The amount of it used to train the most advanced models has grown fivefold every year since 2020, and keeping up with the demand could take another $6.7 trillion in data center spending by 2030. The costs are so steep that even the wealthiest AI companies are feeling the strain.&nbsp;",
-        "The way the investment in compute is spent and financed also raises questions about whether it’s sustainable. Chips inside data centers get swapped out after several years as newer technologies come on the market, leaving companies with a short window to earn back what they spent. What’s more, much of the investment in AI infrastructure is financed through borrowed money, while the payoff from adding more appears to be shrinking.&nbsp;",
-        "None of this means AI is about to hit a wall. It just means that the next phase of AI development could be defined less by scaling and more by smarter algorithms. For one thing, clever engineering is already leading to smaller, cheaper models that are increasingly capable. AI companies are also building AI that keeps learning after it’s released, takes more time to “think” before it answers, uses tools, and works with other AI agents.&nbsp;"
-      ],
-      "title_pt": "Estes 10 gráficos mostram o que mudou na IA em 2026",
-      "summary_pt": "Foi um ano louco para a IA. A tecnologia está sendo usada para lançar ataques cibernéticos massivos em todo o mundo, resolver alguns dos problemas mais difíceis da matemática e até mesmo melhorar a si mesma. Ao mesmo tempo, o boom da IA ​​continua a concentrar o poder entre um punhado de países e empresas, com a China a alcançar rapidamente…",
-      "full_paragraphs_pt": [
-        "A tecnologia está sendo usada para lançar ataques cibernéticos massivos em todo o mundo, resolver alguns dos problemas mais difíceis da matemática e até mesmo melhorar a si mesma.",
-        "Ao mesmo tempo, o boom da IA ​​continua a concentrar o poder entre um punhado de países e empresas, com a China a alcançar rapidamente os EUA. A IA está a apoiar a economia dos EUA e a mudar profundamente a vida das pessoas, mas o público tem muito pouco a dizer sobre a forma como é governada. Não é de admirar, portanto, que este ano também tenha havido uma reação que se acelerou.",
-        "Aqui está o que aconteceu na IA em 2026, conforme capturado em 10 gráficos.",
-        "Até agora, grandes modelos de linguagem por trás de chatbots como ChatGPT e Claude melhoraram e ficaram maiores. As empresas de IA treinaram-nos em enormes quantidades de texto extraído da Internet usando vastos bancos de chips de computador. Mas esta abordagem, chamada escalonamento, está agora sob pressão porque os novos dados são escassos e os chips estão a ficar astronomicamente caros.",
-        "Os modelos já foram treinados na maioria dos dados de boa qualidade disponíveis, e as empresas estão agora à procura de novas fontes, incluindo dados sintéticos que são gerados pela IA.",
-        "O poder da computação também está ficando mais difícil de obter. A quantidade utilizada para treinar os modelos mais avançados quintuplicou todos os anos desde 2020, e acompanhar a procura poderia exigir mais 6,7 biliões de dólares em gastos com centros de dados até 2030. Os custos são tão elevados que até as empresas de IA mais ricas estão a sentir a pressão.",
-        "A forma como o investimento em computação é gasto e financiado também levanta questões sobre a sua sustentabilidade. Os chips dentro dos data centers são trocados depois de vários anos, à medida que novas tecnologias chegam ao mercado, deixando as empresas com uma pequena janela para recuperar o que gastaram. Além disso, grande parte do investimento em infraestruturas de IA é financiado através de dinheiro emprestado, enquanto o retorno da adição de mais parece estar a diminuir.",
-        "Nada disso significa que a IA está prestes a atingir uma parede. Significa apenas que a próxima fase do desenvolvimento da IA ​​poderia ser definida menos pela escala e mais por algoritmos mais inteligentes. Por um lado, a engenharia inteligente já está a conduzir a modelos mais pequenos, mais baratos e cada vez mais capazes. As empresas de IA também estão construindo uma IA que continua aprendendo após ser lançada, leva mais tempo para “pensar” antes de responder, usa ferramentas e trabalha com outros agentes de IA."
-      ]
-    },
-    {
       "source": "TLDR AI",
       "section": "newsletters",
       "title": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
@@ -2215,37 +2277,6 @@
       "summary_pt": "Um agente de análise pode combinar dados de finanças, vendas e operações e ainda avaliar mal se sua empresa está no caminho certo para atingir suas metas. Precisa do...",
       "full_paragraphs_pt": [
         "Um agente de análise pode combinar dados de finanças, vendas e operações e ainda avaliar mal se sua empresa está no caminho certo para atingir suas metas. São necessárias as mesmas definições que suas equipes usam para medir o progresso. Por exemplo, vendas e finanças podem usar regras diferentes para contar clientes ou calcular receitas. Com a definição errada, um agente pode escrever SQL válido que responda a uma pergunta diferente…"
-      ]
-    },
-    {
-      "source": "MIT Technology Review AI",
-      "section": "newsletters",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "date": "Wed, 16 Dec 2026 14:00:00",
-      "published_ts": 1797429600,
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "full_paragraphs": [
-        "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&nbsp;",
-        "That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar.",
-        "The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes.",
-        "Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans.",
-        "The largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models.",
-        "Human traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person going to five websites when booking a holiday, it’ll be a thousand bots scouring the web for cheap hotels. “Bots are not just bad or good, but increasingly people are wanting them to act on behalf of humans, for things that humans would do,” says Ohlsen.&nbsp;",
-        "More and more of those agents are operated by Anthropic: Claude overtook ChatGPT in September, and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far.",
-        "To judge from web traffic, the biggest story in the world this year was the never-ending soap opera that is the US government. Cloudflare tried to identify 2026’s biggest news moments by tracking how the volume of human HTTP requests to news websites worldwide against the same time slot varied from week to week, looking for the biggest spikes.&nbsp;"
-      ],
-      "title_pt": "Os bots dominaram a Internet. Os dados confirmam isso",
-      "summary_pt": "A Internet nunca esteve tão ocupada, mas ao mesmo tempo parece terrivelmente solitária lá fora. Isso pode acontecer porque os bots agora superam os humanos pela primeira vez. Essa é a manchete da última análise anual elaborada pela empresa global de internet Cloudflare, uma espécie de Spotify Wrapped para o mundo inteiro…",
-      "full_paragraphs_pt": [
-        "A Internet nunca esteve tão ocupada, mas ao mesmo tempo parece terrivelmente solitária lá fora. Isso pode acontecer porque os bots agora superam os humanos pela primeira vez.",
-        "Essa é a manchete da última análise anual realizada pela empresa global de internet Cloudflare, uma espécie de Spotify Wrapped para todo o histórico de navegação do mundo. A Cloudflare opera uma das maiores redes de entrega de conteúdo do mundo, e sua posição entre usuários da web e sites dá à empresa um ponto de vista único para pesquisar quem está vendo o que online. “Por termos uma rede global e facilitar 20% do tráfego da Internet, acabamos vendo muitos sinais de atenção humana”, diz Lai Yi Ohlsen, chefe do Cloudflare Radar.",
-        "A primazia do exército de bots da internet é apenas uma das conclusões da análise sobre como a web está mudando. Continue lendo para descobrir quais tendências virais realmente se tornaram globais e o que realmente fez as pessoas pararem de navegar por alguns minutos.",
-        "A Cloudflare revelou pela primeira vez durante o verão que, de acordo com seu próprio algoritmo de detecção de bots, cerca de três em cada cinco solicitações HTTP vinham de bots e não de humanos.",
-        "O maior subconjunto identificável desses bots veio, na verdade, do Google, que ainda opera um mecanismo de busca em algum lugar abaixo de todos esses recursos de IA e usa rastreadores de busca para indexar sites, como tem feito há décadas. Mas a sua quota de tráfego (entre os web crawlers que se identificam) caiu de 37% em janeiro para 26% em novembro, à medida que o tráfego de bots da OpenAI e da Apple disparou. A Cloudflare diz que quando agrupou os bots por finalidade, surgiu uma tendência marcante: os rastreadores de pesquisa quase foram ultrapassados ​​por bots que vasculham a web em busca de dados para treinar modelos de IA.",
-        "O tráfego humano também aumentou, por isso não é como se as pessoas estivessem sendo substituídas por bots online. E, de fato, à medida que o uso de agentes de IA aumenta, é possível que, de qualquer maneira, grande parte desse tráfego de bots esteja sendo conduzido em nome de um ser humano. Em vez de uma pessoa acessar cinco sites ao reservar férias, serão mil bots vasculhando a web em busca de hotéis baratos. “Os bots não são apenas bons ou maus, mas cada vez mais as pessoas querem que eles ajam em nome dos humanos, por coisas que os humanos fariam”, diz Ohlsen.",
-        "Cada vez mais desses agentes são operados pela Anthropic: Claude ultrapassou o ChatGPT em setembro e foi responsável por uma média de 50% das solicitações de agentes de IA no último trimestre do ano até agora.",
-        "A julgar pelo tráfego da web, a maior história do mundo este ano foi a novela sem fim que é o governo dos EUA. A Cloudflare tentou identificar os maiores momentos noticiosos de 2026 rastreando como o volume de solicitações HTTP humanas para sites de notícias em todo o mundo no mesmo intervalo de tempo variava de semana para semana, procurando os maiores picos."
       ]
     },
     {
@@ -2651,19 +2682,6 @@
       "full_paragraphs": [],
       "title_pt": "'Em dois anos, toda a indústria será robô': marcas de roupas querem substituir modelos por imagens de IA - G1",
       "summary_pt": "'Em dois anos, toda a indústria será robôs': marcas de roupas querem substituir modelos por imagens de IA G1",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "Powering the Agent Development Lifecycle with any framework, from ADK to LangChain and beyond - Google for Developers Blog",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdFJUNkU4cHV6NWxnMzlUa3hyX2RpQTIxenRMM3p0WWpMQUVUZW9NSF83OGkwT0lRbVEwZV9hMy10SUNQY252bDJYakNUaXJnaGdmNmVGbjBYZE9jVnFody1tYmZyTFNaaEI5VjhEbUt0a1FkaU9EUnUwSEloWHlXV0RWeG83VERoaGQ2Wk45WDNWaWtPNzRLVUxkbUNpa3RzV1pwd2Z0ZXdlaTM4N2ZlRERnOWRMeEVJTmVlM2t5LXpscnJ0cUE?oc=5",
-      "date": "Wed, 21 Oct 2026 07:00:00",
-      "published_ts": 1792566000,
-      "summary": "Powering the Agent Development Lifecycle with any framework, from ADK to LangChain and beyond Google for Developers Blog",
-      "full_paragraphs": [],
-      "title_pt": "Potencializando o ciclo de vida de desenvolvimento de agentes com qualquer estrutura, de ADK a LangChain e muito mais - Blog Google for Developers",
-      "summary_pt": "Potencializando o ciclo de vida de desenvolvimento do agente com qualquer estrutura, do ADK ao LangChain e além do blog Google for Developers",
       "full_paragraphs_pt": []
     },
     {
