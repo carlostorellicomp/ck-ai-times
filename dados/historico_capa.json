@@ -53,8 +53,8 @@
       "https://blog.n8n.io/data-transformation-tools/"
     ],
     "2026-12-24": [
-      "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     ]
   },
   "seen_urls": {
@@ -453,6 +453,11 @@
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "2026-12-24",
     "https://github.com/thom-heinrich/piratecontextprotocol": "2026-12-24",
     "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "2026-12-24",
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "2026-12-24"
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "2026-12-24",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": "2026-12-24",
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "2026-12-24",
+    "https://huggingface.co/zai-org/GLM-5.4": "2026-12-24",
+    "https://www.ultralytics.com/blog/global-shutter-vs-rolling-shutter": "2026-12-24",
+    "https://www.ultralytics.com/blog/rknn-int8-accuracy-yolo26": "2026-12-24"
   }
 }
