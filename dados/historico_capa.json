@@ -54,7 +54,7 @@
     ],
     "2026-12-25": [
       "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "https://www.anthropic.com/news/updating-claudes-constitution"
+      "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     ]
   },
   "seen_urls": {
@@ -438,6 +438,9 @@
     "https://github.com/awslabs/aidlc-workflows": "2026-12-25",
     "https://github.com/BerriAI/litellm": "2026-12-25",
     "https://github.com/0x0funky/agent-sprite-forge": "2026-12-25",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5": "2026-12-25"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5": "2026-12-25",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026-12-25",
+    "https://github.com/Thysrael/Horizon": "2026-12-25",
+    "https://github.com/rmyndharis/OpenWA": "2026-12-25"
   }
 }
