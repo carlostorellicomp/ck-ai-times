@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-12": [
-      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-    ],
     "2026-12-13": [
       "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "https://www.anthropic.com/news/risk-report-updates"
@@ -55,20 +51,13 @@
     "2026-12-25": [
       "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ],
+    "2026-12-26": [
+      "https://www.anthropic.com/news/updating-claudes-constitution",
+      "https://www.ultralytics.com/blog/global-shutter-vs-rolling-shutter"
     ]
   },
   "seen_urls": {
-    "https://github.com/CopilotKit/OpenBot": "2026-12-12",
-    "https://github.com/twobirdsfly/Hentai-Park": "2026-12-12",
-    "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": "2026-12-12",
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYS1TTEszcDdKN2lZNVhwZURoeDdXMng3ZDB3bVhPNGh6YmVsb2k4cnB2aWswa0xvMnU5bDl5cUpVTWhpaTZlV3dxeTk4VW15bldOYmNvVDc3eVVoZjI2cnpNLUtKN0dpNUk5QTBLLV9QT0pPYXNpUWQzWTRuMFZ3TjBHbTViUDl6UmtFS3VzZlpuWEhPRjNtVmhpWDR0Yy1oMkFBMXVZOGZ1Q05NVFM1WE1QRDFCUzV1aG83VWlhMmhaRGlFUF9fanBFNGtEQjcwNE5CWmZrOTBuRm1XdjlYbVpEbnB6YVVuMm9MTXZJOXlkWkU?oc=5": "2026-12-12",
-    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": "2026-12-12",
-    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": "2026-12-12",
-    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": "2026-12-12",
-    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": "2026-12-12",
-    "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": "2026-12-12",
-    "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0": "2026-12-12",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dRY1VFMzVmNU1kOUtYeFVlTkVwSUtZbmNUUDMxRW5hNXh4c09CUm12TWtreUVoaVF0aEtqLUV5NTdDMUtBLVZFTG1OVFlNbWVrVHJ1eU52RG5ETXdBdmpYOHU4c09Xb1YzTXJoNVJpV1gwQS1VUTd0WnpMTXVHd1N5VGd4ZDlPMm9Jd3NhMkhjZw?oc=5": "2026-12-12",
     "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": "2026-12-13",
     "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": "2026-12-13",
     "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": "2026-12-13",
