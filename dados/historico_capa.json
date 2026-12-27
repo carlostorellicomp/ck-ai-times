@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     ],
     "2026-12-26": [
-      "https://www.anthropic.com/news/updating-claudes-constitution",
-      "https://www.ultralytics.com/blog/global-shutter-vs-rolling-shutter"
+      "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "https://www.anthropic.com/news/updating-claudes-constitution"
     ]
   },
   "seen_urls": {
@@ -434,6 +434,10 @@
     "https://github.com/future-agi/future-agi": "2026-12-26",
     "https://github.com/anthropics/claude-code-action": "2026-12-26",
     "https://github.com/meta/astryx": "2026-12-26",
-    "https://github.com/TanStack/table": "2026-12-26"
+    "https://github.com/TanStack/table": "2026-12-26",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": "2026-12-26",
+    "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "2026-12-26",
+    "https://huggingface.co/spaces/Poij3012/Myspace": "2026-12-26",
+    "https://github.com/agegr/pi-web": "2026-12-26"
   }
 }
