@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-13": [
-      "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "https://www.anthropic.com/news/risk-report-updates"
-    ],
     "2026-12-14": [
       "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
       "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
@@ -55,17 +51,13 @@
     "2026-12-26": [
       "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "https://www.anthropic.com/news/updating-claudes-constitution"
+    ],
+    "2026-12-27": [
+      "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "https://www.ultralytics.com/blog/global-shutter-vs-rolling-shutter"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": "2026-12-13",
-    "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": "2026-12-13",
-    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": "2026-12-13",
-    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": "2026-12-13",
-    "https://github.com/shiyu-coder/Kronos": "2026-12-13",
-    "https://github.com/antoniaci/blackbird": "2026-12-13",
-    "https://github.com/KeygraphHQ/shannon": "2026-12-13",
-    "https://github.com/lidge-jun/opencodex": "2026-12-13",
     "https://blog.n8n.io/agent-channels/": "2026-12-14",
     "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd": "2026-12-14",
     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "2026-12-14",
@@ -439,6 +431,12 @@
     "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "2026-12-26",
     "https://huggingface.co/spaces/Poij3012/Myspace": "2026-12-26",
     "https://github.com/agegr/pi-web": "2026-12-26",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5": "2026-12-26"
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5": "2026-12-26",
+    "https://github.com/Panniantong/Agent-Reach": "2026-12-27",
+    "https://github.com/sergebulaev/linkedin-skills": "2026-12-27",
+    "https://github.com/opendatalab/MinerU": "2026-12-27",
+    "https://github.com/lusor-ai/lusor": "2026-12-27",
+    "https://github.com/anhao/ai-pose-gallery-zh": "2026-12-27",
+    "https://github.com/cheaper-inference/OmniRoute": "2026-12-27"
   }
 }
