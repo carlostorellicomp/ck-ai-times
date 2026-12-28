@@ -53,8 +53,8 @@
       "https://www.deeplearning.ai/the-batch/tag/letters"
     ],
     "2026-12-28": [
-      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "https://www.anthropic.com/news/piloting-a-speed-limit"
+      "https://blog.n8n.io/muse-alternatives/",
+      "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
     ]
   },
   "seen_urls": {
@@ -437,6 +437,25 @@
     "https://www.deeplearning.ai/the-batch/issue-286": "2026-12-27",
     "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1": "2026-12-27",
     "https://huggingface.co/FermionResearch/Neutrino-2": "2026-12-27",
-    "https://news.ycombinator.com/item?id=51073954": "2026-12-27"
+    "https://news.ycombinator.com/item?id=51073954": "2026-12-27",
+    "https://blog.n8n.io/muse-alternatives/": "2026-12-28",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2026-12-28",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "2026-12-28",
+    "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": "2026-12-28",
+    "https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound": "2026-12-28",
+    "https://huggingface.co/TelegramMessenger/TinyASR": "2026-12-28",
+    "https://github.com/BitterSecurity/Decepticon": "2026-12-28",
+    "https://github.com/NVIDIA/warp": "2026-12-28",
+    "https://github.com/yushui2022/Moltskin-Browser": "2026-12-28",
+    "https://github.com/heygen-com/hyperframes": "2026-12-28",
+    "https://tldr.tech/ai/2026-12-28": "2026-12-28",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0ZQZjZDQkk1WVJNSGltYTNKYlQyaS13YWlwWEM2dE5sQ3U3TEhoc3R3d0tWcU1DUVF0LU81RVR1X3V5SzRYVnpXcjJUWFdpQ2VZcDRnYjNpTWg5ZzN5ZzZhdk1CbGVUZHRCY05WNnVabjhkNnk2NFMyRVprRkxHNU9DTVVkYTBsenMtM2lRWEs0QXZqSVhEUVNVLUozZ2ctaDdN?oc=5": "2026-12-28",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUw0Y0RCTTkzTGZtRzBkTlRKRVdGNU5mUjhLZFkzZUFjdW5tZmMwanJhUG42Y09zYlJVTGxRQkZVWDlRMEd5VE4zMnNuTC1VR19xVDgwZ0V5VmJiejNneElXVEk4M0g4b1ZIWldSNlhQXzhFRHVnTUpyMmRHVjdLdk5DOHZQNjQ3MXpKQUczeXpsT3BsUVNJQ21kb1daUQ?oc=5": "2026-12-28",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVVJQTNnWExwQjhEQ2dDcGdscERrQWlxSzNFWUdsZk0yNTdRYlMwcHV4eGdRcTF2cUlveFd6WGpZN3ViaUpNUG9icGV2R1pmbU5odkloQXg0NS1QOF9TSHhnRnVnOVZsY2NNRTgtYlpYZFRwaFoyZXJ4b1JlZDNWREVqalRqZw?oc=5": "2026-12-28",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWVzNlA5OU9ZcnExbS1IY0xSWklPdWl1SkU2UmxkS0F0aHhhX1NIS1hya2RvNlZ3LVlmb29mVHd5LU5oWUkzaGpnTmVKM281UThGUW96UWtGRWU1NDdfVDJqX1MtdFdka3ROQVE4Y3Y1TnhpeVJkNmgzWHJaRDYwdTIzV2FTSDNPWmVyUk5JR3FiM3J2eGdqUll2eW15anBfNlZGdg?oc=5": "2026-12-28",
+    "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "2026-12-28",
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": "2026-12-28",
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "2026-12-28",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-28"
   }
 }
