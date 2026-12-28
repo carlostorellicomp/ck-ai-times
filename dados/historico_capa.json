@@ -53,8 +53,8 @@
       "https://www.anthropic.com/news/updating-claudes-constitution"
     ],
     "2026-12-27": [
-      "https://www.anthropic.com/news/piloting-a-speed-limit",
-      "https://www.ultralytics.com/blog/global-shutter-vs-rolling-shutter"
+      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "https://www.deeplearning.ai/the-batch/tag/letters"
     ]
   },
   "seen_urls": {
@@ -437,6 +437,15 @@
     "https://github.com/opendatalab/MinerU": "2026-12-27",
     "https://github.com/lusor-ai/lusor": "2026-12-27",
     "https://github.com/anhao/ai-pose-gallery-zh": "2026-12-27",
-    "https://github.com/cheaper-inference/OmniRoute": "2026-12-27"
+    "https://github.com/cheaper-inference/OmniRoute": "2026-12-27",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "2026-12-27",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "2026-12-27",
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": "2026-12-27",
+    "https://www.deeplearning.ai/the-batch/tag/letters": "2026-12-27",
+    "https://www.deeplearning.ai/the-batch/introducing-deeplearning-ai-pro": "2026-12-27",
+    "https://www.deeplearning.ai/the-batch/issue-286": "2026-12-27",
+    "https://www.deeplearning.ai/the-batch/deepseek-r1-an-affordable-rival-to-openais-o1": "2026-12-27",
+    "https://huggingface.co/FermionResearch/Neutrino-2": "2026-12-27",
+    "https://news.ycombinator.com/item?id=51073954": "2026-12-27"
   }
 }
