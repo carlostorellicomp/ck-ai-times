@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-14": [
-      "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd",
-      "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
-    ],
     "2026-12-15": [
       "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
@@ -55,18 +51,13 @@
     "2026-12-27": [
       "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "https://www.deeplearning.ai/the-batch/tag/letters"
+    ],
+    "2026-12-28": [
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "https://www.anthropic.com/news/piloting-a-speed-limit"
     ]
   },
   "seen_urls": {
-    "https://blog.n8n.io/agent-channels/": "2026-12-14",
-    "https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd": "2026-12-14",
-    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "2026-12-14",
-    "https://github.com/openai/skills": "2026-12-14",
-    "https://github.com/k2-fsa/OmniVoice": "2026-12-14",
-    "https://github.com/heygen-com/hyperframes": "2026-12-14",
-    "https://github.com/paperclipai/paperclip": "2026-12-14",
-    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-14",
-    "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": "2026-12-14",
     "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": "2026-12-15",
     "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/": "2026-12-15",
     "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": "2026-12-15",
