@@ -1,9 +1,5 @@
 {
   "by_date": {
-    "2026-12-15": [
-      "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-    ],
     "2026-12-16": [
       "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
@@ -55,61 +51,13 @@
     "2026-12-28": [
       "https://blog.n8n.io/muse-alternatives/",
       "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    ],
+    "2026-12-29": [
+      "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     ]
   },
   "seen_urls": {
-    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": "2026-12-15",
-    "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/": "2026-12-15",
-    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": "2026-12-15",
-    "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15",
-    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": "2026-12-15",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": "2026-12-15",
-    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": "2026-12-15",
-    "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": "2026-12-15",
-    "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": "2026-12-15",
-    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": "2026-12-15",
-    "https://openai.com/index/meet-skydive": "2026-12-15",
-    "https://openai.com/index/is-insurance-the-answer": "2026-12-15",
-    "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": "2026-12-15",
-    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": "2026-12-15",
-    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": "2026-12-15",
-    "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/": "2026-12-15",
-    "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/": "2026-12-15",
-    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-15",
-    "https://www.ultralytics.com/blog/data-drift-detection": "2026-12-15",
-    "https://www.ultralytics.com/blog/rdk-x5-yolo26": "2026-12-15",
-    "https://www.ultralytics.com/blog/segmentation-annotation-tool": "2026-12-15",
-    "https://openai.com/index/preserving-human-understanding": "2026-12-15",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVFJMRGtHdy12TThIX2V1TDF0NldzR1M2ejZfQ004NUtFVzhIa2h1Q1VSUHZQdGNGVmhXUFRUR0FXX3B2akF3bFY2QkhFR1ZUVm1hcWRhV0huV05EZVV3ZmpFOEl5QWF1Q1lzWDc0cVZpbVF6bFEwb2JuRjI3amtVaDV4M1k5UUJnQUEycmVGYXVaZzJubWNZRXdZeTk2NVZ4NzU3MmRKalZUcGpmcFpjOGxabmliZlNSMVBicVZyOUJZWjlPLXAzcG5UVWJhRDA5eGxGU2liRlpOa1FxS2ZHbEF5RFc5S2VVeDBnRWM2XzVyTVAtN0E?oc=5": "2026-12-15",
-    "https://tldr.tech/ai/2026-12-14": "2026-12-15",
-    "https://news.ycombinator.com/item?id=50891739": "2026-12-15",
-    "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/": "2026-12-15",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85OXlyRGlPTjBvNmxSM3MtQnF0R2UtNi13d0FYU203dkhnaGtOa0Rjb2FvZ2xEX0ZZQTdLWUQzWmJxc0I0Z1ZZMG5QTG5sSURr?oc=5": "2026-12-15",
-    "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/": "2026-12-15",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajcyRFpUOG85OWxQbkd1ZDRxMWRiZGUyZ0xBRlg2TDVMS3dKUXJ0RzQxSG5ZMU9aaVNIa1M5SXdEV05NWmZ6WXVqalJtV05sUnVFcjA3LWFTenRISXVGMG00cHZiRXJnT05NYlRncWE2MWFLSU94cDZFdElZS2JBdjhvV2cwZjBiaXRfZzJJR1gwSjZEZkNjdU1zaUJUc2hTaERmZWNEVUlZeUtEM1FfaDdHVUdMeDhJemhkeTN2VTZfNmtf0gHTAUFVX3lxTE9heDNWUG5BWVN4TWpqN2RNQU0yN29wNGhQekFQaUdPeUtGZ25iYkhUbmhZLTNQQmRDYjZ4NG5lSGw3QzFNa3lNNlhpeGw0Q1hsd01wWUc5dnBlLTVzWVNucDgyYVJ3cHpQZTM4b1RjaDRVa0Q4OFJGZVNaVUlhTEdOc0hheUlRWFNKMDJVejZEMXdoVjBqaEpodXFEMUJoaDFBbTJsM3ZBOHc5MnFKSDlsRnp2dk5FZzM3cGFFQU5mTVFYLWpTTGJwbWp4UTNTS0VTQ1U?oc=5": "2026-12-15",
-    "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": "2026-12-15",
-    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": "2026-12-15",
-    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": "2026-12-15",
-    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": "2026-12-15",
-    "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": "2026-12-15",
-    "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": "2026-12-15",
-    "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": "2026-12-15",
-    "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": "2026-12-15",
-    "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice": "2026-12-15",
-    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": "2026-12-15",
-    "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15",
-    "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/": "2026-12-15",
-    "https://tldr.tech/ai/2026-12-15": "2026-12-15",
-    "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap": "2026-12-15",
-    "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6": "2026-12-15",
-    "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image": "2026-12-15",
-    "https://github.com/microsoft/markitdown": "2026-12-15",
-    "https://github.com/Anjok07/ultimatevocalremovergui": "2026-12-15",
-    "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": "2026-12-15",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU0NBUUZMUjNmT2hzT3BRYnd3QktaQlF5SVN5WDdVaHczRDZrTE96QTE2ZlRmZWJBZGgwTXp3VG11aWExZ2oybTc0WXVjTjZVVXp3dXRSblQ3RzZham1yV1E4ZHQ3SnliQjBqc3J3Yk1ITDllSWZhVlJpaE5Eci1OTUM2d1psYlJabUxpc20zNnU2Mk54ampQVV9BUDR3VVZLb3RiWkUzS0lkLUo3Yy1lNDJ4R3dlYWM4aE5Gd05XYWJfWThRZkFZcWx3YmNkMHdmNERDbnFfUDYyYS13dUtRYXItOVZOUUNnX1dyMWRn0gH8AUFVX3lxTE42X3R2bk5nNjF0NzFhQW9kT245X1FRb0w0VVV6OC1XMFpsYzFJWXBRS0J3TVlPdkpFMER1d0kzYVExbUVWQ3VGU0JkVzF1U3dBUDY2TEJiVjdwWUhydDE3eXBXLVpxODluSnRtejBCVmZWUUZkSDI1clVGQk5mUHZyMmNDSnRjY0ZxUWdBMXhPRGpuZW0yOTBTTTR6dXkzMlVzbDhNekh1SVJSUEpzUC0teFZGSF8ycWtCaUxOSzhGcmdMY0xBRDlUQ1hLT2F2Zk1EcWZFbUVOQnpoVElEcmxmOUJ5R0JZUkdXNGtCVzdsWENkNk1iRHJ1cXF4RA?oc=5": "2026-12-15",
-    "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": "2026-12-15",
-    "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": "2026-12-15",
-    "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": "2026-12-15",
     "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": "2026-12-16",
     "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": "2026-12-16",
     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": "2026-12-16",
@@ -456,6 +404,10 @@
     "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "2026-12-28",
     "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": "2026-12-28",
     "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "2026-12-28",
-    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-28"
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-28",
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2026-12-29",
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": "2026-12-29",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": "2026-12-29",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDVwdXBiWHlPbmUwbm9RUGllRWJjNkhIbk4tSnBZMTJxTDUwWFBqRHBHVlpGR3dIMUFCc2lzaUg5UVZNV0ZRTXhrV1J4WnVZOERQOXZjOWt6U1RIV3JqTmtPTTlvYlo3MVNmbVd4bXo4dm4tYzM0UjlsT1hLUzg1UmROZnpLNVNWUDlOcTRYd3pRRXliWkp1TTdJYng0SnJtSTJwTkxzYnZqU3ZQNng5U2U0dTViY3RNYXczbUdPNA?oc=5": "2026-12-29"
   }
 }
