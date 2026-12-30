@@ -53,8 +53,8 @@
       "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     ],
     "2026-12-30": [
-      "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     ]
   },
   "seen_urls": {
@@ -366,6 +366,31 @@
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "2026-12-29",
     "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026-12-29",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "2026-12-29",
-    "https://github.com/colombo-77/trapman": "2026-12-29"
+    "https://github.com/colombo-77/trapman": "2026-12-29",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": "2026-12-30",
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "2026-12-30",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "2026-12-30",
+    "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions": "2026-12-30",
+    "https://tldr.tech/ai/2026-12-30": "2026-12-30",
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5": "2026-12-30",
+    "https://www.ultralytics.com/blog/kimi-k3-2-flash-auto-annotation": "2026-12-30",
+    "https://www.ultralytics.com/blog/separate-reid-model-object-tracking": "2026-12-30",
+    "https://www.ultralytics.com/blog/multi-label-image-classification": "2026-12-30",
+    "https://www.ultralytics.com/blog/visual-prompting-reference-images": "2026-12-30",
+    "https://github.com/OpenBMB/VoxCPM": "2026-12-30",
+    "https://github.com/cursor/plugins": "2026-12-30",
+    "https://github.com/firecrawl/firecrawl": "2026-12-30",
+    "https://github.com/CopilotKit/OpenBot": "2026-12-30",
+    "https://github.com/flyhero/antumi": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUkQ2ZVBhOWxYcnRfZVJUdmxtWmlEVTNya1RZdTdtNmhJakZhRG93S254cF9JTUVFZ3psS2c1a3VJeFlNWVBpa0M4SUZtNmp2OFpDZGVqektrWXJfcHZ0YnktZzBNMXRpdXp5QlZIcnlxQ3pSSU5GTEFVTGhoNEQ2emE3WktEallTaUwtNEstTjdNRC1kZHgta0wxaGw5NG1JeG9xMg?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUG9lMDdpT042d1JURi1vUTF2NVJwT2oxZmF5QVZHMnFNa084M1k0MDI0bm03TFd4US1MWkd4YmVkc2ZIbmlDWGx0amNoRVQ3d2pTamtpdjlkeWlfZ3BvRUxDSGViZmk0V1RNUExnR3JQMk9hak1jQTZOaWJ3d3RudnphOTlpQUIzNkZOUzNOOEJKRlV6ZWVEWDRic0hQS0Y1WlRpWnhR?oc=5": "2026-12-30",
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGl6TjRNaElHVmdKclJMbEx0YWNOMWd1UXpBTU95X1dmeW5lcUl6UkM1cFBfV09ZVUVrcUVQdDBrU2JTY2otNkxOUERicGxLdHg3Rno4dWlrM1lQbDFzVk9tYzhtZm9mV1hMdVhXdVJZZDBJc0ZtRDdyMHRsWGhWdm0zRDl1ZjZiRFdrN2tfUGl1dWxHVTRXZVZQVQ?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNU1TaDIySko2dF9OVTFRS2pnb003WXRzNGlrYkg4TWRDVTlldE1sSm5sektDWFZ0cGJBMmlIN3o5T3FNcW81TU96cTZ3bDRVOTRUWnRsRUp5X2VBVXNfcU5PUjZzUTZPRjNNVnlGT2tsSWtsaDJCaFNycHJyVUZwclJoV19WcUxTLUluc2paeXM5RzZjcEE2WGpfNHI2WmJQSGc?oc=5": "2026-12-30",
+    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1RkSWNsSDZPeTlEQ1dOUmFhS1psRDJzbUtlT3lTRy1YdjJaN3VWUGdHa04wOUMtR1A2UXBvRS1FbUhfcFlOMWVXNjdXVDhlRjU5ckFDZDFWVEF6OWZ5VDROMWJFa05BWmRYYk1rOXMzNlFfSS1BV0lnYWoyN0xsYmo2clpoelYtS1REbmdZVjl5a281aHlSMUF1WVRzNWZSMHRZSkFNQ3l3YXhCOHJ4bkowLUxhUQ?oc=5": "2026-12-30",
+    "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5": "2026-12-30",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGhWdndBeGtwdDRQVmFmNE5qU3otWnlFenlJc0VDaDJBQXJaNkRiU0pFZTFieWZwT0I4RWotYkx6TXFRdDRjemg4NHBSc3gwQlJYSGdMVUhHNTJhdDlLbDJoYVFoTXNvX0t3cU4xRVdEOTdFcnB4NGN4cVZHWVA0YmsxNjMwMVlDR2UzNVdLWDQzRGZDOVp1S1FJaEZ6MWNYeXp2MTZyczV0TnF2d25LWXoyM2FYaVYxaFRNNHQ3YnZTMDk0aTljSWtIRmhjNlN2V0ZmMHRiMTAzdnhfTXo5UmFlZHFHN1k?oc=5": "2026-12-30"
   }
 }
