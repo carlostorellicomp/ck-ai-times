@@ -1,38 +1,38 @@
 {
-  "generated_at": "31/12/2026 às 14:16 (BRT)",
+  "generated_at": "31/12/2026 às 23:42 (BRT)",
   "date": "2026-12-31",
   "total_items": 98,
   "sources_status": {
-    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
-    "The Verge AI (Diário 24/7)": "OK (4 itens)",
-    "MIT Technology Review AI": "OK (4 itens)",
-    "TLDR AI": "OK (5 itens)",
     "Ars Technica AI": "OK (4 itens)",
+    "The Verge AI (Diário 24/7)": "OK (4 itens)",
+    "TechCrunch AI (Diário 24/7)": "OK (5 itens)",
     "OpenAI News": "OK (4 itens)",
+    "TLDR AI": "OK (5 itens)",
+    "MIT Technology Review AI": "OK (4 itens)",
     "One Useful Thing (Ethan Mollick)": "OK (3 itens)",
     "Anthropic News (Claude)": "OK (4 itens)",
     "Hugging Face Models": "OK (6 itens)",
     "Hugging Face Spaces": "OK (4 itens)",
     "The Rundown AI": "OK (4 itens)",
-    "Hacker News AI": "OK (5 itens)",
     "Google AI Blog": "OK (4 itens)",
-    "Microsoft Copilot & Azure AI": "OK (4 itens)",
     "NVIDIA Blog": "OK (4 itens)",
+    "Mercado IA Brasil": "OK (5 itens)",
     "n8n Blog": "OK (4 itens)",
+    "Microsoft Copilot & Azure AI": "OK (4 itens)",
+    "Hacker News AI": "OK (5 itens)",
+    "NVIDIA Developer Blog": "OK (4 itens)",
     "The Batch (Andrew Ng)": "ERRO: HTTP Error 403: Forbidden",
     "Ultralytics Blog": "OK (4 itens)",
-    "NVIDIA Developer Blog": "OK (4 itens)",
     "LangChain / LangGraph": "OK (4 itens)",
-    "LocalLLaMA & Open Source": "OK (4 itens)",
-    "Mercado IA Brasil": "OK (5 itens)",
     "GitHub Trending TypeScript": "OK (4 itens)",
     "GitHub Trending Python": "OK (5 itens)",
+    "LocalLLaMA & Open Source": "OK (4 itens)",
     "Ranking Top 50 LLMs (Artificial Analysis)": "OK (50 Top50 / 20 Open)"
   },
   "rankings": {
     "source_name": "Artificial Analysis — Intelligence Index (Oficial)",
     "source_url": "https://artificialanalysis.ai/leaderboards/models",
-    "total_evaluated": 106,
+    "total_evaluated": 107,
     "top50_overall": [
       {
         "name": "Claude Opus 5.6 (max)",
@@ -99,6 +99,28 @@
         "price_in": 8,
         "price_out": 40,
         "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+      },
+      {
+        "name": "Grok 5 (high)",
+        "creator": "SpaceX",
+        "intelligence_index": 59.78,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 500000,
+        "price_in": 2,
+        "price_out": 6,
+        "url": "https://artificialanalysis.ai/models/grok-5"
+      },
+      {
+        "name": "Grok 5 (max)",
+        "creator": "SpaceX",
+        "intelligence_index": 59.64,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 500000,
+        "price_in": 2,
+        "price_out": 6,
+        "url": "https://artificialanalysis.ai/models/grok-5"
       },
       {
         "name": "Gemini 4 Neon (xhigh)",
@@ -209,6 +231,17 @@
         "price_in": 3,
         "price_out": 15,
         "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+      },
+      {
+        "name": "Grok 5 (medium)",
+        "creator": "SpaceX",
+        "intelligence_index": 56.77,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 500000,
+        "price_in": 2,
+        "price_out": 6,
+        "url": "https://artificialanalysis.ai/models/grok-5"
       },
       {
         "name": "Gemini 4 Carbon (high)",
@@ -387,6 +420,17 @@
         "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
       },
       {
+        "name": "Grok 5 (low)",
+        "creator": "SpaceX",
+        "intelligence_index": 47.72,
+        "is_open_weights": false,
+        "is_reasoning": true,
+        "context_window": 500000,
+        "price_in": 2,
+        "price_out": 6,
+        "url": "https://artificialanalysis.ai/models/grok-5"
+      },
+      {
         "name": "Gemini 4 Hydrogen (high)",
         "creator": "Google",
         "intelligence_index": 47.27,
@@ -539,50 +583,6 @@
         "price_in": 0.3,
         "price_out": 1.2,
         "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
-      },
-      {
-        "name": "Qwen4 Max",
-        "creator": "Alibaba",
-        "intelligence_index": 39.44,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 983616,
-        "price_in": 1.5,
-        "price_out": 4.5,
-        "url": "https://artificialanalysis.ai/models/qwen4-max"
-      },
-      {
-        "name": "Gemini 4 Neon (low)",
-        "creator": "Google",
-        "intelligence_index": 38.8,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 3,
-        "price_out": 15,
-        "url": "https://artificialanalysis.ai/models/gemini-4-neon"
-      },
-      {
-        "name": "GPT-6.3 Astra (low)",
-        "creator": "OpenAI",
-        "intelligence_index": 38.63,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 8,
-        "price_out": 40,
-        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
-      },
-      {
-        "name": "GPT-6.1 Terra (high)",
-        "creator": "OpenAI",
-        "intelligence_index": 37.93,
-        "is_open_weights": false,
-        "is_reasoning": true,
-        "context_window": 1000000,
-        "price_in": 1,
-        "price_out": 5,
-        "url": "https://artificialanalysis.ai/models/gpt-6-1-terra"
       }
     ],
     "top20_open_source": [
@@ -686,7 +686,7 @@
         "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
       },
       {
-        "name": "Xing4.1-flash",
+        "name": "Xing4.1-Flash",
         "creator": "China Telecom AI",
         "intelligence_index": 32.63,
         "is_open_weights": true,
@@ -810,17 +810,97 @@
   },
   "items": [
     {
-      "source": "LangChain / LangGraph",
-      "section": "industria",
-      "title": "@hwchase17 shares a deployable template for LangChain’s most-used AI teammate - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ja3RCMGQxVEZhTHkwb2JRZ0EtcDVyczdGTmd0SVBOZW9RbF9BUU5qYWhtTlBZeWVkMzRKREhjM2JZdw?oc=5",
-      "date": "Thu, 31 Dec 2026 14:48:24",
-      "published_ts": 1798728504,
-      "summary": "@hwchase17 shares a deployable template for LangChain’s most-used AI teammate Digg",
-      "full_paragraphs": [],
-      "title_pt": "@ hwchase17 compartilha um modelo implantável para o companheiro de equipe de IA mais usado da LangChain - Digg",
-      "summary_pt": "@ hwchase17 compartilha um modelo implantável para o companheiro de equipe de IA mais usado da LangChain, Digg",
-      "full_paragraphs_pt": []
+      "source": "The Verge AI",
+      "section": "newsletters",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "date": "2026-12-31T17:50:12-05:00",
+      "published_ts": 1798757412,
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "full_paragraphs": [
+        "Posts from this topic will be added to your daily email digest and your homepage feed.",
+        "Tech companies wield enormous power over the nation’s energy systems.",
+        "Posts from this author will be added to your daily email digest and your homepage feed.",
+        "At the start of the year, Meta’s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations.",
+        "“We’re very nervous,” one nearby resident told The Verge in February. “We can’t imagine the changes that are coming.”",
+        "They spoke too soon. Since then, the project has ballooned, with Entergy now planning to build 10 new gas plants as the data center proposal has grown in scale to a $50 billion project requiring quadruple the peak electricity demand of New Orleans.",
+        "It’s emblematic of the changes taking place this year as generative AI drives the construction of massive data centers across the US. Tech companies have become power brokers, inciting the build-out of new energy infrastructure that might even outlast the data centers they’re supposed to serve. After struggling to reconcile their own climate commitments with their AI ambitions, these tech giants are throwing money at whatever sources of power they can secure, becoming a driving force behind renewable projects and the resurgence of nuclear energy while simultaneously deepening America’s reliance on fossil fuels. Some data center developers are resorting to generating on-site power, creating a kind of shadow grid built purely to serve AI data centers.",
+        "Tech companies are essentially energy companies now, says Chris Seiple, vice chairman of energy transition and power & renewables at Wood Mackenzie. “They’re not just buyers of power anymore.”"
+      ],
+      "title_pt": "O maior jogo de poder de 2026",
+      "summary_pt": "No início do ano, esperava-se que o novo data center de IA da Meta na zona rural da Louisiana consumisse o triplo da quantidade de eletricidade anual que a cidade de Nova Orleans usa. A concessionária local Entergy pretendia construir três novas usinas de gás para atender às demandas de energia do projeto de US$ 27 bilhões. Esses planos eram mais [...]",
+      "full_paragraphs_pt": [
+        "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "As empresas de tecnologia exercem um enorme poder sobre os sistemas energéticos do país.",
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
+        "No início do ano, esperava-se que o novo data center de IA da Meta na zona rural da Louisiana consumisse o triplo da quantidade de eletricidade anual que a cidade de Nova Orleans usa. A concessionária local Entergy pretendia construir três novas usinas de gás para atender às demandas de energia do projeto de US$ 27 bilhões. Estes planos foram mais do que suficientes para suscitar receios sobre a forma como a procura adicional poderia aumentar as contas de electricidade, para além da construção interromper a vida tranquila das famílias que ali viveram e cultivaram durante gerações.",
+        "“Estamos muito nervosos”, disse um residente próximo ao The Verge em fevereiro. “Não podemos imaginar as mudanças que estão por vir.”",
+        "Eles falaram cedo demais. Desde então, o projecto cresceu, com a Entergy a planear agora construir 10 novas fábricas de gás, à medida que a proposta do centro de dados cresceu em escala para um projecto de 50 mil milhões de dólares, exigindo quadruplicar a procura de electricidade de pico de Nova Orleães.",
+        "É emblemático das mudanças que ocorrem este ano, à medida que a IA generativa impulsiona a construção de centros de dados massivos nos EUA. As empresas tecnológicas tornaram-se corretores de poder, incitando a construção de novas infra-estruturas energéticas que poderão até durar mais do que os centros de dados que deveriam servir. Depois de lutarem para conciliar os seus próprios compromissos climáticos com as suas ambições de IA, estes gigantes tecnológicos estão a investir dinheiro em todas as fontes de energia que conseguem assegurar, tornando-se uma força motriz por trás de projectos renováveis ​​e do ressurgimento da energia nuclear, ao mesmo tempo que aprofundam a dependência da América dos combustíveis fósseis. Alguns desenvolvedores de data centers estão recorrendo à geração de energia no local, criando uma espécie de grade sombria construída exclusivamente para servir data centers de IA.",
+        "As empresas de tecnologia são hoje essencialmente empresas de energia, afirma Chris Seiple, vice-presidente de transição energética e energia e energias renováveis ​​da Wood Mackenzie. “Eles não são mais apenas compradores de energia.”"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "date": "Thu, 31 Dec 2026 19:27:58",
+      "published_ts": 1798745278,
+      "summary": "As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to the Riemann hypothesis. (They wer",
+      "full_paragraphs": [
+        "As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to the Riemann hypothesis.",
+        "(They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.)",
+        "What the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach. James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him.",
+        "It all underscores just how fast things are moving. As recently as January, the renowned UCLA mathematician Terence Tao, who two years ago suggested that AI might never beat its human teachers, likened the latest AI models to a clever student who’d memorized everything for a test without really understanding the concepts.",
+        "Credit where it’s due, though: Humans still came up with the big questions. And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world.",
+        "As for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of older ones. As an example, he tells the outlet, “Gutenberg invented the printing press by borrowing the screw press from vineyards and winemaking, and adapting this technology from a completely unrelated field.”",
+        "His point is that even remixed ideas can be new, and that if that remix is useful, “then you have to see it as a new idea.”",
+        "When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence."
+      ],
+      "title_pt": "A IA está criando uma matemática que até os especialistas acham estranha",
+      "summary_pt": "Como observa um novo artigo do New York Times, a OpenAI liberou seus agentes de IA neste outono para caçar avanços em matemática e ciência da computação. Usando uma mistura dos dois, que agora é chamada de “geometria tensorial”, eles quebraram a hipótese de Riemann, muitas vezes descrita como o maior problema não resolvido em matemática. O método surgiu do trabalho da IA ​​em um problema sobre os circuitos lógicos dentro dos chips de computador. Em seguida, aplicou praticamente a mesma técnica a um grande problema de álgebra e, finalmente, à hipótese de Riemann. (Eles eram",
+      "full_paragraphs_pt": [
+        "Como observa um novo artigo do New York Times, a OpenAI liberou seus agentes de IA neste outono para caçar avanços em matemática e ciência da computação. Usando uma mistura dos dois, que agora é chamada de “geometria tensorial”, eles quebraram a hipótese de Riemann, muitas vezes descrita como o maior problema não resolvido em matemática. O método surgiu do trabalho da IA ​​em um problema sobre os circuitos lógicos dentro dos chips de computador. Em seguida, aplicou praticamente a mesma técnica a um grande problema de álgebra e, finalmente, à hipótese de Riemann.",
+        "(Eles não foram os primeiros; um pesquisador da Anthropic anunciou uma prova três semanas antes, seguindo um caminho muito diferente com o software Claude da empresa, e tem havido algumas disputas verbais sobre quem pode receber o crédito por quê. Para aumentar o drama, no mesmo dia desse anúncio, apareceu uma prova do pesquisador de Stanford, Alessandro Masullo, que um professor de lá descreveu como totalmente livre de IA.)",
+        "O que o Times aponta é o facto de que mesmo os principais matemáticos dizem que ainda não compreendem completamente a nova abordagem. James Maynard, um teórico dos números de Oxford e antigo cético, diz que estes sistemas estão a começar a construir teorias reais e que a matemática lhe parece totalmente estranha.",
+        "Tudo isso ressalta o quão rápido as coisas estão acontecendo. Ainda em Janeiro, o renomado matemático da UCLA Terence Tao, que há dois anos sugeriu que a IA talvez nunca vencesse os seus professores humanos, comparou os mais recentes modelos de IA a um aluno inteligente que memorizou tudo para um teste sem realmente compreender os conceitos.",
+        "Porém, o crédito é devido: os humanos ainda surgiram com as grandes questões. E se servir de consolo, a física e a biologia serão mais difíceis para a IA porque as novas ideias têm de ser testadas no mundo real.",
+        "Quanto a saber se a IA está realmente apresentando novas ideias, o escritor Steven Johnson, que agora trabalha no Gemini Notebook, a ferramenta de pesquisa de IA do Google (anteriormente chamada de NotebookLM), aponta ao Times que a maioria das ideias são remixes de ideias mais antigas. Por exemplo, ele diz ao outlet: “Gutenberg inventou a imprensa pegando emprestada a prensa de parafuso dos vinhedos e da produção de vinho e adaptando essa tecnologia de um campo completamente não relacionado”.",
+        "O que ele quer dizer é que mesmo ideias remixadas podem ser novas e que, se esse remix for útil, “então você tem que vê-lo como uma ideia nova”.",
+        "Quando você compra por meio de links em nossos artigos, podemos ganhar uma pequena comissão. Isso não afeta nossa independência editorial."
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "section": "newsletters",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "date": "Thu, 31 Dec 2026 18:30:00",
+      "published_ts": 1798741800,
+      "summary": "It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January. Vibe-coding startup Rocket set its shutdown for Dec. 31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year’s end. Even tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets. According to a 2",
+      "full_paragraphs": [
+        "It’s been a rough year for some AI startups. In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding. Since then, OpenAI-backed note-taking app Mem has announced it will close in January. Vibe-coding startup Rocket set its shutdown for Dec. 31, rival Anything is dropping its AI app builder, and AI dating app Sitch plans to close at year’s end.",
+        "Even tech giants like Google, Microsoft, and OpenAI have had to abandon or rethink some of their ambitious AI bets. According to a 2025 report from S&P Global Market Intelligence, 42% of companies abandon most of their AI initiatives before they reach production. The reasons vary: insufficient funding, technical challenges, competition, difficulty scaling, or just weak user demand.",
+        "The result is a growing AI graveyard. Below is a look at some of the most notable AI products, startups, launches, and bets that have shut down, pivoted, or significantly missed expectations. Think of it less as a scorecard of flops than as a record of what these attempts can (hopefully) teach the rest of the industry.",
+        "Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. (The startup had also spent $2 million acquiring the Anything.com domain in 2025.)",
+        "The company is also winding down the current version of Skydive, an AI agent-building platform it launched in August 2026. (This is not to be confused with OpenAI’s new AI computer interface, also called Skydive.) Both of Anything’s services are scheduled to go offline on January 4, 2027. Anything hasn’t disclosed the reasons behind its decision or detailed its future plans.",
+        "The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December 2026.",
+        "The decision came after investors backed out of a planned funding round after co-founder and CEO Vishal Virani experienced a serious medical condition. At that point, the startup had only a couple of months of runway remaining, a company spokesperson told TechCrunch.",
+        "One of the OpenAI Startup Fund’s first four investments, Mem was an AI-powered note-taking app that helped users organize their notes and find information without having to sort everything into folders. The startup had raised $29 million by 2022, when it was valued at $110 million."
+      ],
+      "title_pt": "O cemitério da IA: uma lista contínua de projetos e startups que não deram certo",
+      "summary_pt": "Foi um ano difícil para algumas startups de IA. Em outubro, a plataforma de chatbot Character.ai pediu falência apenas cinco anos após sua fundação. Desde então, o aplicativo de anotações Mem, apoiado pela OpenAI, anunciou que será fechado em janeiro. A startup de codificação Vibe, Rocket, definiu seu encerramento para 31 de dezembro, a rival Anything está abandonando seu construtor de aplicativos de IA e o aplicativo de namoro de IA Sitch planeja fechar no final do ano. Até mesmo gigantes da tecnologia como Google, Microsoft e OpenAI tiveram que abandonar ou repensar algumas de suas ambiciosas apostas em IA. De acordo com um 2",
+      "full_paragraphs_pt": [
+        "Foi um ano difícil para algumas startups de IA. Em outubro, a plataforma de chatbot Character.ai pediu falência apenas cinco anos após sua fundação. Desde então, o aplicativo de anotações Mem, apoiado pela OpenAI, anunciou que será fechado em janeiro. A startup de codificação Vibe, Rocket, definiu seu encerramento para 31 de dezembro, a rival Anything está abandonando seu construtor de aplicativos de IA e o aplicativo de namoro de IA Sitch planeja fechar no final do ano.",
+        "Até mesmo gigantes da tecnologia como Google, Microsoft e OpenAI tiveram que abandonar ou repensar algumas de suas ambiciosas apostas em IA. De acordo com um relatório de 2025 da S&P Global Market Intelligence, 42% das empresas abandonam a maioria das suas iniciativas de IA antes de atingirem a produção. As razões variam: financiamento insuficiente, desafios técnicos, concorrência, dificuldade de expansão ou apenas fraca procura dos utilizadores.",
+        "O resultado é um cemitério de IA crescente. Abaixo está uma olhada em alguns dos mais notáveis ​​produtos, startups, lançamentos e apostas de IA que encerraram, mudaram ou perderam significativamente as expectativas. Pense nisso menos como um placar de fracassos do que como um registro do que essas tentativas podem (espero) ensinar ao resto da indústria.",
+        "A startup Vibe-coding Anything anunciou em dezembro de 2026 que descontinuaria seu construtor de aplicativos baseado em IA, pouco mais de um ano depois de levantar US$ 11 milhões em uma avaliação de US$ 100 milhões. (A startup também gastou US$ 2 milhões adquirindo o domínio Anything.com em 2025.)",
+        "A empresa também está encerrando a versão atual do Skydive, uma plataforma de construção de agentes de IA lançada em agosto de 2026. (Isso não deve ser confundido com a nova interface de computador de IA da OpenAI, também chamada de Skydive.) Ambos os serviços da Anything estão programados para ficar offline em 4 de janeiro de 2027. Anything não revelou os motivos por trás de sua decisão nem detalhou seus planos futuros.",
+        "A startup indiana de codificação de vibração Rocket, que competiu com Lovable e Replit, anunciou em novembro de 2026 que seria encerrada no final de dezembro de 2026.",
+        "A decisão veio depois que os investidores desistiram de uma rodada de financiamento planejada, depois que o cofundador e CEO Vishal Virani passou por um problema médico grave. Nesse ponto, a startup tinha apenas alguns meses restantes, disse um porta-voz da empresa ao TechCrunch.",
+        "Um dos primeiros quatro investimentos do OpenAI Startup Fund, o Mem era um aplicativo de anotações com tecnologia de IA que ajudava os usuários a organizar suas anotações e encontrar informações sem ter que classificar tudo em pastas. A startup arrecadou US$ 29 milhões até 2022, quando foi avaliada em US$ 110 milhões."
+      ]
     },
     {
       "source": "The Rundown AI",
@@ -854,32 +934,6 @@
       ]
     },
     {
-      "source": "LocalLLaMA / Open-Source",
-      "section": "tempo_real",
-      "title": "PSA: Check your offline dumps for hidden Unicode tag-block prompt injections (One in Wikipedia found) - Reddit",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEUyV3JoTzZjeFo3cHFZTEZ2VFJ4aGozZE1hb05pN1B1NXJZVmpsQVpnYmZEMmJ3S0tuY0E0ZmZFQ0h2WVAwakVIVkhqRzJhNjlEYkFaajZsdnF6ek5CUXJEaVRpNmdUV0JKOWNnOHZsYzZRdTdaMHJaSE5zQnJpWWNzZElzc3djQ0V1VUZBeXFUYkZmYVFVWHF2QWoxLWdtNjhr?oc=5",
-      "date": "Thu, 31 Dec 2026 03:38:34",
-      "published_ts": 1798688314,
-      "summary": "PSA: Check your offline dumps for hidden Unicode tag-block prompt injections (One in Wikipedia found) Reddit",
-      "full_paragraphs": [],
-      "title_pt": "PSA: verifique seus dumps off-line em busca de injeções ocultas de prompt de bloco de tags Unicode (encontrado um na Wikipedia) - Reddit",
-      "summary_pt": "PSA: verifique seus dumps off-line em busca de injeções ocultas de prompt de bloco de tags Unicode (encontrado um na Wikipedia) Reddit",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "TLDR AI",
-      "section": "newsletters",
-      "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
-      "url": "https://tldr.tech/ai/2026-12-31",
-      "date": "Thu, 31 Dec 2026 00:00:00",
-      "published_ts": 1798675200,
-      "summary": "",
-      "full_paragraphs": [],
-      "title_pt": "Grok 5 beta 🤖, Anthropic prioriza segurança 🔒, Qwen-Image-3.5 🎨",
-      "summary_pt": "",
-      "full_paragraphs_pt": []
-    },
-    {
       "source": "Anthropic News (Claude)",
       "section": "labs",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -893,7 +947,7 @@
         "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
         "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Declaração conjunta da Anthropic e OpenAI sobre avanços recentes em criptografia",
       "summary_pt": "Nos últimos meses, ao testar modelos não lançados, pesquisadores da Anthropic e da OpenAI encontraram separadamente pontos fracos em algumas das criptografias que protegem a Internet. As fraquezas estão na matemática subjacente e sempre existiram. Estas descobertas não afetam os padrões pós-quânticos do NIST e não são uma ameaça imediata para o público. Relatamos prontamente essas fraquezas ao governo dos EUA e temos trabalhado em estreita colaboração com eles desde então, incluindo consultas estreitas sobre o que divulgar e o que",
       "full_paragraphs_pt": [
@@ -921,7 +975,7 @@
         "The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage. We aim to stay open to changes in our approach, both large and small, and to follow relevant evidence and arguments where they lead.",
         "One change we’ve made in v2 is to shorten the document significantly to make it clearer and easier to engage with. Where we have removed material, this doesn’t necessarily reflect a change in our views or in how we want Claude to behave."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Atualizando a constituição de Claude",
       "summary_pt": "Hoje estamos publicando uma versão atualizada da constituição de Claude, que descreve o caráter e o comportamento que buscamos no treinamento de Claude. Claude está se tornando mais capaz e trabalhando com mais autonomia, inclusive em situações que não podemos prever e em tarefas que os humanos nem sempre conseguem verificar. Isso torna o personagem de Claude ainda mais importante. Queremos que Claude seja prestativo e honesto, que se preocupe com as pessoas que ajuda e, acima de tudo, que seja seguro e confiável. A constituição estabelece esses padrões e ex",
       "full_paragraphs_pt": [
@@ -952,7 +1006,7 @@
         "In hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. However, early results can be mixed, as ours were, and any future regulation would need clear rules for which models trigger a waiting period. 2",
         "Our pilot policy focused on slowing the capabilities work that most contributes to RSI without delaying critical safety work. To differentiate the two, we looked at the main goal of each task. If the goal was to make future frontier models better at solving harder problems, or faster and easier to train, we counted it as capabilities research. If the goal and primary effect were to prevent harm or help models behave as intended, we considered it safety work. The boundary wasn’t always clear, as some safety work can improve capabilities as a side effect. For example, teaching a model when to proceed on its own and when to check with a human can make it safer, but also more useful."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Pilotando um limite de velocidade para o autoaperfeiçoamento da IA",
       "summary_pt": "Em 30 de novembro, anunciamos um pequeno passo em direção a um “limite de velocidade” no uso de IA para construir uma IA mais avançada. Como piloto, adoptaríamos um período de espera de 14 dias, durante o qual um novo modelo de fronteira poderia ser utilizado para trabalhos de segurança, mas não para investigação de capacidades. Recentemente completamos nosso primeiro período de espera e estamos compartilhando o que aprendemos. Este piloto faz parte de um esforço mais amplo para manter os humanos informados à medida que a IA assume mais do seu próprio desenvolvimento. Quanto mais capazes os modelos de IA se tornarem em pesquisa e desenvolvimento de IA, mais rápido será o",
       "full_paragraphs_pt": [
@@ -983,7 +1037,7 @@
         "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
         "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Expandindo nossas salvaguardas na pesquisa de IA",
       "summary_pt": "Por Sam McCandlish, cofundador e responsável pelo dimensionamento responsável Estamos expandindo as salvaguardas sobre o uso de Claude para pesquisas de IA. Começando com nosso próximo modelo Opus, bloquearemos a pesquisa sobre pré-treinamento, a primeira etapa da construção de grandes modelos de linguagem (LLMs). Desde o lançamento do Claude Fable 5.2, também fizemos alterações direcionadas na forma como treinamos modelos lançados publicamente, a fim de diminuir a rapidez com que cada novo modelo melhora na pesquisa e desenvolvimento do LLM. Ambas as medidas são concebidas para impedir que estes modelos avancem",
       "full_paragraphs_pt": [
@@ -1003,11 +1057,11 @@
       "title": "TelegramMessenger/TinyASR (automatic-speech-recognition)",
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 3,607 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 3,755 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "TelegramMessenger/TinyASR (automatic-speech-recognition)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 3,607 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'automatic-speech-recognition', com 3,755 curtidas e 0 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1016,24 +1070,11 @@
       "title": "openbmb/MiniCPM-o-5_5 (any-to-any)",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'any-to-any', com 923 curtidas e 702 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'any-to-any', com 959 curtidas e 3,182 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "openbmb/MiniCPM-o-5_5 (any-to-any)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'any-to-any', com 923 curtidas e 702 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Hugging Face Models",
-      "section": "tempo_real",
-      "title": "FermionResearch/Neutrino-2 (text-generation)",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,221 curtidas e 19,361 downloads no mês. Pode ser avaliado para uso local (on-premise).",
-      "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "FermionResearch/Neutrino-2 (text-generation)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,221 curtidas e 19,361 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'any-to-any', com 959 curtidas e 3,182 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1042,11 +1083,24 @@
       "title": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 12,625 curtidas e 620,206 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 12,688 curtidas e 639,930 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Qwen/Qwen4-35B-A3B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 12,625 curtidas e 620,206 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 12,688 curtidas e 639,930 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Hugging Face Models",
+      "section": "tempo_real",
+      "title": "FermionResearch/Neutrino-2 (text-generation)",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "date": "Trending",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,243 curtidas e 21,384 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "full_paragraphs": [],
+      "published_ts": 1798706574,
+      "title_pt": "FermionResearch/Neutrino-2 (text-generation)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-generation', com 1,243 curtidas e 21,384 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1055,24 +1109,24 @@
       "title": "sand-ai/MAGI-2 (text-to-video)",
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-video', com 668 curtidas e 1,113 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-video', com 687 curtidas e 1,919 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "sand-ai/MAGI-2 (text-to-video)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-video', com 668 curtidas e 1,113 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-video', com 687 curtidas e 1,919 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
       "source": "Hugging Face Models",
       "section": "tempo_real",
-      "title": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "neuphonic/neutts-mini-1 (text-to-speech)",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "date": "Trending",
-      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,597 curtidas e 106,653 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "summary": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-speech', com 1,017 curtidas e 22,587 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "meta-models/Muse-Glimmer-1.5-30B (image-text-to-text)",
-      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'image-text-to-text', com 2,597 curtidas e 106,653 downloads no mês. Pode ser avaliado para uso local (on-premise).",
+      "published_ts": 1798706574,
+      "title_pt": "neuphonic/neutts-mini-1 (text-to-speech)",
+      "summary_pt": "Modelo open-source em alta no Hugging Face para a categoria 'text-to-speech', com 1,017 curtidas e 22,587 downloads no mês. Pode ser avaliado para uso local (on-premise).",
       "full_paragraphs_pt": []
     },
     {
@@ -1081,9 +1135,9 @@
       "title": "Space: OpenEvals/local-llm-leaderboard",
       "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 1,704 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 1,734 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Espaço: OpenEvals/local-llm-leaderboard",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (static), acumulando 284 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1094,9 +1148,9 @@
       "title": "Space: Poij3012/Myspace",
       "url": "https://huggingface.co/spaces/Poij3012/Myspace",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 490 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 503 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Espaço: Poij3012/Myspace",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 245 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1107,9 +1161,9 @@
       "title": "Space: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 464 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 481 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Espaço: Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 344 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1120,9 +1174,9 @@
       "title": "Space: hugging-apps/bfs-best-face-swap",
       "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "date": "Trending",
-      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,660 curtidas da comunidade de engenharia de IA.",
+      "summary": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,667 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Espaço: abraçando-apps/bfs-best-face-swap",
       "summary_pt": "Aplicação demonstrativa interativa em alta no Hugging Face (gradio), acumulando 1,660 curtidas da comunidade de engenharia de IA.",
       "full_paragraphs_pt": []
@@ -1144,7 +1198,7 @@
         "If you label upright boxes and have a Kimi key with available balance, all three models are open to you, and the scores start to matter.",
         "Moonshot AI launched Kimi K3.2 Flash on December 22, 2026. The scores come from UL37, the Ultralytics Platform benchmark for auto-annotation. It gives each model the class names from 36 real detection datasets, 10 images per dataset, and compares the boxes it returns with the dataset's own labels. The overall score averages the 36 datasets equally. Every image runs through the same annotation pipeline you use on Ultralytics Platform, and the method is public."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Anotação automática de flash Kimi K3 2",
       "summary_pt": "Kimi K3.2 Flash marcou 0,455 mAP 50 vs 0,410 para Kimi K3.1 Pro na plataforma Ultralytics, com uma mediana de 4,0 s vs 22,2 s. Veja quando o Ultralytics VLM se adapta melhor. Se sua equipe faz anotações automáticas na plataforma Ultralytics com uma chave Kimi, teste primeiro o Kimi K3.2 Flash e mantenha o Kimi K3.1 Pro para os tipos de imagem em que ele ainda vence em seus próprios dados. No benchmark da plataforma Ultralytics, o modelo Flash desenhou caixas mais precisas do que o modelo Pro, respondeu em média 4,0 segundos em vez de 22,2 e concluiu todas as solicitações.",
       "full_paragraphs_pt": [
@@ -1175,7 +1229,7 @@
         "Motion runs out of answers when two people cross or a forklift disappears behind a rack. Appearance fills the gap, and there are two ways to get it:",
         "Our earlier comparison of ByteTrack, BoT-SORT and Ultralytics Tracker tested the presets as they ship, with ReID off for the alternatives. This study asks the follow-up question: what happens when you give those trackers a dedicated ReID model?"
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Rastreamento de objeto de modelo Reid separado",
       "summary_pt": "O Ultralytics Tracker teve média de 63,63 HOTA sem modelo ReID externo, contra 60,03 para o melhor rastreador alternativo com um. Veja quando o ReID ganha latência. O rastreamento de objetos precisa de uma segunda rede neural apenas para lembrar quem é quem? Em uma única câmera, geralmente não. Se você precisar reconhecer a mesma pessoa ou veículo em uma câmera diferente, precisará de uma etapa extra de correspondência, e um modelo de reidentificação (ReID) que transforma cada objeto em uma incorporação é a ferramenta usual para isso.",
       "full_paragraphs_pt": [
@@ -1206,7 +1260,7 @@
         "A label describes the whole image, never a person in it. If a photo holds four workers and the model returns helmet and no_gloves, it is telling you both are present somewhere. You don't know who is missing gloves.",
         "When the answer must be per person, detect people first and run the multi-label classifier on each crop. The Academy lesson on combining tasks in one pipeline shows that pattern, and why the classifier should train on the detector's own crops. When you need a box around each item, go straight to detection. Our guide to image classification vs object detection covers that choice for inspection lines."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Classificação de imagens com vários rótulos",
       "summary_pt": "A classificação de imagens com vários rótulos fornece uma foto para cada rótulo aplicável. Aprenda como rotular dados, treinar o Ultralytics YOLO e definir um limite por rótulo. A classificação de imagens com vários rótulos fornece uma imagem para cada rótulo que se aplica a ela: a foto de um trabalhador pode ser capacete, colete e luvas ao mesmo tempo, ou nenhum deles. O modelo pontua cada rótulo separadamente e você mantém os rótulos com pontuação acima de um limite. Use-o quando várias coisas podem ser verdadeiras em uma foto e você não precisa saber onde elas estão ou quantas",
       "full_paragraphs_pt": [
@@ -1237,7 +1291,7 @@
         "The benchmark behind this answer, published in Ultralytics pull request 22255, ran on all 5,000 COCO val2017 images, with all 80 classes prompted together. Each reference was one randomly chosen example box, at least 32×32 pixels, from a COCO train2017 image. The whole test was repeated with three random draws.",
         "The scores are box mAP 50-95 on a 0-100 scale, a standard measure of detection accuracy where higher is better."
       ],
-      "published_ts": 1798672589,
+      "published_ts": 1798706574,
       "title_pt": "Imagens de referência de prompt visual",
       "summary_pt": "A caixa mAP 50-95 do YOLOE-26 no COCO aumentou de 17,0 para 30,0 com oito referências por classe em vez de uma. Aprenda quais exemplos escolher e quando treinar. Para a solicitação visual do YOLOE, faça um orçamento para oito exemplos variados por aula e teste se menos servirão. Em um benchmark publicado pela Ultralytics sobre COCO, cada duplicação das referências melhorou a precisão média, com a maior parte do ganho medido chegando a oito. Se oito exemplos ainda faltam muito em suas próprias fotos, verifique seu limite de confiança e as visualizações escolhidas e, em seguida, copie",
       "full_paragraphs_pt": [
@@ -1254,118 +1308,144 @@
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "KeygraphHQ/shannon (+178 ⭐ hoje)",
+      "title": "KeygraphHQ/shannon (+207 ⭐ hoje)",
       "url": "https://github.com/KeygraphHQ/shannon",
       "date": "Trending",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "KeygraphHQ/shannon (+178 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "KeygraphHQ/shannon (+207 ⭐ hoje)",
       "summary_pt": "Shannon é um pentester de IA para aplicações web e APIs. Ele analisa seu código-fonte, identifica vetores de ataque e executa explorações reais para provar vulnerabilidades antes que elas cheguem à produção.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "firecrawl/firecrawl (+1,192 ⭐ hoje)",
+      "title": "firecrawl/firecrawl (+1,189 ⭐ hoje)",
       "url": "https://github.com/firecrawl/firecrawl",
       "date": "Trending",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "firecrawl/firecrawl (+1.192 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "firecrawl/firecrawl (+1.189 ⭐ hoje)",
       "summary_pt": "Firecrawl é a infraestrutura de conhecimento para tornar seus agentes mais inteligentes. Ele conecta seus agentes à web e a Alexandria, nossa biblioteca de todo o resto.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "shinyobjectz/raea (+430 ⭐ hoje)",
+      "title": "shinyobjectz/raea (+318 ⭐ hoje)",
       "url": "https://github.com/shinyobjectz/raea",
       "date": "Trending",
       "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "brilhanteobjectz/raea (+430 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "brilhanteobjectz/raea (+318 ⭐ hoje)",
       "summary_pt": "Mecanismo de renderização de qualquer coisa: diga à sua IA o que fazer. Vídeos, motion graphics, 3D e jogos em TypeScript, com Solid e Three.js, renderizados em sua própria GPU. macOS, Linux e Windows.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Typescript)",
       "section": "tempo_real",
-      "title": "Bennettxai/FounderOS (+217 ⭐ hoje)",
+      "title": "Bennettxai/FounderOS (+216 ⭐ hoje)",
       "url": "https://github.com/Bennettxai/FounderOS",
       "date": "Trending",
       "summary": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "Bennettxai/FounderOS (+217 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "Bennettxai/FounderOS (+216 ⭐ hoje)",
       "summary_pt": "Um centro de comando de negócios de código aberto e de operador único: administre uma empresa operada por uma pessoa como departamentos assistidos por IA (comunicações, funil, social, finanças, agentes e um gráfico de conhecimento) a partir de um painel ao vivo.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "0x0funky/agent-sprite-forge (+1,251 ⭐ hoje)",
+      "title": "0x0funky/agent-sprite-forge (+1,260 ⭐ hoje)",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "date": "Trending",
       "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "0x0funky/agente-sprite-forge (+1.251 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "0x0funky/agente-sprite-forge (+1.260 ⭐ hoje)",
       "summary_pt": "Habilidades de agente que transformam uma solicitação em arte de jogo 2D: personagens, movimentos, mapas e agora jogos inteiros que você pode jogar no navegador.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "opendatalab/MinerU (+971 ⭐ hoje)",
+      "title": "opendatalab/MinerU (+968 ⭐ hoje)",
       "url": "https://github.com/opendatalab/MinerU",
       "date": "Trending",
       "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "opendatalab/MinerU (+971 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "opendatalab/MinerU (+968 ⭐ hoje)",
       "summary_pt": "Transforma documentos complexos, como PDFs e documentos do Office, em markdown/JSON prontos para LLM para seus fluxos de trabalho Agentic.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "soxoj/maigret (+134 ⭐ hoje)",
+      "title": "soxoj/maigret (+152 ⭐ hoje)",
       "url": "https://github.com/soxoj/maigret",
       "date": "Trending",
       "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "soxoj/maigret (+134 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "soxoj/maigret (+152 ⭐ hoje)",
       "summary_pt": "🕵️‍♂️ Colete um dossiê sobre uma pessoa por nome de usuário em 30 mil sites",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "bytedance/deer-flow (+403 ⭐ hoje)",
+      "title": "bytedance/deer-flow (+376 ⭐ hoje)",
       "url": "https://github.com/bytedance/deer-flow",
       "date": "Trending",
       "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "bytedance/deer-flow (+403 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "bytedance/deer-flow (+376 ⭐ hoje)",
       "summary_pt": "Um superagente de código aberto e de longo horizonte que pesquisa, codifica e cria. Com a ajuda de sandboxes, memórias, ferramentas, habilidades, subagentes e gateway de mensagens, ele lida com diferentes níveis de tarefas que podem levar de minutos a horas.",
       "full_paragraphs_pt": []
     },
     {
       "source": "GitHub Trending (Python)",
       "section": "tempo_real",
-      "title": "OpenBMB/MiniCPM-o (+208 ⭐ hoje)",
+      "title": "OpenBMB/MiniCPM-o (+213 ⭐ hoje)",
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "date": "Trending",
       "summary": "See, listen, and speak while thinking and acting.",
       "full_paragraphs": [],
-      "published_ts": 1798672589,
-      "title_pt": "OpenBMB/MiniCPM-o (+208 ⭐ hoje)",
+      "published_ts": 1798706574,
+      "title_pt": "OpenBMB/MiniCPM-o (+213 ⭐ hoje)",
       "summary_pt": "Veja, ouça e fale enquanto pensa e age.",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "LocalLLaMA / Open-Source",
+      "section": "tempo_real",
+      "title": "PSA: Check your offline dumps for hidden Unicode tag-block prompt injections (One in Wikipedia found) - Reddit",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEUyV3JoTzZjeFo3cHFZTEZ2VFJ4aGozZE1hb05pN1B1NXJZVmpsQVpnYmZEMmJ3S0tuY0E0ZmZFQ0h2WVAwakVIVkhqRzJhNjlEYkFaajZsdnF6ek5CUXJEaVRpNmdUV0JKOWNnOHZsYzZRdTdaMHJaSE5zQnJpWWNzZElzc3djQ0V1VUZBeXFUYkZmYVFVWHF2QWoxLWdtNjhr?oc=5",
+      "date": "Thu, 31 Dec 2026 03:38:34",
+      "published_ts": 1798688314,
+      "summary": "PSA: Check your offline dumps for hidden Unicode tag-block prompt injections (One in Wikipedia found) Reddit",
+      "full_paragraphs": [],
+      "title_pt": "PSA: verifique seus dumps off-line em busca de injeções ocultas de prompt de bloco de tags Unicode (encontrado um na Wikipedia) - Reddit",
+      "summary_pt": "PSA: verifique seus dumps off-line em busca de injeções ocultas de prompt de bloco de tags Unicode (encontrado um na Wikipedia) Reddit",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "TLDR AI",
+      "section": "newsletters",
+      "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+      "url": "https://tldr.tech/ai/2026-12-31",
+      "date": "Thu, 31 Dec 2026 00:00:00",
+      "published_ts": 1798675200,
+      "summary": "",
+      "full_paragraphs": [],
+      "title_pt": "Grok 5 beta 🤖, Anthropic prioriza segurança 🔒, Qwen-Image-3.5 🎨",
+      "summary_pt": "",
       "full_paragraphs_pt": []
     },
     {
@@ -1563,68 +1643,6 @@
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "date": "Tue, 29 Dec 2026 20:15:00",
-      "published_ts": 1798575300,
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "full_paragraphs": [
-        "Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect.",
-        "XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-        "It’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027.",
-        "XPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch.",
-        "While its experience in autonomous driving will give it an edge in humanoid robotics, the founder expects that relationship to reverse in the next few years as humanoid robotics advances. The two share underlying technologies, including vision-language-action (VLA) systems and computing infrastructure, although the data needed to train them differs, according to He.",
-        "“Actually, 75% of the auto technologies can be used in humanoid robots,” including capabilities in navigation, obstacle avoidance, and AI computing, He told TechCrunch.",
-        "Humanoid robots require a broader range of capabilities than cars, from walking and handling objects to interacting with people. Advances in robotics could eventually find their way back into XPeng’s vehicles, He added.",
-        "When asked about XPeng’s in-house AI chips, He said the company develops chips tailored to the computing needs of vehicles and humanoid robots, an approach intended to speed up development and improve performance."
-      ],
-      "title_pt": "CEO da XPeng diz que robôs humanóides podem se tornar mais lucrativos que seus carros",
-      "summary_pt": "O fundador e CEO da XPeng, He Xiaopeng, disse ao TechCrunch que espera que o negócio de robótica humanóide da empresa gere mais lucro do que o negócio automotivo dentro de três a quatro anos.",
-      "full_paragraphs_pt": [
-        "A fabricante chinesa de veículos elétricos XPeng está apostando que os robôs humanóides serão maiores do que o seu negócio automotivo – e mais cedo do que alguns poderiam esperar.",
-        "O fundador e CEO da XPeng, He Xiaopeng, disse ao TechCrunch em uma entrevista exclusiva que espera que o negócio de robótica humanóide da empresa gere mais lucro do que o negócio automotivo dentro de três a quatro anos.",
-        "É um objetivo ambicioso para a montadora ao entrar no mercado de robótica humanóide, uma indústria nascente que está cada vez mais repleta de startups e empresas maiores, incluindo rivais chinesas, que já produzem robôs. A XPeng planeja iniciar a produção em massa de seu robô humanóide IRON em janeiro de 2027.",
-        "A investida da XPeng na robótica não é um pivô recente. A empresa começou a investir na área em 2018 e desenvolveu várias gerações de robôs, incluindo máquinas quadrúpedes e bípedes, disse He. Nos últimos três a quatro anos, a XPeng desenvolveu sua tecnologia de direção autônoma juntamente com sua arquitetura física de IA, que é compartilhada por seus veículos e robôs humanóides, disse o CEO ao TechCrunch.",
-        "Embora a sua experiência em condução autónoma lhe proporcione uma vantagem na robótica humanóide, o fundador espera que essa relação se inverta nos próximos anos, à medida que a robótica humanóide avança. Os dois compartilham tecnologias subjacentes, incluindo sistemas de visão-linguagem-ação (VLA) e infraestrutura de computação, embora os dados necessários para treiná-los sejam diferentes, de acordo com He.",
-        "“Na verdade, 75% das tecnologias automotivas podem ser usadas em robôs humanóides”, incluindo capacidades de navegação, prevenção de obstáculos e computação de IA, disse ele ao TechCrunch.",
-        "Os robôs humanóides exigem uma gama mais ampla de capacidades do que os carros, desde caminhar e manusear objetos até interagir com pessoas. Os avanços na robótica poderão eventualmente retornar aos veículos da XPeng, acrescentou.",
-        "Quando questionado sobre os chips internos de IA da XPeng, He disse que a empresa desenvolve chips adaptados às necessidades computacionais de veículos e robôs humanóides, uma abordagem destinada a acelerar o desenvolvimento e melhorar o desempenho."
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "section": "newsletters",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "date": "Tue, 29 Dec 2026 16:05:00",
-      "published_ts": 1798560300,
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "full_paragraphs": [
-        "No company has capitalized on the AI revolution more dramatically than Nvidia. Its revenue, profitability, and cash reserves have skyrocketed since the introduction of ChatGPT over four years ago — and the many competitive generative AI services that have launched since.",
-        "That’s why when Nvidia found itself embroiled in crisis at the end of 2026, the reverberations extended far beyond the company itself. Nvidia’s high-performance GPUs power the most influential technology companies in the world, but its ballooning fortunes have also supplied AI startups with hefty investments that accelerate the industry’s momentum.",
-        "After news broke of CEO Jensen Huang’s affair with a woman who the U.S. government believes is a Chinese spy, Nvidia’s seemingly invincible stock took a nose dive, declining about 40% from its peak in October to the end of 2026. But even as Huang testified in Congress this month about potentially endangering U.S. national security, Nvidia still has about a $3.4 trillion market cap.",
-        "Nvidia is among the busiest investors in the AI industry. According to PitchBook data, Nvidia participated in 139 investment deals in 2026, 67 venture capital deals in 2025, and 54 deals in 2024. Note that these investments exclude those made by its formal corporate VC fund, NVentures, which has also significantly increased its investment pace. (PitchBook says NVentures engaged in 30 deals in 2025, compared to just one in 2022.)",
-        "We don’t know how Nvidia’s investment strategies might change in 2027, given the tumult the company now finds itself in. Nvidia was so wildly active as an investor in 2026 that it’s hard to imagine how it could outpace itself anyway, so it’s more likely the company will slow down, at least a little bit.",
-        "During the brief period when Colette Kress was CEO of Nvidia, she said on a quarterly earnings call that Nvidia is “rigorously evaluating future investments, commitments, and guarantees.” In the past, the company had stated that the goal of its corporate investing is to expand the AI ecosystem by backing startups it considers to be “game changers and market makers.”",
-        "Below is a list of startups that have raised rounds exceeding $100 million since 2023 where Nvidia is a named participant. This list shows just how far and wide Nvidia has spread its tentacles in the tech industry, beyond supplying its products. It’s worth noting that this list grown drastically since it was first published in early 2025; it’s become more sprawling and encyclopedic with each update, representing just how omnipresent Nvidia is across AI.",
-        "OpenAI: Nvidia backed the ChatGPT maker for the first time in October 2024, reportedly writing a $100 million check as part of a colossal $6.6 billion round that valued the company at $157 billion. The chipmaker’s investment was dwarfed by OpenAI’s other backers, notably Thrive, which invested $1.3 billion according to The New York Times. While PitchBook data indicates Nvidia did not participate in OpenAI’s $40 billion funding round that closed in March 2025, the company announced in September 2025 that it would invest up to $100 billion in OpenAI over time, structured as a strategic partnership to deploy massive AI infrastructure. In March 2026, Nvidia invested $30 billion into OpenAI’s mammoth $122 billion funding round."
-      ],
-      "title_pt": "As maiores apostas em startups da Nvidia desde 2023, de laboratórios de IA a robôs",
-      "summary_pt": "Nos últimos anos, a Nvidia usou sua fortuna crescente para investir em mais de 100 startups de IA. Aqui estão os maiores investimentos da gigante dos semicondutores.",
-      "full_paragraphs_pt": [
-        "Nenhuma empresa capitalizou a revolução da IA ​​de forma mais dramática do que a Nvidia. Sua receita, lucratividade e reservas de caixa dispararam desde a introdução do ChatGPT, há mais de quatro anos – e dos muitos serviços competitivos de IA generativa que foram lançados desde então.",
-        "É por isso que quando a Nvidia se viu envolvida em uma crise no final de 2026, as repercussões se estenderam muito além da própria empresa. As GPUs de alto desempenho da Nvidia alimentam as empresas de tecnologia mais influentes do mundo, mas suas fortunas crescentes também forneceram investimentos pesados ​​às startups de IA que aceleram o impulso da indústria.",
-        "Após a notícia do caso do CEO Jensen Huang com uma mulher que o governo dos EUA acredita ser uma espiã chinesa, as ações aparentemente invencíveis da Nvidia despencaram, caindo cerca de 40% desde seu pico em outubro até o final de 2026. Mas mesmo quando Huang testemunhou no Congresso este mês sobre o potencial perigo para a segurança nacional dos EUA, a Nvidia ainda tem um valor de mercado de cerca de US$ 3,4 trilhões.",
-        "A Nvidia está entre os investidores mais ocupados na indústria de IA. De acordo com dados do PitchBook, a Nvidia participou em 139 negócios de investimento em 2026, 67 negócios de capital de risco em 2025 e 54 negócios em 2024. Note-se que estes investimentos excluem aqueles feitos pelo seu fundo formal de capital de risco corporativo, NVentures, que também aumentou significativamente o seu ritmo de investimento. (O PitchBook afirma que a NVentures realizou 30 negócios em 2025, em comparação com apenas um em 2022.)",
-        "Não sabemos como as estratégias de investimento da Nvidia podem mudar em 2027, dado o tumulto em que a empresa se encontra agora. A Nvidia foi tão ativamente ativa como investidora em 2026 que é difícil imaginar como poderia superar-se de qualquer maneira, por isso é mais provável que a empresa desacelere, pelo menos um pouco.",
-        "Durante o breve período em que Colette Kress foi CEO da Nvidia, ela disse em uma teleconferência de resultados trimestrais que a Nvidia está “avaliando rigorosamente investimentos, compromissos e garantias futuros”. No passado, a empresa declarou que o objetivo do seu investimento corporativo é expandir o ecossistema de IA, apoiando startups que considera “viradores de jogo e formadores de mercado”.",
-        "Abaixo está uma lista de startups que arrecadaram mais de US$ 100 milhões desde 2023, onde a Nvidia é uma participante nomeada. Esta lista mostra até que ponto a Nvidia espalhou seus tentáculos na indústria de tecnologia, além de fornecer seus produtos. É importante notar que esta lista cresceu drasticamente desde que foi publicada pela primeira vez no início de 2025; tornou-se mais extenso e enciclopédico a cada atualização, representando o quão onipresente a Nvidia é em toda a IA.",
-        "OpenAI: A Nvidia apoiou o fabricante do ChatGPT pela primeira vez em outubro de 2024, supostamente assinando um cheque de US$ 100 milhões como parte de uma rodada colossal de US$ 6,6 bilhões que avaliou a empresa em US$ 157 bilhões. O investimento da fabricante de chips foi ofuscado por outros financiadores da OpenAI, notadamente a Thrive, que investiu US$ 1,3 bilhão, de acordo com o The New York Times. Embora os dados do PitchBook indiquem que a Nvidia não participou da rodada de financiamento de US$ 40 bilhões da OpenAI encerrada em março de 2025, a empresa anunciou em setembro de 2025 que investiria até US$ 100 bilhões em OpenAI ao longo do tempo, estruturada como uma parceria estratégica para implantar uma infraestrutura massiva de IA. Em março de 2026, a Nvidia investiu US$ 30 bilhões na gigantesca rodada de financiamento de US$ 122 bilhões da OpenAI."
-      ]
-    },
-    {
       "source": "Google AI / DeepMind",
       "section": "labs",
       "title": "60 of our biggest announcements in 2026",
@@ -1753,11 +1771,11 @@
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
       "date": "2026-12-29",
-      "summary": "Discussão técnica em alta no Hacker News com 197 votos e 54 comentários de engenheiros e pesquisadores.",
+      "summary": "Discussão técnica em alta no Hacker News com 201 votos e 60 comentários de engenheiros e pesquisadores.",
       "full_paragraphs": [],
       "published_ts": 1798502400,
       "title_pt": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "summary_pt": "Discussão técnica em alta no Hacker News com 197 votos e 54 comentários de engenheiros e pesquisadores.",
+      "summary_pt": "Discussão técnica em alta no Hacker News com 201 votos e 60 comentários de engenheiros e pesquisadores.",
       "full_paragraphs_pt": []
     },
     {
@@ -1769,26 +1787,14 @@
       "published_ts": 1798487960,
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
       "full_paragraphs": [
-        "Posts from this topic will be added to your daily email digest and your homepage feed.",
-        "Posts from this author will be added to your daily email digest and your homepage feed.",
         "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
-        "The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave’s fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing. Nvidia also has a contract with CoreWeave that has largely been interpreted as the chipmaker backstopping demand for compute. And CoreWeave, famously, buys Nvidia chips — and then, apparently, rents them right back to Nvidia.",
-        "For many neoclouds, “their only supplier is also a shareholder and a financer and everyone’s starting to play in each other’s space,” says Mattan Griffel, a professor at Columbia University’s business school.",
-        "Neoclouds are also at the center of the scandal that has engulfed Nvidia,",
-        "Nvidia has nurtured the neoclouds largely because they provide competition to the big guys — think Meta, Google, Amazon, Microsoft. That competition prevents those companies, called hyperscalers, from buying up most or all of Nvidia’s chips and leaving everyone else fighting for the leftovers. What’s more, the additional competitors make it harder for hyperscalers to demand discounts for Nvidia.",
-        "But neoclouds are also at the center of the scandal that has engulfed Nvidia, leading to CEO Jensen Huang’s brief departure. Alice “No Relation” Huang, the woman accused of being a Chinese spy who had a sexual relationship with Huang, was an executive at a neocloud company, Megaspeed. Megaspeed rented compute to Chinese companies including Alibaba, and there have been questions about whether that company helped circumvent export controls on Nvidia’s most advanced chips by diverting them to China."
+        "The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing. …"
       ],
       "title_pt": "A Nvidia financiou uma explosão de empresas de IA – agora pode deixá-las na mão",
       "summary_pt": "Neoclouds, as empresas que compram chips Nvidia e alugam a computação para empresas que desenvolvem e executam modelos de IA, estão preparadas para um 2027 tumultuado. A indústria foi construída com grande apoio da Nvidia. A fabricante de chips investiu em neonuvens como CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN, entre [...]",
       "full_paragraphs_pt": [
         "As postagens deste tópico serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial.",
-        "Neoclouds, as empresas que compram chips Nvidia e alugam a computação para empresas que desenvolvem e executam modelos de IA, estão preparadas para um 2027 tumultuado.",
-        "A indústria foi construída com grande apoio da Nvidia. A fabricante de chips investiu em neonuvens como CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN, entre outras, segundo dados do Pitchbook. Essas empresas compram chips da Nvidia, e a Nvidia os sustenta. Vejamos o exemplo da CoreWeave, o garoto-propaganda da indústria: a Nvidia, uma investidora, também era o quarto maior cliente da CoreWeave na época de seu IPO, e até se lançou para resgatar esse IPO quando ele corria o risco de falir. A Nvidia também tem um contrato com a CoreWeave que tem sido amplamente interpretado como o fabricante de chips que sustenta a demanda por computação. E a CoreWeave, notoriamente, compra chips da Nvidia – e então, aparentemente, os aluga de volta para a Nvidia.",
-        "Para muitas neonuvens, “o seu único fornecedor é também um acionista e um financiador e todos estão a começar a jogar no espaço uns dos outros”, diz Mattan Griffel, professor da escola de negócios da Universidade de Columbia.",
-        "Neoclouds também estão no centro do escândalo que envolveu a Nvidia,",
-        "A Nvidia nutriu as neonuvens em grande parte porque elas oferecem concorrência aos grandes – pense em Meta, Google, Amazon, Microsoft. Essa competição impede que essas empresas, chamadas hiperscalers, comprem a maior parte ou todos os chips da Nvidia e deixem todos os demais lutando pelas sobras. Além do mais, os concorrentes adicionais tornam mais difícil para os hiperescaladores exigirem descontos para a Nvidia.",
-        "Mas as neonuvens também estão no centro do escândalo que envolveu a Nvidia, levando à breve saída do CEO Jensen Huang. Alice “No Relation” Huang, a mulher acusada de ser uma espiã chinesa que teve uma relação sexual com Huang, era executiva de uma empresa de neocloud, Megaspeed. A Megaspeed alugou computação para empresas chinesas, incluindo a Alibaba, e há dúvidas sobre se essa empresa ajudou a contornar os controles de exportação dos chips mais avançados da Nvidia, desviando-os para a China."
+        "As postagens deste autor serão adicionadas ao seu resumo diário por e-mail e ao feed da sua página inicial."
       ]
     },
     {
@@ -1834,25 +1840,6 @@
       "title_pt": "6 maneiras de cumprir suas resoluções para 2027 com a Pesquisa",
       "summary_pt": "As resoluções são fáceis de tomar, mas difíceis de manter. Aqui estão seis maneiras pelas quais a Pesquisa pode ajudá-lo a economizar dinheiro, fazer mais exercícios e cumprir suas metas para 2027. Estamos compartilhando seis maneiras pelas quais a Pesquisa Google e o Modo IA podem ajudá-lo a cumprir suas resoluções para 2027. Ao conectar suas ferramentas favoritas do Google, você pode criar rotinas de exercícios personalizadas, planejar refeições econômicas, acompanhar preços de viagens e gerenciar suas finanças pessoais. Acesse o Modo IA na Pesquisa hoje mesmo para organizar suas metas e transformar seus planos em ação.",
       "full_paragraphs_pt": []
-    },
-    {
-      "source": "The Verge AI",
-      "section": "newsletters",
-      "title": "2026’s biggest power play",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "date": "2026-12-28T10:41:27-05:00",
-      "published_ts": 1798472487,
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-      "full_paragraphs": [
-        "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations.",
-        "\"We're very nervous,\" one nearby resident told The Verge in February. \"We can't imagine the changes that are coming.\""
-      ],
-      "title_pt": "O maior jogo de poder de 2026",
-      "summary_pt": "No início do ano, esperava-se que o novo data center de IA da Meta na zona rural da Louisiana consumisse o triplo da quantidade de eletricidade anual que a cidade de Nova Orleans usa. A concessionária local Entergy pretendia construir três novas usinas de gás para atender às demandas de energia do projeto de US$ 27 bilhões. Esses planos eram mais [...]",
-      "full_paragraphs_pt": [
-        "No início do ano, esperava-se que o novo data center de IA da Meta na zona rural da Louisiana consumisse o triplo da quantidade de eletricidade anual que a cidade de Nova Orleans usa. A concessionária local Entergy pretendia construir três novas usinas de gás para atender às demandas de energia do projeto de US$ 27 bilhões. Estes planos foram mais do que suficientes para suscitar receios sobre a forma como a procura adicional poderia aumentar as contas de electricidade, para além da construção interromper a vida tranquila das famílias que ali viveram e cultivaram durante gerações.",
-        "“Estamos muito nervosos”, disse um residente próximo ao The Verge em fevereiro. “Não podemos imaginar as mudanças que estão por vir.”"
-      ]
     },
     {
       "source": "Ars Technica AI",
@@ -2627,6 +2614,19 @@
       ]
     },
     {
+      "source": "LangChain / LangGraph",
+      "section": "industria",
+      "title": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI - Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFBwazdTSG9PUG5zY0pEMlZScnAtemhBV3lCUGhNbjVfb3FsMm9vSlBDSXRwZm0zLUVuVWlJLWF6WFpxc1ZhQTRSU3NVbFNmR1NDdnlVUzRDOHBieUhDUVZTNVVfUUtZZDZDRDl2REoyX3c3R3M4YjdpejBaWV9oN05xMHdFNWN5cm9tSDJtZnc4akE?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00",
+      "published_ts": 1794297600,
+      "summary": "LangChain Deep Agents now natively supports Oracle AI Database 26ai and OCI Generative AI Oracle Blogs",
+      "full_paragraphs": [],
+      "title_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI - Oracle Blogs",
+      "summary_pt": "LangChain Deep Agents agora oferece suporte nativo ao Oracle AI Database 26ai e OCI Generative AI Oracle Blogs",
+      "full_paragraphs_pt": []
+    },
+    {
       "source": "One Useful Thing (Ethan Mollick)",
       "section": "newsletters",
       "title": "Fable 5.2 and Jagged AGI",
@@ -2712,19 +2712,6 @@
     {
       "source": "Radar IA Brasil (Empresas & Indústria)",
       "section": "newsletters",
-      "title": "80 vagas para a área de inteligência artificial na farmacêutica GSK - ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzN4UkRtWkhNSmt2UFJsMElmaUpuOU1mN3YwOGZQcEttNGNub2YzTDZJU29uaFBxWGZKQl9reGo2NHQtMHl1aERoeGFxSU95dm96LWlLdmZsYTI0cVRZa3daRUptMUItNmxYY2FJVmZEYVFnNkJsMk95UzNWQzZ2RlV3Q3NfYnJ6b2RBcXRXRmp3ZEJCVm5PcV9qbFNrTXBkZXIzeFY0RHdUN2pFMXAw?oc=5",
-      "date": "Tue, 20 Oct 2026 22:19:27",
-      "published_ts": 1792534767,
-      "summary": "80 vagas para a área de inteligência artificial na farmacêutica GSK ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "full_paragraphs": [],
-      "title_pt": "80 vagas para a área de inteligência artificial na farmacêutica GSK - ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "summary_pt": "80 vagas para a área de inteligência artificial na farmacêutica GSK ICTQ – Instituto de Ciência, Tecnologia e Qualidade",
-      "full_paragraphs_pt": []
-    },
-    {
-      "source": "Radar IA Brasil (Empresas & Indústria)",
-      "section": "newsletters",
       "title": "Da cerâmica à inteligência artificial: 6 projetos do Procompi mostram soluções para pequenas indústrias - Agência de Notícias da Indústria",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSGhWdndBeGtwdDRQVmFmNE5qU3otWnlFenlJc0VDaDJBQXJaNkRiU0pFZTFieWZwT0I4RWotYkx6TXFRdDRjemg4NHBSc3gwQlJYSGdMVUhHNTJhdDlLbDJoYVFoTXNvX0t3cU4xRVdEOTdFcnB4NGN4cVZHWVA0YmsxNjMwMVlDR2UzNVdLWDQzRGZDOVp1S1FJaEZ6MWNYeXp2MTZyczV0TnF2d25LWXoyM2FYaVYxaFRNNHQ3YnZTMDk0aTljSWtIRmhjNlN2V0ZmMHRiMTAzdnhfTXo5UmFlZHFHN1k?oc=5",
       "date": "Thu, 08 Oct 2026 07:00:00",
@@ -2772,6 +2759,19 @@
       "full_paragraphs": [],
       "title_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes - Food Connection",
       "summary_pt": "IA na Indústria Alimentícia: Cases de Empresas Líderes Food Connection",
+      "full_paragraphs_pt": []
+    },
+    {
+      "source": "Radar IA Brasil (Empresas & Indústria)",
+      "section": "newsletters",
+      "title": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUFJJQTdVeUZaR2hNZThZY0VTbTBuRFlkR1cwRjU0Z1FwNDgyU2ZkbEpvNlhSLUwwY2JHUUNGUHhtVmNEWTFMZndmVkhZVjJhOHNhMEwwcGlfNHpKTEU0NldDTXN6cWp0bDBBTjZfRWp3VUVmTFVGMkgtVExVOFVBZFd0ZGQ0VURnQTZSUmR2TmU4LW9xbDBRSFpuNUpMN2M1UE10MGxiV0JRcUo2aWtCb2NobndMLVZZR0wwR3Jua25kTUtKY09RMTZveUhwWnJ3bTQ3bTNSdkw1YWs?oc=5",
+      "date": "Fri, 11 Sep 2026 07:00:00",
+      "published_ts": 1789110000,
+      "summary": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
+      "full_paragraphs": [],
+      "title_pt": "Como a inteligência artificial está mudando a indústria de semicondutores - Times Brasil | CNBC",
+      "summary_pt": "Como a inteligência artificial está mudando a indústria de semicondutores Times Brasil | CNBC",
       "full_paragraphs_pt": []
     },
     {
