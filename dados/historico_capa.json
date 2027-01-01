@@ -53,8 +53,8 @@
       "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
     ],
     "2027-01-01": [
-      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review"
+      "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions"
     ]
   },
   "seen_urls": {
@@ -341,6 +341,18 @@
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzRZZ01GUk9xVkNDV2E3c2ZSNkxOUjF3WWw1NVl1dlZaSTdWM2FSU25CbWxUaHVkcHA0aXZuRHpGbVk2N1BYRlA2anJTa2JjNWpSZzVVT0w0NGJqYXgyWEpHNXVwM1NhYXNBa0NaNnpYT0M2akNWUnp2emVaSUdIVERBeWszVU5hcjROU0kxWktrSVhiUm00Ukt3RjREeC1nTEJFRFZLVnQ1endrTWxyQTk3UWQ1T0VxYU9kdUY0ZW9KMTJfYVRia3hzcU1kckdHUE1DSlpEYXBhTllIek41RkRuOXl1ZWhFWEM0SG9pOXBFNVBGTmc?oc=5": "2026-12-31",
     "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": "2026-12-31",
     "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "2026-12-31",
-    "https://huggingface.co/neuphonic/neutts-mini-1": "2026-12-31"
+    "https://huggingface.co/neuphonic/neutts-mini-1": "2026-12-31",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "2027-01-01",
+    "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions": "2027-01-01",
+    "https://tldr.tech/ai/2027-01-01": "2027-01-01",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2027-01-01",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": "2027-01-01",
+    "https://github.com/unslothai/unsloth": "2027-01-01",
+    "https://github.com/huggingface/speech-to-speech": "2027-01-01",
+    "https://github.com/NVIDIA/SkillEvaluator": "2027-01-01",
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": "2027-01-01",
+    "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/": "2027-01-01",
+    "https://drawsolve.com/blog/building-with-ai": "2027-01-01",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNE9nQ0g1b2N4NUJOVHlmU1dvOW5fMUx3cmU4UGM4VFc0ZDlFLUtjTi1qcEFiNHN5bUdOQy00VEhlOWlBLXJJcm1tdGhqalJYS0FyWElhWWZNVnNCOTgtU0JfemtKZm8wQjBfcXZ2b05fVExzcDQwakZpLTVXZVNkUXVUN3B1aFJFUXkzdEp0UVJ2NE1zNHFENzZLNzQ5RlpYdjdXUXFlN2w3Z2J5SC0xLTRTSUpyR1U0S3h3TjRNTU0?oc=5": "2027-01-01"
   }
 }
